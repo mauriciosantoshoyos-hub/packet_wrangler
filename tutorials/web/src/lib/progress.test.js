@@ -43,3 +43,12 @@ test('inline runs', () => {
 	assert.deepEqual(p.inlineRuns('a **b** *c* `d`').map((r) => r.kind), ['text', 'b', 'text', 'i', 'text', 'code']);
 	assert.deepEqual(p.inlineRuns('2 * 3 * 4'), [{ kind: 'text', text: '2 * 3 * 4' }]);
 });
+
+test('unit reset, exam scoring and shuffling', () => {
+	const s = p.parseProgress(JSON.stringify({ done: { 's/u/a': 1, 's/v/a': 2 }, last: '' }));
+	assert.deepEqual(Object.keys(p.resetProgress(s, 's/u').done), ['s/v/a']);
+	const q = [{ answer: 0, unit: 'u' }, { answer: 1, unit: 'v' }, { answer: 2, unit: 'u' }];
+	assert.deepEqual(p.scoreExam(q, [0, 0, 1]), { answered: 3, right: 1, total: 3, missedUnits: ['v', 'u'] });
+	assert.deepEqual(p.scoreExam(q, [null, null, null]).answered, 0);
+	assert.deepEqual(p.shuffledOrder(3, [0.9, 0.1, 0.5]), [1, 2, 0]);
+});

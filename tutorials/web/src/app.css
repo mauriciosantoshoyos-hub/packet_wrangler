@@ -177,6 +177,24 @@ a.pill:hover { border-color: var(--accent); text-decoration: none; }
 .terms dd { margin: 0; color: var(--muted); }
 .see { display: inline-flex; gap: 0.4rem; align-items: center; margin: 0 0 0.9rem; }
 
+/* Worked example: the problem, numbered steps, the answer. */
+.example {
+	margin: 0 0 1rem;
+	padding: 0.7rem 0.9rem 0.6rem;
+	background: var(--panel);
+	border: 1px solid var(--line);
+	border-left: 4px solid var(--c3);
+	border-radius: 0 var(--radius) var(--radius) 0;
+}
+.example .ex-head { font-weight: 600; margin-bottom: 0.3rem; }
+.example .ex-tag {
+	display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+	color: var(--c3); background: color-mix(in srgb, var(--c3) 14%, var(--panel)); padding: 0.05rem 0.45rem; border-radius: 99px; margin-right: 0.3rem;
+}
+.example ol { margin: 0 0 0.4rem; padding-left: 1.4rem; }
+.example li { margin-bottom: 0.15rem; }
+.example .ex-answer { font-weight: 600; color: var(--text); background: color-mix(in srgb, var(--c3) 10%, var(--panel)); padding: 0.3rem 0.6rem; border-radius: 8px; display: inline-block; }
+
 /* ---- Visuals: shared look used by every component in lib/visuals ---- */
 figure.viz {
 	margin: 0 0 1.1rem;

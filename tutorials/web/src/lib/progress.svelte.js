@@ -35,7 +35,7 @@ export function markOpened(key) {
 	if (progress.value.last !== key) save(setLast(progress.value, key));
 }
 
-/** Forget progress in SUBJECT, or everywhere when it is ''. @param {string} subject */
-export function resetAll(subject) {
-	save(resetProgress(progress.value, subject));
+/** Forget progress in SCOPE: '' for everything, "subject", or "subject/unit". @param {string} scope */
+export function resetAll(scope) {
+	save(resetProgress(progress.value, scope));
 }

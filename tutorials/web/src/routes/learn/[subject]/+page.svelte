@@ -39,6 +39,7 @@
 			<div class="row">
 				<a class="utitle" href="/learn/{s.id}/{u.id}/{u.lessons[0].id}">{u.title}</a>
 				<span class="small muted">{c.done}/{c.total}</span>
+				{#if c.done > 0}<button class="clear" title="Clear this unit's progress" onclick={() => resetAll(`${s.id}/${u.id}`)}>clear</button>{/if}
 			</div>
 			<div class="small muted">{u.summary}</div>
 			<div class="lessons">
@@ -90,8 +91,16 @@
 			<span class="pill done">All {count.total} lessons learned 🎉</span>
 		{/if}
 		<span class="small muted">{count.done} of {count.total} lessons</span>
-		{#if count.done > 0}<button class="quiet small" onclick={reset}>Clear progress</button>{/if}
+		{#if count.done > 0}<button class="quiet small" onclick={reset}>Clear course progress</button>{/if}
 	</div>
+
+	{#if s.exam_count}
+		<a class="card exam" href="/learn/{s.id}/exam">
+			<span class="exam-icon">✎</span>
+			<span><strong>Final exam</strong><br /><span class="small muted">{s.exam_count} questions from across the course · scored as you go</span></span>
+			<span class="go-link">Take it →</span>
+		</a>
+	{/if}
 
 	<nav class="jump" aria-label="Sections">
 		{#each groups as g, gi (gi)}
@@ -138,4 +147,10 @@
 	.branch-head { display: flex; gap: 0.5rem; align-items: baseline; flex-wrap: wrap; margin-bottom: 0.3rem; }
 	.fork { color: hsl(var(--h, 220) 70% 50%); font-size: 1.1rem; }
 	.branch .stage { margin-top: 0.6rem; }
+	.exam { display: flex; align-items: center; gap: 0.8rem; margin: 0 0 1.1rem; color: var(--text); border-left: 5px solid hsl(var(--h) 70% 52%); }
+	.exam:hover { text-decoration: none; border-color: hsl(var(--h) 70% 52%); }
+	.exam-icon { font-size: 1.5rem; color: hsl(var(--h) 70% 50%); }
+	.go-link { margin-left: auto; color: var(--accent); font-weight: 600; }
+	.clear { border: 0; background: none; padding: 0 0.3rem; font-size: 0.75rem; color: var(--muted); }
+	.clear:hover { color: var(--bad); }
 </style>

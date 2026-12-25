@@ -6,7 +6,7 @@
  * @typedef {{ done: Readonly<Record<string, number>>, last: string }} Progress
  * @typedef {{ id: string, title: string }} LessonRef
  * @typedef {{ id: string, title: string, track: string, stage: string, summary: string, lessons: LessonRef[] }} UnitOutline
- * @typedef {{ id: string, title: string, icon: string, hue: number, summary: string, tracks: { id: string, title: string, from?: string }[], units: UnitOutline[] }} SubjectOutline
+ * @typedef {{ id: string, title: string, icon: string, hue: number, summary: string, exam_count?: number, tracks: { id: string, title: string, from?: string }[], units: UnitOutline[] }} SubjectOutline
  */
 
 /** @type {Progress} */
@@ -68,16 +68,44 @@ export function setLast(progress, key) {
 }
 
 /**
- * Return PROGRESS with every mark inside SUBJECT removed (all when SUBJECT is '').
+ * Return PROGRESS with every mark inside SCOPE removed.
  * @param {Progress} progress
- * @param {string} subject the subject id, or '' for everything
+ * @param {string} scope '' for everything, "subject" for one course, or
+ *   "subject/unit" for one unit
  * @returns {Progress}
  */
-export function resetProgress(progress, subject) {
-	if (!subject) return EMPTY;
-	const prefix = subject + '/';
+export function resetProgress(progress, scope) {
+	if (!scope) return EMPTY;
+	const prefix = scope + '/';
 	const done = Object.fromEntries(Object.entries(progress.done).filter(([k]) => !k.startsWith(prefix)));
 	return { done, last: progress.last.startsWith(prefix) ? '' : progress.last };
+}
+
+/**
+ * Score exam answers.
+ * @param {{ answer: number, unit?: string }[]} questions the exam questions
+ * @param {(number | null)[]} picked the choice picked for each question, or null
+ * @returns {{ answered: number, right: number, total: number, missedUnits: string[] }}
+ *   missedUnits lists, once each and in exam order, the units of wrongly answered questions
+ */
+export function scoreExam(questions, picked) {
+	const answered = picked.filter((p) => p !== null && p !== undefined).length;
+	const right = questions.filter((q, i) => picked[i] === q.answer).length;
+	const missed = questions.filter((q, i) => picked[i] !== null && picked[i] !== undefined && picked[i] !== q.answer && q.unit);
+	return { answered, right, total: questions.length, missedUnits: [...new Set(missed.map((q) => /** @type {string} */ (q.unit)))] };
+}
+
+/**
+ * Return the indexes 0..N-1 in an order set by RANDOM (a list of numbers in [0, 1)).
+ * @param {number} n how many items
+ * @param {number[]} random at least n random numbers, from the shell
+ * @returns {number[]}
+ */
+export function shuffledOrder(n, random) {
+	return Array.from({ length: n }, (_, i) => i)
+		.map((i) => ({ i, r: random[i] ?? 0 }))
+		.sort((a, b) => a.r - b.r)
+		.map((x) => x.i);
 }
 
 /**

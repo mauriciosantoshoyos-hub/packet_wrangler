@@ -2,7 +2,7 @@
 <script>
 	import Ring from '#lib/Ring.svelte';
 	import { courses, loadCourses, findSubject } from '#lib/courses.svelte.js';
-	import { progress } from '#lib/progress.svelte.js';
+	import { progress, resetAll } from '#lib/progress.svelte.js';
 	import { subjectCount, percent, nextLesson } from '#lib/progress.js';
 
 	loadCourses();
@@ -60,7 +60,14 @@
 	</div>
 {/if}
 
+{#if totals.done > 0}
+	<p class="small muted resetall">
+		<button class="quiet small" onclick={() => confirm('Clear all your progress in every course? This cannot be undone.') && resetAll('')}>Reset all progress</button>
+	</p>
+{/if}
+
 <style>
+	.resetall { margin-top: 2rem; text-align: center; }
 	.hero { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
 	.hero p { margin: 0; }
 	.overall { display: grid; gap: 0.3rem; }

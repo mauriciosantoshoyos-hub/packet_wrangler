@@ -21,6 +21,12 @@
 		<div class="callout"><Inline text={b.text} /></div>
 	{:else if b.t === 'visual'}
 		<Visual name={b.v} props={b.props} caption={b.caption} />
+	{:else if b.t === 'example'}
+		<div class="example">
+			<div class="ex-head"><span class="ex-tag">Example</span> <Inline text={b.title} /></div>
+			<ol>{#each b.items as it, j (j)}<li><Inline text={it} /></li>{/each}</ol>
+			{#if b.answer}<div class="ex-answer">→ <Inline text={b.answer} /></div>{/if}
+		</div>
 	{:else if b.t === 'see'}
 		<p class="see">→ <a href="/learn/{b.subject}{b.unit ? '#u-' + b.unit : ''}"><Inline text={b.text} /></a></p>
 	{/if}

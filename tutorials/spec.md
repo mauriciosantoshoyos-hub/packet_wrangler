@@ -17,6 +17,8 @@ picture or something to play with wherever one helps.
 | **Block** | One piece of a lesson: paragraph, formula, list, key terms, note, visual, or link to another course. |
 | **Visual** | An interactive diagram from the catalog (`content/visuals.json`), e.g. FunctionPlot. |
 | **Quiz** | 2–5 multiple-choice questions at the end of a lesson. |
+| **Worked example** | A block with a concrete problem, short numbered steps and the answer. |
+| **Final exam** | 10–40 questions per course from across its units, each pointing to the unit it tests. |
 | **Learned** | A lesson the reader marked done, or whose quiz they got all right. |
 | **Course map** | A course's overview page: every stage, unit and lesson with progress. |
 | **Seed** | The lesson files in `content/subjects/`, built into the binary. |
@@ -46,6 +48,9 @@ Total Spectrum Tutorial app; physics and electronics say so.
 - **Lesson** (`/learn/{course}/{unit}/{lesson}`): breadcrumb, the unit's
   lessons as numbered dots, the blocks, the quiz, "Mark as learned", and
   previous/next.
+- **Final exam** (`/learn/{course}/exam`): every answer marked at once, a
+  running score, links to the units behind wrong answers, Reset and Shuffle.
+  Nothing is saved.
 - **Search**: results as you type, across every lesson.
 - **Ask**: signed-in only, since it spends the owner's API credits.
 - **Settings** (admin): Ask provider, model, base URL and key.
@@ -56,7 +61,9 @@ Total Spectrum Tutorial app; physics and electronics say so.
 
 No account is needed. Learned lessons and the last lesson opened are kept in
 the browser's localStorage (`tutorials.progress.v1`), so progress is per
-browser. Each course map can clear its own progress.
+browser. Progress can be cleared at every level: a lesson (its Learned
+button), a unit (clear on the map), a course (with a confirm step) and
+everything (on the home page, with a confirm step).
 
 ## Quizzes
 
