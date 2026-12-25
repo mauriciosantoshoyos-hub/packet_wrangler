@@ -1444,6 +1444,78 @@
 							]
 						},
 						{
+							"t": "visual",
+							"v": "ConceptMap",
+							"props": {
+								"title": "The Logos thread",
+								"nodes": [
+									{
+										"id": "heraclitus",
+										"label": "Heraclitus",
+										"detail": "c. 500 BC. All things flow, yet a logos, a rational law, orders the flux."
+									},
+									{
+										"id": "stoics",
+										"label": "The Stoics",
+										"detail": "From c. 300 BC. The logos is divine reason running through the cosmos, with logoi spermatikoi, seed principles, in nature."
+									},
+									{
+										"id": "philo",
+										"label": "Philo of Alexandria",
+										"detail": "c. 20 BC–AD 50. God's Logos is the divine reason and image through which God made and governs the world."
+									},
+									{
+										"id": "john",
+										"label": "Gospel of John",
+										"detail": "Late 1st century. “In the beginning was the Word (Logos) … and the Word became flesh” (John 1:1, 14)."
+									},
+									{
+										"id": "justin",
+										"label": "Justin Martyr",
+										"detail": "c. 155. The Logos who became human in Christ is the reason every mind shares in: the seeds of the Logos."
+									},
+									{
+										"id": "alexandria",
+										"label": "Clement and Origen",
+										"detail": "c. 200–250, Alexandria. Philosophy as a preparation for Christ; Logos theology built into a system."
+									}
+								],
+								"edges": [
+									{
+										"from": "heraclitus",
+										"to": "stoics",
+										"label": "taken up by"
+									},
+									{
+										"from": "stoics",
+										"to": "philo",
+										"label": "borrowed by"
+									},
+									{
+										"from": "stoics",
+										"to": "justin",
+										"label": "seed principles"
+									},
+									{
+										"from": "philo",
+										"to": "justin",
+										"label": "set the scene for"
+									},
+									{
+										"from": "john",
+										"to": "justin",
+										"label": "the Logos made flesh"
+									},
+									{
+										"from": "justin",
+										"to": "alexandria",
+										"label": "developed by"
+									}
+								]
+							},
+							"caption": "Click each box. One Greek word, logos, runs from Heraclitus's ordered flux to Justin's claim that the reason in every mind is Christ's."
+						},
+						{
 							"t": "note",
 							"text": "Justin wrote: “Whatever things were rightly said among all men are the property of us Christians.” Truth anywhere belongs to the one Logos. He also held, less convincingly, that Plato had borrowed from Moses."
 						}
@@ -2553,6 +2625,73 @@
 							"text": "After the Goths sacked Rome in 410, pagans blamed the Christians. Augustine's *City of God* (413–426) replies that two loves made two cities: love of self, even to contempt of God, and love of God, even to contempt of self. Mixed together in history, they are separated only at the end."
 						},
 						{
+							"t": "visual",
+							"v": "ConceptMap",
+							"props": {
+								"title": "Two loves, two cities (City of God XIV.28)",
+								"nodes": [
+									{
+										"id": "self",
+										"label": "Love of self",
+										"detail": "Even to contempt of God."
+									},
+									{
+										"id": "god",
+										"label": "Love of God",
+										"detail": "Even to contempt of self."
+									},
+									{
+										"id": "earthly",
+										"label": "The earthly city",
+										"detail": "Seeks its own glory and an earthly peace."
+									},
+									{
+										"id": "heavenly",
+										"label": "The city of God",
+										"detail": "Pilgrims in this world, seeking God's glory and eternal peace."
+									},
+									{
+										"id": "history",
+										"label": "History",
+										"detail": "The two cities are mixed together, often in the same places and institutions."
+									},
+									{
+										"id": "end",
+										"label": "The last judgment",
+										"detail": "Only at the end are the two cities separated."
+									}
+								],
+								"edges": [
+									{
+										"from": "self",
+										"to": "earthly",
+										"label": "makes"
+									},
+									{
+										"from": "god",
+										"to": "heavenly",
+										"label": "makes"
+									},
+									{
+										"from": "earthly",
+										"to": "history",
+										"label": "mixed in"
+									},
+									{
+										"from": "heavenly",
+										"to": "history",
+										"label": "mixed in"
+									},
+									{
+										"from": "history",
+										"to": "end",
+										"label": "separated at"
+									}
+								]
+							},
+							"caption": "Click each box. The two cities are marked by what people love, not by borders on a map."
+						},
+						{
 							"t": "note",
 							"text": "No earthly state is the City of God. Peace, Augustine says, is the tranquillity of order, and every political order can be judged by that standard."
 						}
@@ -2715,6 +2854,78 @@
 						{
 							"t": "p",
 							"text": "God is eternal: “the complete and perfect possession, all at once, of unending life.” God does not *fore*see; God sees all times as present, and just as your seeing someone walk does not make them walk, God's knowing does not force the choice."
+						},
+						{
+							"t": "visual",
+							"v": "ConceptMap",
+							"props": {
+								"title": "The Platonist line to Boethius",
+								"nodes": [
+									{
+										"id": "plato",
+										"label": "Plato",
+										"detail": "c. 428–348 BC. The Forms; in the Timaeus, time is a moving image of eternity."
+									},
+									{
+										"id": "plotinus",
+										"label": "Plotinus",
+										"detail": "204/5–270. All flows from the One; eternity is life whole and all at once (Enneads III.7)."
+									},
+									{
+										"id": "porphyry",
+										"label": "Porphyry",
+										"detail": "c. 234–305. Plotinus's pupil and editor; his Isagoge asks whether universals exist."
+									},
+									{
+										"id": "augustine",
+										"label": "Augustine",
+										"detail": "354–430. Read the Platonists; God as non-bodily, evil as a lack, God's eternity as an unchanging present."
+									},
+									{
+										"id": "boethius",
+										"label": "Boethius",
+										"detail": "c. 477–524. Eternity as “possession, all at once, of unending life”; commentaries on the Isagoge."
+									}
+								],
+								"edges": [
+									{
+										"from": "plato",
+										"to": "plotinus",
+										"label": "reworked by"
+									},
+									{
+										"from": "plotinus",
+										"to": "porphyry",
+										"label": "taught"
+									},
+									{
+										"from": "plotinus",
+										"to": "augustine",
+										"label": "read by"
+									},
+									{
+										"from": "porphyry",
+										"to": "augustine",
+										"label": "read by"
+									},
+									{
+										"from": "porphyry",
+										"to": "boethius",
+										"label": "universals question"
+									},
+									{
+										"from": "plotinus",
+										"to": "boethius",
+										"label": "eternity all at once"
+									},
+									{
+										"from": "augustine",
+										"to": "boethius",
+										"label": "theology of the Trinity"
+									}
+								]
+							},
+							"caption": "Click each thinker. Boethius's two great themes, eternity and universals, both came down this Platonist line, partly through Augustine."
 						}
 					],
 					"quiz": [
@@ -3069,6 +3280,53 @@
 						{
 							"t": "p",
 							"text": "Law is “an ordinance of reason for the common good, made by whoever has care of the community, and promulgated.” *Natural law* is our share, through reason, in God's eternal law."
+						},
+						{
+							"t": "visual",
+							"v": "ConceptMap",
+							"props": {
+								"title": "Aquinas's four kinds of law (ST I–II, q. 91)",
+								"nodes": [
+									{
+										"id": "eternal",
+										"label": "Eternal law",
+										"detail": "God's plan by which the whole universe is governed."
+									},
+									{
+										"id": "natural",
+										"label": "Natural law",
+										"detail": "The rational creature's share in the eternal law, known by reason."
+									},
+									{
+										"id": "human",
+										"label": "Human law",
+										"detail": "Particular rules worked out from natural law for a community."
+									},
+									{
+										"id": "divine",
+										"label": "Divine law",
+										"detail": "Law revealed in Scripture (the Old and New Law), guiding us to our final end."
+									}
+								],
+								"edges": [
+									{
+										"from": "eternal",
+										"to": "natural",
+										"label": "shared through reason as"
+									},
+									{
+										"from": "natural",
+										"to": "human",
+										"label": "made specific in"
+									},
+									{
+										"from": "eternal",
+										"to": "divine",
+										"label": "revealed as"
+									}
+								]
+							},
+							"caption": "Click each kind of law. For Aquinas a human law that conflicts with natural law is no longer a law but a corruption of law."
 						},
 						{
 							"t": "math",
@@ -3633,6 +3891,78 @@
 						{
 							"t": "p",
 							"text": "Immanuel Kant (1724–1804) said that Hume “interrupted my dogmatic slumber”. His *Critique of Pure Reason* (1781) asks how we can know anything necessary about experience."
+						},
+						{
+							"t": "visual",
+							"v": "ConceptMap",
+							"props": {
+								"title": "Two streams meet in Kant",
+								"nodes": [
+									{
+										"id": "descartes",
+										"label": "Descartes",
+										"detail": "1596–1650. Rationalist: certain knowledge built by reason from clear and distinct ideas."
+									},
+									{
+										"id": "leibniz",
+										"label": "Leibniz",
+										"detail": "1646–1716. Rationalist: truths of reason are necessary; the world is the best possible."
+									},
+									{
+										"id": "locke",
+										"label": "Locke",
+										"detail": "1632–1704. Empiricist: the mind starts as a blank slate; all ideas come from experience."
+									},
+									{
+										"id": "berkeley",
+										"label": "Berkeley",
+										"detail": "1685–1753. Empiricist: to be is to be perceived."
+									},
+									{
+										"id": "hume",
+										"label": "Hume",
+										"detail": "1711–1776. Causation is habit; induction cannot be justified by reason."
+									},
+									{
+										"id": "kant",
+										"label": "Kant",
+										"detail": "1724–1804. Knowledge needs both experience and the mind's own forms: the synthetic a priori."
+									}
+								],
+								"edges": [
+									{
+										"from": "descartes",
+										"to": "leibniz",
+										"label": "rationalism"
+									},
+									{
+										"from": "descartes",
+										"to": "locke",
+										"label": "the way of ideas"
+									},
+									{
+										"from": "locke",
+										"to": "berkeley",
+										"label": "empiricism"
+									},
+									{
+										"from": "berkeley",
+										"to": "hume",
+										"label": "empiricism"
+									},
+									{
+										"from": "leibniz",
+										"to": "kant",
+										"label": "his school (via Wolff)"
+									},
+									{
+										"from": "hume",
+										"to": "kant",
+										"label": "woke him from dogmatic slumber"
+									}
+								]
+							},
+							"caption": "Click each thinker. Kant was trained in Leibniz's rationalism; Hume's empiricism shook it. His answer joins the two streams."
 						},
 						{
 							"t": "terms",
@@ -4312,6 +4642,63 @@
 						{
 							"t": "p",
 							"text": "Friedrich Nietzsche (1844–1900) proclaimed in *The Gay Science* (1882) that “God is dead”: belief in God had collapsed in European culture, and the morality built on it would follow. He saw this as a crisis, not a simple triumph."
+						},
+						{
+							"t": "visual",
+							"v": "ConceptMap",
+							"props": {
+								"title": "Where Marx and Nietzsche started",
+								"nodes": [
+									{
+										"id": "hegel",
+										"label": "Hegel",
+										"detail": "1770–1831. History as the unfolding of Spirit through dialectic."
+									},
+									{
+										"id": "schopenhauer",
+										"label": "Schopenhauer",
+										"detail": "1788–1860. Behind the world of appearances lies a blind, striving will."
+									},
+									{
+										"id": "feuerbach",
+										"label": "Feuerbach",
+										"detail": "1804–1872. The Essence of Christianity (1841): God is humanity's own nature projected outward."
+									},
+									{
+										"id": "marx",
+										"label": "Marx",
+										"detail": "1818–1883. Dialectic applied to material life and class struggle."
+									},
+									{
+										"id": "nietzsche",
+										"label": "Nietzsche",
+										"detail": "1844–1900. The death of God and the revaluation of values."
+									}
+								],
+								"edges": [
+									{
+										"from": "hegel",
+										"to": "feuerbach",
+										"label": "criticized by"
+									},
+									{
+										"from": "hegel",
+										"to": "marx",
+										"label": "dialectic, turned materialist"
+									},
+									{
+										"from": "feuerbach",
+										"to": "marx",
+										"label": "materialism"
+									},
+									{
+										"from": "schopenhauer",
+										"to": "nietzsche",
+										"label": "the will, his first inspiration"
+									}
+								]
+							},
+							"caption": "Click each thinker. Marx grew out of the Young Hegelians around Feuerbach; Nietzsche began as a reader of Schopenhauer."
 						},
 						{
 							"t": "terms",

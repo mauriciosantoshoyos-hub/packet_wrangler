@@ -2282,40 +2282,11 @@
 						},
 						{
 							"t": "visual",
-							"v": "FormulaExplorer",
+							"v": "ShapeExplorer",
 							"props": {
-								"inputs": [
-									{
-										"name": "A",
-										"label": "angle A",
-										"unit": "°",
-										"min": 10,
-										"max": 160,
-										"step": 5,
-										"value": 50
-									},
-									{
-										"name": "B",
-										"label": "angle B",
-										"unit": "°",
-										"min": 10,
-										"max": 160,
-										"step": 5,
-										"value": 65
-									}
-								],
-								"outputs": [
-									{
-										"label": "angle C = 180 − A − B",
-										"expr": "180 - A - B",
-										"unit": "°",
-										"digits": 3,
-										"max": 180
-									}
-								],
-								"note": "If C comes out zero or negative, no triangle has those angles."
+								"mode": "triangle"
 							},
-							"caption": "Pick two angles of a triangle; the third is whatever is left of 180°."
+							"caption": "Drag any corner. Each angle changes, but the three always add to 180°. Squash the triangle flat and one angle heads toward 180° while the other two shrink toward 0°."
 						},
 						{
 							"t": "terms",
@@ -2397,42 +2368,11 @@
 						},
 						{
 							"t": "visual",
-							"v": "FormulaExplorer",
+							"v": "ShapeExplorer",
 							"props": {
-								"inputs": [
-									{
-										"name": "a",
-										"label": "leg a",
-										"min": 1,
-										"max": 12,
-										"step": 1,
-										"value": 3
-									},
-									{
-										"name": "b",
-										"label": "leg b",
-										"min": 1,
-										"max": 12,
-										"step": 1,
-										"value": 4
-									}
-								],
-								"outputs": [
-									{
-										"label": "a² + b²",
-										"expr": "a^2 + b^2",
-										"digits": 3,
-										"max": 288
-									},
-									{
-										"label": "hypotenuse c",
-										"expr": "sqrt(a^2 + b^2)",
-										"digits": 4,
-										"max": 17
-									}
-								]
+								"mode": "pythagoras"
 							},
-							"caption": "Set the two legs and read off the hypotenuse. Try 3 and 4, then 5 and 12."
+							"caption": "Drag the corners of the right triangle. However the legs change, the two smaller squares together always match the square on the hypotenuse."
 						},
 						{
 							"t": "note",
@@ -2510,34 +2450,11 @@
 						},
 						{
 							"t": "visual",
-							"v": "FormulaExplorer",
+							"v": "ShapeExplorer",
 							"props": {
-								"inputs": [
-									{
-										"name": "r",
-										"label": "radius r",
-										"min": 0.5,
-										"max": 10,
-										"step": 0.5,
-										"value": 3
-									}
-								],
-								"outputs": [
-									{
-										"label": "circumference 2πr",
-										"expr": "2*pi*r",
-										"digits": 4,
-										"max": 63
-									},
-									{
-										"label": "area πr²",
-										"expr": "pi*r^2",
-										"digits": 4,
-										"max": 315
-									}
-								]
+								"mode": "circle"
 							},
-							"caption": "Set r to 3, then 6: the circumference doubles, the area goes up four times."
+							"caption": "Set the radius to 3, then 6: the circumference doubles, the area goes up four times, and circumference ÷ diameter stays π."
 						},
 						{
 							"t": "note",
@@ -2923,43 +2840,47 @@
 						},
 						{
 							"t": "visual",
-							"v": "FunctionPlot",
+							"v": "SequencePlot",
 							"props": {
-								"x": [
-									0,
-									10
-								],
-								"y": [
-									-10,
-									60
-								],
-								"xLabel": "term number n",
-								"fns": [
-									{
-										"expr": "a + (x - 1)*d",
-										"label": "arithmetic"
-									},
-									{
-										"expr": "a*r^(x - 1)",
-										"label": "geometric"
-									}
-								],
+								"expr": "a + (n - 1)*d",
+								"n": 10,
+								"partialSums": false,
 								"params": [
 									{
 										"name": "a",
-										"label": "first term a",
-										"min": 1,
-										"max": 5,
+										"label": "first term a₁",
+										"min": -5,
+										"max": 10,
 										"step": 1,
 										"value": 3
 									},
 									{
 										"name": "d",
 										"label": "difference d",
-										"min": -2,
-										"max": 4,
+										"min": -3,
+										"max": 5,
 										"step": 0.5,
-										"value": 2
+										"value": 4
+									}
+								]
+							},
+							"caption": "Arithmetic: 3, 7, 11, 15, … Each dot is d higher than the last, so the dots lie on a straight line. Make d negative and they march downhill."
+						},
+						{
+							"t": "visual",
+							"v": "SequencePlot",
+							"props": {
+								"expr": "a*r^(n - 1)",
+								"n": 10,
+								"partialSums": false,
+								"params": [
+									{
+										"name": "a",
+										"label": "first term a₁",
+										"min": 1,
+										"max": 5,
+										"step": 1,
+										"value": 3
 									},
 									{
 										"name": "r",
@@ -2967,11 +2888,11 @@
 										"min": 0.5,
 										"max": 2,
 										"step": 0.1,
-										"value": 1.5
+										"value": 2
 									}
 								]
 							},
-							"caption": "The terms are the heights at n = 1, 2, 3, ...: arithmetic terms lie on a line, geometric ones on an exponential curve."
+							"caption": "Geometric: 3, 6, 12, 24, … Each dot is r times the last, so the dots curve up ever faster. Set r below 1 and they shrink toward 0."
 						},
 						{
 							"t": "note",
@@ -3029,27 +2950,11 @@
 						},
 						{
 							"t": "visual",
-							"v": "FunctionPlot",
+							"v": "SequencePlot",
 							"props": {
-								"x": [
-									0,
-									20
-								],
-								"y": [
-									0,
-									11
-								],
-								"xLabel": "number of terms",
-								"fns": [
-									{
-										"expr": "(1 - r^x)/(1 - r)",
-										"label": "sum of the first terms"
-									},
-									{
-										"expr": "1/(1 - r) + 0*x",
-										"label": "limit 1/(1 − r)"
-									}
-								],
+								"expr": "r^(n - 1)",
+								"n": 20,
+								"partialSums": true,
 								"params": [
 									{
 										"name": "r",
@@ -3061,11 +2966,21 @@
 									}
 								]
 							},
-							"caption": "The rising curve is the running total of 1 + r + r² + ...; it climbs towards the flat line 1/(1 − r). Raise r and it gets there more slowly."
+							"caption": "The dots are the terms 1, r, r², …; the partial sums Sₙ level off at 1/(1 − r), which is 2 for r = 0.5. Raise r and they get there more slowly."
 						},
 						{
 							"t": "p",
 							"text": "Terms shrinking to zero is not enough. The **harmonic series** 1 + 1/2 + 1/3 + 1/4 + ... grows without limit (it **diverges**), though very slowly."
+						},
+						{
+							"t": "visual",
+							"v": "SequencePlot",
+							"props": {
+								"expr": "1/n",
+								"n": 40,
+								"partialSums": true
+							},
+							"caption": "The harmonic series: the terms 1/n sink toward 0, yet the partial sums never level off. They keep climbing, roughly like ln n."
 						}
 					],
 					"quiz": [
@@ -4530,6 +4445,22 @@
 							"text": "∂f/∂x = 2xy      ∂f/∂y = x² + 3y²"
 						},
 						{
+							"t": "visual",
+							"v": "ContourPlot",
+							"props": {
+								"expr": "x^2*y + y^3",
+								"x": [
+									-2,
+									2
+								],
+								"y": [
+									-2,
+									2
+								]
+							},
+							"caption": "f(x, y) = x²y + y³ seen from above: colour is height, lines join equal heights. Click any point to read f, ∂f/∂x = 2xy and ∂f/∂y = x² + 3y² there."
+						},
+						{
 							"t": "p",
 							"text": "Picture a slice: fix y and f becomes an ordinary curve in x. Its slope is ∂f/∂x on that slice."
 						},
@@ -4629,6 +4560,14 @@
 							"t": "math",
 							"text": "f(x, y) = x² + y²  ⇒  ∇f = (2x, 2y)",
 							"note": "At (1, 2), ∇f = (2, 4)."
+						},
+						{
+							"t": "visual",
+							"v": "ContourPlot",
+							"props": {
+								"expr": "x^2 + y^2"
+							},
+							"caption": "The contours of x² + y² are circles. Click a point, say (1, 2): the gradient arrow (2, 4) points straight uphill, away from the centre, at right angles to the contour."
 						},
 						{
 							"t": "p",

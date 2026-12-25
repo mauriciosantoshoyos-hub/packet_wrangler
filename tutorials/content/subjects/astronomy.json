@@ -235,6 +235,17 @@
 							]
 						},
 						{
+							"t": "visual",
+							"v": "StarMap",
+							"props": {
+								"latitude": 40,
+								"time": 6,
+								"showEcliptic": true,
+								"showGrid": true
+							},
+							"caption": "Slide the time to watch the sky turn about the pole. Then change your latitude: the pole star’s altitude always equals your latitude, so at the equator it sits on the horizon."
+						},
+						{
 							"t": "p",
 							"text": "A **constellation** is a region of the sky. The International Astronomical Union recognizes 88, with borders that cover the whole sky. Familiar patterns like the Big Dipper are **asterisms**, parts of a constellation (Ursa Major)."
 						},
@@ -396,36 +407,12 @@
 						},
 						{
 							"t": "visual",
-							"v": "FunctionPlot",
+							"v": "Seasons",
 							"props": {
-								"x": [
-									0,
-									365
-								],
-								"y": [
-									0,
-									90
-								],
-								"xLabel": "day of the year",
-								"yLabel": "noon Sun altitude (°)",
-								"fns": [
-									{
-										"expr": "90 - abs(L - 23.44*sin(2*pi*(x-80)/365.25))",
-										"label": "height of the noon Sun"
-									}
-								],
-								"params": [
-									{
-										"name": "L",
-										"label": "your latitude (°N)",
-										"min": 0,
-										"max": 66,
-										"step": 1,
-										"value": 40
-									}
-								]
+								"day": 172,
+								"latitude": 40
 							},
-							"caption": "Slide your latitude. The noon Sun is highest near day 172 (June solstice) and lowest near day 355 (December solstice)."
+							"caption": "Slide the day of the year. The tilt never changes direction, yet the noon Sun climbs and day length grows as your hemisphere leans toward the Sun. Compare day 172 (June solstice) with day 355."
 						},
 						{
 							"t": "list",
@@ -494,48 +481,11 @@
 						},
 						{
 							"t": "visual",
-							"v": "FunctionPlot",
+							"v": "MoonPhases",
 							"props": {
-								"x": [
-									0,
-									29.53
-								],
-								"y": [
-									0,
-									1.05
-								],
-								"xLabel": "days since new moon",
-								"yLabel": "fraction lit",
-								"fns": [
-									{
-										"expr": "(1 - cos(2*pi*x/29.53))/2",
-										"label": "lit fraction"
-									}
-								],
-								"points": [
-									{
-										"x": 0,
-										"y": 0,
-										"label": "new"
-									},
-									{
-										"x": 7.38,
-										"y": 0.5,
-										"label": "first quarter"
-									},
-									{
-										"x": 14.77,
-										"y": 1,
-										"label": "full"
-									},
-									{
-										"x": 22.15,
-										"y": 0.5,
-										"label": "last quarter"
-									}
-								]
+								"day": 7.4
 							},
-							"caption": "Follow the curve: it waxes to full by day 15, then wanes. The “quarter” moons are half lit."
+							"caption": "Drag the day from 0 to 29.5. The lit half always faces the Sun; what changes is how much of it faces Earth. Day 7.4 is first quarter, day 14.8 full."
 						},
 						{
 							"t": "steps",
@@ -2095,36 +2045,11 @@
 						},
 						{
 							"t": "visual",
-							"v": "FormulaExplorer",
+							"v": "Parallax",
 							"props": {
-								"inputs": [
-									{
-										"name": "p",
-										"label": "parallax",
-										"unit": "arcsec",
-										"min": 0.001,
-										"max": 1,
-										"step": 0.001,
-										"value": 0.768
-									}
-								],
-								"outputs": [
-									{
-										"label": "distance",
-										"expr": "1/p",
-										"unit": "parsecs",
-										"digits": 3
-									},
-									{
-										"label": "distance",
-										"expr": "3.2616/p",
-										"unit": "light-years",
-										"digits": 3
-									}
-								],
-								"note": "Proxima Centauri: 0.768″, so 1.30 pc. The Gaia spacecraft has measured parallaxes of over a billion stars."
+								"distance": 1.3
 							},
-							"caption": "Shrink the parallax: smaller shifts mean farther stars."
+							"caption": "Proxima Centauri, the nearest star, is 1.30 pc away: p ≈ 0.77″. Drag the distance out and watch the shift shrink as 1/d."
 						},
 						{
 							"t": "note",

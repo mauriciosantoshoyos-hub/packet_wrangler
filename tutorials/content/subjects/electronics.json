@@ -999,47 +999,12 @@
 						},
 						{
 							"t": "visual",
-							"v": "FormulaExplorer",
+							"v": "ResistorBands",
 							"props": {
-								"inputs": [
-									{
-										"name": "a",
-										"label": "first band",
-										"unit": "",
-										"min": 1,
-										"max": 9,
-										"step": 1,
-										"value": 1
-									},
-									{
-										"name": "b",
-										"label": "second band",
-										"unit": "",
-										"min": 0,
-										"max": 9,
-										"step": 1,
-										"value": 0
-									},
-									{
-										"name": "m",
-										"label": "multiplier band (zeros; gold = −1)",
-										"unit": "",
-										"min": -2,
-										"max": 5,
-										"step": 1,
-										"value": 2
-									}
-								],
-								"outputs": [
-									{
-										"label": "resistance",
-										"expr": "(10*a + b)*10^m",
-										"unit": "Ω",
-										"digits": 3
-									}
-								]
+								"value": 1000,
+								"tolerance": 5
 							},
-							"caption": "Brown, black, red is 1, 0 and two zeros: 1 kΩ. Now try yellow, violet, orange (4, 7, 3)."
+							"caption": "Brown, black, red is 1, 0 and two zeros: 1 kΩ. Now pick yellow, violet, orange (4, 7, 3): 47 kΩ. Or type a value such as 4700 to see its bands."
 						},
 						{
 							"t": "p",
@@ -1232,6 +1197,43 @@
 						{
 							"t": "p",
 							"text": "Current through the body is what harms you; voltage is what drives it through skin. At mains frequency, about 1 mA can be felt, about 10 mA can stop you letting go, and about 100 mA across the chest can stop the heart's rhythm."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "v",
+										"label": "voltage",
+										"unit": "V",
+										"min": 1,
+										"max": 240,
+										"step": 1,
+										"value": 12
+									},
+									{
+										"name": "r",
+										"label": "body resistance",
+										"unit": "kΩ",
+										"min": 1,
+										"max": 100,
+										"step": 1,
+										"value": 100
+									}
+								],
+								"outputs": [
+									{
+										"label": "current through you (I = V ÷ R)",
+										"expr": "v/r",
+										"unit": "mA",
+										"digits": 3,
+										"max": 150
+									}
+								],
+								"note": "Rough figures: dry skin about 100 kΩ hand to hand, wet skin as low as about 1 kΩ."
+							},
+							"caption": "12 V on dry skin drives about 0.1 mA, too little to feel. Now try 120 V on wet skin (1 kΩ): 120 mA, enough to stop a heart."
 						},
 						{
 							"t": "note",
@@ -2669,6 +2671,16 @@
 							"note": "f_r is the pulse rate, 120 Hz for full-wave on 60 Hz mains; 100 mA from 1000 μF gives about 0.83 V of ripple"
 						},
 						{
+							"t": "visual",
+							"v": "Rectifier",
+							"props": {
+								"mode": "full",
+								"c": 0.001,
+								"load": 1000
+							},
+							"caption": "Watch the capacitor fill the gaps between pulses. Shrink C or the load resistance (more current) and the ripple grows, as ripple ≈ I ÷ (f_r × C). Switch to half-wave: half as many pulses, about twice the ripple."
+						},
+						{
 							"t": "note",
 							"text": "A 7805 linear regulator needs about 2 V more in than out and burns the difference as heat: P = (Vin − 5 V) × I. Switching regulators waste far less."
 						}
@@ -3958,41 +3970,12 @@
 						},
 						{
 							"t": "visual",
-							"v": "FormulaExplorer",
+							"v": "DipoleRadiation",
 							"props": {
-								"inputs": [
-									{
-										"name": "f",
-										"label": "frequency",
-										"unit": "MHz",
-										"min": 1,
-										"max": 500,
-										"step": 1,
-										"value": 146
-									}
-								],
-								"outputs": [
-									{
-										"label": "wavelength",
-										"expr": "300/f",
-										"unit": "m",
-										"digits": 3
-									},
-									{
-										"label": "half-wave dipole",
-										"expr": "150/f",
-										"unit": "m",
-										"digits": 3
-									},
-									{
-										"label": "quarter-wave whip",
-										"expr": "75/f",
-										"unit": "m",
-										"digits": 3
-									}
-								]
+								"frequency": 146,
+								"showField": true
 							},
-							"caption": "At 146 MHz a quarter-wave whip is about 51 cm. Real antennas are cut a few percent shorter."
+							"caption": "At 146 MHz λ ≈ 2.05 m: a half-wave dipole is about 1.03 m, and a quarter-wave whip half that, about 51 cm. Real antennas are cut a few percent shorter."
 						},
 						{
 							"t": "note",

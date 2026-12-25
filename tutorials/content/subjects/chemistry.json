@@ -344,6 +344,14 @@
 							]
 						},
 						{
+							"t": "visual",
+							"v": "OrbitalDiagram",
+							"props": {
+								"z": 8
+							},
+							"caption": "Slide Z up one electron at a time. In 2p the arrows spread into separate boxes before pairing (Hund). Stop at Cr (24) and Cu (29): each moves an electron from 4s into 3d."
+						},
+						{
 							"t": "math",
 							"text": "O (8 e⁻): 1s² 2s² 2p⁴     Na (11 e⁻): 1s² 2s² 2p⁶ 3s¹ = [Ne] 3s¹"
 						},
@@ -734,6 +742,15 @@
 									"bent, about 104.5° (H₂O)"
 								]
 							]
+						},
+						{
+							"t": "visual",
+							"v": "MoleculeViewer",
+							"props": {
+								"molecule": "methane",
+								"showLonePairs": true
+							},
+							"caption": "Drag to turn each molecule. Pick CO₂, BF₃, methane, ammonia and water in turn: lone pairs push harder than bonds, squeezing 109.5° down to about 107° and 104.5°."
 						},
 						{
 							"t": "note",
@@ -1753,6 +1770,14 @@
 							"text": "A **phase diagram** maps which phase is stable at each pressure and temperature. Its lines are where two phases coexist; at the **triple point** all three do (for water, 0.01 °C and 0.006 atm)."
 						},
 						{
+							"t": "visual",
+							"v": "PhaseDiagram",
+							"props": {
+								"substance": "water"
+							},
+							"caption": "Drag the point across the lines to change phase. Water’s solid–liquid line tilts left, so enough pressure can melt ice. For CO₂ the triple point is above 1 atm, so at normal pressure dry ice sublimes."
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -2403,6 +2428,16 @@
 						{
 							"t": "note",
 							"text": "For a weak acid, at half the equivalence volume [A⁻] = [HA], so pH = pKa: a simple way to measure pKa."
+						},
+						{
+							"t": "visual",
+							"v": "Titration",
+							"props": {
+								"acid": "weak",
+								"pKa": 4.76,
+								"indicator": "phenolphthalein"
+							},
+							"caption": "Acetic acid with 0.1 M NaOH. Add base: the pH stays nearly flat through the buffer region, equals 4.76 at half-equivalence, then jumps. The equivalence point is above 7 (about 8.7), where phenolphthalein turns pink."
 						}
 					],
 					"quiz": [
@@ -3043,6 +3078,15 @@
 							]
 						},
 						{
+							"t": "visual",
+							"v": "MoleculeViewer",
+							"props": {
+								"molecule": "methane",
+								"showLonePairs": false
+							},
+							"caption": "Pick methane, ethene, ethyne and benzene and drag to turn them. Four single bonds make a tetrahedral carbon; a double bond makes a flat 120° unit; a triple bond, a straight line."
+						},
+						{
 							"t": "p",
 							"text": "Names count the longest chain: meth- 1, eth- 2, prop- 3, but- 4, pent- 5, hex- 6, hept- 7, oct- 8 carbons. The ending names the family: -ane, -ene, -yne."
 						},
@@ -3261,6 +3305,15 @@
 							]
 						},
 						{
+							"t": "visual",
+							"v": "MoleculeViewer",
+							"props": {
+								"molecule": "chiral-pair",
+								"showLonePairs": false
+							},
+							"caption": "Drag to turn the two mirror images every way you like: no rotation makes one sit exactly on the other. That is chirality."
+						},
+						{
 							"t": "p",
 							"text": "Each stereocentre is labelled **R** or **S**: rank the four groups by atomic number, point the lowest away from you, then trace 1 → 2 → 3. Clockwise is R, counterclockwise is S."
 						},
@@ -3380,6 +3433,53 @@
 						{
 							"t": "math",
 							"text": "HO⁻ + CH₃–Br → HO–CH₃ + Br⁻"
+						},
+						{
+							"t": "visual",
+							"v": "ConceptMap",
+							"props": {
+								"title": "Where the electrons go: HO⁻ + CH₃–Br",
+								"nodes": [
+									{
+										"id": "lp",
+										"label": "O lone pair on HO⁻",
+										"detail": "The nucleophile's electron pair: the start of arrow 1."
+									},
+									{
+										"id": "c",
+										"label": "Carbon of CH₃–Br",
+										"detail": "Electron-poor, because bromine pulls the bonding pair toward itself."
+									},
+									{
+										"id": "bond",
+										"label": "C–Br bond pair",
+										"detail": "Breaks as the new C–O bond forms: the start of arrow 2."
+									},
+									{
+										"id": "br",
+										"label": "Br⁻",
+										"detail": "The leaving group, carrying away the former bonding pair."
+									}
+								],
+								"edges": [
+									{
+										"from": "lp",
+										"to": "c",
+										"label": "arrow 1: forms the C–O bond"
+									},
+									{
+										"from": "c",
+										"to": "bond",
+										"label": "must give up"
+									},
+									{
+										"from": "bond",
+										"to": "br",
+										"label": "arrow 2: moves onto Br"
+									}
+								]
+							},
+							"caption": "Click each box, left to right. Every arrow starts at an electron pair and ends where that pair goes."
 						},
 						{
 							"t": "note",
@@ -3548,6 +3648,15 @@
 							"text": "A C=C double bond is a σ bond plus a **π bond**. The π electrons sit above and below the bond, exposed, so alkenes act as nucleophiles and **add** electrophiles across the double bond."
 						},
 						{
+							"t": "visual",
+							"v": "MoleculeViewer",
+							"props": {
+								"molecule": "ethene",
+								"showLonePairs": false
+							},
+							"caption": "Turn ethene edge-on: all six atoms lie in one plane, with angles near 120°. The π electrons sit above and below that plane, where electrophiles attack."
+						},
+						{
 							"t": "steps",
 							"items": [
 								"Propene's π electrons grab the H of HBr; Br⁻ leaves.",
@@ -3624,6 +3733,15 @@
 						{
 							"t": "p",
 							"text": "**Benzene**, C₆H₆, is a flat ring of six carbons. Its six π electrons spread around the whole ring (they are **delocalized**), so all six C–C bonds are the same length, between single and double."
+						},
+						{
+							"t": "visual",
+							"v": "MoleculeViewer",
+							"props": {
+								"molecule": "benzene",
+								"showLonePairs": false
+							},
+							"caption": "Turn benzene edge-on: the ring is perfectly flat, a regular hexagon with 120° angles and six equal C–C bonds."
 						},
 						{
 							"t": "p",
@@ -3721,6 +3839,53 @@
 						{
 							"t": "p",
 							"text": "Reactivity of acid derivatives: acid chlorides > anhydrides > esters > amides. Amides are the least reactive, which is why the amide (peptide) bonds of proteins last."
+						},
+						{
+							"t": "visual",
+							"v": "ConceptMap",
+							"props": {
+								"title": "Acid derivatives, most to least reactive",
+								"nodes": [
+									{
+										"id": "chloride",
+										"label": "Acid chloride",
+										"detail": "R–COCl. Cl⁻ is an excellent leaving group: reacts even with water."
+									},
+									{
+										"id": "anhydride",
+										"label": "Anhydride",
+										"detail": "R–CO–O–CO–R. A carboxylate leaves."
+									},
+									{
+										"id": "ester",
+										"label": "Ester",
+										"detail": "R–COOR′. An alkoxide is a poorer leaving group; slower reactions."
+									},
+									{
+										"id": "amide",
+										"label": "Amide",
+										"detail": "R–CONH₂. Nitrogen shares its lone pair with C=O, so amides are the most stable."
+									}
+								],
+								"edges": [
+									{
+										"from": "chloride",
+										"to": "anhydride",
+										"label": "can be turned into"
+									},
+									{
+										"from": "anhydride",
+										"to": "ester",
+										"label": "can be turned into"
+									},
+									{
+										"from": "ester",
+										"to": "amide",
+										"label": "can be turned into"
+									}
+								]
+							},
+							"caption": "Click each box. Reactions run downhill: a more reactive derivative is easily turned into a less reactive one, but not easily back."
 						},
 						{
 							"t": "note",
@@ -4970,6 +5135,14 @@
 						{
 							"t": "note",
 							"text": "When a transition metal forms a cation it loses its 4s electrons first: Fe is [Ar] 3d⁶ 4s², but Fe²⁺ is [Ar] 3d⁶."
+						},
+						{
+							"t": "visual",
+							"v": "OrbitalDiagram",
+							"props": {
+								"z": 26
+							},
+							"caption": "Iron (Z = 26): [Ar] 3d⁶ 4s². Take away the two 4s electrons and you have Fe²⁺, d⁶. Try Z = 24 and 29 for chromium and copper, which favour a half-filled or filled 3d."
 						},
 						{
 							"t": "p",

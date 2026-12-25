@@ -734,6 +734,15 @@
 						},
 						{
 							"t": "visual",
+							"v": "SquareOfOpposition",
+							"props": {
+								"subject": "dogs",
+								"predicate": "mammals"
+							},
+							"caption": "Click a corner to assume it true. Assume A, “All dogs are mammals”: E becomes false, I true and O false. Now assume O instead: only A is settled (false); E and I are left open."
+						},
+						{
+							"t": "visual",
 							"v": "VennDiagram",
 							"props": {
 								"sets": 2,
@@ -1940,18 +1949,11 @@
 						},
 						{
 							"t": "visual",
-							"v": "VennDiagram",
+							"v": "QuantifierWorld",
 							"props": {
-								"sets": 2,
-								"labels": [
-									"Dogs",
-									"Barkers"
-								],
-								"shade": [
-									"D"
-								]
+								"statement": 0
 							},
-							"caption": "∀x(Dx → Bx): no x is a dog without barking. Click to put \"some dogs bark\" in the overlap instead."
+							"caption": "Pick a statement, then edit the grid. A ∀ statement fails as soon as one counterexample appears; an ∃ statement needs just one witness. Both are highlighted."
 						},
 						{
 							"t": "note",
@@ -2099,6 +2101,14 @@
 						{
 							"t": "p",
 							"text": "The second implies the first, but not the other way round. Over whole numbers, ∀x∃y (y > x) is true (every number has a bigger one), but ∃y∀x (y > x) is false (no number is bigger than all)."
+						},
+						{
+							"t": "visual",
+							"v": "QuantifierWorld",
+							"props": {
+								"statement": 0
+							},
+							"caption": "Pick a nested ∀∃ statement and edit the grid. ∀∃ lets each object have its own witness; ∃∀ needs one object that works for all of them."
 						},
 						{
 							"t": "visual",

@@ -1563,6 +1563,52 @@
 							"text": "A **linked list** stores each item with a pointer to the next. Inserting after a node you already hold is O(1), but reaching item i means following i links: O(n)."
 						},
 						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "i",
+										"label": "index i",
+										"min": 0,
+										"max": 15,
+										"step": 1,
+										"value": 5
+									},
+									{
+										"name": "size",
+										"label": "item size",
+										"unit": "bytes",
+										"min": 1,
+										"max": 8,
+										"step": 1,
+										"value": 4
+									}
+								],
+								"outputs": [
+									{
+										"label": "array: address of item i (start 1000)",
+										"expr": "1000 + i*size",
+										"digits": 0,
+										"max": 1200
+									},
+									{
+										"label": "array: steps to reach it",
+										"expr": "1",
+										"digits": 0,
+										"max": 16
+									},
+									{
+										"label": "linked list: links to follow",
+										"expr": "i",
+										"digits": 0,
+										"max": 16
+									}
+								]
+							},
+							"caption": "Raise the index. The array still needs one step, a single multiply and add; the linked list must follow one more link for each place."
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -1714,6 +1760,19 @@
 							"text": "Two keys can land in the same bucket: a **collision**. Tables keep a short list per bucket or try the next free slot, and grow when they get too full."
 						},
 						{
+							"t": "visual",
+							"v": "HashTable",
+							"props": {
+								"size": 8,
+								"keys": [
+									"cat",
+									"dog",
+									"emu"
+								]
+							},
+							"caption": "Insert keys and watch each land in bucket hash mod 8. When two share a bucket they chain into a short list. Keep inserting until the load factor passes 0.75, then resize: the buckets double and every key is rehashed."
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -1791,6 +1850,23 @@
 						{
 							"t": "p",
 							"text": "In a **binary search tree**, each node has at most two children: everything in its left subtree is smaller, everything in its right subtree is larger. A search goes left or right at each node, like binary search."
+						},
+						{
+							"t": "visual",
+							"v": "TreeViz",
+							"props": {
+								"mode": "bst",
+								"values": [
+									50,
+									30,
+									70,
+									20,
+									40,
+									60,
+									80
+								]
+							},
+							"caption": "Insert a number and follow the comparisons: smaller goes left, larger goes right. Then insert 10, 5 and 1 in order: the tree leans into a chain and its height grows."
 						},
 						{
 							"t": "p",
@@ -1871,6 +1947,21 @@
 						{
 							"t": "p",
 							"text": "Insert puts the new item at the end and swaps it upward while it is smaller than its parent. Removing the minimum moves the last item to the root and swaps it downward. Both are O(log n), because the tree stays balanced."
+						},
+						{
+							"t": "visual",
+							"v": "TreeViz",
+							"props": {
+								"mode": "heap",
+								"values": [
+									10,
+									20,
+									15,
+									30,
+									40
+								]
+							},
+							"caption": "Insert a small number, say 5, and watch it swap upward past larger parents to the root. Remove the minimum: the last item jumps to the root and sinks back down."
 						},
 						{
 							"t": "terms",
@@ -2240,6 +2331,78 @@
 							"text": "People use names like example.com, but IP needs numbers. **DNS**, the Domain Name System, is a worldwide, distributed directory that turns names into IP addresses, with caches along the way so most lookups are quick."
 						},
 						{
+							"t": "visual",
+							"v": "ConceptMap",
+							"props": {
+								"title": "A fresh DNS lookup for example.com",
+								"nodes": [
+									{
+										"id": "browser",
+										"label": "Your browser",
+										"detail": "Needs the IP address for example.com and asks the resolver."
+									},
+									{
+										"id": "resolver",
+										"label": "DNS resolver",
+										"detail": "Usually run by your internet provider or a public service. It does the legwork and caches answers."
+									},
+									{
+										"id": "root",
+										"label": "Root server",
+										"detail": "Doesn't know example.com, but knows which servers handle .com."
+									},
+									{
+										"id": "tld",
+										"label": ".com server",
+										"detail": "Knows which name server is responsible for example.com."
+									},
+									{
+										"id": "auth",
+										"label": "example.com's name server",
+										"detail": "The authoritative source: it answers with the IP address."
+									},
+									{
+										"id": "web",
+										"label": "Web server",
+										"detail": "The browser now connects to that IP address and sends its HTTP request."
+									}
+								],
+								"edges": [
+									{
+										"from": "browser",
+										"to": "resolver",
+										"label": "asks"
+									},
+									{
+										"from": "resolver",
+										"to": "root",
+										"label": "asks"
+									},
+									{
+										"from": "root",
+										"to": "tld",
+										"label": "refers to"
+									},
+									{
+										"from": "tld",
+										"to": "auth",
+										"label": "refers to"
+									},
+									{
+										"from": "auth",
+										"to": "web",
+										"label": "gives the IP of"
+									},
+									{
+										"from": "browser",
+										"to": "web",
+										"label": "then connects to"
+									}
+								]
+							},
+							"caption": "Click each box, left to right. A lookup from scratch walks down from the root; caches usually answer from memory and skip most of these steps."
+						},
+						{
 							"t": "steps",
 							"items": [
 								"You type example.com. The browser asks a DNS resolver for its IP address.",
@@ -2438,11 +2601,12 @@
 						},
 						{
 							"t": "visual",
-							"v": "LogicGates",
+							"v": "Automaton",
 							"props": {
-								"gate": "XOR"
+								"machine": "even-ones",
+								"input": "1011"
 							},
-							"caption": "The Even/Odd automaton is XOR in disguise: feed each bit into XOR with the current state (Odd = 1) to get the next state."
+							"caption": "Step through 1011: it ends in Odd and is rejected. Try 1001, then switch machines: one accepts strings ending in ab, another binary numbers divisible by 3."
 						},
 						{
 							"t": "p",

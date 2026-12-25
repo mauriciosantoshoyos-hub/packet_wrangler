@@ -350,6 +350,26 @@
 							"text": "Example: 1, 2, …, 11. Median 6; Q1 = median of 1–5 = 3; Q3 = median of 7–11 = 9; IQR = 6. Outlier fences: 3 − 9 = −6 and 9 + 9 = 18, so nothing is flagged. (Software uses slightly different quartile rules.)"
 						},
 						{
+							"t": "visual",
+							"v": "BoxPlot",
+							"props": {
+								"data": [
+									1,
+									2,
+									3,
+									4,
+									5,
+									6,
+									7,
+									8,
+									9,
+									10,
+									11
+								]
+							},
+							"caption": "These are the numbers 1 to 11. Change 11 to 30: the median stays at 6 while the mean jumps, and 30 is drawn alone, beyond the 1.5 × IQR fence."
+						},
+						{
 							"t": "p",
 							"text": "**Shape:** a long tail to the right is *right skew*. The tail pulls the mean above the median. Below, a smooth histogram scaled so the total area is 1: area = share of the data."
 						},
@@ -1007,64 +1027,18 @@
 							"text": "μ = n·p,   σ = √(n·p·(1 − p))"
 						},
 						{
-							"t": "visual",
-							"v": "FormulaExplorer",
-							"props": {
-								"inputs": [
-									{
-										"name": "p",
-										"label": "success chance p",
-										"min": 0,
-										"max": 1,
-										"step": 0.01,
-										"value": 0.5
-									}
-								],
-								"outputs": [
-									{
-										"label": "P(X = 0)",
-										"expr": "(1-p)^5",
-										"digits": 3,
-										"max": 1
-									},
-									{
-										"label": "P(X = 1)",
-										"expr": "5*p*(1-p)^4",
-										"digits": 3,
-										"max": 1
-									},
-									{
-										"label": "P(X = 2)",
-										"expr": "10*p^2*(1-p)^3",
-										"digits": 3,
-										"max": 1
-									},
-									{
-										"label": "P(X = 3)",
-										"expr": "10*p^3*(1-p)^2",
-										"digits": 3,
-										"max": 1
-									},
-									{
-										"label": "P(X = 4)",
-										"expr": "5*p^4*(1-p)",
-										"digits": 3,
-										"max": 1
-									},
-									{
-										"label": "P(X = 5)",
-										"expr": "p^5",
-										"digits": 3,
-										"max": 1
-									}
-								],
-								"note": "n = 5 trials. The six bars always add to 1."
-							},
-							"caption": "Drag p. At 0.5 the bars are symmetric; at small p they pile up at 0."
-						},
-						{
 							"t": "p",
 							"text": "Example: 10 fair coin flips. P(exactly 5 heads) = ₁₀C₅ / 2¹⁰ = 252/1024 ≈ 0.246."
+						},
+						{
+							"t": "visual",
+							"v": "DistributionBars",
+							"props": {
+								"dist": "binomial",
+								"n": 10,
+								"p": 0.5
+							},
+							"caption": "Ten fair flips. Click the bar at 5: P(X = 5) ≈ 0.246, as in the example. Drag p down to 0.1 and the bars pile up near 0; the mean np moves with them."
 						}
 					],
 					"quiz": [
@@ -1604,6 +1578,15 @@
 						{
 							"t": "note",
 							"text": "What 95% means: if we repeated the sampling many times, about 95% of the intervals built this way would contain the true μ. Any one interval either contains μ or not; the 95% describes the method."
+						},
+						{
+							"t": "visual",
+							"v": "CIRepeater",
+							"props": {
+								"confidence": 0.95,
+								"n": 25
+							},
+							"caption": "Draw many samples and watch the count: about 95 in every 100 intervals cover the true mean. Each single interval either covers it or misses."
 						},
 						{
 							"t": "p",

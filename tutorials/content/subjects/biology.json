@@ -595,6 +595,15 @@
 						{
 							"t": "p",
 							"text": "In a **hypotonic** solution (less solute outside) water flows in: animal cells swell and may burst, plant cells become firm (turgid). In a **hypertonic** solution water flows out and cells shrink."
+						},
+						{
+							"t": "visual",
+							"v": "Osmosis",
+							"props": {
+								"solution": "hypotonic",
+								"cell": "animal"
+							},
+							"caption": "Follow the water arrows: in a hypotonic solution water floods into the animal cell and it swells toward bursting. Try a plant cell: its wall holds firm. In a hypertonic solution both lose water."
 						}
 					],
 					"quiz": [
@@ -2418,6 +2427,14 @@
 							]
 						},
 						{
+							"t": "visual",
+							"v": "PhyloTree",
+							"props": {
+								"tree": "vertebrates"
+							},
+							"caption": "Click two groups to light up their most recent common ancestor. A trait marked on a branch, such as four limbs, is shared by every group above it: homology read as a family tree."
+						},
+						{
 							"t": "p",
 							"text": "DNA differences pile up roughly steadily over time, so the number of differences between two species tracks how long ago they split: a **molecular clock**."
 						},
@@ -2733,6 +2750,14 @@
 						{
 							"t": "p",
 							"text": "Modern classification follows ancestry. A **phylogenetic tree** (cladogram) shows branching from common ancestors; species sharing a more recent ancestor are more closely related."
+						},
+						{
+							"t": "visual",
+							"v": "PhyloTree",
+							"props": {
+								"tree": "domains"
+							},
+							"caption": "Click Archaea and Eukarya, then Bacteria and Eukarya. Archaea share a more recent common ancestor with Eukarya than with Bacteria: though they look like bacteria, they are closer kin to us."
 						}
 					],
 					"quiz": [
@@ -3938,53 +3963,12 @@
 						},
 						{
 							"t": "visual",
-							"v": "FormulaExplorer",
+							"v": "EnergyPyramid",
 							"props": {
-								"inputs": [
-									{
-										"name": "E",
-										"label": "energy in producers",
-										"unit": "kJ per m² per year",
-										"min": 1000,
-										"max": 20000,
-										"step": 500,
-										"value": 10000
-									},
-									{
-										"name": "f",
-										"label": "transfer efficiency",
-										"unit": "%",
-										"min": 5,
-										"max": 20,
-										"step": 1,
-										"value": 10
-									}
-								],
-								"outputs": [
-									{
-										"label": "herbivores",
-										"expr": "E*f/100",
-										"unit": "kJ",
-										"digits": 0,
-										"max": 4000
-									},
-									{
-										"label": "carnivores",
-										"expr": "E*(f/100)^2",
-										"unit": "kJ",
-										"digits": 0,
-										"max": 4000
-									},
-									{
-										"label": "top carnivores",
-										"expr": "E*(f/100)^3",
-										"unit": "kJ",
-										"digits": 0,
-										"max": 4000
-									}
-								]
+								"producer": 10000,
+								"efficiency": 10
 							},
-							"caption": "At 10% each step, 10,000 kJ in plants leaves only 10 kJ for top carnivores. This is why food chains rarely have more than four or five levels."
+							"caption": "At 10% per level, 10,000 kJ in producers leaves only 10 kJ three levels up. Slide the efficiency: even at 20% little reaches the top, which is why food chains rarely have more than four or five levels."
 						},
 						{
 							"t": "note",
