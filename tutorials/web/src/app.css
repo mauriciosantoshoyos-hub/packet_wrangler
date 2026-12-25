@@ -190,9 +190,13 @@ figure.viz figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.5r
 figure.viz figcaption::before { content: '👉 '; }
 .viz-body { display: flex; flex-direction: column; gap: 0.6rem; }
 .viz-svg { width: 100%; height: auto; display: block; overflow: visible; }
-.viz-svg text { fill: var(--text); }
-.svg-label { fill: var(--text); font-size: 13px; }
-.svg-muted { fill: var(--muted); font-size: 11.5px; }
+.viz-svg text:not([fill]) { fill: var(--text); }
+/* Classes give the default colour and size; a fill or font-size attribute
+   set on one text element still wins (several visuals rely on that). */
+.svg-label:not([fill]) { fill: var(--text); }
+.svg-label:not([font-size]) { font-size: 13px; }
+.svg-muted:not([fill]) { fill: var(--muted); }
+.svg-muted:not([font-size]) { font-size: 11.5px; }
 .viz-controls { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; }
 .viz-readout { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .chip {

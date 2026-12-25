@@ -1,6 +1,7 @@
 <!-- Loads one catalog visual by name (each is its own chunk, fetched when a
      lesson first shows it) and keeps a broken one from breaking the lesson. -->
 <script>
+	import Inline from './Inline.svelte';
 	/** @type {{ name: string, props?: Record<string, unknown>, caption?: string }} */
 	let { name, props = {}, caption = '' } = $props();
 
@@ -28,5 +29,5 @@
 			<p class="error small">This visual couldn't load. Check your connection.</p>
 		{/await}
 	{/if}
-	{#if caption}<figcaption>{caption}</figcaption>{/if}
+	{#if caption}<figcaption><Inline text={caption} /></figcaption>{/if}
 </figure>

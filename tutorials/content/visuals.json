@@ -341,5 +341,235 @@
 			"events": "required. [{ year: -428, label: \"Plato born\", detail?: \"one or two sentences\" }] 3 to 20 events",
 			"title": "optional heading"
 		}
+	},
+	"StarMap": {
+		"summary": "The night sky as a dome for an observer: horizon, cardinal points, celestial pole and equator, the ecliptic, about 40 bright stars and a few constellation figures (Big Dipper, Cassiopeia, Orion, Cygnus, Leo, Scorpius, Southern Cross). Sliders for latitude and time; the pole star sits at an altitude equal to the latitude.",
+		"props": {
+			"latitude": "degrees, −90 to 90, default 40",
+			"time": "local sidereal time in hours 0–24, default 6 (Orion high in winter evenings at mid-northern latitudes)",
+			"showEcliptic": "true to draw the ecliptic (default true)",
+			"showGrid": "true to draw the celestial equator and pole (default true)"
+		}
+	},
+	"MoonPhases": {
+		"summary": "Top-down Sun–Earth–Moon view with a day slider (0–29.5): the Moon's lit half always faces the Sun, and a second panel shows the phase as seen from Earth, named (new, waxing crescent, first quarter, ...), with rise time hints.",
+		"props": {
+			"day": "days after new moon, default 7.4"
+		}
+	},
+	"Seasons": {
+		"summary": "Earth orbiting the Sun with its 23.4° tilt fixed in space; a day-of-year slider and a latitude slider show noon Sun altitude, day length and the season in each hemisphere; solstices and equinoxes marked.",
+		"props": {
+			"day": "day of the year 1–365, default 172 (June solstice)",
+			"latitude": "degrees, default 40"
+		}
+	},
+	"Parallax": {
+		"summary": "A nearby star seen from two sides of Earth's orbit shifts against distant background stars; a distance slider in parsecs shows the parallax angle p = 1/d arcseconds and the distance in light-years.",
+		"props": {
+			"distance": "parsecs, default 4 (roughly a near star)"
+		}
+	},
+	"DipoleRadiation": {
+		"summary": "An oscillating charge on an antenna sends ripples of electric field outward at the speed of light; a frequency slider (MHz) shows the wavelength λ = c/f, and the antenna length for a half-wave dipole.",
+		"props": {
+			"frequency": "MHz, default 146",
+			"showField": "true to draw field ripples (default true)"
+		}
+	},
+	"RayOptics": {
+		"summary": "Ray diagrams: a converging or diverging lens, a concave or convex mirror with object-distance and focal-length sliders, drawing the principal rays, the image, its distance and magnification, and whether it is real or virtual; or refraction at a boundary with Snell's law, critical angle and total internal reflection.",
+		"props": {
+			"mode": "\"converging-lens\" | \"diverging-lens\" | \"concave-mirror\" | \"convex-mirror\" | \"refraction\" (default \"converging-lens\"; a picker switches)",
+			"f": "focal length in cm, default 10",
+			"distance": "object distance in cm, default 25",
+			"n1": "refraction: first medium index, default 1.0",
+			"n2": "refraction: second medium index, default 1.5"
+		}
+	},
+	"WaveInterference": {
+		"summary": "Waves from two sources (ripple tank view) or light through a double slit: wavelength and separation sliders, bright and dark fringes, and the intensity pattern on a screen with fringe spacing λL/d.",
+		"props": {
+			"mode": "\"two-source\" | \"double-slit\" (default \"two-source\")",
+			"wavelength": "two-source: in cm (default 2); double-slit: in nm (default 550)",
+			"separation": "two-source: cm (default 6); double-slit: mm (default 0.2)"
+		}
+	},
+	"Pendulum": {
+		"summary": "A swinging pendulum with length, release angle and gravity sliders; compares the measured period with the small-angle formula T = 2π√(L/g) and shows energy changing between kinetic and potential.",
+		"props": {
+			"length": "m, default 1",
+			"angle": "release angle in degrees, default 20",
+			"g": "m/s², default 9.81"
+		}
+	},
+	"MagneticField": {
+		"summary": "Magnetic field around a straight wire, a loop or a solenoid: field lines and arrows, a current slider and direction toggle, the right-hand rule, and B = μ₀I/(2πr) at a probe point for the wire.",
+		"props": {
+			"kind": "\"wire\" | \"loop\" | \"solenoid\" (default \"wire\"; a picker switches)",
+			"current": "amperes, default 5"
+		}
+	},
+	"PVDiagram": {
+		"summary": "A pressure–volume diagram of a gas going around a cycle (Carnot or Otto) or through one process (isothermal, adiabatic, isobaric, isochoric), stepping through each stage with heat in/out and the work shaded; efficiency shown for cycles.",
+		"props": {
+			"cycle": "\"carnot\" | \"otto\" | \"isothermal\" | \"adiabatic\" | \"isobaric\" | \"isochoric\" (default \"carnot\")"
+		}
+	},
+	"MoleculeViewer": {
+		"summary": "A rotatable 3-D ball-and-stick molecule (drag to turn): pick a molecule to see its shape name (VSEPR), bond angles, and lone pairs; includes a chiral pair shown as mirror images.",
+		"props": {
+			"molecule": "\"water\" | \"carbon-dioxide\" | \"methane\" | \"ammonia\" | \"boron-trifluoride\" | \"phosphorus-pentachloride\" | \"sulfur-hexafluoride\" | \"ethene\" | \"ethyne\" | \"benzene\" | \"ethanol\" | \"chiral-pair\" (default \"water\"; a picker switches)",
+			"showLonePairs": "true to draw lone pairs (default true)"
+		}
+	},
+	"OrbitalDiagram": {
+		"summary": "Orbital boxes with electron arrows filling by the Aufbau order, Pauli and Hund's rules, for elements 1–36 with a slider; shows the electron configuration (and the Cr and Cu exceptions).",
+		"props": {
+			"z": "atomic number 1–36, default 8"
+		}
+	},
+	"PhaseDiagram": {
+		"summary": "Phase diagram (pressure against temperature) for water or carbon dioxide; drag a state point to see the phase, with the triple point, critical point and phase boundaries labelled.",
+		"props": {
+			"substance": "\"water\" | \"carbon-dioxide\" (default \"water\")"
+		}
+	},
+	"Titration": {
+		"summary": "A titration curve of an acid with 0.1 M NaOH: add base with a slider, see pH, the equivalence point, the half-equivalence point (pH = pKa for a weak acid), the buffer region, and an indicator's colour change.",
+		"props": {
+			"acid": "\"strong\" | \"weak\" (default \"weak\")",
+			"pKa": "for a weak acid, default 4.76 (acetic acid)",
+			"indicator": "\"phenolphthalein\" | \"methyl-orange\" | \"bromothymol-blue\" (default \"phenolphthalein\")"
+		}
+	},
+	"Osmosis": {
+		"summary": "A cell placed in hypotonic, isotonic or hypertonic solution: water arrows show net movement, an animal cell swells and may burst or shrivels, a plant cell becomes turgid or plasmolysed.",
+		"props": {
+			"solution": "\"hypotonic\" | \"isotonic\" | \"hypertonic\" (default \"hypotonic\")",
+			"cell": "\"animal\" | \"plant\" (default \"animal\")"
+		}
+	},
+	"PhyloTree": {
+		"summary": "A clickable cladogram: groups at the tips, shared derived traits marked on branches, and the most recent common ancestor of any two tips highlighted when both are picked.",
+		"props": {
+			"tree": "\"vertebrates\" | \"primates\" | \"domains\" (default \"vertebrates\")"
+		}
+	},
+	"EnergyPyramid": {
+		"summary": "Trophic levels from producers to top predators as a pyramid; an efficiency slider (default 10%) shows how little energy reaches each level and why food chains are short.",
+		"props": {
+			"producer": "energy captured by producers in kJ, default 10000",
+			"efficiency": "percent passed up each level, default 10"
+		}
+	},
+	"BoxPlot": {
+		"summary": "Edit a list of numbers and see its histogram and box plot together: minimum, quartiles, median, maximum, mean, the IQR and outliers beyond 1.5 × IQR.",
+		"props": {
+			"data": "starting numbers, e.g. [3, 5, 7, 8, 9, 11, 12, 13, 30]"
+		}
+	},
+	"CIRepeater": {
+		"summary": "Takes many samples from a population with a known mean and draws each sample's confidence interval; counts how many capture the true mean, showing what \"95% confidence\" means.",
+		"props": {
+			"confidence": "0.8 | 0.9 | 0.95 | 0.99 (default 0.95)",
+			"n": "sample size, default 20"
+		}
+	},
+	"DistributionBars": {
+		"summary": "Probability bars of a discrete distribution with sliders: binomial (n, p), Poisson (λ) or geometric (p), with the mean and standard deviation marked; click a bar for P(X = k) and P(X ≤ k).",
+		"props": {
+			"dist": "\"binomial\" | \"poisson\" | \"geometric\" (default \"binomial\")",
+			"n": "binomial trials, default 10",
+			"p": "success probability, default 0.5",
+			"lambda": "Poisson mean, default 3"
+		}
+	},
+	"ShapeExplorer": {
+		"summary": "Geometry you can drag: a triangle with live angles (always summing to 180°), side lengths, area and perimeter; a right triangle with squares on its sides showing a² + b² = c²; or a circle with radius slider showing circumference, area and π.",
+		"props": {
+			"mode": "\"triangle\" | \"pythagoras\" | \"circle\" (default \"triangle\"; a picker switches)"
+		}
+	},
+	"SequencePlot": {
+		"summary": "A sequence aₙ plotted as dots for n = 1, 2, 3 …, with its partial sums Sₙ, to see whether each converges; parameters as sliders.",
+		"props": {
+			"expr": "required. aₙ as an expression in n, e.g. \"1/2^n\" or \"(-1)^(n+1)/n\"",
+			"n": "how many terms, default 20",
+			"partialSums": "true to also plot Sₙ (default true)",
+			"params": "same as FunctionPlot params"
+		},
+		"exprProps": [
+			"expr"
+		]
+	},
+	"ContourPlot": {
+		"summary": "A function of two variables f(x, y) as a colour map with contour lines; click a point to see f, the partial derivatives and the gradient arrow, which points uphill at right angles to the contours.",
+		"props": {
+			"expr": "required. f(x, y), e.g. \"x^2 + y^2\" or \"sin(x)*cos(y)\"",
+			"x": "[min, max], default [-3, 3]",
+			"y": "[min, max], default [-3, 3]",
+			"params": "same as FunctionPlot params"
+		},
+		"exprProps": [
+			"expr"
+		]
+	},
+	"Automaton": {
+		"summary": "A finite automaton drawn as states and arrows: type an input string and step through it to see which state it ends in and whether it is accepted.",
+		"props": {
+			"machine": "\"even-ones\" (accepts binary strings with an even number of 1s) | \"ends-in-ab\" (strings over a, b ending in ab) | \"divisible-by-3\" (binary numbers divisible by 3) (default \"even-ones\"; a picker switches)",
+			"input": "starting input string"
+		}
+	},
+	"TreeViz": {
+		"summary": "A binary search tree or a min-heap: insert numbers and watch the comparisons (BST) or the sift-up swaps (heap); remove the minimum from the heap; height and node count shown.",
+		"props": {
+			"mode": "\"bst\" | \"heap\" (default \"bst\"; a picker switches)",
+			"values": "starting numbers, e.g. [50, 30, 70, 20, 40]"
+		}
+	},
+	"HashTable": {
+		"summary": "A hash table with buckets: insert keys, see each key's hash and bucket, collisions handled by chaining, and the load factor; resize doubles the buckets and rehashes.",
+		"props": {
+			"size": "number of buckets, default 8",
+			"keys": "starting keys, e.g. [\"cat\", \"dog\", \"emu\"]"
+		}
+	},
+	"SquareOfOpposition": {
+		"summary": "The traditional square of opposition for A, E, I and O statements about a subject S and predicate P: click a corner to assume it true and see what follows for the others (contraries, contradictories, subcontraries, subalterns), with the modern existential caveat noted.",
+		"props": {
+			"subject": "the S term, default \"dogs\"",
+			"predicate": "the P term, default \"mammals\""
+		}
+	},
+	"QuantifierWorld": {
+		"summary": "A small grid of coloured shapes; pick a quantified statement (\"every circle is red\", \"some square is blue\", nested ∀∃) or edit the grid to see it become true or false, with the counterexample or witness highlighted.",
+		"props": {
+			"statement": "index of the starting statement, default 0"
+		}
+	},
+	"ConceptMap": {
+		"summary": "A map of ideas or thinkers as boxes with labelled arrows (influenced, answered, built on), laid out left to right in order; click a box for its detail.",
+		"props": {
+			"nodes": "required. [{ id: \"plato\", label: \"Plato\", detail?: \"one or two sentences\" }] 3 to 14 nodes",
+			"edges": "required. [{ from: \"plato\", to: \"plotinus\", label?: \"influenced\" }]",
+			"title": "optional heading"
+		}
+	},
+	"ResistorBands": {
+		"summary": "A resistor with colour bands: pick each band to read the value and tolerance, or type a value to see its bands (4-band code).",
+		"props": {
+			"value": "ohms, default 4700",
+			"tolerance": "percent, default 5"
+		}
+	},
+	"Rectifier": {
+		"summary": "AC turned into DC: input sine, half-wave or full-wave rectified output and the smoothed output with a capacitor; sliders for capacitance and load show the ripple voltage.",
+		"props": {
+			"mode": "\"half\" | \"full\" (default \"full\"; a picker switches)",
+			"c": "smoothing capacitor in farads, default 0.0001",
+			"load": "load resistance in ohms, default 1000"
+		}
 	}
 }
