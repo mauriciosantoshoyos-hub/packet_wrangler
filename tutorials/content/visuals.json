@@ -1,0 +1,345 @@
+{
+	"FunctionPlot": {
+		"summary": "Graph of one or more y = f(x) curves, with sliders for named parameters. The workhorse for maths, motion graphs, waves, distributions, growth and decay.",
+		"props": {
+			"x": "[min, max] of the x axis. Default [-10, 10].",
+			"y": "[min, max] of the y axis. Default [-10, 10].",
+			"xLabel": "axis label, e.g. \"time t (s)\"",
+			"yLabel": "axis label",
+			"fns": "required. [{ expr: \"a*sin(x)\", label?: \"y = a sin x\" }], up to 4 curves. expr uses x, the params, and t when animate is set.",
+			"params": "[{ name: \"a\", label?: \"amplitude\", min, max, step, value }] one slider each. Names: letters/digits, not x, t, pi or e.",
+			"animate": "{ speed?: 1 } adds a play button that runs a variable t upward from 0 (speed = t units per second). Use t in expr for travelling waves.",
+			"tangent": "{ fn?: 0, at: \"x0\" } draws the tangent line to fns[fn] at x = the value of param \"x0\" and shows its slope.",
+			"area": "{ fn?: 0, from: number|\"paramName\", to: number|\"paramName\", rects?: number|\"paramName\" } shades the area under fns[fn] and shows its value; with rects, draws that many Riemann rectangles and their sum.",
+			"points": "[{ x, y, label? }] fixed marked points."
+		},
+		"exprProps": [
+			"fns[].expr"
+		]
+	},
+	"FormulaExplorer": {
+		"summary": "Sliders for the inputs of one or more formulas, with live results shown as numbers and bars. Use for any \"plug in numbers\" relation: F = ma, Ohm's law, PV = nRT, Hardy-Weinberg, kinetic energy, f = 1/(2π√LC).",
+		"props": {
+			"inputs": "required. [{ name: \"m\", label: \"mass\", unit?: \"kg\", min, max, step, value }]",
+			"outputs": "required. [{ label: \"force\", expr: \"m*a\", unit?: \"N\", digits?: 3 (significant figures; 0 = whole number), max?: number }] max sets the full length of the result bar.",
+			"note": "one short line shown under the results"
+		},
+		"exprProps": [
+			"outputs[].expr"
+		]
+	},
+	"UnitCircle": {
+		"summary": "Unit circle with a draggable angle: shows the point (cos θ, sin θ), the angle in degrees and radians, and sin, cos, tan as lengths. Optional sine wave unrolled beside it.",
+		"props": {
+			"angle": "starting angle in degrees. Default 30.",
+			"showWave": "true to draw sin θ unrolled as a graph beside the circle"
+		}
+	},
+	"FractionBars": {
+		"summary": "Two fractions as shaded bars, then rewritten over a common denominator and combined.",
+		"props": {
+			"a": "numerator 1",
+			"b": "denominator 1",
+			"c": "numerator 2",
+			"d": "denominator 2",
+			"op": "\"+\" | \"-\" | \"×\" | \"÷\" (default \"+\")"
+		}
+	},
+	"NumberLine": {
+		"summary": "A number line with hops showing addition and subtraction of signed numbers, or multiplication as repeated hops.",
+		"props": {
+			"a": "start number (default 3)",
+			"b": "second number (default -5)",
+			"op": "\"+\" | \"-\" | \"×\" (default \"+\")",
+			"range": "[min, max] shown (default [-10, 10])"
+		}
+	},
+	"SlopeField": {
+		"summary": "Slope field of a first-order ODE dy/dx = f(x, y); click to draw the solution curve from that starting point (Runge–Kutta).",
+		"props": {
+			"expr": "required. f(x, y), e.g. \"y*(1-y)\" or \"x - y\". May use params.",
+			"x": "[min, max]",
+			"y": "[min, max]",
+			"params": "same as FunctionPlot params",
+			"start": "[x0, y0] solution drawn at first"
+		},
+		"exprProps": [
+			"expr"
+		]
+	},
+	"MatrixTransform": {
+		"summary": "A 2×2 matrix acting on the plane: sliders for a, b, c, d, the transformed grid, the image of the unit square, basis vectors, and the determinant as the area.",
+		"props": {
+			"matrix": "[[a, b], [c, d]] starting matrix (default identity)",
+			"showEigen": "true to draw real eigenvector directions when they exist"
+		}
+	},
+	"GradientDescent": {
+		"summary": "A ball stepping downhill on y = f(x) by gradient descent; sliders for learning rate and start; shows each step.",
+		"props": {
+			"expr": "required. f(x), e.g. \"x^2\" or \"x^4 - 3*x^2 + x\"",
+			"x": "[min, max]",
+			"y": "[min, max]",
+			"start": "starting x",
+			"rate": "starting learning rate"
+		},
+		"exprProps": [
+			"expr"
+		]
+	},
+	"ScatterFit": {
+		"summary": "Scatter plot of noisy points; sliders for a guessed line's slope and intercept with residuals drawn; button shows the least-squares line, r and r².",
+		"props": {
+			"slope": "true slope of the hidden data (default 1.5)",
+			"intercept": "true intercept (default 2)",
+			"noise": "noise size (default 2)",
+			"n": "number of points (default 20)"
+		}
+	},
+	"Sampler": {
+		"summary": "Draws random samples and builds a histogram live: coin flips, one die, or the mean of n dice (the central limit theorem).",
+		"props": {
+			"mode": "\"coin\" | \"die\" | \"means\" (default \"die\")",
+			"n": "for \"means\": dice per sample (default 5)"
+		}
+	},
+	"BayesBox": {
+		"summary": "A grid of 1,000 people for a medical-test style problem: sliders for base rate, sensitivity and false-positive rate; colours true and false positives and shows P(condition | positive).",
+		"props": {
+			"prevalence": "fraction, default 0.01",
+			"sensitivity": "fraction, default 0.9",
+			"falsePositive": "fraction, default 0.09"
+		}
+	},
+	"VectorAdd": {
+		"summary": "Two vectors set by length and angle sliders, drawn tip to tail, with their components and the resultant.",
+		"props": {
+			"a": "[length, angleDegrees] default [4, 30]",
+			"b": "[length, angleDegrees] default [3, 110]",
+			"mode": "\"add\" | \"subtract\" | \"dot\" (default \"add\"; \"dot\" shows the dot product and the angle between)"
+		}
+	},
+	"Projectile": {
+		"summary": "Launch a projectile with speed and angle sliders (no air resistance); animated path with velocity components; range, peak height and flight time.",
+		"props": {
+			"speed": "m/s, default 20",
+			"angle": "degrees, default 45",
+			"g": "m/s², default 9.81"
+		}
+	},
+	"Oscillator": {
+		"summary": "A mass on a spring: sliders for mass, spring constant and damping; animates the mass and draws x(t), with period and energy bars.",
+		"props": {
+			"m": "kg, default 1",
+			"k": "N/m, default 10",
+			"damping": "damping coefficient b in kg/s, default 0",
+			"amplitude": "m, default 1",
+			"showEnergy": "true to show kinetic/potential energy bars"
+		}
+	},
+	"InclinedPlane": {
+		"summary": "A block on a slope with a free-body diagram: weight, normal force, friction; sliders for angle, mass and friction coefficient; says whether it slides and its acceleration.",
+		"props": {
+			"angle": "degrees, default 30",
+			"m": "kg, default 2",
+			"mu": "coefficient of friction, default 0.3"
+		}
+	},
+	"ElectricField": {
+		"summary": "Electric field arrows and equipotential shading around two point charges with sliders for each charge and their separation; shows the force between them.",
+		"props": {
+			"q1": "charge in μC, default 2",
+			"q2": "charge in μC, default -2",
+			"separation": "cm, default 10"
+		}
+	},
+	"EmSpectrum": {
+		"summary": "The electromagnetic spectrum on a log scale from radio to gamma rays; a slider picks a wavelength and shows band, frequency, photon energy and, in the visible range, the colour.",
+		"props": {
+			"wavelength": "starting wavelength in metres, default 5.5e-7",
+			"highlight": "band to mark, e.g. \"radio\""
+		}
+	},
+	"EnergyLevels": {
+		"summary": "Hydrogen energy levels n = 1 to 6; pick an upper and lower level to see the photon emitted: energy, wavelength, colour and series (Lyman, Balmer, Paschen).",
+		"props": {
+			"upper": "default 3",
+			"lower": "default 2"
+		}
+	},
+	"Orbit": {
+		"summary": "A planet on an elliptical orbit under gravity with an eccentricity slider; animates faster near the star and shades equal areas in equal times (Kepler's laws).",
+		"props": {
+			"e": "eccentricity 0 to 0.9, default 0.5",
+			"showAreas": "true to shade equal-time sweeps (default true)"
+		}
+	},
+	"ScaleOfUniverse": {
+		"summary": "A zoom slider from 10⁻¹⁵ m to 10²⁶ m, showing objects at each size (proton, atom, cell, human, Earth, Sun, solar system, galaxy, observable universe).",
+		"props": {
+			"start": "starting size as a power of ten, default 0 (1 m)"
+		}
+	},
+	"HRDiagram": {
+		"summary": "Hertzsprung–Russell diagram: main sequence, giants, supergiants and white dwarfs; a mass slider places a main-sequence star and shows its luminosity, temperature and lifetime.",
+		"props": {
+			"mass": "solar masses, default 1"
+		}
+	},
+	"AtomShells": {
+		"summary": "Bohr-model atom for elements 1–20: slider for atomic number shows protons, neutrons (most common isotope), electrons in shells, valence electrons and the element.",
+		"props": {
+			"z": "atomic number 1–20, default 6"
+		}
+	},
+	"GasBox": {
+		"summary": "Particles bouncing in a box: temperature and volume sliders; shows pressure rising with temperature and falling with volume (kinetic theory, ideal gas law).",
+		"props": {
+			"n": "number of particles, default 40",
+			"temperature": "kelvin, default 300"
+		}
+	},
+	"PunnettSquare": {
+		"summary": "Punnett square for a single gene (or two genes): pick each parent's alleles; shows offspring genotypes, phenotypes and ratios.",
+		"props": {
+			"p1": "parent 1 genotype, \"Aa\" or \"AaBb\" (default \"Aa\")",
+			"p2": "parent 2 genotype (default \"Aa\")"
+		}
+	},
+	"CodonTranslator": {
+		"summary": "Type a DNA coding strand: shows the mRNA, splits it into codons, and translates them to amino acids with the standard genetic code (stop codons marked).",
+		"props": {
+			"dna": "starting sequence, default \"ATGGCCTTTAAGTGA\""
+		}
+	},
+	"CellDiagram": {
+		"summary": "Labelled animal or plant cell; click an organelle to read what it does.",
+		"props": {
+			"kind": "\"animal\" | \"plant\" (default \"animal\"); a toggle switches between them"
+		}
+	},
+	"Circuit": {
+		"summary": "A drawn schematic with sliders for its parts and live voltages and currents. Kinds: \"series\", \"parallel\" (two resistors on a battery), \"divider\" (voltage divider), \"rc\" (RC low-pass with its frequency response and cutoff), \"lc\" (LC tank resonant frequency), \"opamp-inverting\", \"opamp-noninverting\".",
+		"props": {
+			"kind": "required. one of the kinds listed",
+			"v": "supply volts",
+			"r1": "ohms",
+			"r2": "ohms",
+			"c": "farads",
+			"l": "henries"
+		}
+	},
+	"BinaryBits": {
+		"summary": "A row of clickable bits showing the value in decimal and hex, with place values; optional two's complement reading.",
+		"props": {
+			"bits": "how many bits, default 8",
+			"value": "starting value, default 0",
+			"signed": "true to also show the two's complement value"
+		}
+	},
+	"LogicGates": {
+		"summary": "A logic gate with clickable inputs and its truth table, row highlighted: AND, OR, NOT, NAND, NOR, XOR, or a half adder / full adder.",
+		"props": {
+			"gate": "\"AND\" | \"OR\" | \"NOT\" | \"NAND\" | \"NOR\" | \"XOR\" | \"HALF_ADDER\" | \"FULL_ADDER\" (default \"AND\"); a picker switches"
+		}
+	},
+	"SortViz": {
+		"summary": "Bars being sorted step by step with comparisons and swaps counted: bubble, insertion, selection, merge or quick sort.",
+		"props": {
+			"algorithm": "\"bubble\" | \"insertion\" | \"selection\" | \"merge\" | \"quick\" (default \"bubble\"); a picker switches",
+			"n": "number of bars, default 12"
+		}
+	},
+	"BinarySearch": {
+		"summary": "Searching a sorted list: binary search halves the range each step (low, mid, high shown) beside a linear search count.",
+		"props": {
+			"n": "list length, default 31"
+		}
+	},
+	"GraphSearch": {
+		"summary": "A small graph searched step by step with breadth-first or depth-first search: the frontier (queue or stack) and visit order shown.",
+		"props": {
+			"mode": "\"bfs\" | \"dfs\" (default \"bfs\")"
+		}
+	},
+	"StackQueue": {
+		"summary": "Push and pop on a stack (last in, first out) beside enqueue and dequeue on a queue (first in, first out).",
+		"props": {
+			"mode": "\"stack\" | \"queue\" | \"both\" (default \"both\")"
+		}
+	},
+	"CpuSim": {
+		"summary": "A tiny CPU running a short program step by step: fetch, decode, execute; shows the program counter, instruction register, accumulator and memory.",
+		"props": {
+			"program": "\"add\" (adds two numbers) | \"countdown\" (a loop) (default \"add\")"
+		}
+	},
+	"Perceptron": {
+		"summary": "A perceptron separating two classes of 2-D points: sliders for the weights and bias move the decision line; a Train button applies the perceptron learning rule step by step.",
+		"props": {
+			"separable": "true for linearly separable data (default true)"
+		}
+	},
+	"Cipher": {
+		"summary": "Caesar or Vigenère cipher on text you type, with a shift or key, and letter-frequency bars that show why simple substitution is easy to break.",
+		"props": {
+			"mode": "\"caesar\" | \"vigenere\" (default \"caesar\")",
+			"text": "starting plaintext",
+			"shift": "Caesar shift, default 3",
+			"key": "Vigenère key, default \"KEY\""
+		}
+	},
+	"HashViz": {
+		"summary": "Type text and see a 32-bit hash (FNV-1a) as bits; change one character and see about half the bits flip (the avalanche effect).",
+		"props": {
+			"text": "starting text, default \"hello\""
+		}
+	},
+	"DiffieHellman": {
+		"summary": "Diffie–Hellman key exchange with small numbers: public prime p and base g, Alice's and Bob's secret sliders, the public values they send and the shared secret they both get.",
+		"props": {
+			"p": "prime, default 23",
+			"g": "base, default 5"
+		}
+	},
+	"RsaToy": {
+		"summary": "RSA with small primes: pick p and q, see n, φ(n), e and d, then encrypt and decrypt a number m step by step.",
+		"props": {
+			"p": "small prime, default 61",
+			"q": "small prime, default 53",
+			"m": "message number, default 65"
+		}
+	},
+	"TruthTable": {
+		"summary": "Truth table for a propositional formula you can edit: one row per assignment of true/false, the formula's value per row, and whether it is a tautology, contradiction or contingent. Click a row to highlight it.",
+		"props": {
+			"formula": "required. Uses variables p q r s, ! (not), & (and), | (or), -> (implies), <-> (if and only if), parentheses. e.g. \"(p -> q) & p -> q\"",
+			"editable": "true to let the reader type their own formula (default true)"
+		}
+	},
+	"VennDiagram": {
+		"summary": "Two- or three-circle Venn diagram with clickable regions; can show set operations (union, intersection, difference, complement) or test a categorical syllogism by shading.",
+		"props": {
+			"sets": "2 or 3 (default 2)",
+			"labels": "circle names, e.g. [\"Mammals\", \"Dogs\"]",
+			"shade": "region codes to shade at start, using the labels' first letters per region inside, e.g. [\"A\", \"AB\"]; \"\" is outside all",
+			"op": "\"union\" | \"intersection\" | \"difference\" | \"complement\" | \"none\" (default \"none\"); a picker switches"
+		}
+	},
+	"ArgumentMap": {
+		"summary": "An argument drawn as boxes: premises with arrows into the conclusion; clicking a premise marks it doubted and shows whether the conclusion still follows. Use for deductive arguments, syllogisms and classic philosophical arguments.",
+		"props": {
+			"premises": "required. [\"premise text\", ...] 1 to 5",
+			"conclusion": "required. the conclusion text",
+			"form": "optional name of the form, e.g. \"modus ponens\"",
+			"valid": "true if the form is deductively valid (default true)"
+		}
+	},
+	"Timeline": {
+		"summary": "A horizontal timeline of dated events (years; negative numbers are BC); click an event to read its detail. Use for history of ideas, people and discoveries.",
+		"props": {
+			"events": "required. [{ year: -428, label: \"Plato born\", detail?: \"one or two sentences\" }] 3 to 20 events",
+			"title": "optional heading"
+		}
+	}
+}
