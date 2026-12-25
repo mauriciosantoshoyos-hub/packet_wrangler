@@ -1,0 +1,5116 @@
+{
+	"id": "philosophy",
+	"title": "Philosophy",
+	"icon": "φ",
+	"hue": 15,
+	"position": 9,
+	"summary": "From the first Greek questions through the Church Fathers and the Middle Ages to today's big debates.",
+	"tracks": [
+		{
+			"id": "main",
+			"title": "Core path"
+		}
+	],
+	"units": [
+		{
+			"id": "what-is-philosophy",
+			"title": "What philosophy is",
+			"track": "main",
+			"stage": "Beginnings",
+			"summary": "The love of wisdom: its big questions, its branches and its main tool, the argument.",
+			"lessons": [
+				{
+					"id": "love-of-wisdom",
+					"title": "The love of wisdom",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "*Philosophy* is Greek for “love of wisdom”. It asks the most basic questions — what is real, what can we know, how should we live — and answers them with reasons anyone can check, not by authority alone."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Metaphysics",
+									"what exists and what it is like: being, cause, time, mind, God"
+								],
+								[
+									"Epistemology",
+									"knowledge: what it is, how we get it, how far it reaches"
+								],
+								[
+									"Ethics",
+									"how to live: good and bad, right and wrong, virtue"
+								],
+								[
+									"Logic",
+									"what makes reasoning correct"
+								],
+								[
+									"Applied branches",
+									"philosophy of mind, science, religion, politics and art"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "Philosophy's main tool is the *argument*: premises (reasons) that support a conclusion. An argument is **valid** if the conclusion must be true whenever the premises are true. It is **sound** if it is valid and its premises really are true."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If knowledge requires total certainty, we know very little.",
+									"Knowledge requires total certainty."
+								],
+								"conclusion": "We know very little.",
+								"form": "modus ponens"
+							},
+							"caption": "Click a premise to doubt it. The form stays valid, but the conclusion loses its support."
+						},
+						{
+							"t": "note",
+							"text": "To reject the conclusion of a valid argument, you must reject a premise. Much of philosophy is careful arguing over premises."
+						},
+						{
+							"t": "see",
+							"subject": "logic",
+							"text": "The Logic course covers validity, truth tables and fallacies in depth."
+						}
+					],
+					"quiz": [
+						{
+							"q": "An argument is valid when…",
+							"choices": [
+								"its premises are true",
+								"most experts accept it",
+								"its conclusion must be true if its premises are true",
+								"its conclusion happens to be true"
+							],
+							"answer": 2,
+							"why": "Validity is about form: true premises would guarantee the conclusion."
+						},
+						{
+							"q": "Which branch asks “What can we know, and how?”",
+							"choices": [
+								"Metaphysics",
+								"Ethics",
+								"Aesthetics",
+								"Epistemology"
+							],
+							"answer": 3,
+							"why": "Epistemology is the theory of knowledge."
+						},
+						{
+							"q": "You agree an argument is valid but reject its conclusion. What must you do?",
+							"choices": [
+								"Reject at least one premise",
+								"Accept the conclusion anyway",
+								"Call the argument invalid",
+								"Nothing; validity doesn't matter"
+							],
+							"answer": 0,
+							"why": "If the form is valid and every premise were true, the conclusion would have to be true."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "presocratics",
+			"title": "The Presocratics",
+			"track": "main",
+			"stage": "Beginnings",
+			"summary": "The first Greek thinkers seek one principle behind nature, then argue over change and being.",
+			"lessons": [
+				{
+					"id": "first-stuff",
+					"title": "What is everything made of?",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Around 600 BC in Miletus, on the coast of modern Turkey, thinkers began to explain nature by natural causes instead of myths about the gods. Each looked for an *arche*, a first principle behind all things."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Thales",
+									"water is the source of all things"
+								],
+								[
+									"Anaximander",
+									"the *apeiron*, the boundless, from which opposites like hot and cold separate out"
+								],
+								[
+									"Anaximenes",
+									"air, which thickens into water and earth and thins into fire"
+								],
+								[
+									"Pythagoras",
+									"number and ratio are the deep structure of things, as in musical harmony"
+								],
+								[
+									"Heraclitus",
+									"everything flows; the world is an ever-living fire ordered by a *logos*, a rational law"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "The Presocratics",
+								"events": [
+									{
+										"year": -585,
+										"label": "Thales's eclipse",
+										"detail": "Thales is said to have predicted the solar eclipse of 585 BC; often taken as the start of Greek philosophy."
+									},
+									{
+										"year": -560,
+										"label": "Anaximander",
+										"detail": "Thales's younger fellow citizen (c. 610–546 BC); the boundless."
+									},
+									{
+										"year": -545,
+										"label": "Anaximenes",
+										"detail": "The third Milesian (fl. c. 545 BC); everything is air."
+									},
+									{
+										"year": -530,
+										"label": "Pythagoras in Croton",
+										"detail": "Founds a community in southern Italy (c. 530 BC)."
+									},
+									{
+										"year": -500,
+										"label": "Heraclitus",
+										"detail": "Of Ephesus (fl. c. 500 BC); flux and the logos."
+									},
+									{
+										"year": -475,
+										"label": "Parmenides",
+										"detail": "Of Elea (born c. 515 BC); only what is, is."
+									},
+									{
+										"year": -460,
+										"label": "Zeno of Elea",
+										"detail": "Parmenides's pupil; the paradoxes of motion."
+									},
+									{
+										"year": -450,
+										"label": "Empedocles and Anaxagoras",
+										"detail": "Four elements; a cosmic Mind (nous) that orders things."
+									},
+									{
+										"year": -420,
+										"label": "Democritus",
+										"detail": "Atoms and the void (c. 460–370 BC)."
+									},
+									{
+										"year": -399,
+										"label": "Death of Socrates",
+										"detail": "The Presocratics are named as the thinkers before Socrates."
+									}
+								]
+							},
+							"caption": "Click each thinker to read their key idea. Notice how close together they lived."
+						},
+						{
+							"t": "note",
+							"text": "Heraclitus's *logos*, the rational order running through the world, comes back with the Stoics, with Philo and with the early Christians."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What made the Milesians a new beginning?",
+							"choices": [
+								"They wrote the first epic poems",
+								"They explained nature by natural principles instead of myth",
+								"They founded the first university",
+								"They rejected reasoning altogether"
+							],
+							"answer": 1,
+							"why": "They sought a natural first principle (arche) behind things."
+						},
+						{
+							"q": "Anaximander's *apeiron* is…",
+							"choices": [
+								"water",
+								"a number",
+								"the boundless, from which opposites separate out",
+								"an atom"
+							],
+							"answer": 2,
+							"why": "He thought no single element like water could be the source of its opposites."
+						},
+						{
+							"q": "For Heraclitus, the *logos* is…",
+							"choices": [
+								"a kind of atom",
+								"the god Zeus",
+								"a proof that nothing changes",
+								"the rational order running through constant change"
+							],
+							"answer": 3,
+							"why": "Everything flows, but it flows according to a rational measure."
+						}
+					]
+				},
+				{
+					"id": "being-and-change",
+					"title": "Being, change and atoms",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Parmenides argued from reason alone: what is not cannot even be thought. Without “nothing”, nothing can come to be or pass away, so change and plurality are illusions of the senses."
+						},
+						{
+							"t": "p",
+							"text": "His pupil Zeno defended him with paradoxes. In the *Dichotomy*, to cross a room you must first cross half of it, then half the rest, and so on without end."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"To reach the end, you must first reach the halfway point.",
+									"Then the halfway point of what remains, and so on, endlessly.",
+									"No one can complete infinitely many steps in a finite time."
+								],
+								"conclusion": "Motion is impossible."
+							},
+							"caption": "Doubt premise 3: modern mathematics shows that infinitely many steps can add up to a finite total."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									0,
+									1.2
+								],
+								"xLabel": "steps taken",
+								"yLabel": "fraction of the room crossed",
+								"fns": [
+									{
+										"expr": "1 - 0.5^floor(x)",
+										"label": "distance covered"
+									}
+								]
+							},
+							"caption": "Each step covers half of what is left. The total climbs toward 1 but never passes it: ½ + ¼ + ⅛ + … = 1."
+						},
+						{
+							"t": "p",
+							"text": "The atomists Leucippus and Democritus answered Parmenides: what *is* comes in tiny uncuttable pieces, *atoms*, moving in the void. Change is atoms rearranging. Empedocles (four elements) and Anaxagoras (a cosmic Mind) gave other answers."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why did Parmenides deny change?",
+							"choices": [
+								"Change would need something to come from what is not, and what is not cannot be",
+								"He saw that nothing moves",
+								"The gods forbade it",
+								"Atoms cannot move"
+							],
+							"answer": 0,
+							"why": "His argument is from reason, not from observation."
+						},
+						{
+							"q": "What does ½ + ¼ + ⅛ + … add up to?",
+							"choices": [
+								"Infinity",
+								"1",
+								"½",
+								"It cannot be added"
+							],
+							"answer": 1,
+							"why": "The partial sums get as close to 1 as you like, so the infinite sum is exactly 1."
+						},
+						{
+							"q": "How did the atomists keep change while respecting Parmenides?",
+							"choices": [
+								"They denied that anything exists",
+								"They said only fire is real",
+								"Unchanging atoms rearrange in the void",
+								"They said change is a dream"
+							],
+							"answer": 2,
+							"why": "Each atom is like Parmenides's being, but there are many, and they move."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "socrates",
+			"title": "Socrates and the Sophists",
+			"track": "main",
+			"stage": "Classical Greece",
+			"summary": "Paid teachers of persuasion, and the man who kept asking what they meant.",
+			"lessons": [
+				{
+					"id": "examined-life",
+					"title": "The examined life",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In 5th-century BC Athens the *Sophists* taught rhetoric for a fee. Protagoras said that “man is the measure of all things”, which many read as relativism: what seems true to someone is true for them."
+						},
+						{
+							"t": "p",
+							"text": "Socrates (c. 470–399 BC) wrote nothing; we know him mainly through Plato. He questioned people who claimed to know what justice, courage or piety are, and showed that their answers contradicted themselves. His wisdom, he said, was knowing that he did not know."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Elenchus",
+									"cross-examination that tests a definition by its consequences"
+								],
+								[
+									"Socratic ignorance",
+									"honest awareness of not knowing; the start of inquiry"
+								],
+								[
+									"Virtue is knowledge",
+									"no one does wrong knowingly; wrongdoing comes from ignorance of the good"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "In Plato's *Euthyphro*, Socrates asks: is something pious because the gods love it, or do they love it because it is pious? The question still shapes debates about God and morality."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Either the gods love the pious because it is pious, or it is pious because they love it.",
+									"If the first, piety has a standard apart from the gods' choice.",
+									"If the second, piety is whatever the gods happen to love, which seems arbitrary."
+								],
+								"conclusion": "Piety is either independent of the gods' choice or arbitrary.",
+								"form": "dilemma"
+							},
+							"caption": "Click premise 1: later thinkers such as Aquinas reject the either–or by grounding goodness in God's own nature."
+						},
+						{
+							"t": "note",
+							"text": "In 399 BC Athens condemned Socrates to death for impiety and corrupting the young. At his trial, Plato reports, he said that the unexamined life is not worth living."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What did Socrates claim as his wisdom?",
+							"choices": [
+								"Knowing every definition",
+								"Winning every debate",
+								"Secret knowledge from the gods",
+								"Knowing that he did not know"
+							],
+							"answer": 3,
+							"why": "He was wiser only in not pretending to knowledge he lacked."
+						},
+						{
+							"q": "The Euthyphro dilemma asks whether…",
+							"choices": [
+								"the pious is loved because it is pious, or pious because it is loved",
+								"the gods exist",
+								"Socrates was guilty",
+								"the soul is immortal"
+							],
+							"answer": 0,
+							"why": "It asks which comes first: the standard or the gods' approval."
+						},
+						{
+							"q": "Socrates's elenchus mainly…",
+							"choices": [
+								"proves theorems from axioms",
+								"tests a claimed definition by drawing out contradictions",
+								"collects observations",
+								"teaches persuasion for pay"
+							],
+							"answer": 1,
+							"why": "Cross-examination shows a definition fails by its own consequences."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "plato",
+			"title": "Plato",
+			"track": "main",
+			"stage": "Classical Greece",
+			"summary": "The Forms, the cave, the three-part soul and the just city.",
+			"lessons": [
+				{
+					"id": "forms-and-cave",
+					"title": "The Forms and the cave",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Plato (c. 428–348 BC) founded the Academy in Athens around 387 BC. Visible things change and fall short — a beautiful face fades — yet we grasp perfect, unchanging standards like Beauty itself or Equality itself. These he called the *Forms*."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"We rightly call many different things beautiful.",
+									"Something they share must make them all beautiful.",
+									"No visible thing is perfectly and always beautiful."
+								],
+								"conclusion": "There is Beauty itself, a Form, grasped by the mind rather than the eye."
+							},
+							"caption": "Doubt premise 2 or 3: Aristotle will say the shared feature exists only in the things themselves."
+						},
+						{
+							"t": "p",
+							"text": "In the *Republic*'s allegory of the cave, prisoners chained since birth see only shadows on a wall and take them for reality."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Prisoners watch shadows of objects carried behind them: ordinary opinion.",
+								"One is freed, turns, and sees the fire and the objects: a painful first insight.",
+								"Dragged outside, he sees real things in sunlight, and at last the sun itself.",
+								"He goes back down to free the others, who mock him and threaten him."
+							]
+						},
+						{
+							"t": "note",
+							"text": "The sun stands for the Form of the Good, which, like the sun, makes things both knowable and real."
+						}
+					],
+					"quiz": [
+						{
+							"q": "For Plato, Forms are…",
+							"choices": [
+								"physical objects",
+								"opinions",
+								"perfect, unchanging realities grasped by thought",
+								"shadows on a wall"
+							],
+							"answer": 2,
+							"why": "Forms are the standards that changing things imperfectly share in."
+						},
+						{
+							"q": "In the cave, the sun stands for…",
+							"choices": [
+								"the king",
+								"the senses",
+								"the fire",
+								"the Form of the Good"
+							],
+							"answer": 3,
+							"why": "Like the sun, the Good makes things knowable and gives them being."
+						},
+						{
+							"q": "Why can't visible things be what we truly know, for Plato?",
+							"choices": [
+								"They change and are imperfect",
+								"They are too far away",
+								"They do not exist at all",
+								"The gods hide them"
+							],
+							"answer": 0,
+							"why": "Knowledge needs a stable object; visible things are always changing."
+						}
+					]
+				},
+				{
+					"id": "soul-and-city",
+					"title": "The soul and the just city",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Plato divides the soul into three parts. A person is just when each part does its own job, with reason in charge."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Reason",
+									"loves truth; should rule"
+								],
+								[
+									"Spirit (*thumos*)",
+									"honour and anger; reason's ally"
+								],
+								[
+									"Appetite",
+									"desire for food, drink and gain; must be governed"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "The *Republic* mirrors this in a city of rulers, defenders and producers. Justice is harmony among them, and a city will be well governed only when philosophers rule."
+						},
+						{
+							"t": "p",
+							"text": "In the *Phaedo* Plato argues that the soul is immortal. In the *Timaeus* a divine craftsman, the *Demiurge*, shapes the world out of a pre-existing chaos, looking to the Forms as his model."
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Classical Greece",
+								"events": [
+									{
+										"year": -470,
+										"label": "Socrates born",
+										"detail": "In Athens (470 or 469 BC)."
+									},
+									{
+										"year": -431,
+										"label": "Peloponnesian War begins",
+										"detail": "Athens against Sparta, until 404 BC."
+									},
+									{
+										"year": -428,
+										"label": "Plato born",
+										"detail": "c. 428/427 BC."
+									},
+									{
+										"year": -399,
+										"label": "Trial of Socrates",
+										"detail": "Condemned and executed by drinking hemlock."
+									},
+									{
+										"year": -387,
+										"label": "Academy founded",
+										"detail": "Plato's school, near Athens (c. 387 BC)."
+									},
+									{
+										"year": -367,
+										"label": "Aristotle joins the Academy",
+										"detail": "Aged 17; he stays about twenty years."
+									},
+									{
+										"year": -348,
+										"label": "Plato dies",
+										"detail": "348/347 BC."
+									},
+									{
+										"year": -343,
+										"label": "Aristotle tutors Alexander",
+										"detail": "Future Alexander the Great, then about 13."
+									},
+									{
+										"year": -335,
+										"label": "Lyceum founded",
+										"detail": "Aristotle's own school in Athens."
+									},
+									{
+										"year": -322,
+										"label": "Aristotle dies",
+										"detail": "In Chalcis, a year after Alexander."
+									}
+								]
+							},
+							"caption": "Click events to trace Socrates, Plato and Aristotle across one century."
+						},
+						{
+							"t": "note",
+							"text": "Plato's Demiurge shapes matter that already exists. Early Christian thinkers will insist instead that God creates from nothing."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In Plato's soul, which part should rule?",
+							"choices": [
+								"Appetite",
+								"Reason",
+								"Spirit",
+								"None of them"
+							],
+							"answer": 1,
+							"why": "Reason knows the good of the whole soul."
+						},
+						{
+							"q": "For Plato, justice in a soul or city is…",
+							"choices": [
+								"the will of the strongest",
+								"equal shares for everyone",
+								"each part doing its own job in harmony",
+								"whatever the majority votes"
+							],
+							"answer": 2,
+							"why": "Justice is a right ordering of parts, not a rule of force or numbers."
+						},
+						{
+							"q": "How does Plato's Demiurge make the world?",
+							"choices": [
+								"From nothing",
+								"By evolution",
+								"It doesn't; the world is unmade and eternal",
+								"By shaping pre-existing material after the Forms"
+							],
+							"answer": 3,
+							"why": "In the Timaeus the craftsman orders a chaos that is already there."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "aristotle",
+			"title": "Aristotle",
+			"track": "main",
+			"stage": "Classical Greece",
+			"summary": "Logic, substance and the four causes; virtue as a mean; the unmoved mover.",
+			"lessons": [
+				{
+					"id": "logic-and-causes",
+					"title": "Logic, substance and causes",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Aristotle (384–322 BC) studied twenty years in Plato's Academy, then founded his own school, the Lyceum. He invented formal logic: the *syllogism*, in which two premises sharing a middle term yield a conclusion."
+						},
+						{
+							"t": "math",
+							"text": "All humans are mortal. All Athenians are human. ∴ All Athenians are mortal."
+						},
+						{
+							"t": "visual",
+							"v": "VennDiagram",
+							"props": {
+								"sets": 3,
+								"labels": [
+									"Athenians",
+									"Humans",
+									"Mortals"
+								],
+								"shade": [
+									"A",
+									"AM",
+									"H",
+									"AH"
+								]
+							},
+							"caption": "Shaded regions are empty, as the premises say. Every Athenian left sits inside Mortals, so the syllogism is valid."
+						},
+						{
+							"t": "p",
+							"text": "Against Plato, Aristotle held that forms exist *in* things. A *substance* — this horse, that oak — is matter shaped by form. Change is a substance moving from *potentiality* to *actuality*, as an acorn becomes an oak."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Material cause",
+									"what it is made of: the bronze of a statue"
+								],
+								[
+									"Formal cause",
+									"its form or pattern: the statue's shape"
+								],
+								[
+									"Efficient cause",
+									"what brought it about: the sculptor"
+								],
+								[
+									"Final cause",
+									"its end or purpose: to honour a god"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Where are forms, for Aristotle?",
+							"choices": [
+								"In things themselves, shaping their matter",
+								"In a separate realm",
+								"Only in our minds",
+								"Nowhere at all"
+							],
+							"answer": 0,
+							"why": "He rejected Plato's separate Forms: form is the structure of each substance."
+						},
+						{
+							"q": "An acorn's final cause is…",
+							"choices": [
+								"the soil it lies in",
+								"growing into an oak",
+								"the squirrel that buried it",
+								"the wood it is made of"
+							],
+							"answer": 1,
+							"why": "The final cause is the end a thing develops toward."
+						},
+						{
+							"q": "In the Venn test of a syllogism, a shaded region means…",
+							"choices": [
+								"it is the conclusion",
+								"it is uncertain",
+								"that region is empty",
+								"it holds everything"
+							],
+							"answer": 2,
+							"why": "Each universal premise empties some regions; then you read off the conclusion."
+						}
+					]
+				},
+				{
+					"id": "virtue-and-mover",
+					"title": "Virtue and the unmoved mover",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In the *Nicomachean Ethics*, everyone seeks *eudaimonia*: happiness as flourishing, a whole life lived well. A human's distinctive function is reason, so flourishing is activity of the soul in accord with virtue."
+						},
+						{
+							"t": "p",
+							"text": "A moral virtue is a settled habit of choosing the *mean* between two vices, guided by practical wisdom (*phronesis*). Courage lies between cowardice and rashness. The mean depends on the situation; it is not a fixed midpoint."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									0,
+									10
+								],
+								"xLabel": "confidence in the face of danger",
+								"yLabel": "how fitting the response is",
+								"fns": [
+									{
+										"expr": "10 - (x - m)^2",
+										"label": "fittingness"
+									}
+								],
+								"params": [
+									{
+										"name": "m",
+										"label": "the mean for this situation",
+										"min": 2,
+										"max": 8,
+										"step": 0.5,
+										"value": 5
+									}
+								]
+							},
+							"caption": "Slide *m*: the right amount of confidence shifts with the danger. Too little is cowardice, too much is rashness."
+						},
+						{
+							"t": "p",
+							"text": "Aristotle also argued that the eternal motion of the heavens needs a first cause that is not itself moved. This *unmoved mover* is pure actuality, thought thinking itself, and moves the world as an object of love."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"The heavens move eternally.",
+									"Every motion has a mover.",
+									"An endless chain of moved movers would explain nothing."
+								],
+								"conclusion": "There is an eternal, unmoved first mover, pure actuality."
+							},
+							"caption": "Click a premise to doubt it. Aquinas will rework this argument as his First Way."
+						}
+					],
+					"quiz": [
+						{
+							"q": "*Eudaimonia* is best translated as…",
+							"choices": [
+								"pleasure",
+								"wealth",
+								"duty",
+								"flourishing"
+							],
+							"answer": 3,
+							"why": "It means a whole life lived well, not a passing feeling."
+						},
+						{
+							"q": "Courage is the mean between…",
+							"choices": [
+								"cowardice and rashness",
+								"fear and hope",
+								"anger and calm",
+								"pride and shame"
+							],
+							"answer": 0,
+							"why": "A virtue sits between a vice of deficiency and a vice of excess."
+						},
+						{
+							"q": "Aristotle's unmoved mover moves the world…",
+							"choices": [
+								"by pushing it",
+								"as an object of love and desire",
+								"by creating it from nothing",
+								"by chance"
+							],
+							"answer": 1,
+							"why": "It is a final cause: things move toward it as their good."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "hellenistic",
+			"title": "Stoics, Epicureans, Skeptics",
+			"track": "main",
+			"stage": "Hellenistic and late antique",
+			"summary": "After Alexander, three schools teach peace of mind by different roads.",
+			"lessons": [
+				{
+					"id": "stoics",
+					"title": "The Stoics",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Zeno of Citium began teaching in Athens around 300 BC at the *Stoa*, a painted porch. Later Stoics include Seneca, the former slave Epictetus and the emperor Marcus Aurelius."
+						},
+						{
+							"t": "p",
+							"text": "For the Stoics the cosmos is a living whole ordered by *logos*, divine reason, which they pictured as a fiery breath running through matter. To live well is to live according to nature, which means according to reason."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Virtue is the only good",
+									"health, wealth and reputation are “indifferents”: useful, but not good in themselves"
+								],
+								[
+									"Dichotomy of control",
+									"Epictetus: some things are up to us (our judgments and choices) and some are not (body, property, reputation)"
+								],
+								[
+									"Seed principles",
+									"*logoi spermatikoi*, rational patterns in nature from which things grow"
+								],
+								[
+									"*Apatheia*",
+									"freedom from disturbing passions, which they saw as false judgments"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "The Hellenistic and Roman schools",
+								"events": [
+									{
+										"year": -324,
+										"label": "Pyrrho returns from the East",
+										"detail": "Pyrrho of Elis had travelled with Alexander's army; the founder of skepticism."
+									},
+									{
+										"year": -306,
+										"label": "Epicurus opens the Garden",
+										"detail": "In Athens: friends living simply together."
+									},
+									{
+										"year": -300,
+										"label": "Zeno teaches at the Stoa",
+										"detail": "The Stoic school takes its name from the painted porch."
+									},
+									{
+										"year": -266,
+										"label": "The Academy turns skeptical",
+										"detail": "Under Arcesilaus (head from c. 266 BC)."
+									},
+									{
+										"year": -230,
+										"label": "Chrysippus heads the Stoa",
+										"detail": "Systematizer of Stoic logic and physics (c. 230 BC)."
+									},
+									{
+										"year": -55,
+										"label": "Lucretius, On the Nature of Things",
+										"detail": "A Latin poem setting out Epicurean physics (c. 55 BC)."
+									},
+									{
+										"year": 65,
+										"label": "Death of Seneca",
+										"detail": "Ordered by Nero to take his own life."
+									},
+									{
+										"year": 108,
+										"label": "Epictetus's Discourses",
+										"detail": "Recorded by his student Arrian (c. 108)."
+									},
+									{
+										"year": 175,
+										"label": "Marcus Aurelius's Meditations",
+										"detail": "Private notes written on campaign (c. 170–180)."
+									},
+									{
+										"year": 200,
+										"label": "Sextus Empiricus",
+										"detail": "Main surviving source for Pyrrhonian skepticism (c. 200)."
+									}
+								]
+							},
+							"caption": "Click through five centuries of schools competing for Greek and Roman minds."
+						},
+						{
+							"t": "note",
+							"text": "Two Stoic ideas, the world-ordering *logos* and the “seeds” of reason, will be taken up by Justin Martyr."
+						}
+					],
+					"quiz": [
+						{
+							"q": "For the Stoics, health and wealth are…",
+							"choices": [
+								"the highest goods",
+								"evils to avoid",
+								"indifferents: useful but not truly good",
+								"illusions"
+							],
+							"answer": 2,
+							"why": "Only virtue is good; everything else is preferred or not, but morally indifferent."
+						},
+						{
+							"q": "Epictetus's dichotomy of control separates…",
+							"choices": [
+								"body from soul",
+								"good people from bad",
+								"Greeks from barbarians",
+								"what is up to us from what is not"
+							],
+							"answer": 3,
+							"why": "Peace comes from caring about our own judgments and choices."
+						},
+						{
+							"q": "The Stoic *logos* is…",
+							"choices": [
+								"the divine reason ordering the cosmos",
+								"a kind of atom",
+								"a written law code",
+								"pure chance"
+							],
+							"answer": 0,
+							"why": "Living by reason means living in tune with the reason of the whole."
+						}
+					]
+				},
+				{
+					"id": "epicureans-skeptics",
+					"title": "Epicureans and Skeptics",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Epicurus (341–270 BC) taught that pleasure is the goal of life, but by pleasure he meant mainly the absence of bodily pain and mental trouble (*ataraxia*), reached by simple living, friendship and clear thinking. The world is atoms and void; the gods exist but do not meddle."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Good and bad exist only in sensation.",
+									"Death is the end of all sensation."
+								],
+								"conclusion": "Death is nothing to us."
+							},
+							"caption": "Epicurus's argument against fearing death. Doubt premise 1: can losing future goods harm you even if you never feel the loss?"
+						},
+						{
+							"t": "p",
+							"text": "Skeptics sought the same calm by another road: suspend judgment (*epoche*). Pyrrho of Elis began the tradition, Plato's Academy later turned skeptical, and Sextus Empiricus preserved the arguments."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Every belief needs a reason.",
+									"Then the reasons go on forever, circle back, or stop at an unproved assumption.",
+									"None of those three options justifies anything."
+								],
+								"conclusion": "No belief is justified, so suspend judgment.",
+								"form": "Agrippa's trilemma"
+							},
+							"caption": "Click a premise to doubt it. Answers to this trilemma still divide epistemologists."
+						},
+						{
+							"t": "note",
+							"text": "Augustine will answer the Academic skeptics directly: some things, like his own existence, cannot be doubted."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Epicurean pleasure is mainly…",
+							"choices": [
+								"constant feasting",
+								"the absence of pain and mental trouble",
+								"winning fame",
+								"power over others"
+							],
+							"answer": 1,
+							"why": "Epicurus prized calm (ataraxia), not indulgence."
+						},
+						{
+							"q": "What does a skeptic do about disputed questions?",
+							"choices": [
+								"Takes the majority view",
+								"Picks an answer at random",
+								"Suspends judgment",
+								"Defers to a priest"
+							],
+							"answer": 2,
+							"why": "Epoche, suspension of judgment, was meant to bring peace of mind."
+						},
+						{
+							"q": "The trilemma's three options for a chain of reasons are…",
+							"choices": [
+								"deduction, induction, intuition",
+								"faith, hope, love",
+								"atoms, void, swerve",
+								"endless regress, circle, or unproved stopping point"
+							],
+							"answer": 3,
+							"why": "Every chain of reasons seems to end in one of these three."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "philo-plotinus",
+			"title": "Philo and Plotinus",
+			"track": "main",
+			"stage": "Hellenistic and late antique",
+			"summary": "Platonism turns toward a transcendent God and the One, with the Logos as go-between.",
+			"lessons": [
+				{
+					"id": "middle-platonism",
+					"title": "Middle Platonism and Philo",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "From about 80 BC to AD 220, *Middle Platonists* such as Plutarch and Alcinous stressed a transcendent first God and treated the Forms as thoughts in the divine mind. This is the Platonism the first Christian thinkers met."
+						},
+						{
+							"t": "p",
+							"text": "Philo of Alexandria (c. 20 BC–c. AD 50), a Jewish scholar, read the books of Moses with the tools of Plato and the Stoics. Alongside the literal sense he read Scripture allegorically, and he described God's *Logos* as the divine reason and image through which God made and governs the world."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Transcendence",
+									"God is beyond the world and beyond our concepts"
+								],
+								[
+									"Logos (in Philo)",
+									"God's reason or Word, the go-between linking God and the world"
+								],
+								[
+									"Allegory",
+									"reading a text for a deeper meaning beyond the literal"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Platonism in late antiquity",
+								"events": [
+									{
+										"year": -20,
+										"label": "Philo born",
+										"detail": "In Alexandria, a great centre of Greek learning and Jewish life (c. 20 BC)."
+									},
+									{
+										"year": 40,
+										"label": "Philo's embassy to Rome",
+										"detail": "Pleads for Alexandria's Jews before the emperor Gaius (Caligula)."
+									},
+									{
+										"year": 100,
+										"label": "Plutarch",
+										"detail": "Platonist and priest at Delphi (c. 46–after 119)."
+									},
+									{
+										"year": 150,
+										"label": "Alcinous's Handbook of Platonism",
+										"detail": "A 2nd-century summary of Middle Platonist teaching."
+									},
+									{
+										"year": 244,
+										"label": "Plotinus teaches in Rome",
+										"detail": "After studying with Ammonius Saccas in Alexandria."
+									},
+									{
+										"year": 270,
+										"label": "Plotinus dies",
+										"detail": "In Campania, Italy."
+									},
+									{
+										"year": 301,
+										"label": "Porphyry edits the Enneads",
+										"detail": "Plotinus's treatises in six sets of nine (c. 301)."
+									},
+									{
+										"year": 485,
+										"label": "Proclus dies",
+										"detail": "Head of the Athenian school; a major source for Pseudo-Dionysius."
+									},
+									{
+										"year": 529,
+										"label": "End of the Athenian school",
+										"detail": "Traditionally dated to an edict of Justinian."
+									}
+								]
+							},
+							"caption": "Click events to follow Platonism from Philo to the end of the school at Athens."
+						},
+						{
+							"t": "note",
+							"text": "Philo's Logos is not the Christian Logos: he never identified it with a human being. But his reading of Scripture through Greek philosophy prepared the way for Clement and Origen in the same city."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Middle Platonists often placed the Forms…",
+							"choices": [
+								"in the mind of God",
+								"inside atoms",
+								"in the stars only",
+								"nowhere; they rejected Forms"
+							],
+							"answer": 0,
+							"why": "The Forms became the divine thoughts on which the world is modelled."
+						},
+						{
+							"q": "Philo's Logos is…",
+							"choices": [
+								"a Greek god",
+								"God's reason through which the world is made and ordered",
+								"a law of physics",
+								"a human teacher"
+							],
+							"answer": 1,
+							"why": "He used the Stoic and Platonic idea of reason to describe God's work in the world."
+						},
+						{
+							"q": "How did Philo read Scripture?",
+							"choices": [
+								"Only literally",
+								"Not at all",
+								"Allegorically as well as literally, using Greek philosophy",
+								"As fiction to be discarded"
+							],
+							"answer": 2,
+							"why": "Allegory let him find philosophical meaning in the text."
+						}
+					]
+				},
+				{
+					"id": "plotinus",
+					"title": "Plotinus and the One",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Plotinus (204/5–270) taught in Rome; his pupil Porphyry arranged his writings as the *Enneads*. He pictured all reality flowing from a single source and returning to it."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"The One",
+									"the first principle: perfectly simple, beyond being and thought"
+								],
+								[
+									"Intellect (*Nous*)",
+									"the One's first product: mind thinking the Forms"
+								],
+								[
+									"Soul",
+									"comes from Intellect; animates and orders the visible world"
+								],
+								[
+									"Matter",
+									"the last and dimmest point: pure lack of form"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Anything made of parts depends on what unifies it.",
+									"If the first principle had parts, it would depend on something prior to it."
+								],
+								"conclusion": "The first principle is perfectly simple: the One."
+							},
+							"caption": "Doubt a premise and watch the conclusion lose support. Christian thinkers will apply simplicity to God."
+						},
+						{
+							"t": "p",
+							"text": "Reality *emanates* from the One like light from the sun, without the One losing anything. The soul's task is to return: to turn inward, through virtue and contemplation, toward union with the One. Evil is not a power but a lack, an absence of form and good."
+						},
+						{
+							"t": "note",
+							"text": "Augustine read “the books of the Platonists”, most likely Plotinus and Porphyry in Latin. They helped him think of God as non-bodily and of evil as a lack."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Plotinus's first principle is…",
+							"choices": [
+								"water",
+								"the Demiurge",
+								"Fortune",
+								"the One, perfectly simple"
+							],
+							"answer": 3,
+							"why": "Everything with parts depends on a prior unity, so the first is simply one."
+						},
+						{
+							"q": "Emanation is pictured as…",
+							"choices": [
+								"light flowing from the sun without diminishing it",
+								"a carpenter building a house",
+								"a seed rotting",
+								"a vote of the gods"
+							],
+							"answer": 0,
+							"why": "The One gives rise to all without losing anything."
+						},
+						{
+							"q": "For Plotinus, evil is…",
+							"choices": [
+								"an equal rival god",
+								"a lack of form and good",
+								"a kind of atom",
+								"Intellect itself"
+							],
+							"answer": 1,
+							"why": "Matter, the furthest point from the One, is evil as sheer lack."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "justin-irenaeus",
+			"title": "Justin and Irenaeus",
+			"track": "main",
+			"stage": "Early Church Fathers",
+			"summary": "Christianity as the true philosophy, the seeds of the Logos, and a defence of the good creation.",
+			"lessons": [
+				{
+					"id": "justin",
+					"title": "Justin Martyr: the true philosophy",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The *Church Fathers* are the early Christian writers, roughly AD 100 to 750, whose thought shaped Christian doctrine. Many were trained in Greek philosophy, and they argued over how much of it a Christian should keep."
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "The Fathers at a glance",
+								"events": [
+									{
+										"year": 50,
+										"label": "Paul at the Areopagus",
+										"detail": "Acts 17: Paul debates Epicureans and Stoics in Athens (c. 50)."
+									},
+									{
+										"year": 155,
+										"label": "Justin's First Apology",
+										"detail": "Addressed to the emperor Antoninus Pius (c. 155)."
+									},
+									{
+										"year": 165,
+										"label": "Justin martyred",
+										"detail": "Beheaded in Rome with several of his students (c. 165)."
+									},
+									{
+										"year": 180,
+										"label": "Irenaeus, Against Heresies",
+										"detail": "A detailed refutation of the Gnostic systems (c. 180)."
+									},
+									{
+										"year": 200,
+										"label": "Clement's Stromata",
+										"detail": "Alexandria: philosophy as a preparation for Christ (c. 200)."
+									},
+									{
+										"year": 213,
+										"label": "Tertullian, Against Praxeas",
+										"detail": "Early Latin statement of one substance in three persons (c. 213)."
+									},
+									{
+										"year": 229,
+										"label": "Origen, On First Principles",
+										"detail": "The first systematic Christian theology (c. 220–230)."
+									},
+									{
+										"year": 253,
+										"label": "Origen dies",
+										"detail": "After torture in the Decian persecution (c. 253)."
+									},
+									{
+										"year": 325,
+										"label": "Council of Nicaea",
+										"detail": "Declares the Son homoousios: of one substance with the Father."
+									},
+									{
+										"year": 373,
+										"label": "Athanasius dies",
+										"detail": "Bishop of Alexandria, exiled five times for the Nicene faith."
+									},
+									{
+										"year": 379,
+										"label": "Basil dies",
+										"detail": "Leader of the Cappadocians."
+									},
+									{
+										"year": 381,
+										"label": "Council of Constantinople",
+										"detail": "Confirms Nicaea and the full divinity of the Holy Spirit."
+									},
+									{
+										"year": 386,
+										"label": "Augustine's conversion",
+										"detail": "In a garden in Milan."
+									},
+									{
+										"year": 397,
+										"label": "Augustine's Confessions",
+										"detail": "Written c. 397–400."
+									},
+									{
+										"year": 413,
+										"label": "City of God begun",
+										"detail": "After the sack of Rome in 410; finished in 426."
+									},
+									{
+										"year": 430,
+										"label": "Augustine dies",
+										"detail": "While the Vandals besiege Hippo."
+									},
+									{
+										"year": 500,
+										"label": "Pseudo-Dionysius",
+										"detail": "Writings under the name of Paul's Athenian convert (c. 500)."
+									},
+									{
+										"year": 524,
+										"label": "Boethius's Consolation",
+										"detail": "Written in prison before his execution (c. 524)."
+									}
+								]
+							},
+							"caption": "Click through five centuries of the Fathers, from Paul at Athens to Boethius."
+						},
+						{
+							"t": "p",
+							"text": "Justin (c. 100–c. 165), from Samaria, says in his *Dialogue with Trypho* that he tried Stoic, Aristotelian, Pythagorean and Platonist teachers before an old man pointed him to the Hebrew prophets. He kept his philosopher's cloak and called Christianity the only sure and useful philosophy."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Logos",
+									"for Justin, the Word of God, the reason through which all was made, who became human in Christ"
+								],
+								[
+									"Seeds of the Logos",
+									"every human mind shares in the Logos, so pagan thinkers grasped real truths in part"
+								],
+								[
+									"Socrates and Heraclitus",
+									"named by Justin as men who lived by the Logos before Christ"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Justin wrote: “Whatever things were rightly said among all men are the property of us Christians.” Truth anywhere belongs to the one Logos. He also held, less convincingly, that Plato had borrowed from Moses."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Justin's “seeds of the Logos” explain…",
+							"choices": [
+								"why philosophy is wholly false",
+								"how plants grow",
+								"why pagan philosophers grasped some truth",
+								"why Christians need no reasoning"
+							],
+							"answer": 2,
+							"why": "All people share in the Logos, so truth can be found partially everywhere."
+						},
+						{
+							"q": "Justin called Christianity…",
+							"choices": [
+								"a rejection of all philosophy",
+								"a branch of Stoicism",
+								"a mystery cult with secret rites",
+								"the true philosophy"
+							],
+							"answer": 3,
+							"why": "He saw it as the goal his philosophical search had been looking for."
+						},
+						{
+							"q": "Which Greek did Justin name as having lived by the Logos?",
+							"choices": [
+								"Socrates",
+								"Epicurus",
+								"Protagoras",
+								"Pyrrho"
+							],
+							"answer": 0,
+							"why": "He names Socrates and Heraclitus among those who lived by reason."
+						}
+					]
+				},
+				{
+					"id": "irenaeus",
+					"title": "Irenaeus: one God, a good creation",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Irenaeus (c. 130–c. 202), who as a boy heard Polycarp of Smyrna, became bishop of Lyon in Gaul. Around 180 he wrote *Against Heresies* against the *Gnostics*, teachers such as Valentinus who claimed secret knowledge (*gnosis*) for a spiritual elite."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"The Gnostic picture",
+									"a remote true God; a lesser maker of the flawed material world; sparks of spirit trapped in matter, saved by secret knowledge"
+								],
+								[
+									"Irenaeus's reply",
+									"one God made all things through his Word and Spirit, his “two hands”; matter is good"
+								],
+								[
+									"Creation from nothing",
+									"against Plato's Demiurge: nothing exists alongside God that God did not make"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If the apostles had secret teachings, they would have entrusted them to the leaders they appointed over the churches.",
+									"We can trace those leaders, bishop by bishop, in churches such as Rome.",
+									"Those churches publicly teach the same *rule of faith* and know no secret doctrine."
+								],
+								"conclusion": "There is no hidden apostolic teaching of the kind the Gnostics claim."
+							},
+							"caption": "Click a premise to doubt it. This is an argument from public, checkable succession."
+						},
+						{
+							"t": "p",
+							"text": "His key idea is *recapitulation*: Christ, the new Adam, sums up and retraces human life to undo Adam's failure. Humans were made immature and grow toward likeness to God: “the glory of God is a living human being, and the life of humanity is the vision of God.”"
+						},
+						{
+							"t": "note",
+							"text": "Irenaeus's picture of humans growing toward maturity returns in John Hick's “soul-making” answer to the problem of evil."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Irenaeus opposed the Gnostic claim that…",
+							"choices": [
+								"God exists",
+								"the material world is the flawed work of a lesser maker",
+								"the Gospels should be read",
+								"churches have bishops"
+							],
+							"answer": 1,
+							"why": "For Irenaeus the one good God made matter, so matter is good."
+						},
+						{
+							"q": "Creation from nothing means…",
+							"choices": [
+								"the world is shaped from eternal matter",
+								"the world is an illusion",
+								"nothing exists alongside God that God did not make",
+								"God is made of nothing"
+							],
+							"answer": 2,
+							"why": "Unlike the Demiurge, God needs no pre-existing material."
+						},
+						{
+							"q": "Recapitulation means that Christ…",
+							"choices": [
+								"repeats Plato's teaching",
+								"is a lesser god",
+								"rejects the body",
+								"retraces and sums up human life to undo Adam's failure"
+							],
+							"answer": 3,
+							"why": "As the new Adam he goes through human life and heals it."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "clement-tertullian",
+			"title": "Clement and Tertullian",
+			"track": "main",
+			"stage": "Early Church Fathers",
+			"summary": "Two African voices: philosophy as a schoolmaster, and “What has Athens to do with Jerusalem?”",
+			"lessons": [
+				{
+					"id": "clement",
+					"title": "Clement of Alexandria: faith and knowledge",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Clement (c. 150–c. 215) taught in Alexandria, Philo's city. His *Stromata* (“Miscellanies”) argue that Greek philosophy is a gift of God: partial, but real."
+						},
+						{
+							"t": "p",
+							"text": "As the Law of Moses prepared the Hebrews, so philosophy was given to the Greeks as a “schoolmaster” to bring them to Christ. It is a preparation, not a rival."
+						},
+						{
+							"t": "p",
+							"text": "For Clement, faith is the starting point of knowledge. Every demonstration rests on first principles that cannot themselves be demonstrated; they are grasped by assent. Knowledge then builds on that faith."
+						},
+						{
+							"t": "visual",
+							"v": "VennDiagram",
+							"props": {
+								"sets": 2,
+								"labels": [
+									"Faith",
+									"Knowledge"
+								],
+								"op": "intersection"
+							},
+							"caption": "The highlighted overlap is Clement's *true gnostic*: faith grown into knowledge and joined with love."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"True gnostic",
+									"not a Gnostic sectarian but the mature Christian: faith deepened into knowledge and love"
+								],
+								[
+									"*Apatheia*",
+									"Stoic freedom from passion, which Clement makes part of Christian maturity"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Clement compared philosophy for the Greeks to…",
+							"choices": [
+								"a schoolmaster leading to Christ, as the Law did for the Hebrews",
+								"a poison",
+								"a secret rite",
+								"a replacement for Scripture"
+							],
+							"answer": 0,
+							"why": "Philosophy prepares the mind; it does not replace revelation."
+						},
+						{
+							"q": "Why does knowledge depend on faith, for Clement?",
+							"choices": [
+								"Knowledge is impossible",
+								"Demonstrations rest on first principles that can't themselves be proved",
+								"Faith is just a feeling",
+								"Reason is evil"
+							],
+							"answer": 1,
+							"why": "First principles are accepted, not demonstrated, so all proof starts from assent."
+						},
+						{
+							"q": "Clement's “true gnostic” is…",
+							"choices": [
+								"a follower of Valentinus",
+								"a skeptic",
+								"a mature Christian joining faith, knowledge and love",
+								"a pagan priest"
+							],
+							"answer": 2,
+							"why": "He reclaims the word gnosis for orthodox maturity."
+						}
+					]
+				},
+				{
+					"id": "tertullian",
+					"title": "Tertullian: Athens and Jerusalem",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Tertullian of Carthage (c. 155–c. 220) was the first major Christian author in Latin. In *Prescription Against Heretics* he asked: “What indeed has Athens to do with Jerusalem? What concord is there between the Academy and the Church?”"
+						},
+						{
+							"t": "p",
+							"text": "His target was heresy. He blamed philosophy for supplying heretics' ideas — Valentinus's aeons from Plato, Marcion's remote god from the Stoics — and held that the rule of faith settles what speculation may not overturn."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Heresies draw their ideas from philosophy.",
+									"The rule of faith already contains what is needed for salvation."
+								],
+								"conclusion": "Christians should not mix the faith with speculative philosophy."
+							},
+							"caption": "Note the limits: Tertullian himself used Stoic ideas, such as a bodily soul, and called Seneca “often one of us”."
+						},
+						{
+							"t": "note",
+							"text": "“I believe because it is absurd” is not his phrase. He wrote that Christ's death is credible because it is foolish, and his resurrection certain because impossible — a rhetorical point that, some scholars note, echoes Aristotle's *Rhetoric*: a claim no one would invent may well be true."
+						},
+						{
+							"t": "p",
+							"text": "In *Against Praxeas* (c. 213), against the view that Father and Son are one person in two modes, Tertullian coined Latin terms that later theology kept."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Trinitas",
+									"the Latin word for the Trinity"
+								],
+								[
+									"Substantia",
+									"what Father, Son and Spirit share: one substance"
+								],
+								[
+									"Persona",
+									"what is three: three persons, distinct but not divided"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Tertullian's “Athens and Jerusalem” question was aimed mainly at…",
+							"choices": [
+								"all use of reason",
+								"the city of Athens",
+								"Jewish law",
+								"philosophy used to build heresies"
+							],
+							"answer": 3,
+							"why": "He saw speculative philosophy as the seedbed of heresy."
+						},
+						{
+							"q": "Which Latin word did Tertullian give to theology?",
+							"choices": [
+								"trinitas",
+								"homoousios",
+								"epektasis",
+								"gnosis"
+							],
+							"answer": 0,
+							"why": "He is the first known Latin writer to use trinitas of God."
+						},
+						{
+							"q": "Which best describes Tertullian's view of philosophy?",
+							"choices": [
+								"A pure rationalist",
+								"Hostile to it as a source of heresy, yet using Stoic ideas himself",
+								"A loyal Platonist",
+								"Indifferent to it"
+							],
+							"answer": 1,
+							"why": "His rhetoric is sharper than his practice."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "origen",
+			"title": "Origen",
+			"track": "main",
+			"stage": "Early Church Fathers",
+			"summary": "The first Christian system: first principles, three senses of Scripture, free souls — and later controversy.",
+			"lessons": [
+				{
+					"id": "first-principles",
+					"title": "On First Principles",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Origen (c. 185–c. 253) taught in Alexandria and later in Caesarea. A tireless scholar, he compiled the *Hexapla*, a six-column Bible, and answered the pagan critic Celsus in *Against Celsus*."
+						},
+						{
+							"t": "p",
+							"text": "*On First Principles* (c. 220–230) is the first systematic Christian theology. Origen first sets out the rule of faith the apostles taught, then inquires into the questions they left open, offering his answers as inquiry."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"God",
+									"incorporeal, simple, beyond the mind"
+								],
+								[
+									"The Son",
+									"eternally begotten as God's Wisdom and Word; Origen also ranked him below the Father"
+								],
+								[
+									"Freedom",
+									"every rational being is free and responsible"
+								],
+								[
+									"Three senses",
+									"Scripture has a body (literal sense), a soul (moral sense) and a spirit (spiritual sense), like a human being"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Origen's life and legacy",
+								"events": [
+									{
+										"year": 185,
+										"label": "Origen born",
+										"detail": "In Alexandria (c. 185)."
+									},
+									{
+										"year": 202,
+										"label": "Father martyred",
+										"detail": "Leonides dies in persecution; Origen, about 17, supports his family by teaching."
+									},
+									{
+										"year": 229,
+										"label": "On First Principles",
+										"detail": "Written c. 220–230."
+									},
+									{
+										"year": 232,
+										"label": "Moves to Caesarea",
+										"detail": "After conflict with Bishop Demetrius of Alexandria (c. 231–234)."
+									},
+									{
+										"year": 248,
+										"label": "Against Celsus",
+										"detail": "A reply to Celsus's attack on Christianity (c. 248)."
+									},
+									{
+										"year": 250,
+										"label": "Tortured under Decius",
+										"detail": "He survives, broken in health."
+									},
+									{
+										"year": 253,
+										"label": "Origen dies",
+										"detail": "Probably at Tyre (c. 253)."
+									},
+									{
+										"year": 398,
+										"label": "Rufinus's Latin translation",
+										"detail": "Most of On First Principles survives only in this softened version."
+									},
+									{
+										"year": 553,
+										"label": "Anathemas against Origenism",
+										"detail": "Under Justinian, linked to the Second Council of Constantinople."
+									}
+								]
+							},
+							"caption": "Click events. Notice that the condemnations came three centuries after his death."
+						},
+						{
+							"t": "note",
+							"text": "Allegorical reading, learned partly from Philo, let Origen treat hard passages as pointing to spiritual truths rather than simply rejecting them."
+						}
+					],
+					"quiz": [
+						{
+							"q": "*On First Principles* is notable as…",
+							"choices": [
+								"a Gnostic gospel",
+								"a Stoic handbook",
+								"the first systematic Christian theology",
+								"the creed of Nicaea"
+							],
+							"answer": 2,
+							"why": "It orders Christian teaching from God down to creation and the end."
+						},
+						{
+							"q": "Origen's three senses of Scripture are modelled on…",
+							"choices": [
+								"the three Fates",
+								"three social classes",
+								"past, present and future",
+								"body, soul and spirit"
+							],
+							"answer": 3,
+							"why": "As a person has three parts, so does a text."
+						},
+						{
+							"q": "How did Origen treat questions the apostles left open?",
+							"choices": [
+								"As subjects for careful inquiry within the rule of faith",
+								"As forbidden",
+								"As settled by Plato",
+								"As unimportant"
+							],
+							"answer": 0,
+							"why": "He separates settled teaching from open questions."
+						}
+					]
+				},
+				{
+					"id": "souls-and-controversy",
+					"title": "Souls, freedom and controversy",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Why are people born into such unequal lives? Origen's answer: God first made rational minds, equal and free, contemplating him. Through negligence they cooled in love and fell to different ranks — angels, humans, demons — and the material world became a school for their return."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"God is just.",
+									"People are born into very unequal conditions.",
+									"A just God would not make such inequality without cause."
+								],
+								"conclusion": "The inequality comes from souls' own earlier free choices."
+							},
+							"caption": "Click a premise to doubt it. Later critics rejected the conclusion, the pre-existence of souls."
+						},
+						{
+							"t": "p",
+							"text": "Because God's goodness is patient and freedom never ends, Origen hoped for the restoration of all things (*apokatastasis*), when God will be “all in all”. How far he extended that hope is debated."
+						},
+						{
+							"t": "note",
+							"text": "Fairly stated: Origen offered his boldest ideas as speculation, and he suffered for the faith in 250. Later Origenists pushed his ideas further, and in the 6th century anathemas under Justinian condemned pre-existence and universal restoration. His exegesis and spirituality still shaped Basil, Gregory of Nyssa and many others."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Origen's idea of pre-existent souls was meant to explain…",
+							"choices": [
+								"how stars move",
+								"why people are born into unequal conditions",
+								"why water boils",
+								"why the cave has a fire"
+							],
+							"answer": 1,
+							"why": "Differences at birth trace back to each soul's own free choices."
+						},
+						{
+							"q": "*Apokatastasis* means…",
+							"choices": [
+								"the fall of souls",
+								"a pagan festival",
+								"the restoration of all things to God",
+								"the literal sense of Scripture"
+							],
+							"answer": 2,
+							"why": "It is the hope that God will finally be all in all."
+						},
+						{
+							"q": "Which statement about Origen is fair?",
+							"choices": [
+								"He was condemned at the Council of Nicaea",
+								"He rejected all allegory",
+								"He denied free will",
+								"He offered bold ideas as inquiry, and some were condemned long after his death"
+							],
+							"answer": 3,
+							"why": "The condemnations came in the 6th century, mostly aimed at later Origenism."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "nicaea",
+			"title": "Athanasius and Nicaea",
+			"track": "main",
+			"stage": "Early Church Fathers",
+			"summary": "Is the Son created or eternal? A debate about God, begetting and change.",
+			"lessons": [
+				{
+					"id": "homoousios",
+					"title": "Homoousios",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Around 318 Arius, a priest of Alexandria, taught that the Son of God was the first and greatest creature: “there was when he was not.” He wanted to protect God's uniqueness and unchangeability."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Whatever is begotten has a beginning of its existence.",
+									"The Son is begotten of the Father."
+								],
+								"conclusion": "The Son had a beginning, so he is a creature."
+							},
+							"caption": "Click premise 1 to doubt it. That is Athanasius's move: an eternal begetting, like light that always shines from the sun."
+						},
+						{
+							"t": "p",
+							"text": "Athanasius (c. 296–373) replied: God is unchanging, so if he is ever Father he is always Father, and the Son is eternal. Begetting is not making: a creature is made from nothing by God's will, while the Son is from the Father's own being, as radiance is from light."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Homoousios",
+									"“of the same substance”: the Nicene term (325) for Son and Father"
+								],
+								[
+									"Homoiousios",
+									"“of like substance”: a later compromise term"
+								],
+								[
+									"Made",
+									"brought into being from nothing, with a beginning"
+								],
+								[
+									"Begotten",
+									"from the Father's own being, eternally"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "Athanasius also argued from salvation: only God can unite us to God, so a creature could not save. In *On the Incarnation* he writes that the Word “became human that we might become divine.”"
+						}
+					],
+					"quiz": [
+						{
+							"q": "Arius's slogan “there was when he was not” means…",
+							"choices": [
+								"the Son had a beginning",
+								"the Father had a beginning",
+								"the Son never existed",
+								"God changes every day"
+							],
+							"answer": 0,
+							"why": "Arius held that the Son was the first creature."
+						},
+						{
+							"q": "Athanasius distinguished begetting from making because…",
+							"choices": [
+								"begetting is faster",
+								"a creature is made from nothing, but the Son is from the Father's own being",
+								"making requires matter",
+								"they are really the same"
+							],
+							"answer": 1,
+							"why": "Making is an act of will producing something new; begetting shares the maker's nature."
+						},
+						{
+							"q": "*Homoousios* means…",
+							"choices": [
+								"of like substance",
+								"of a different substance",
+								"of the same substance",
+								"in the same place"
+							],
+							"answer": 2,
+							"why": "Nicaea used it to say the Son is fully God as the Father is."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "cappadocians",
+			"title": "The Cappadocians",
+			"track": "main",
+			"stage": "Early Church Fathers",
+			"summary": "Basil and the two Gregories: one ousia, three hypostases, and the infinity of God.",
+			"lessons": [
+				{
+					"id": "ousia-hypostasis",
+					"title": "One ousia, three hypostases",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Basil of Caesarea (c. 330–379), his friend Gregory of Nazianzus (c. 329–390) and his brother Gregory of Nyssa (c. 335–c. 395) came from Cappadocia in modern Turkey. They learned much from Basil's sister Macrina, whom Gregory of Nyssa calls “the Teacher”."
+						},
+						{
+							"t": "p",
+							"text": "They gave the Nicene faith precise terms. *Ousia* (being, essence) is what is common; *hypostasis* is a particular. As Peter, James and John share one humanity, Father, Son and Spirit share one divine being — though, Gregory of Nyssa stresses, they always act together and are not three gods."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Ousia",
+									"the shared divine being: one"
+								],
+								[
+									"Hypostasis",
+									"a distinct subsistence: three"
+								],
+								[
+									"Unbegotten, begotten, proceeding",
+									"what distinguishes Father, Son and Spirit: their relations of origin"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "Eunomius argued that being *unbegotten* is God's very essence, which we can know exactly; so the begotten Son must differ in essence."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"God's essence is to be unbegotten.",
+									"The Son is begotten."
+								],
+								"conclusion": "The Son is not of God's essence."
+							},
+							"caption": "Doubt premise 1. Basil replied that “unbegotten” names how the Father is, not what God is, and that God's essence is beyond our grasp."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The ousia–hypostasis distinction is like…",
+							"choices": [
+								"body versus soul",
+								"faith versus reason",
+								"past versus future",
+								"a shared nature versus particular individuals"
+							],
+							"answer": 3,
+							"why": "It is like one humanity shared by Peter, James and John."
+						},
+						{
+							"q": "What distinguishes the three persons, for the Cappadocians?",
+							"choices": [
+								"Their relations of origin",
+								"Different essences",
+								"Different amounts of power",
+								"Different places"
+							],
+							"answer": 0,
+							"why": "Unbegotten, begotten and proceeding mark the persons without dividing the being."
+						},
+						{
+							"q": "Basil's reply to Eunomius denied that…",
+							"choices": [
+								"God exists",
+								"we can know God's essence exactly",
+								"the Son is begotten",
+								"Scripture matters"
+							],
+							"answer": 1,
+							"why": "We know God from his works, not by grasping his essence."
+						}
+					]
+				},
+				{
+					"id": "infinity-epektasis",
+					"title": "Infinity and endless growth",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Much Greek thought linked perfection with limit and form. Gregory of Nyssa made divine *infinity* central: God has no boundary of any kind, so no created mind can ever comprehend him."
+						},
+						{
+							"t": "p",
+							"text": "If God is infinite, knowing God can never be finished. In the *Life of Moses*, Gregory reads Moses's ascent as endless: truly to see God is never to be satisfied in the desire to see him."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									40
+								],
+								"y": [
+									0,
+									8
+								],
+								"xLabel": "time",
+								"yLabel": "progress",
+								"fns": [
+									{
+										"expr": "5*(1 - exp(-x/3))",
+										"label": "a finite goal: progress levels off"
+									},
+									{
+										"expr": "2*ln(1 + x)",
+										"label": "an infinite God: growth never ends"
+									}
+								]
+							},
+							"caption": "Compare the curves. A finite goal levels off; Gregory's growth into an infinite God keeps rising forever."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Epektasis",
+									"“straining forward” (from Paul, Philippians 3:13): perpetual progress into God"
+								],
+								[
+									"Apophatic",
+									"knowing God partly by denying limits: not finite, not changeable, not comprehensible"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "This reverses a Greek worry. For Plato, change marked the lesser, visible world; for Gregory, the soul's endless change toward the good is its perfection."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Gregory of Nyssa's key claim about God is that…",
+							"choices": [
+								"God is a finite craftsman",
+								"God is a body",
+								"God is infinite, without boundary",
+								"God cannot be sought at all"
+							],
+							"answer": 2,
+							"why": "Infinity means no mind can ever reach the end of God."
+						},
+						{
+							"q": "*Epektasis* is…",
+							"choices": [
+								"a fall from heaven",
+								"a type of syllogism",
+								"a Stoic indifferent",
+								"endless progress, straining forward into God"
+							],
+							"answer": 3,
+							"why": "The word comes from Philippians 3:13."
+						},
+						{
+							"q": "Why can knowing God never be finished, for Gregory?",
+							"choices": [
+								"A finite mind can never fully grasp an infinite object",
+								"God hides on purpose",
+								"The soul dies",
+								"Scripture was lost"
+							],
+							"answer": 0,
+							"why": "There is always more of God to know and love."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "augustine",
+			"title": "Augustine: the restless mind",
+			"track": "main",
+			"stage": "Early Church Fathers",
+			"summary": "From Manichaeism and Platonism to faith seeking understanding, certainty and illumination.",
+			"lessons": [
+				{
+					"id": "path-and-certainty",
+					"title": "The path, and “If I am mistaken, I exist”",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Augustine (354–430) was born in Thagaste in North Africa. Cicero's *Hortensius* set him on fire for wisdom at nineteen; he then spent about nine years with the *Manichees*, who taught two eternal powers, Light and Darkness."
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Augustine's life",
+								"events": [
+									{
+										"year": 354,
+										"label": "Born in Thagaste",
+										"detail": "Modern Souk Ahras, Algeria."
+									},
+									{
+										"year": 373,
+										"label": "Reads Cicero's Hortensius",
+										"detail": "Turns to the love of wisdom; joins the Manichees."
+									},
+									{
+										"year": 384,
+										"label": "Professor in Milan",
+										"detail": "Hears Bishop Ambrose preach."
+									},
+									{
+										"year": 386,
+										"label": "Platonist books; conversion",
+										"detail": "Reads Plotinus and Porphyry in Latin; converts in a Milan garden."
+									},
+									{
+										"year": 387,
+										"label": "Baptized by Ambrose",
+										"detail": "At Easter; his mother Monica dies soon after at Ostia."
+									},
+									{
+										"year": 391,
+										"label": "Ordained priest at Hippo",
+										"detail": "In North Africa, against his own wishes."
+									},
+									{
+										"year": 396,
+										"label": "Bishop of Hippo",
+										"detail": "Serves until his death (395/396–430)."
+									},
+									{
+										"year": 397,
+										"label": "Confessions",
+										"detail": "Written c. 397–400."
+									},
+									{
+										"year": 430,
+										"label": "Dies",
+										"detail": "During the Vandal siege of Hippo."
+									}
+								]
+							},
+							"caption": "Click each step of Augustine's path from teacher of rhetoric to bishop."
+						},
+						{
+							"t": "p",
+							"text": "Disillusioned with the Manichees, he was drawn for a time to the skeptical Academics. Platonist books then showed him that God is not a body and that evil is a lack, and reading Paul completed his conversion in 386."
+						},
+						{
+							"t": "p",
+							"text": "Against the skeptics, Augustine found a certainty no doubt can touch. In *City of God* XI.26 he writes: *si fallor, sum* — “if I am mistaken, I exist.”"
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Suppose I am mistaken.",
+									"Whoever does not exist cannot be mistaken."
+								],
+								"conclusion": "I exist; even my doubt proves it."
+							},
+							"caption": "Try doubting each premise. Twelve centuries later Descartes made a strikingly similar argument."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What first turned Augustine toward philosophy?",
+							"choices": [
+								"Plato's Republic",
+								"Cicero's Hortensius",
+								"The Manichees",
+								"Aristotle's Ethics"
+							],
+							"answer": 1,
+							"why": "He says the book changed his whole desire, toward wisdom."
+						},
+						{
+							"q": "The Manichees taught…",
+							"choices": [
+								"one good God creating from nothing",
+								"that nothing exists",
+								"two eternal powers of Light and Darkness",
+								"the Five Ways"
+							],
+							"answer": 2,
+							"why": "Their dualism made evil a substance, which Augustine later rejected."
+						},
+						{
+							"q": "“Si fallor, sum” answers…",
+							"choices": [
+								"Arius",
+								"Epicurus on death",
+								"Stoics on fate",
+								"skeptics who said nothing can be known"
+							],
+							"answer": 3,
+							"why": "Even being mistaken proves that the one mistaken exists."
+						}
+					]
+				},
+				{
+					"id": "faith-and-light",
+					"title": "Believe to understand; the inner light",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Augustine did not set faith against reason. Following Isaiah 7:9 (in the old Latin, “unless you believe, you will not understand”), he urged: believe so that you may understand. Faith starts the search; understanding is its reward."
+						},
+						{
+							"t": "note",
+							"text": "Anselm later named this programme *fides quaerens intellectum*: “faith seeking understanding”."
+						},
+						{
+							"t": "p",
+							"text": "How do we know unchanging truths, like 7 + 3 = 10, when our minds change and err? Augustine argued that they are seen in a light above the mind: God, Truth itself, *illumines* the mind, as the sun lights things for the eye."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"We know some truths that are eternal and unchanging, such as 7 + 3 = 10.",
+									"Our minds are changeable and fallible, so they cannot be the source of unchanging truth.",
+									"Such truth must have a source above the mind that is itself unchanging."
+								],
+								"conclusion": "There is an unchanging Truth above the mind, which is God."
+							},
+							"caption": "His argument in *On Free Choice of the Will*, Book II. Click premises to test where it might fail."
+						},
+						{
+							"t": "note",
+							"text": "Illumination echoes Plato's sun in the cave, but now the light is the personal God, the inner teacher."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Augustine's motto on faith and reason is…",
+							"choices": [
+								"believe so that you may understand",
+								"reason must replace faith",
+								"faith needs no understanding",
+								"understand everything before believing"
+							],
+							"answer": 0,
+							"why": "Faith begins the inquiry that understanding completes."
+						},
+						{
+							"q": "Divine illumination explains…",
+							"choices": [
+								"how the sun works",
+								"how a changeable mind knows unchanging truths",
+								"why evil exists",
+								"how the body moves"
+							],
+							"answer": 1,
+							"why": "Unchanging truth is seen in the light of the unchanging God."
+						},
+						{
+							"q": "Illumination reworks which Platonic image?",
+							"choices": [
+								"The three-part soul",
+								"The Demiurge",
+								"The sun in the allegory of the cave",
+								"The just city"
+							],
+							"answer": 2,
+							"why": "Like the sun, God makes truths visible to the mind."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "augustine-will",
+			"title": "Augustine: evil, will and time",
+			"track": "main",
+			"stage": "Early Church Fathers",
+			"summary": "Evil as privation, free will and grace, time in the mind, and the two cities.",
+			"lessons": [
+				{
+					"id": "evil-and-grace",
+					"title": "Evil, free will and grace",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The Manichees said evil is a substance, an eternal power of darkness. Augustine, helped by Plotinus, came to hold that everything that exists is good insofar as it exists. Evil is a *privation*, a lack of a good that should be there, as disease is a lack of health."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Everything that exists was made by God.",
+									"Everything God made is good.",
+									"Evil is not good."
+								],
+								"conclusion": "Evil is not a made thing; it is a lack (privation) of good."
+							},
+							"caption": "Click premises to doubt them. The Manichees rejected premise 1: they believed in an uncreated evil power."
+						},
+						{
+							"t": "p",
+							"text": "Where does the lack come from? In *On Free Choice of the Will* Augustine answers: from the will, which turns from the highest good to lower goods. Free will is a good gift; its misuse, not God, is the source of moral evil."
+						},
+						{
+							"t": "p",
+							"text": "Against Pelagius, who held that people can obey God by their own natural powers, the later Augustine insisted that since the Fall the will is wounded and needs grace to love the good. “Give what you command, and command what you will,” he prayed in the *Confessions*."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Privation",
+									"the absence of a good that belongs to a thing, like blindness in an eye"
+								],
+								[
+									"Free choice",
+									"the will's power to choose, turning toward or away from God"
+								],
+								[
+									"Grace",
+									"God's free help, which for Augustine heals and frees the will"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Evil as privation means evil is…",
+							"choices": [
+								"an eternal dark substance",
+								"an illusion",
+								"a kind of matter",
+								"a lack of a good that should be present"
+							],
+							"answer": 3,
+							"why": "Blindness is not a thing in the eye but the lack of sight."
+						},
+						{
+							"q": "For Augustine, moral evil comes from…",
+							"choices": [
+								"the will turning from higher to lower goods",
+								"God's command",
+								"matter itself",
+								"the stars"
+							],
+							"answer": 0,
+							"why": "The will is good, but it can turn the wrong way."
+						},
+						{
+							"q": "Pelagius held that…",
+							"choices": [
+								"the will is wholly destroyed",
+								"people can obey God by their natural powers",
+								"evil is a substance",
+								"time is unreal"
+							],
+							"answer": 1,
+							"why": "Augustine replied that the fallen will needs healing grace."
+						}
+					]
+				},
+				{
+					"id": "time-and-city",
+					"title": "Time and the two cities",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In *Confessions* XI Augustine asks: “What then is time? If no one asks me, I know; if I wish to explain it to one who asks, I do not know.” The past is gone and the future not yet, so how can time be measured?"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Memory",
+									"the present of things past"
+								],
+								[
+									"Attention",
+									"the present of things present"
+								],
+								[
+									"Expectation",
+									"the present of things future"
+								],
+								[
+									"*Distentio animi*",
+									"time as a “stretching out” of the mind"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "God is not in time. Asked what God did before creation, Augustine answers that there was no “before”: time was made with the world, and God's eternity is an unchanging present."
+						},
+						{
+							"t": "p",
+							"text": "After the Goths sacked Rome in 410, pagans blamed the Christians. Augustine's *City of God* (413–426) replies that two loves made two cities: love of self, even to contempt of God, and love of God, even to contempt of self. Mixed together in history, they are separated only at the end."
+						},
+						{
+							"t": "note",
+							"text": "No earthly state is the City of God. Peace, Augustine says, is the tranquillity of order, and every political order can be judged by that standard."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Augustine places past and future…",
+							"choices": [
+								"in distant places",
+								"in the stars",
+								"in the mind, as memory and expectation",
+								"in God's past and future"
+							],
+							"answer": 2,
+							"why": "The mind holds the past as memory and the future as expectation."
+						},
+						{
+							"q": "What was God doing “before” creation, for Augustine?",
+							"choices": [
+								"Waiting for an infinite time",
+								"Shaping eternal matter",
+								"Creating other worlds",
+								"There was no before: time began with the world"
+							],
+							"answer": 3,
+							"why": "Time is part of creation, and God's eternity is not a long time."
+						},
+						{
+							"q": "The two cities are defined by…",
+							"choices": [
+								"two loves: of self and of God",
+								"two empires",
+								"rich and poor",
+								"Greeks and Romans"
+							],
+							"answer": 0,
+							"why": "What a people loves decides which city it belongs to."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "dionysius-boethius",
+			"title": "Dionysius and Boethius",
+			"track": "main",
+			"stage": "Early Church Fathers",
+			"summary": "Saying what God is not, and philosophy's consolation in a prison cell.",
+			"lessons": [
+				{
+					"id": "dionysius",
+					"title": "Pseudo-Dionysius: beyond names",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Around 500, a Syrian writer, probably a monk, wrote under the name of Dionysius the Areopagite, Paul's Athenian convert (Acts 17:34). His works, deeply shaped by the Neoplatonist Proclus, were treated as near-apostolic for a thousand years."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Cataphatic theology",
+									"speaking of God by affirmation, from his effects: good, wise, being"
+								],
+								[
+									"Apophatic theology",
+									"speaking by negation: God is not finite, not a body, not any thing we can name"
+								],
+								[
+									"Beyond both",
+									"God surpasses even our negations, and is met in a “divine darkness”"
+								],
+								[
+									"Hierarchy",
+									"ordered ranks through which divine light descends and the soul ascends"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Every name we have is drawn from finite creatures.",
+									"God is not a finite creature."
+								],
+								"conclusion": "No name we have fits God as God is in himself."
+							},
+							"caption": "Doubt the conclusion's reach: Aquinas will answer with *analogy*, names that apply to God in a higher way."
+						},
+						{
+							"t": "note",
+							"text": "His identity was doubted in the Renaissance by Lorenzo Valla and Erasmus, and his dependence on Proclus was shown in 1895. His ideas still shaped Eastern and Western mystical theology."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Apophatic theology speaks of God by…",
+							"choices": [
+								"affirming every name",
+								"negation: saying what God is not",
+								"mathematical proof",
+								"ignoring God"
+							],
+							"answer": 1,
+							"why": "It denies of God the limits of creatures."
+						},
+						{
+							"q": "Pseudo-Dionysius was most shaped by which philosopher?",
+							"choices": [
+								"Epicurus",
+								"Protagoras",
+								"Proclus",
+								"Democritus"
+							],
+							"answer": 2,
+							"why": "His hierarchies and negations follow late Neoplatonism."
+						},
+						{
+							"q": "Why might no name fit God, on this view?",
+							"choices": [
+								"God has a secret name",
+								"Language was invented late",
+								"God is a creature",
+								"Our names come from finite creatures, and God is not one"
+							],
+							"answer": 3,
+							"why": "Names carry the limits of the things they first named."
+						}
+					]
+				},
+				{
+					"id": "boethius",
+					"title": "Boethius: eternity and foreknowledge",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Boethius (c. 477–524), a Roman senator under the Ostrogoth king Theodoric, set out to translate all of Plato and Aristotle into Latin. His versions of Aristotle's logic, and his commentaries on Porphyry, carried logic into the Middle Ages."
+						},
+						{
+							"t": "p",
+							"text": "Porphyry had asked whether genera and species — *universals* like “animal” or “human” — really exist or are only in the mind. Boethius, following Aristotle, answered that they exist in particular things but are understood apart from them. The question drives medieval debate."
+						},
+						{
+							"t": "p",
+							"text": "Accused of treason, he wrote the *Consolation of Philosophy* in prison before his execution. Lady Philosophy shows him that Fortune's gifts are unstable and that true happiness is the highest good, which is God."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"God knows today, infallibly, what I will choose tomorrow.",
+									"If God infallibly knows it, I cannot choose otherwise."
+								],
+								"conclusion": "My choice is not free."
+							},
+							"caption": "Doubt premise 2. Boethius's answer is in the next paragraph."
+						},
+						{
+							"t": "p",
+							"text": "God is eternal: “the complete and perfect possession, all at once, of unending life.” God does not *fore*see; God sees all times as present, and just as your seeing someone walk does not make them walk, God's knowing does not force the choice."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Boethius defines eternity as…",
+							"choices": [
+								"the complete possession, all at once, of unending life",
+								"time that goes on forever",
+								"the moment before creation",
+								"the motion of the stars"
+							],
+							"answer": 0,
+							"why": "Eternity is not endless time but life without succession."
+						},
+						{
+							"q": "How does Boethius answer the foreknowledge problem?",
+							"choices": [
+								"God doesn't know the future",
+								"God sees all times as present, and seeing does not force",
+								"Humans have no free will",
+								"Fortune decides everything"
+							],
+							"answer": 1,
+							"why": "Knowledge of an event does not cause it."
+						},
+						{
+							"q": "Universals are…",
+							"choices": [
+								"individual horses",
+								"the stars",
+								"general kinds like “human” or “animal”",
+								"sense organs"
+							],
+							"answer": 2,
+							"why": "The question is whether such kinds exist outside the mind."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "anselm",
+			"title": "Anselm's ontological argument",
+			"track": "main",
+			"stage": "Medieval",
+			"summary": "Can God's existence follow from the very idea of God?",
+			"lessons": [
+				{
+					"id": "ontological-argument",
+					"title": "That than which nothing greater",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Anselm (1033–1109), later Archbishop of Canterbury, wrote the *Proslogion* (1077–78), first titled *Faith Seeking Understanding*. In it he seeks a single argument that God exists, starting only from the idea of God."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"God is that than which nothing greater can be conceived.",
+									"Even the fool who denies God understands this idea, so God exists at least in the mind.",
+									"To exist in reality as well as in the mind is greater than to exist in the mind alone.",
+									"So if God existed only in the mind, we could conceive something greater, which is a contradiction."
+								],
+								"conclusion": "God exists in reality.",
+								"form": "reductio ad absurdum"
+							},
+							"caption": "Click each premise. Gaunilo, Aquinas and Kant each doubt a different step."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Gaunilo",
+									"a monk who replied with a parody: imagine the greatest possible island; must it exist? Anselm answered that the argument works only for the greatest conceivable *being*"
+								],
+								[
+									"Aquinas",
+									"we do not know God's essence well enough for the idea alone to show that God exists"
+								],
+								[
+									"Kant",
+									"existence is not a real property that adds to a thing's greatness"
+								],
+								[
+									"Plantinga",
+									"a modern version using possible worlds (1974)"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "It is called *ontological* (from Greek *on*, “being”) because it reasons from the concept of a being, not from facts about the world."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The ontological argument starts from…",
+							"choices": [
+								"the motion of the heavens",
+								"the design of the eye",
+								"religious experience",
+								"the concept of God"
+							],
+							"answer": 3,
+							"why": "It is a priori: it reasons from an idea, not from observation."
+						},
+						{
+							"q": "Gaunilo's lost island objection says…",
+							"choices": [
+								"the same reasoning would prove a perfect island exists",
+								"islands don't exist",
+								"God is an island",
+								"the argument is too short"
+							],
+							"answer": 0,
+							"why": "A parody with the same form and an absurd conclusion suggests a flaw."
+						},
+						{
+							"q": "Kant's objection is that…",
+							"choices": [
+								"God is greater than an island",
+								"existence is not a property that makes something greater",
+								"the fool is right",
+								"no one can conceive of God"
+							],
+							"answer": 1,
+							"why": "Saying a thing exists adds nothing to the concept of the thing."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "falsafa",
+			"title": "Avicenna, Averroes, Maimonides",
+			"track": "main",
+			"stage": "Medieval",
+			"summary": "Islamic and Jewish philosophers rebuild Aristotle and shape the Latin West.",
+			"lessons": [
+				{
+					"id": "islamic-and-jewish",
+					"title": "Reason and revelation in Islam and Judaism",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Greek philosophy was translated into Arabic in Baghdad, flowered in the Islamic world, and reached Latin Europe in the 12th and 13th centuries, much of it through Spain."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Avicenna (Ibn Sina, 980–1037)",
+									"distinguished a thing's *essence* (what it is) from its *existence* (that it is); argued for a Necessary Existent whose essence is to exist"
+								],
+								[
+									"Al-Ghazali (1058–1111)",
+									"*The Incoherence of the Philosophers* (1095) attacked claims such as the world's eternity, and argued that God, not created causes, brings about effects"
+								],
+								[
+									"Averroes (Ibn Rushd, 1126–1198)",
+									"“the Commentator” on Aristotle; replied in *The Incoherence of the Incoherence*; held that the Qur'an calls the able to philosophy, and truth cannot contradict truth"
+								],
+								[
+									"Maimonides (1138–1204)",
+									"*Guide for the Perplexed* (c. 1190): Scripture's bodily language about God is figurative; we know God mainly by what God is not"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Philosophy in Arabic and its passage west",
+								"events": [
+									{
+										"year": 830,
+										"label": "Translations in Baghdad",
+										"detail": "Greek works rendered into Arabic (9th century)."
+									},
+									{
+										"year": 1037,
+										"label": "Avicenna dies",
+										"detail": "Persian physician and philosopher."
+									},
+									{
+										"year": 1095,
+										"label": "Al-Ghazali's Incoherence",
+										"detail": "A critique of the philosophers' arguments."
+									},
+									{
+										"year": 1150,
+										"label": "Translations at Toledo",
+										"detail": "Arabic and Greek works enter Latin (12th century)."
+									},
+									{
+										"year": 1180,
+										"label": "Averroes's reply",
+										"detail": "The Incoherence of the Incoherence (c. 1180)."
+									},
+									{
+										"year": 1190,
+										"label": "Maimonides's Guide",
+										"detail": "Written in Arabic (c. 1190)."
+									},
+									{
+										"year": 1198,
+										"label": "Averroes dies",
+										"detail": "In Marrakesh."
+									},
+									{
+										"year": 1204,
+										"label": "Maimonides dies",
+										"detail": "In Egypt."
+									}
+								]
+							},
+							"caption": "Click events to follow philosophy from Baghdad to Latin Europe."
+						},
+						{
+							"t": "note",
+							"text": "Maimonides held that neither the eternity of the world nor its creation can be strictly demonstrated, and accepted creation on the basis of revelation. Aquinas took a similar view."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Avicenna's essence–existence distinction separates…",
+							"choices": [
+								"mind from body",
+								"faith from reason",
+								"what a thing is from that it is",
+								"form from matter"
+							],
+							"answer": 2,
+							"why": "You can know what a phoenix is without knowing that one exists."
+						},
+						{
+							"q": "Averroes held that philosophy and revelation…",
+							"choices": [
+								"are enemies",
+								"are the same text",
+								"should never be studied",
+								"cannot truly contradict, since truth cannot contradict truth"
+							],
+							"answer": 3,
+							"why": "Apparent conflicts call for interpretation, not rejection."
+						},
+						{
+							"q": "Maimonides read biblical talk of God's hands or face…",
+							"choices": [
+								"figuratively, since God has no body",
+								"literally",
+								"as errors to delete",
+								"as Greek myths"
+							],
+							"answer": 0,
+							"why": "Such language accommodates human understanding."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "aquinas",
+			"title": "Thomas Aquinas",
+			"track": "main",
+			"stage": "Medieval",
+			"summary": "The Five Ways, faith and reason, analogy and natural law.",
+			"lessons": [
+				{
+					"id": "five-ways",
+					"title": "The Five Ways",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Thomas Aquinas (1225–1274), a Dominican friar, joined Aristotle to Christian theology in the *Summa Theologiae*. Reason can prove some truths about God, the *preambles* of faith such as God's existence; others, like the Trinity, are known only by revelation."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Motion: things change, so there is a first unchanged changer.",
+								"Causes: there are chains of causes, so there is a first uncaused cause.",
+								"Contingency: things exist that could fail to exist, so there is a necessary being.",
+								"Degrees: things are more and less good and true, so there is a highest, the cause of all perfection.",
+								"Governance: things without minds act for ends, so an intelligence directs them."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Some things in the world are changing.",
+									"Whatever changes is changed by something else.",
+									"The series of changers here and now cannot go back to infinity."
+								],
+								"conclusion": "There is a first unchanged changer, which all understand to be God.",
+								"form": "the First Way"
+							},
+							"caption": "Click premise 3. Aquinas means things acting at once, like a hand moving a stick moving a stone, not a chain back in time."
+						},
+						{
+							"t": "note",
+							"text": "Aquinas held that reason cannot prove the world had a beginning in time. The Five Ways are meant to work even for an eternal world."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The Five Ways are meant to show…",
+							"choices": [
+								"that God is a Trinity",
+								"that God exists, by reasoning from the world",
+								"that the world began in time",
+								"that the soul is a body"
+							],
+							"answer": 1,
+							"why": "They argue from observed features of the world."
+						},
+						{
+							"q": "In the First Way, the series that can't be infinite is…",
+							"choices": [
+								"ancestors going back in time",
+								"the whole numbers",
+								"things acting at once, like hand, stick and stone",
+								"the planets in a line"
+							],
+							"answer": 2,
+							"why": "An essentially ordered series needs a first member acting now."
+						},
+						{
+							"q": "Which truth did Aquinas think needs revelation?",
+							"choices": [
+								"That God exists",
+								"That things change",
+								"That things are more and less good",
+								"The Trinity"
+							],
+							"answer": 3,
+							"why": "Reason reaches God's existence; the Trinity is an article of faith."
+						}
+					]
+				},
+				{
+					"id": "natural-law",
+					"title": "Analogy and natural law",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "How can our words fit God? Not *univocally* (in the same sense as for creatures), nor *equivocally* (in an unrelated sense), but by *analogy*: God is good in a higher way, as the cause of all creaturely goodness."
+						},
+						{
+							"t": "p",
+							"text": "Law is “an ordinance of reason for the common good, made by whoever has care of the community, and promulgated.” *Natural law* is our share, through reason, in God's eternal law."
+						},
+						{
+							"t": "math",
+							"text": "Good is to be done and pursued, and evil avoided.",
+							"note": "The first precept of natural law (Summa Theologiae I–II, q. 94, a. 2)"
+						},
+						{
+							"t": "list",
+							"items": [
+								"preserving life",
+								"marrying, having and raising children",
+								"knowing the truth about God",
+								"living in society"
+							]
+						},
+						{
+							"t": "note",
+							"text": "These natural inclinations point to basic goods that reason recognizes. And “grace does not destroy nature but perfects it”: for Aquinas, faith builds on reason rather than replacing it."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Analogy, for Aquinas, means words like “good” apply to God…",
+							"choices": [
+								"in a higher way related to their ordinary sense",
+								"in exactly the same way as to us",
+								"in a totally unrelated sense",
+								"not at all"
+							],
+							"answer": 0,
+							"why": "It is the middle path between univocal and equivocal."
+						},
+						{
+							"q": "The first precept of natural law is…",
+							"choices": [
+								"obey the king",
+								"good is to be done and pursued, and evil avoided",
+								"maximize pleasure",
+								"trust no one"
+							],
+							"answer": 1,
+							"why": "All other precepts specify this one."
+						},
+						{
+							"q": "Natural law is known…",
+							"choices": [
+								"only by revelation",
+								"only by lawyers",
+								"by reason, as our share in God's eternal law",
+								"by majority vote"
+							],
+							"answer": 2,
+							"why": "Every rational person can grasp its basic precepts."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "scotus-ockham",
+			"title": "Scotus and Ockham",
+			"track": "main",
+			"stage": "Medieval",
+			"summary": "Univocity, thisness, the razor and the rise of nominalism.",
+			"lessons": [
+				{
+					"id": "razor-and-names",
+					"title": "Univocity, the razor and names",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "John Duns Scotus (c. 1266–1308), the “Subtle Doctor”, held against Aquinas that the concept of *being* has one shared meaning for God and creatures, or we could not reason about God at all. He also stressed the freedom of the will."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Univocity",
+									"a concept applies in the same sense to God and to creatures"
+								],
+								[
+									"Haecceity",
+									"“thisness”: what makes this thing this individual, beyond its shared nature"
+								],
+								[
+									"Nominalism",
+									"only individual things exist; universals are concepts and words that stand for many"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "William of Ockham (c. 1287–1347) was a leading nominalist. He used a rule of economy: plurality should not be posited without necessity. It is now called *Ockham's razor*."
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Medieval philosophy at a glance",
+								"events": [
+									{
+										"year": 1077,
+										"label": "Anselm's Proslogion",
+										"detail": "The ontological argument."
+									},
+									{
+										"year": 1095,
+										"label": "Al-Ghazali's Incoherence",
+										"detail": "Against the philosophers."
+									},
+									{
+										"year": 1190,
+										"label": "Maimonides's Guide",
+										"detail": "Reason and the Torah."
+									},
+									{
+										"year": 1265,
+										"label": "Aquinas begins the Summa",
+										"detail": "Left unfinished at his death."
+									},
+									{
+										"year": 1274,
+										"label": "Aquinas dies",
+										"detail": "On the way to the Council of Lyon."
+									},
+									{
+										"year": 1277,
+										"label": "Paris condemnation",
+										"detail": "The bishop of Paris condemns 219 propositions, some drawn from Aristotelian teaching."
+									},
+									{
+										"year": 1308,
+										"label": "Scotus dies",
+										"detail": "In Cologne."
+									},
+									{
+										"year": 1347,
+										"label": "Ockham dies",
+										"detail": "In Munich."
+									}
+								]
+							},
+							"caption": "Click to recall each figure and work."
+						},
+						{
+							"t": "note",
+							"text": "The razor is a rule for choosing theories, not a proof: when two explanations fit the facts equally well, prefer the one that assumes fewer things."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Scotus's univocity says the concept of being…",
+							"choices": [
+								"applies only to God",
+								"has no meaning",
+								"means “body”",
+								"has one shared meaning for God and creatures"
+							],
+							"answer": 3,
+							"why": "Otherwise, he argued, our reasoning about God would equivocate."
+						},
+						{
+							"q": "Nominalism holds that…",
+							"choices": [
+								"only individuals exist; universals are names or concepts",
+								"Forms exist apart from things",
+								"only God exists",
+								"nothing exists"
+							],
+							"answer": 0,
+							"why": "Ockham denied real universals outside the mind."
+						},
+						{
+							"q": "Ockham's razor advises…",
+							"choices": [
+								"always prefer the longest explanation",
+								"don't assume more things than you need",
+								"trust authority",
+								"reject all theories"
+							],
+							"answer": 1,
+							"why": "It is a principle of economy in explanation."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "descartes",
+			"title": "Descartes",
+			"track": "main",
+			"stage": "Early modern",
+			"summary": "Doubting everything, finding the cogito, and splitting mind from body.",
+			"lessons": [
+				{
+					"id": "doubt-and-cogito",
+					"title": "Doubt, cogito and dualism",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "René Descartes (1596–1650) wanted knowledge as certain as geometry. In the *Meditations* (1641) he doubts all he can: the senses deceive, he might be dreaming, an evil demon might deceive him even about arithmetic."
+						},
+						{
+							"t": "p",
+							"text": "One thing survives: while he doubts, he thinks, and while he thinks, he exists. The *Discourse on Method* (1637) puts it as “I think, therefore I am.”"
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"I am thinking (even doubting is thinking).",
+									"Whatever thinks must exist."
+								],
+								"conclusion": "I exist.",
+								"form": "the cogito"
+							},
+							"caption": "Compare Augustine's “if I am mistaken, I exist”: Descartes's critic Arnauld pointed out the likeness."
+						},
+						{
+							"t": "p",
+							"text": "Descartes concluded that mind is a *thinking thing* and body an *extended thing*: two kinds of substance (*dualism*). Princess Elisabeth of Bohemia pressed him in 1643: how can an unextended mind move an extended body?"
+						},
+						{
+							"t": "note",
+							"text": "From the cogito Descartes rebuilds. He argues for a perfect God who is no deceiver, so ideas he perceives clearly and distinctly can be trusted."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why does the evil demon matter to Descartes?",
+							"choices": [
+								"He believed demons rule the world",
+								"It proves God exists",
+								"It lets him doubt even what seems most certain",
+								"It explains dreams"
+							],
+							"answer": 2,
+							"why": "It is a tool to find what survives the strongest doubt."
+						},
+						{
+							"q": "What survives all doubt?",
+							"choices": [
+								"That his body exists",
+								"That 2 + 3 = 5",
+								"That the world exists",
+								"That he exists as a thinking thing"
+							],
+							"answer": 3,
+							"why": "Even the demon could not deceive him about that."
+						},
+						{
+							"q": "Elisabeth's challenge to dualism asks…",
+							"choices": [
+								"how an unextended mind can move a body",
+								"whether God exists",
+								"why we dream",
+								"what time is"
+							],
+							"answer": 0,
+							"why": "Pushing seems to need contact and extension, which the mind lacks."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "spinoza-leibniz",
+			"title": "Spinoza and Leibniz",
+			"track": "main",
+			"stage": "Early modern",
+			"summary": "One substance, or countless monads: rationalism carried through.",
+			"lessons": [
+				{
+					"id": "substance-and-monads",
+					"title": "One substance, many monads",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Baruch Spinoza (1632–1677), expelled from Amsterdam's Jewish community in 1656, wrote his *Ethics* in geometric order: definitions, axioms, proofs. Only one substance exists, infinite and necessary: *God or Nature* (*Deus sive Natura*)."
+						},
+						{
+							"t": "p",
+							"text": "Mind and body are two aspects (attributes) of that one substance, so there is no interaction problem. Everything follows by necessity; freedom is understanding that necessity, and the highest good is the intellectual love of God."
+						},
+						{
+							"t": "p",
+							"text": "G. W. Leibniz (1646–1716), co-inventor of calculus, held that the world is made of simple, mind-like *monads*. They do not act on one another; God set them in a *pre-established harmony*, like clocks set to agree."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Principle of sufficient reason",
+									"nothing is so without a reason why it is so rather than otherwise"
+								],
+								[
+									"Best possible world",
+									"a perfectly good and wise God chose the best world possible; Leibniz coined the word *theodicy* for defending God's justice"
+								],
+								[
+									"*Candide*",
+									"Voltaire's 1759 satire of this optimism"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "The early modern era",
+								"events": [
+									{
+										"year": 1637,
+										"label": "Discourse on Method",
+										"detail": "Descartes: “I think, therefore I am.”"
+									},
+									{
+										"year": 1641,
+										"label": "Meditations",
+										"detail": "Descartes's method of doubt."
+									},
+									{
+										"year": 1651,
+										"label": "Leviathan",
+										"detail": "Hobbes's social contract."
+									},
+									{
+										"year": 1677,
+										"label": "Spinoza's Ethics",
+										"detail": "Published just after his death."
+									},
+									{
+										"year": 1689,
+										"label": "Locke's Essay",
+										"detail": "Ideas come from experience."
+									},
+									{
+										"year": 1710,
+										"label": "Theodicy; Principles",
+										"detail": "Leibniz's Theodicy and Berkeley's Principles."
+									},
+									{
+										"year": 1714,
+										"label": "Monadology",
+										"detail": "Leibniz's short summary."
+									},
+									{
+										"year": 1739,
+										"label": "Hume's Treatise",
+										"detail": "Impressions, ideas and habit."
+									},
+									{
+										"year": 1781,
+										"label": "Critique of Pure Reason",
+										"detail": "Kant's answer to Hume."
+									}
+								]
+							},
+							"caption": "The early modern century and a half at a glance: click each book."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Spinoza's one substance is…",
+							"choices": [
+								"matter only",
+								"God or Nature",
+								"the human mind",
+								"a monad"
+							],
+							"answer": 1,
+							"why": "Everything is a mode of the one infinite substance."
+						},
+						{
+							"q": "Leibniz's monads agree with one another through…",
+							"choices": [
+								"pushing each other",
+								"chance",
+								"a harmony God set up in advance",
+								"the pineal gland"
+							],
+							"answer": 2,
+							"why": "Like clocks set together, they need no interaction."
+						},
+						{
+							"q": "The principle of sufficient reason says…",
+							"choices": [
+								"simpler theories are better",
+								"all knowledge comes from the senses",
+								"God is unknowable",
+								"nothing is so without a reason why it is so"
+							],
+							"answer": 3,
+							"why": "It is the engine of Leibniz's rationalism."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "empiricists",
+			"title": "Locke, Berkeley, Hume",
+			"track": "main",
+			"stage": "Early modern",
+			"summary": "Knowledge from experience, and how far experience can take us.",
+			"lessons": [
+				{
+					"id": "locke-berkeley",
+					"title": "Locke and Berkeley",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "John Locke (1632–1704), in his *Essay Concerning Human Understanding* (1689), denied innate ideas. The mind begins like white paper; all ideas come from *sensation* or from *reflection* on our own mental acts."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Primary qualities",
+									"in objects themselves: size, shape, motion, number, solidity"
+								],
+								[
+									"Secondary qualities",
+									"powers in objects to cause ideas in us: colour, taste, sound, warmth"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "George Berkeley (1685–1753), an Anglican bishop, went further: we never perceive matter, only ideas. For sensible things, *to be is to be perceived* (*esse est percipi*). Things go on existing unperceived by us because God always perceives them."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"We perceive only ideas.",
+									"Ideas can exist only in a mind."
+								],
+								"conclusion": "What we perceive exists only in minds."
+							},
+							"caption": "Doubt premise 1: a direct realist says we perceive objects themselves, not ideas of them."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Locke said all ideas come from…",
+							"choices": [
+								"sensation and reflection",
+								"birth",
+								"divine illumination",
+								"logic alone"
+							],
+							"answer": 0,
+							"why": "There are no innate ideas, only experience outer and inner."
+						},
+						{
+							"q": "Colour, for Locke, is…",
+							"choices": [
+								"a primary quality",
+								"a secondary quality",
+								"an innate idea",
+								"a substance"
+							],
+							"answer": 1,
+							"why": "It is a power in objects to produce an idea in us."
+						},
+						{
+							"q": "Berkeley's slogan means sensible things…",
+							"choices": [
+								"exist only when touched",
+								"do not exist at all",
+								"exist by being perceived",
+								"are made of atoms"
+							],
+							"answer": 2,
+							"why": "For him their being is their being perceived, by us or by God."
+						}
+					]
+				},
+				{
+					"id": "hume",
+					"title": "Hume: causes, habit and induction",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "David Hume (1711–1776) divided all reasoning into *relations of ideas* (true by meaning, like maths) and *matters of fact* (known by experience). Claims that are neither, he said, are empty."
+						},
+						{
+							"t": "p",
+							"text": "We never see causation itself, only one event regularly followed by another. Our idea of necessary connection comes from *habit*: after many repetitions the mind expects the effect."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"All inferences from past to future assume nature is uniform.",
+									"That assumption is not a relation of ideas: denying it is no contradiction.",
+									"It can't be shown from experience without assuming it, which is circular."
+								],
+								"conclusion": "Induction has no rational justification.",
+								"form": "the problem of induction"
+							},
+							"caption": "Click a premise. Everyone keeps using induction; the question is what justifies it."
+						},
+						{
+							"t": "note",
+							"text": "Hume also noticed that writers slide from what *is* to what *ought* to be without explaining how: the *is–ought* gap."
+						}
+					],
+					"quiz": [
+						{
+							"q": "For Hume, our idea of cause comes from…",
+							"choices": [
+								"seeing a cause's power directly",
+								"innate knowledge",
+								"divine illumination",
+								"habit after repeated experience"
+							],
+							"answer": 3,
+							"why": "We feel an expectation and project it onto the world."
+						},
+						{
+							"q": "The problem of induction is that…",
+							"choices": [
+								"we can't justify expecting the future to resemble the past without circularity",
+								"experiments are expensive",
+								"deduction is invalid",
+								"nature is never uniform"
+							],
+							"answer": 0,
+							"why": "Any argument from experience already assumes uniformity."
+						},
+						{
+							"q": "The is–ought gap says…",
+							"choices": [
+								"facts are always moral",
+								"facts alone don't obviously yield moral conclusions",
+								"no one uses ought",
+								"moral words are meaningless"
+							],
+							"answer": 1,
+							"why": "Something must bridge describing and prescribing."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "kant",
+			"title": "Kant",
+			"track": "main",
+			"stage": "Early modern",
+			"summary": "The Copernican revolution: the mind shapes experience.",
+			"lessons": [
+				{
+					"id": "synthetic-a-priori",
+					"title": "The synthetic a priori",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Immanuel Kant (1724–1804) said that Hume “interrupted my dogmatic slumber”. His *Critique of Pure Reason* (1781) asks how we can know anything necessary about experience."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"A priori",
+									"known independently of experience"
+								],
+								[
+									"A posteriori",
+									"known through experience"
+								],
+								[
+									"Analytic",
+									"true by meaning: “all bachelors are unmarried”"
+								],
+								[
+									"Synthetic",
+									"adds information: “the cat is on the mat”"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "VennDiagram",
+							"props": {
+								"sets": 2,
+								"labels": [
+									"A priori",
+									"Synthetic"
+								],
+								"op": "intersection"
+							},
+							"caption": "The highlighted overlap is the *synthetic a priori*. Hume thought it empty; Kant put mathematics and “every event has a cause” there."
+						},
+						{
+							"t": "p",
+							"text": "Kant's *Copernican revolution*: instead of the mind conforming to objects, objects of experience conform to the mind. Space, time and categories such as cause are the mind's forms for any possible experience."
+						},
+						{
+							"t": "p",
+							"text": "So we know things as they appear (*phenomena*), not as they are in themselves (*noumena*). Reason overreaches when it tries to prove God or the soul theoretically, though Kant held that morality gives us grounds to believe in God, freedom and immortality."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A synthetic a priori truth is…",
+							"choices": [
+								"true by definition",
+								"known only by experiment",
+								"informative, yet known independently of experience",
+								"always false"
+							],
+							"answer": 2,
+							"why": "Kant's example is 7 + 5 = 12."
+						},
+						{
+							"q": "Kant's Copernican revolution claims…",
+							"choices": [
+								"the earth goes round the sun",
+								"the mind is a blank slate",
+								"only God perceives",
+								"objects of experience conform to the mind's forms"
+							],
+							"answer": 3,
+							"why": "The mind supplies the structure of experience."
+						},
+						{
+							"q": "For Kant we know…",
+							"choices": [
+								"things as they appear, not as they are in themselves",
+								"things in themselves fully",
+								"nothing at all",
+								"only our feelings"
+							],
+							"answer": 0,
+							"why": "Knowledge is limited to possible experience."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "ethics",
+			"title": "Ethical theories",
+			"track": "main",
+			"stage": "Ethics and politics",
+			"summary": "Consequences, duties, virtues and natural law: ways to judge what we do.",
+			"lessons": [
+				{
+					"id": "consequences",
+					"title": "Consequentialism",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "*Consequentialism* judges actions by their results alone. Its main form, *utilitarianism*, from Jeremy Bentham (1748–1832) and John Stuart Mill (1806–1873), says to do whatever produces the greatest total happiness, counting everyone equally."
+						},
+						{
+							"t": "p",
+							"text": "Mill added that pleasures differ in quality: “It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.”"
+						},
+						{
+							"t": "p",
+							"text": "The *trolley problem* (Philippa Foot, 1967) tests this. A runaway trolley will kill five; pulling a lever diverts it to kill one. Most people say pull — yet most refuse to push a man off a bridge to stop it, though the numbers are the same."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "a",
+										"label": "people on the main track",
+										"min": 0,
+										"max": 10,
+										"step": 1,
+										"value": 5
+									},
+									{
+										"name": "b",
+										"label": "people on the side track",
+										"min": 0,
+										"max": 10,
+										"step": 1,
+										"value": 1
+									}
+								],
+								"outputs": [
+									{
+										"label": "deaths if you do nothing",
+										"expr": "a",
+										"digits": 0,
+										"max": 10
+									},
+									{
+										"label": "deaths if you pull the lever",
+										"expr": "b",
+										"digits": 0,
+										"max": 10
+									},
+									{
+										"label": "lives saved by pulling",
+										"expr": "a - b",
+										"digits": 0,
+										"max": 10
+									}
+								],
+								"note": "A strict utilitarian pulls whenever lives saved is positive."
+							},
+							"caption": "Change the numbers. Then ask: does *how* the one dies — diverted or pushed — matter morally?"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Act utilitarianism",
+									"judge each act by its results"
+								],
+								[
+									"Rule utilitarianism",
+									"follow the rules whose general acceptance gives the best results"
+								],
+								[
+									"A common objection",
+									"it may permit terrible acts, like punishing an innocent person, if the totals come out higher"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Utilitarianism judges an action by…",
+							"choices": [
+								"whether it follows a rule of reason",
+								"the total happiness it produces",
+								"the agent's character",
+								"God's command"
+							],
+							"answer": 1,
+							"why": "Only consequences, counted for everyone equally, matter."
+						},
+						{
+							"q": "Mill's “Socrates dissatisfied” line makes the point that…",
+							"choices": [
+								"happiness doesn't matter",
+								"philosophers are unhappy",
+								"pleasures differ in quality, not just quantity",
+								"pigs are wiser"
+							],
+							"answer": 2,
+							"why": "Higher pleasures outrank lower ones."
+						},
+						{
+							"q": "The trolley problem shows a tension because…",
+							"choices": [
+								"no one would pull the lever",
+								"trolleys can't be stopped",
+								"five is fewer than one",
+								"most accept diverting but reject pushing, though the numbers match"
+							],
+							"answer": 3,
+							"why": "If only results mattered, the two cases would be alike."
+						}
+					]
+				},
+				{
+					"id": "duty-and-virtue",
+					"title": "Duty, virtue and natural law",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Kant's *deontology* judges actions by duty, not results. The *categorical imperative*: “Act only according to that maxim through which you can at the same time will that it should become a universal law.”"
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"My plan: make a false promise whenever I need money.",
+									"If everyone did this, no one would believe promises.",
+									"Then my false promise could not work."
+								],
+								"conclusion": "I cannot will this as a universal law, so it is forbidden.",
+								"form": "universalizability test"
+							},
+							"caption": "Try doubting each step. Critics ask whether every wrong act fails this test, and only wrong acts."
+						},
+						{
+							"t": "p",
+							"text": "A second form: treat humanity, in yourself and in others, always as an end and never merely as a means. Persons have *dignity*, not a price."
+						},
+						{
+							"t": "p",
+							"text": "*Virtue ethics*, revived by Elizabeth Anscombe (1958) and Alasdair MacIntyre (*After Virtue*, 1981), returns to Aristotle: ask what a good person — honest, brave, just, wise — would do, and how to become one. *Natural law* grounds morality in human goods known by reason."
+						},
+						{
+							"t": "see",
+							"subject": "philosophy",
+							"unit": "aquinas",
+							"text": "Natural law is set out in the Aquinas unit."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Deontology judges actions mainly by…",
+							"choices": [
+								"whether they fulfil duty, whatever the results",
+								"their results alone",
+								"how they feel",
+								"what most people do"
+							],
+							"answer": 0,
+							"why": "For Kant, some acts are wrong even if they turn out well."
+						},
+						{
+							"q": "The humanity formula forbids…",
+							"choices": [
+								"ever asking anyone for help",
+								"using people merely as means",
+								"helping yourself",
+								"making any promises"
+							],
+							"answer": 1,
+							"why": "We may use others' help, but never treat them as mere tools."
+						},
+						{
+							"q": "Virtue ethics asks first…",
+							"choices": [
+								"which act maximizes happiness",
+								"which rule can be universalized",
+								"what a good person would do and become",
+								"what the law requires"
+							],
+							"answer": 2,
+							"why": "Character, not rules or totals, is the starting point."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "metaethics",
+			"title": "Metaethics",
+			"track": "main",
+			"stage": "Ethics and politics",
+			"summary": "What, if anything, makes moral claims true?",
+			"lessons": [
+				{
+					"id": "what-is-good",
+					"title": "What makes morality true?",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Normative ethics asks what is right; *metaethics* asks what rightness is. Are moral claims objective facts, expressions of feeling, or human inventions?"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Moral realism",
+									"some moral claims are objectively true, whatever anyone thinks"
+								],
+								[
+									"Divine command theory",
+									"right is what God commands (recall the Euthyphro dilemma)"
+								],
+								[
+									"Emotivism",
+									"A. J. Ayer (1936): “stealing is wrong” expresses disapproval, like “stealing — boo!”"
+								],
+								[
+									"Error theory",
+									"J. L. Mackie (1977): moral claims aim at objective facts, but there are none, so they are false"
+								],
+								[
+									"Relativism",
+									"moral truth is relative to a culture or a person"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "G. E. Moore's *open question argument* (1903) targets attempts to define “good” as some natural property, such as pleasure."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If “good” just meant “pleasant”, asking “Is what's pleasant good?” would be like asking “Is what's pleasant pleasant?”",
+									"But “Is what's pleasant good?” is a real, open question."
+								],
+								"conclusion": "“Good” does not mean “pleasant”.",
+								"form": "modus tollens"
+							},
+							"caption": "Doubt premise 1: critics say two words can name one property without seeming identical, like “water” and “H₂O”."
+						},
+						{
+							"t": "note",
+							"text": "Many theists answer the Euthyphro dilemma by grounding goodness in God's nature rather than in arbitrary commands."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Metaethics asks…",
+							"choices": [
+								"which act is right here",
+								"how to win arguments",
+								"what the law says",
+								"what moral claims mean and whether they can be true"
+							],
+							"answer": 3,
+							"why": "It studies the nature of morality itself."
+						},
+						{
+							"q": "For an emotivist, “stealing is wrong” is…",
+							"choices": [
+								"an expression of disapproval",
+								"an objective fact",
+								"a command from God",
+								"a statistical claim"
+							],
+							"answer": 0,
+							"why": "Ayer held moral sentences express attitudes, not facts."
+						},
+						{
+							"q": "Moore's open question argument concludes that…",
+							"choices": [
+								"pleasure is bad",
+								"“good” cannot simply be defined as a natural property",
+								"nothing is good",
+								"God commands the good"
+							],
+							"answer": 1,
+							"why": "Any such definition leaves an open question."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "political",
+			"title": "Political philosophy",
+			"track": "main",
+			"stage": "Ethics and politics",
+			"summary": "Why have a state, and what makes it just?",
+			"lessons": [
+				{
+					"id": "contract-and-justice",
+					"title": "Contract, liberty and justice",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Social contract theorists ask why we should obey a state by imagining life without one: a *state of nature*."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Hobbes (*Leviathan*, 1651)",
+									"without government, life is “solitary, poor, nasty, brutish, and short”; we rationally hand power to a sovereign for the sake of peace"
+								],
+								[
+									"Locke (*Two Treatises*, 1689)",
+									"we have natural rights to life, liberty and property; government rests on consent and may be resisted if it violates them"
+								],
+								[
+									"Rousseau (*The Social Contract*, 1762)",
+									"“Man is born free, and everywhere he is in chains”; legitimate law expresses the *general will*"
+								],
+								[
+									"Mill (*On Liberty*, 1859)",
+									"the *harm principle*: power may be used against someone's will only to prevent harm to others"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "John Rawls's *A Theory of Justice* (1971) asks what principles you would choose behind a *veil of ignorance*, not knowing your place in society. He argued you would choose equal basic liberties, and allow inequalities only if they benefit the worst off: the *difference principle*."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "w",
+										"label": "income of the worst-off group",
+										"unit": "k",
+										"min": 5,
+										"max": 60,
+										"step": 1,
+										"value": 20
+									},
+									{
+										"name": "b",
+										"label": "income of everyone else",
+										"unit": "k",
+										"min": 5,
+										"max": 200,
+										"step": 5,
+										"value": 80
+									},
+									{
+										"name": "f",
+										"label": "share of people in the worst-off group",
+										"min": 0.05,
+										"max": 0.9,
+										"step": 0.05,
+										"value": 0.3
+									}
+								],
+								"outputs": [
+									{
+										"label": "average income",
+										"expr": "f*w + (1 - f)*b",
+										"unit": "k",
+										"digits": 1,
+										"max": 200
+									},
+									{
+										"label": "worst-off income",
+										"expr": "w",
+										"unit": "k",
+										"digits": 0,
+										"max": 200
+									}
+								],
+								"note": "A utilitarian looks at the average; Rawls looks first at the worst off."
+							},
+							"caption": "Design two societies with the sliders. Not knowing which group you'd land in, which would you choose?"
+						},
+						{
+							"t": "note",
+							"text": "Robert Nozick (*Anarchy, State, and Utopia*, 1974) replied that justice depends on how holdings arose — fair acquisition and transfer — not on their overall pattern."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Hobbes thought people accept a sovereign because…",
+							"choices": [
+								"God appoints kings",
+								"people are naturally good",
+								"life without government would be a war of all against all",
+								"the majority votes for one"
+							],
+							"answer": 2,
+							"why": "Fear of the state of nature makes a strong ruler rational."
+						},
+						{
+							"q": "Mill's harm principle allows coercion…",
+							"choices": [
+								"whenever the majority disapproves",
+								"to make people virtuous",
+								"never at all",
+								"only to prevent harm to others"
+							],
+							"answer": 3,
+							"why": "Your own good is not enough reason to force you."
+						},
+						{
+							"q": "Behind Rawls's veil of ignorance you don't know…",
+							"choices": [
+								"your place in society",
+								"the laws of economics",
+								"that people have interests",
+								"the language you speak"
+							],
+							"answer": 0,
+							"why": "Not knowing your position makes the choice impartial."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "nineteenth-century",
+			"title": "The 19th century",
+			"track": "main",
+			"stage": "Modern and contemporary",
+			"summary": "Hegel's history of Spirit, and the rebels: Kierkegaard, Marx, Nietzsche.",
+			"lessons": [
+				{
+					"id": "hegel-kierkegaard",
+					"title": "Hegel and Kierkegaard",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "G. W. F. Hegel (1770–1831) saw reality as *Spirit* (*Geist*) coming to know itself through history. Ideas develop *dialectically*: a position runs into its own contradictions and is overcome yet preserved (*aufgehoben*) in a richer one."
+						},
+						{
+							"t": "note",
+							"text": "“Thesis–antithesis–synthesis” is a popular label; Hegel himself rarely used it, and it is linked more with Fichte."
+						},
+						{
+							"t": "p",
+							"text": "Søren Kierkegaard (1813–1855) protested that Hegel's system forgets the single existing person. Faith is not a stage in a system but a passionate, risky commitment."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Aesthetic stage",
+									"living for pleasure and interest; ends in boredom and despair"
+								],
+								[
+									"Ethical stage",
+									"living by duty and commitment, as in marriage"
+								],
+								[
+									"Religious stage",
+									"faith before God, pictured by Abraham in *Fear and Trembling* (1843)"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "The 19th century",
+								"events": [
+									{
+										"year": 1807,
+										"label": "Phenomenology of Spirit",
+										"detail": "Hegel."
+									},
+									{
+										"year": 1831,
+										"label": "Hegel dies",
+										"detail": "In Berlin."
+									},
+									{
+										"year": 1843,
+										"label": "Either/Or; Fear and Trembling",
+										"detail": "Kierkegaard."
+									},
+									{
+										"year": 1848,
+										"label": "Communist Manifesto",
+										"detail": "Marx and Engels."
+									},
+									{
+										"year": 1859,
+										"label": "On Liberty",
+										"detail": "Mill; also Darwin's Origin of Species."
+									},
+									{
+										"year": 1867,
+										"label": "Capital, volume 1",
+										"detail": "Marx."
+									},
+									{
+										"year": 1882,
+										"label": "The Gay Science",
+										"detail": "Nietzsche: “God is dead.”"
+									},
+									{
+										"year": 1887,
+										"label": "On the Genealogy of Morality",
+										"detail": "Nietzsche."
+									},
+									{
+										"year": 1900,
+										"label": "Nietzsche dies",
+										"detail": "About eleven years after his mental collapse."
+									}
+								]
+							},
+							"caption": "Click through the century from Hegel to Nietzsche."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Hegel's dialectic moves forward by…",
+							"choices": [
+								"adding up observations",
+								"positions meeting their contradictions and being taken up into richer ones",
+								"pure chance",
+								"voting"
+							],
+							"answer": 1,
+							"why": "Each stage is overcome yet preserved."
+						},
+						{
+							"q": "Kierkegaard's main complaint against Hegel was that…",
+							"choices": [
+								"it was too short",
+								"it ignored logic",
+								"the system forgets the single existing individual",
+								"it denied history"
+							],
+							"answer": 2,
+							"why": "Faith and choice are lived by individuals, not systems."
+						},
+						{
+							"q": "Kierkegaard's three stages are…",
+							"choices": [
+								"thesis, antithesis, synthesis",
+								"body, soul, spirit",
+								"past, present, future",
+								"aesthetic, ethical, religious"
+							],
+							"answer": 3,
+							"why": "Each is a way of living, not just a theory."
+						}
+					]
+				},
+				{
+					"id": "marx-nietzsche",
+					"title": "Marx and Nietzsche",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Karl Marx (1818–1883) turned Hegel's dialectic toward material life. History is driven by how people produce and by struggle between classes; ideas, law and religion largely reflect the economic structure."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Historical materialism",
+									"the economic base shapes a society's ideas and institutions"
+								],
+								[
+									"Alienation",
+									"under capitalism workers are estranged from their work, its products and one another"
+								],
+								[
+									"Class struggle",
+									"conflict between those who own the means of production and those who sell their labour"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Marx, *Theses on Feuerbach* (1845): “The philosophers have only interpreted the world, in various ways; the point is to change it.”"
+						},
+						{
+							"t": "p",
+							"text": "Friedrich Nietzsche (1844–1900) proclaimed in *The Gay Science* (1882) that “God is dead”: belief in God had collapsed in European culture, and the morality built on it would follow. He saw this as a crisis, not a simple triumph."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Master and slave morality",
+									"the “good vs bad” of the strong against the “good vs evil” of the weak, which he traced partly to Christianity"
+								],
+								[
+									"Will to power",
+									"life's basic drive to grow and overcome"
+								],
+								[
+									"Übermensch",
+									"the one who creates new values"
+								],
+								[
+									"Eternal recurrence",
+									"could you will to live your life again, endlessly?"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "For Marx, what mainly drives history?",
+							"choices": [
+								"How people produce, and struggle between classes",
+								"Great ideas alone",
+								"The will of God",
+								"Chance"
+							],
+							"answer": 0,
+							"why": "The material base shapes the rest."
+						},
+						{
+							"q": "Nietzsche's “God is dead” is mainly a claim that…",
+							"choices": [
+								"he had proved God never existed",
+								"belief in God had collapsed in European culture",
+								"a god literally died",
+								"religion is good for society"
+							],
+							"answer": 1,
+							"why": "It is a cultural diagnosis with consequences for morality."
+						},
+						{
+							"q": "Alienation, for Marx, means workers are…",
+							"choices": [
+								"paid too much",
+								"free to choose their jobs",
+								"estranged from their work, its products and each other",
+								"united with nature"
+							],
+							"answer": 2,
+							"why": "Labour becomes something foreign to them."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "analytic",
+			"title": "Analytic philosophy",
+			"track": "main",
+			"stage": "Modern and contemporary",
+			"summary": "Logic and language: Frege, Russell, Wittgenstein, the positivists, Quine.",
+			"lessons": [
+				{
+					"id": "logic-and-language",
+					"title": "Logic and language",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Analytic philosophy began with new logic. Gottlob Frege (1848–1925) built modern logic with quantifiers and, in 1892, distinguished a word's *sense* (its way of presenting something) from its *reference* (the thing itself)."
+						},
+						{
+							"t": "math",
+							"text": "Hesperus = Phosphorus",
+							"note": "Both names refer to Venus. This is informative, unlike “Hesperus = Hesperus”, because the senses differ."
+						},
+						{
+							"t": "p",
+							"text": "Bertrand Russell (1872–1970) analysed “The present King of France is bald” as a hidden claim: there is exactly one present King of France, and he is bald. Since there is none, the sentence is false rather than meaningless."
+						},
+						{
+							"t": "math",
+							"text": "∃x (Kx ∧ ∀y (Ky → y = x) ∧ Bx)",
+							"note": "Russell's theory of descriptions (1905)"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Early Wittgenstein",
+									"*Tractatus* (1921): sentences picture facts; “What we cannot speak about we must pass over in silence.”"
+								],
+								[
+									"Later Wittgenstein",
+									"*Philosophical Investigations* (1953): meaning is use within a “language game”"
+								],
+								[
+									"Logical positivism",
+									"the Vienna Circle (1920s–30s) and Ayer: a statement is meaningful only if verifiable or true by definition"
+								],
+								[
+									"Quine",
+									"“Two Dogmas of Empiricism” (1951): no sharp analytic/synthetic line; beliefs face experience together, as a web"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"A statement is meaningful only if it is verifiable by experience or true by definition.",
+									"That very principle is neither verifiable by experience nor true by definition."
+								],
+								"conclusion": "By its own standard, the verification principle is meaningless."
+							},
+							"caption": "This objection helped sink logical positivism. Can you rescue premise 1?"
+						}
+					],
+					"quiz": [
+						{
+							"q": "Frege's sense–reference distinction explains why…",
+							"choices": [
+								"Venus is a planet",
+								"names have no meaning",
+								"logic is impossible",
+								"“Hesperus = Phosphorus” is informative"
+							],
+							"answer": 3,
+							"why": "Same reference, different senses."
+						},
+						{
+							"q": "Russell says “The present King of France is bald” is…",
+							"choices": [
+								"false, because it claims such a king exists",
+								"true",
+								"meaningless",
+								"both true and false"
+							],
+							"answer": 0,
+							"why": "The sentence hides an existence claim."
+						},
+						{
+							"q": "The main objection to the verification principle is that…",
+							"choices": [
+								"it is too easy to verify",
+								"it fails its own test",
+								"Wittgenstein wrote it",
+								"it is true by definition"
+							],
+							"answer": 1,
+							"why": "It is neither verifiable nor true by definition."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "continental",
+			"title": "Phenomenology and existentialism",
+			"track": "main",
+			"stage": "Modern and contemporary",
+			"summary": "Describing experience itself, and choosing who to be.",
+			"lessons": [
+				{
+					"id": "phenomenology-existentialism",
+					"title": "Phenomenology and existentialism",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Edmund Husserl (1859–1938) founded *phenomenology*: “to the things themselves!” Set aside (*bracket*) whether the world exists, and describe experience as it is lived. Consciousness is always consciousness *of* something: *intentionality*."
+						},
+						{
+							"t": "p",
+							"text": "Martin Heidegger's *Being and Time* (1927) asks what it means to be. We are *Dasein*, beings for whom their own being is an issue, always already *in the world* among tools and other people, and facing our own death."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Sartre",
+									"“existence precedes essence”: we have no given nature and are “condemned to be free”; denying this is *bad faith*"
+								],
+								[
+									"Beauvoir",
+									"*The Second Sex* (1949): “One is not born, but rather becomes, a woman.”"
+								],
+								[
+									"Camus",
+									"*The Myth of Sisyphus* (1942): life is absurd, yet “one must imagine Sisyphus happy”; he rejected the existentialist label"
+								],
+								[
+									"Marcel",
+									"a Christian existentialist, stressing presence, hope and fidelity"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Phenomenology and existentialism",
+								"events": [
+									{
+										"year": 1900,
+										"label": "Logical Investigations",
+										"detail": "Husserl (1900–01)."
+									},
+									{
+										"year": 1913,
+										"label": "Ideas",
+										"detail": "Husserl's turn to bracketing."
+									},
+									{
+										"year": 1927,
+										"label": "Being and Time",
+										"detail": "Heidegger."
+									},
+									{
+										"year": 1942,
+										"label": "The Myth of Sisyphus",
+										"detail": "Camus."
+									},
+									{
+										"year": 1943,
+										"label": "Being and Nothingness",
+										"detail": "Sartre."
+									},
+									{
+										"year": 1946,
+										"label": "Existentialism Is a Humanism",
+										"detail": "Sartre's 1945 lecture, published 1946."
+									},
+									{
+										"year": 1949,
+										"label": "The Second Sex",
+										"detail": "Beauvoir."
+									}
+								]
+							},
+							"caption": "Click the key books from Husserl to Beauvoir."
+						},
+						{
+							"t": "note",
+							"text": "Kierkegaard and Dostoevsky are often counted as forerunners. Existentialism has religious as well as atheist forms."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Intentionality means consciousness is…",
+							"choices": [
+								"always deliberate",
+								"always false",
+								"always of or about something",
+								"located in the brain"
+							],
+							"answer": 2,
+							"why": "Husserl took this from Brentano."
+						},
+						{
+							"q": "“Existence precedes essence” means…",
+							"choices": [
+								"essence is more real than existence",
+								"God made our nature",
+								"only essences exist",
+								"we exist first and make what we are by our choices"
+							],
+							"answer": 3,
+							"why": "For Sartre there is no given human nature."
+						},
+						{
+							"q": "Bad faith, for Sartre, is…",
+							"choices": [
+								"denying our own freedom",
+								"believing in God",
+								"breaking a promise",
+								"lying to others for gain"
+							],
+							"answer": 0,
+							"why": "We pretend we had no choice."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "mind",
+			"title": "Philosophy of mind",
+			"track": "main",
+			"stage": "Big questions",
+			"summary": "What is a mind, and how does it fit into a physical world?",
+			"lessons": [
+				{
+					"id": "mind-and-body",
+					"title": "Dualism, physicalism, functionalism",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The *mind–body problem*: how do thoughts and feelings relate to the brain?"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Substance dualism",
+									"mind and body are different kinds of thing (Descartes)"
+								],
+								[
+									"Property dualism",
+									"one physical thing, but with mental properties that are not physical"
+								],
+								[
+									"Behaviourism",
+									"mental words describe behaviour and dispositions; Gilbert Ryle mocked “the ghost in the machine” (1949)"
+								],
+								[
+									"Identity theory",
+									"mental states are brain states (U. T. Place 1956, J. J. C. Smart 1959)"
+								],
+								[
+									"Functionalism",
+									"a mental state is defined by what it does: its causes, effects and links to other states"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "Functionalism grew from an objection Hilary Putnam pressed in the 1960s: the same mental state could be realized in very different stuff."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Pain can occur in humans, octopuses and perhaps machines.",
+									"Their physical makeup differs greatly."
+								],
+								"conclusion": "Pain is not identical to any one kind of brain state.",
+								"form": "multiple realizability"
+							},
+							"caption": "Doubt premise 1 and the identity theory survives. Accept it, and functionalism looks attractive."
+						},
+						{
+							"t": "note",
+							"text": "Functionalism makes artificial minds possible in principle. John Searle's *Chinese room* (1980) argues that running the right program is still not enough for understanding."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Functionalism defines a mental state by…",
+							"choices": [
+								"what it is made of",
+								"what it does: its causes, effects and relations",
+								"where it is located",
+								"how it feels alone"
+							],
+							"answer": 1,
+							"why": "Like a mousetrap, it is defined by its job."
+						},
+						{
+							"q": "Multiple realizability is a problem for…",
+							"choices": [
+								"functionalism",
+								"dualism",
+								"the identity theory",
+								"behaviourism only"
+							],
+							"answer": 2,
+							"why": "If pain can be in different stuff, it isn't one brain state."
+						},
+						{
+							"q": "Ryle's “ghost in the machine” mocks…",
+							"choices": [
+								"functionalism",
+								"physicalism",
+								"the Chinese room",
+								"Cartesian dualism"
+							],
+							"answer": 3,
+							"why": "He thought talk of an inner mind-thing was a category mistake."
+						}
+					]
+				},
+				{
+					"id": "hard-problem",
+					"title": "The hard problem",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Explaining what the brain *does* — sorting, reacting, reporting — is hard but tractable. David Chalmers (1995) called the *hard problem* this: why is any of it accompanied by experience, by something it feels like?"
+						},
+						{
+							"t": "p",
+							"text": "Thomas Nagel asked “What Is It Like to Be a Bat?” (1974): we could know all bat neuroscience and still not know what echolocation is like from the inside. Frank Jackson's *Mary* (1982) sharpens the point."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Mary, raised in a black-and-white room, knows every physical fact about colour vision.",
+									"When she first sees red, she learns something new: what red looks like."
+								],
+								"conclusion": "Not all facts are physical facts.",
+								"form": "the knowledge argument"
+							},
+							"caption": "Doubt premise 2: physicalists say Mary gains a new ability or a new way of knowing an old fact, not a new fact."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Qualia",
+									"the felt qualities of experience, like the redness of red"
+								],
+								[
+									"Zombie",
+									"a being physically just like us but with no experience; if one is even conceivable, some argue, physicalism is false"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Jackson himself later rejected his argument and became a physicalist. The debate remains open."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The hard problem asks…",
+							"choices": [
+								"why brain processes are accompanied by experience at all",
+								"how neurons fire",
+								"how memory is stored",
+								"how to build faster computers"
+							],
+							"answer": 0,
+							"why": "Function can be explained; felt experience seems left over."
+						},
+						{
+							"q": "What does Mary's case aim to show?",
+							"choices": [
+								"Colour doesn't exist",
+								"Some facts are not physical facts",
+								"Science is useless",
+								"Mary is colour-blind"
+							],
+							"answer": 1,
+							"why": "If she learns something new, physical facts weren't all the facts."
+						},
+						{
+							"q": "A philosophical zombie is…",
+							"choices": [
+								"a dead person revived",
+								"a robot that feels",
+								"physically like us but without experience",
+								"a sleepwalker"
+							],
+							"answer": 2,
+							"why": "Its conceivability is used against physicalism."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "science",
+			"title": "Philosophy of science",
+			"track": "main",
+			"stage": "Big questions",
+			"summary": "Falsification and paradigms: what makes science science?",
+			"lessons": [
+				{
+					"id": "falsification-paradigms",
+					"title": "Falsification and paradigms",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Hume showed that no number of observations proves a general law. Karl Popper (1902–1994) accepted this and changed the question: a theory is scientific if it is *falsifiable*, making risky predictions that could fail."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If the theory is true, we will observe P.",
+									"We do not observe P."
+								],
+								"conclusion": "The theory is false.",
+								"form": "modus tollens"
+							},
+							"caption": "Valid: a failed prediction refutes. Click premise 1: Duhem and Quine noted that background assumptions always travel with it."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If the theory is true, we will observe P.",
+									"We observe P."
+								],
+								"conclusion": "The theory is true.",
+								"form": "affirming the consequent",
+								"valid": false
+							},
+							"caption": "Invalid: a successful prediction supports a theory but can't prove it. This asymmetry is Popper's key point."
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "((p -> q) & !q) -> !p",
+								"editable": true
+							},
+							"caption": "Modus tollens is true in every row: a tautology. Now type ((p -> q) & q) -> p and find the row where it fails."
+						},
+						{
+							"t": "p",
+							"text": "Thomas Kuhn's *Structure of Scientific Revolutions* (1962) looked at history. *Normal science* works within a *paradigm*; anomalies pile up; a crisis ends in a revolution, as from Ptolemy to Copernicus. Critics asked whether this made science irrational; Kuhn denied it."
+						},
+						{
+							"t": "see",
+							"subject": "logic",
+							"text": "The Logic course explains modus tollens and truth tables."
+						}
+					],
+					"quiz": [
+						{
+							"q": "For Popper, a theory is scientific if…",
+							"choices": [
+								"it has been proved true",
+								"most scientists accept it",
+								"it explains everything",
+								"it could be shown false by observation"
+							],
+							"answer": 3,
+							"why": "A theory that forbids nothing tells us nothing."
+						},
+						{
+							"q": "Why can't a successful prediction prove a theory?",
+							"choices": [
+								"Inferring the theory from it affirms the consequent",
+								"Predictions are never successful",
+								"Proof needs a vote",
+								"Observations are always false"
+							],
+							"answer": 0,
+							"why": "Other theories might predict the same thing."
+						},
+						{
+							"q": "A Kuhnian paradigm is…",
+							"choices": [
+								"a single experiment",
+								"the shared framework within which normal science works",
+								"a proof",
+								"a falsified theory"
+							],
+							"answer": 1,
+							"why": "It sets the problems and standards of a field."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "religion",
+			"title": "Philosophy of religion",
+			"track": "main",
+			"stage": "Big questions",
+			"summary": "Arguments for and against God, the problem of evil, and faith and reason.",
+			"lessons": [
+				{
+					"id": "god-arguments",
+					"title": "Arguments about God",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Philosophers have offered several kinds of argument for God's existence, and each faces strong objections. Here each side is put briefly."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Ontological",
+									"from the concept of God (Anselm). Objection: existence is not a property (Kant)"
+								],
+								[
+									"Cosmological",
+									"contingent things need a necessary cause (Aquinas, Leibniz). Objection: must the chain end, and end in God?"
+								],
+								[
+									"Teleological",
+									"order and design point to a designer (Paley's watch, 1802; fine-tuning today). Objection: natural selection explains apparent design (Darwin, 1859); Hume asked why one perfect designer"
+								],
+								[
+									"Moral",
+									"objective moral obligation points to a moral lawgiver. Objection: morality may rest on human nature or reason alone"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "The *kalam* argument, from medieval Islamic thinkers such as al-Ghazali and revived by William Lane Craig, is simple in form."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Whatever begins to exist has a cause.",
+									"The universe began to exist."
+								],
+								"conclusion": "The universe has a cause."
+							},
+							"caption": "Valid. Critics doubt premise 1 at the quantum level, or premise 2 in some cosmologies; defenders reply to both. Click to test."
+						},
+						{
+							"t": "note",
+							"text": "Arguments against God include the problem of evil, divine hiddenness (why isn't God's existence more evident?), and the claim that science explains nature without God."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The cosmological argument reasons from…",
+							"choices": [
+								"the concept of God",
+								"religious experience",
+								"the existence of contingent things",
+								"moral feelings"
+							],
+							"answer": 2,
+							"why": "Things that might not have existed point to a necessary cause."
+						},
+						{
+							"q": "The main reply to the design argument from biology is that…",
+							"choices": [
+								"there is no order",
+								"watches don't exist",
+								"design proves many gods",
+								"natural selection explains apparent design"
+							],
+							"answer": 3,
+							"why": "Darwin offered a non-intentional mechanism."
+						},
+						{
+							"q": "The kalam argument is…",
+							"choices": [
+								"valid, so debate centres on its premises",
+								"invalid",
+								"about morality",
+								"Anselm's"
+							],
+							"answer": 0,
+							"why": "If both premises are true, the conclusion follows."
+						}
+					]
+				},
+				{
+					"id": "evil-and-faith",
+					"title": "Evil, faith and reason",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The problem of evil is the strongest argument against God. Hume's character Philo puts it: is God willing to prevent evil but not able? Then he is impotent. Able but not willing? Then he is malevolent. Both able and willing? Whence then is evil?"
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If God exists, God is all-powerful, all-knowing and wholly good.",
+									"A wholly good being prevents evil as far as it can.",
+									"An all-powerful, all-knowing being can prevent all evil.",
+									"Evil exists."
+								],
+								"conclusion": "God does not exist.",
+								"form": "the logical problem of evil (Mackie, 1955)"
+							},
+							"caption": "Click premise 2. Alvin Plantinga's free will defense (1974) argues a good God might allow evil for a greater good, such as creatures freely choosing the good."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Free will defense",
+									"a world with free creatures who can do wrong may be better than one without"
+								],
+								[
+									"Augustinian theodicy",
+									"evil is a privation, brought in by misused free will"
+								],
+								[
+									"Soul-making theodicy",
+									"John Hick (1966), after Irenaeus: the world is a place to grow into moral maturity"
+								],
+								[
+									"Evidential problem",
+									"William Rowe (1979): even if God and evil are consistent, so much seemingly pointless suffering makes God unlikely"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "How should faith relate to reason? W. K. Clifford held that “it is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.” William James replied (1896) that some living choices must be made before the evidence settles them. Pascal's wager goes further."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "p",
+										"label": "chance that God exists",
+										"min": 0,
+										"max": 1,
+										"step": 0.01,
+										"value": 0.1
+									},
+									{
+										"name": "R",
+										"label": "gain if God exists and you believe",
+										"min": 0,
+										"max": 1000,
+										"step": 10,
+										"value": 1000
+									},
+									{
+										"name": "c",
+										"label": "cost of believing if God doesn't exist",
+										"min": 0,
+										"max": 100,
+										"step": 1,
+										"value": 10
+									}
+								],
+								"outputs": [
+									{
+										"label": "expected value of believing",
+										"expr": "p*R - (1 - p)*c",
+										"digits": 1,
+										"max": 1000
+									},
+									{
+										"label": "expected value of not believing",
+										"expr": "0",
+										"digits": 0,
+										"max": 1000
+									}
+								],
+								"note": "A finite toy version; Pascal himself used an infinite gain."
+							},
+							"caption": "Lower *p* and raise *R*: belief still wins. Critics ask which God to bet on, and whether belief can be chosen at will."
+						},
+						{
+							"t": "note",
+							"text": "Middle paths exist too. Aquinas held that faith and reason cannot truly conflict; Alvin Plantinga argues that belief in God can be rational without argument, as *properly basic*."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The free will defense targets which premise of the logical problem?",
+							"choices": [
+								"Evil exists",
+								"A good being prevents evil as far as it can",
+								"God is all-powerful",
+								"God is all-knowing"
+							],
+							"answer": 1,
+							"why": "A good being might allow evil for the sake of a greater good."
+						},
+						{
+							"q": "The soul-making theodicy, after Irenaeus, says the world is…",
+							"choices": [
+								"an illusion",
+								"the work of an evil god",
+								"a place to grow into moral maturity",
+								"perfect as it is"
+							],
+							"answer": 2,
+							"why": "Challenges make real virtue possible."
+						},
+						{
+							"q": "Clifford's principle says belief should…",
+							"choices": [
+								"follow the heart",
+								"be chosen for its benefits",
+								"rest on authority",
+								"never go beyond sufficient evidence"
+							],
+							"answer": 3,
+							"why": "James replied that some choices can't wait for evidence."
+						}
+					]
+				}
+			]
+		}
+	]
+}

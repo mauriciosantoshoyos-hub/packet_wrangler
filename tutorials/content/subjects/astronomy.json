@@ -1,0 +1,3818 @@
+{
+	"id": "astronomy",
+	"title": "Astronomy",
+	"icon": "✦",
+	"hue": 230,
+	"position": 7,
+	"summary": "From the night sky to the Big Bang: the sky, gravity and light, the solar system, stars, galaxies, cosmology and other worlds.",
+	"tracks": [
+		{
+			"id": "main",
+			"title": "Core path"
+		}
+	],
+	"units": [
+		{
+			"id": "scale",
+			"title": "The scale of the universe",
+			"track": "main",
+			"stage": "The sky",
+			"summary": "From atoms to the observable universe, and light-years.",
+			"lessons": [
+				{
+					"id": "sizes",
+					"title": "From atoms to the cosmos",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Astronomy studies everything beyond Earth’s air. The first hurdle is scale: the sizes it deals with span more than 40 powers of ten."
+						},
+						{
+							"t": "visual",
+							"v": "ScaleOfUniverse",
+							"props": {
+								"start": 0
+							},
+							"caption": "Drag the zoom from 1 m (you) up to 10²⁶ m. Each step up makes things ten times bigger."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Earth",
+									"12,742 km across."
+								],
+								[
+									"Sun",
+									"1.39 million km across, about 109 Earths."
+								],
+								[
+									"AU (astronomical unit)",
+									"the average Earth–Sun distance, about 150 million km."
+								],
+								[
+									"Milky Way",
+									"our galaxy, about 100,000 light-years across."
+								],
+								[
+									"Observable universe",
+									"everything whose light has had time to reach us, about 93 billion light-years across."
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Powers of ten: 10³ is a thousand, 10⁶ a million, 10⁹ a billion. Each +1 in the power is ×10."
+						}
+					],
+					"quiz": [
+						{
+							"q": "About how many Earths would fit side by side across the Sun?",
+							"choices": [
+								"11",
+								"109",
+								"1,000",
+								"333,000"
+							],
+							"answer": 1,
+							"why": "The Sun is about 109 times Earth’s diameter (333,000 is its mass in Earths)."
+						},
+						{
+							"q": "What is 1 AU?",
+							"choices": [
+								"Earth’s diameter",
+								"The average Earth–Sun distance",
+								"The distance light travels in a year",
+								"The Sun’s diameter"
+							],
+							"answer": 1,
+							"why": "The astronomical unit is the average Earth–Sun distance, about 150 million km."
+						},
+						{
+							"q": "Going from 10⁷ m to 10⁹ m makes things how much bigger?",
+							"choices": [
+								"2 times",
+								"20 times",
+								"100 times",
+								"1,000 times"
+							],
+							"answer": 2,
+							"why": "Two powers of ten is 10 × 10 = 100."
+						}
+					]
+				},
+				{
+					"id": "light-years",
+					"title": "Light-years: distance as time",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Nothing is faster than light: 299,792 km per second. So astronomers measure big distances by how long light takes to cross them. A **light-year** is the distance light travels in one year."
+						},
+						{
+							"t": "math",
+							"text": "1 light-year ≈ 9.46 × 10¹² km",
+							"note": "about 9.46 trillion km, or 63,241 AU"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "d",
+										"label": "distance",
+										"unit": "light-years",
+										"min": 0,
+										"max": 100,
+										"step": 0.01,
+										"value": 4.24
+									}
+								],
+								"outputs": [
+									{
+										"label": "in kilometres",
+										"expr": "d*9.461e12",
+										"unit": "km",
+										"digits": 3
+									},
+									{
+										"label": "in AU",
+										"expr": "d*63241",
+										"unit": "AU",
+										"digits": 3
+									}
+								],
+								"note": "Proxima Centauri, the nearest star after the Sun, is 4.24 light-years away."
+							},
+							"caption": "Slide the distance and watch the kilometres pile up."
+						},
+						{
+							"t": "p",
+							"text": "Looking out is looking back in time. We see the Moon as it was 1.3 seconds ago, the Sun 8.3 minutes ago, and the Andromeda Galaxy as it was 2.5 million years ago."
+						},
+						{
+							"t": "note",
+							"text": "A light-year is a distance, not a time, despite the “year” in its name."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does a light-year measure?",
+							"choices": [
+								"Time",
+								"Distance",
+								"Brightness",
+								"Speed"
+							],
+							"answer": 1,
+							"why": "It is the distance light travels in one year."
+						},
+						{
+							"q": "Sunlight reaching you now left the Sun about how long ago?",
+							"choices": [
+								"8 seconds",
+								"8 minutes",
+								"8 hours",
+								"8 years"
+							],
+							"answer": 1,
+							"why": "The Sun is about 8.3 light-minutes away."
+						},
+						{
+							"q": "A galaxy 10 million light-years away is seen…",
+							"choices": [
+								"as it is right now",
+								"as it was 10 million years ago",
+								"as it will be in 10 million years",
+								"only by radio"
+							],
+							"answer": 1,
+							"why": "Its light took 10 million years to reach us."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "sky",
+			"title": "The sky above",
+			"track": "main",
+			"stage": "The sky",
+			"summary": "The celestial sphere, constellations, and how the sky turns.",
+			"lessons": [
+				{
+					"id": "celestial-sphere",
+					"title": "The celestial sphere and constellations",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "To an observer the sky looks like a huge dome with the stars stuck on it. Astronomers use this **celestial sphere** as a map, even though the stars are really at very different distances."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Zenith",
+									"the point straight overhead."
+								],
+								[
+									"Altitude",
+									"angle above the horizon, from 0° to 90° at the zenith."
+								],
+								[
+									"Celestial poles",
+									"the points above Earth’s North and South Poles; the sky turns around them."
+								],
+								[
+									"Celestial equator",
+									"Earth’s equator projected onto the sky."
+								],
+								[
+									"Ecliptic",
+									"the Sun’s yearly path through the stars."
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "A **constellation** is a region of the sky. The International Astronomical Union recognizes 88, with borders that cover the whole sky. Familiar patterns like the Big Dipper are **asterisms**, parts of a constellation (Ursa Major)."
+						},
+						{
+							"t": "note",
+							"text": "Stars in one constellation are usually not neighbours. They only line up from our viewpoint and can lie hundreds of light-years apart in depth."
+						}
+					],
+					"quiz": [
+						{
+							"q": "How many official constellations are there?",
+							"choices": [
+								"12",
+								"48",
+								"88",
+								"110"
+							],
+							"answer": 2,
+							"why": "The IAU recognizes 88 constellations covering the whole sky (Ptolemy listed 48)."
+						},
+						{
+							"q": "Stars in the same constellation are…",
+							"choices": [
+								"always close together in space",
+								"often at very different distances",
+								"all the same age",
+								"members of one cluster"
+							],
+							"answer": 1,
+							"why": "They only appear close because they lie in the same direction."
+						},
+						{
+							"q": "What is the ecliptic?",
+							"choices": [
+								"Earth’s equator on the sky",
+								"The Sun’s yearly path through the stars",
+								"The horizon",
+								"The band of the Milky Way"
+							],
+							"answer": 1,
+							"why": "As Earth orbits, the Sun seems to move along the ecliptic."
+						}
+					]
+				},
+				{
+					"id": "daily-motion",
+					"title": "Daily and yearly motion",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Earth spins once a day from west to east, so the whole sky seems to turn from east to west, about 15° per hour, around the celestial poles. Polaris lies less than 1° from the north celestial pole, so it hardly moves."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									24
+								],
+								"y": [
+									-90,
+									90
+								],
+								"xLabel": "hours (star highest at 12)",
+								"yLabel": "altitude (°)",
+								"fns": [
+									{
+										"expr": "asin(sin(L*pi/180)*sin(D*pi/180) + cos(L*pi/180)*cos(D*pi/180)*cos((x-12)*pi/12))*180/pi",
+										"label": "star’s altitude"
+									},
+									{
+										"expr": "0",
+										"label": "horizon"
+									}
+								],
+								"params": [
+									{
+										"name": "L",
+										"label": "your latitude (°N)",
+										"min": 0,
+										"max": 90,
+										"step": 1,
+										"value": 40
+									},
+									{
+										"name": "D",
+										"label": "star’s declination (°)",
+										"min": -90,
+										"max": 90,
+										"step": 1,
+										"value": 20
+									}
+								]
+							},
+							"caption": "Below 0° the star has set. At latitude 40°, set the declination above 50°: the star never sets (it is circumpolar)."
+						},
+						{
+							"t": "p",
+							"text": "Earth also orbits the Sun, so the Sun appears to drift east along the ecliptic by about 1° a day. The stars behind the Sun are hidden in daylight, which is why the night sky changes with the seasons."
+						},
+						{
+							"t": "note",
+							"text": "A star rises about 4 minutes earlier each night: one spin relative to the stars (a sidereal day) takes 23 h 56 min, while a solar day takes 24 h."
+						}
+					],
+					"quiz": [
+						{
+							"q": "How fast does the sky seem to turn?",
+							"choices": [
+								"About 1° per hour",
+								"About 15° per hour",
+								"About 30° per hour",
+								"About 360° per hour"
+							],
+							"answer": 1,
+							"why": "360° in 24 hours is 15° per hour."
+						},
+						{
+							"q": "At latitude 40° N, which star never sets?",
+							"choices": [
+								"Declination +60°",
+								"Declination +30°",
+								"Declination 0°",
+								"Declination −30°"
+							],
+							"answer": 0,
+							"why": "Stars with declination above 90° − 40° = 50° stay above the horizon."
+						},
+						{
+							"q": "Why do we see different constellations in winter and summer?",
+							"choices": [
+								"The stars orbit Earth",
+								"As Earth orbits, the Sun lies in front of different stars",
+								"Earth’s tilt flips each season",
+								"The Moon blocks some stars"
+							],
+							"answer": 1,
+							"why": "The stars behind the Sun are lost in daylight, and that changes through the year."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "seasons",
+			"title": "Seasons",
+			"track": "main",
+			"stage": "The sky",
+			"summary": "Why Earth’s tilt, not its distance, makes the seasons.",
+			"lessons": [
+				{
+					"id": "seasons",
+					"title": "Why we have seasons",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Earth’s axis is tilted 23.4° to its orbit and keeps pointing the same way in space. For half the year the Northern Hemisphere leans toward the Sun: the Sun climbs higher, days are longer and sunlight hits the ground more directly. That is summer."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									365
+								],
+								"y": [
+									0,
+									90
+								],
+								"xLabel": "day of the year",
+								"yLabel": "noon Sun altitude (°)",
+								"fns": [
+									{
+										"expr": "90 - abs(L - 23.44*sin(2*pi*(x-80)/365.25))",
+										"label": "height of the noon Sun"
+									}
+								],
+								"params": [
+									{
+										"name": "L",
+										"label": "your latitude (°N)",
+										"min": 0,
+										"max": 66,
+										"step": 1,
+										"value": 40
+									}
+								]
+							},
+							"caption": "Slide your latitude. The noon Sun is highest near day 172 (June solstice) and lowest near day 355 (December solstice)."
+						},
+						{
+							"t": "list",
+							"items": [
+								"**Solstices** (about June 21 and December 21): the noon Sun is at its highest or lowest; longest and shortest days.",
+								"**Equinoxes** (about March 20 and September 22): day and night are roughly equal everywhere."
+							]
+						},
+						{
+							"t": "note",
+							"text": "Distance is not the cause. Earth is closest to the Sun in early January, during northern winter, and the two hemispheres have opposite seasons."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What mainly causes the seasons?",
+							"choices": [
+								"Changing distance from the Sun",
+								"The tilt of Earth’s axis",
+								"Changes in the Sun’s output",
+								"The Moon’s pull"
+							],
+							"answer": 1,
+							"why": "The tilt changes how high the Sun climbs and how long days last."
+						},
+						{
+							"q": "When is Earth closest to the Sun?",
+							"choices": [
+								"Early January",
+								"Late June",
+								"March",
+								"September"
+							],
+							"answer": 0,
+							"why": "Perihelion is in early January, in northern winter."
+						},
+						{
+							"q": "What happens at an equinox?",
+							"choices": [
+								"The Sun is overhead at the North Pole",
+								"Day and night are roughly equal everywhere",
+								"It is the longest day",
+								"The Sun does not rise"
+							],
+							"answer": 1,
+							"why": "The Sun is over the equator, so day and night are about 12 hours each."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "moon",
+			"title": "The Moon and eclipses",
+			"track": "main",
+			"stage": "The sky",
+			"summary": "Moon phases, and why eclipses happen only sometimes.",
+			"lessons": [
+				{
+					"id": "moon-phases",
+					"title": "Phases of the Moon",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The Moon shines by reflected sunlight. Half of it is always lit; the **phase** is how much of that lit half faces us. A full cycle of phases takes 29.5 days."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									29.53
+								],
+								"y": [
+									0,
+									1.05
+								],
+								"xLabel": "days since new moon",
+								"yLabel": "fraction lit",
+								"fns": [
+									{
+										"expr": "(1 - cos(2*pi*x/29.53))/2",
+										"label": "lit fraction"
+									}
+								],
+								"points": [
+									{
+										"x": 0,
+										"y": 0,
+										"label": "new"
+									},
+									{
+										"x": 7.38,
+										"y": 0.5,
+										"label": "first quarter"
+									},
+									{
+										"x": 14.77,
+										"y": 1,
+										"label": "full"
+									},
+									{
+										"x": 22.15,
+										"y": 0.5,
+										"label": "last quarter"
+									}
+								]
+							},
+							"caption": "Follow the curve: it waxes to full by day 15, then wanes. The “quarter” moons are half lit."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"New moon",
+								"Waxing crescent",
+								"First quarter",
+								"Waxing gibbous",
+								"Full moon",
+								"Waning gibbous",
+								"Last quarter",
+								"Waning crescent"
+							]
+						},
+						{
+							"t": "p",
+							"text": "The Moon spins once per orbit (27.3 days relative to the stars), so the same face always points at Earth. This is called **tidal locking**."
+						},
+						{
+							"t": "note",
+							"text": "Phases are not caused by Earth’s shadow. That is a lunar eclipse, and it only happens at full moon."
+						}
+					],
+					"quiz": [
+						{
+							"q": "At full moon, where is the Moon?",
+							"choices": [
+								"Between Earth and the Sun",
+								"On the far side of Earth from the Sun",
+								"At a right angle to the Sun",
+								"Inside Earth’s shadow every time"
+							],
+							"answer": 1,
+							"why": "We then see its whole sunlit face."
+						},
+						{
+							"q": "How long does one cycle of phases take?",
+							"choices": [
+								"7 days",
+								"27.3 days",
+								"29.5 days",
+								"365 days"
+							],
+							"answer": 2,
+							"why": "The phase cycle is 29.5 days; 27.3 days is the orbit relative to the stars."
+						},
+						{
+							"q": "Why do we always see the same side of the Moon?",
+							"choices": [
+								"It does not rotate",
+								"It rotates once per orbit",
+								"Earth’s rotation hides the other side",
+								"The far side is always dark"
+							],
+							"answer": 1,
+							"why": "Spinning once per orbit keeps one face toward Earth (the far side does get sunlight)."
+						}
+					]
+				},
+				{
+					"id": "eclipses",
+					"title": "Eclipses",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In a **solar eclipse** the Moon passes between the Sun and Earth and its shadow falls on Earth; this can only happen at new moon. In a **lunar eclipse** Earth’s shadow falls on the Moon, at full moon, seen from the whole night side of Earth."
+						},
+						{
+							"t": "p",
+							"text": "The Sun is about 400 times wider than the Moon and about 400 times farther away, so the two look almost the same size. The Moon’s distance varies, so sometimes it covers the Sun completely (total) and sometimes leaves a ring (annular)."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "dm",
+										"label": "Moon distance",
+										"unit": "km",
+										"min": 356000,
+										"max": 407000,
+										"step": 500,
+										"value": 384400
+									},
+									{
+										"name": "ds",
+										"label": "Sun distance",
+										"unit": "million km",
+										"min": 147.1,
+										"max": 152.1,
+										"step": 0.1,
+										"value": 149.6
+									}
+								],
+								"outputs": [
+									{
+										"label": "Moon’s apparent size",
+										"expr": "2*atan(1737.4/dm)*180/pi*60",
+										"unit": "arcmin",
+										"digits": 3,
+										"max": 35
+									},
+									{
+										"label": "Sun’s apparent size",
+										"expr": "2*atan(695700/(ds*1e6))*180/pi*60",
+										"unit": "arcmin",
+										"digits": 3,
+										"max": 35
+									},
+									{
+										"label": "Moon ÷ Sun",
+										"expr": "atan(1737.4/dm)/atan(695700/(ds*1e6))",
+										"digits": 3,
+										"max": 1.2
+									}
+								],
+								"note": "Above 1, a total eclipse is possible; below 1, it is annular."
+							},
+							"caption": "Move the Moon to its closest (356,000 km) and farthest (407,000 km) and watch the ratio cross 1."
+						},
+						{
+							"t": "p",
+							"text": "Eclipses don’t happen every month because the Moon’s orbit is tilted about 5° to Earth’s. Usually the new or full moon passes above or below the Sun–Earth line; eclipses come in “eclipse seasons” about every six months."
+						},
+						{
+							"t": "note",
+							"text": "Never look at the Sun, even when mostly eclipsed, without certified eclipse glasses (ISO 12312-2). Only during totality is it safe with bare eyes. In a lunar eclipse the Moon turns red because Earth’s air bends reddish sunlight into the shadow."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A solar eclipse can only happen at…",
+							"choices": [
+								"full moon",
+								"new moon",
+								"first quarter",
+								"any phase"
+							],
+							"answer": 1,
+							"why": "Only then is the Moon between the Sun and Earth."
+						},
+						{
+							"q": "Why isn’t there an eclipse every month?",
+							"choices": [
+								"The Moon’s orbit is tilted about 5°",
+								"The Moon is too small",
+								"The Sun is too bright",
+								"Earth’s axis is tilted 23.4°"
+							],
+							"answer": 0,
+							"why": "The Moon usually passes above or below the Sun–Earth line."
+						},
+						{
+							"q": "When is a solar eclipse annular?",
+							"choices": [
+								"When the Moon is far away and looks smaller than the Sun",
+								"When Earth’s shadow turns red",
+								"When the Moon is at its closest",
+								"When clouds cover the Sun"
+							],
+							"answer": 0,
+							"why": "A smaller-looking Moon leaves a ring of Sun showing."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "history",
+			"title": "History of astronomy",
+			"track": "main",
+			"stage": "The sky",
+			"summary": "From Babylonian records to Newton: how we learned Earth orbits the Sun.",
+			"lessons": [
+				{
+					"id": "ancient-astronomy",
+					"title": "Ancient sky-watchers to Ptolemy",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "People tracked the sky for calendars, farming and navigation long before telescopes. Babylonian astronomers kept careful records; Greek thinkers built geometric models of the heavens."
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Early astronomy",
+								"events": [
+									{
+										"year": -650,
+										"label": "Babylonian astronomical diaries",
+										"detail": "The oldest surviving nightly records of the sky date from about 650 BC; such records let Babylonians predict lunar eclipses."
+									},
+									{
+										"year": -350,
+										"label": "Aristotle: Earth is a sphere",
+										"detail": "Earth’s shadow on the Moon during lunar eclipses is always round."
+									},
+									{
+										"year": -270,
+										"label": "Aristarchus: Sun at the centre",
+										"detail": "Aristarchus of Samos proposed that Earth orbits the Sun, which he judged much larger than Earth."
+									},
+									{
+										"year": -240,
+										"label": "Eratosthenes measures Earth",
+										"detail": "Comparing noon shadows at two Egyptian cities, he estimated Earth’s circumference."
+									},
+									{
+										"year": -130,
+										"label": "Hipparchus",
+										"detail": "Compiled a star catalogue and discovered precession, the slow wobble of Earth’s axis."
+									},
+									{
+										"year": 150,
+										"label": "Ptolemy’s Almagest",
+										"detail": "An Earth-centred model with epicycles that predicted planet positions well enough to be used for about 1,400 years."
+									},
+									{
+										"year": 964,
+										"label": "Al-Sufi’s Book of Fixed Stars",
+										"detail": "Updated Ptolemy’s star catalogue and gave the first known description of the Andromeda Galaxy, as a “small cloud”."
+									},
+									{
+										"year": 1054,
+										"label": "A “guest star”",
+										"detail": "Chinese astronomers recorded a supernova; its remains are the Crab Nebula."
+									}
+								]
+							},
+							"caption": "Click each event to read what it added."
+						},
+						{
+							"t": "p",
+							"text": "Ptolemy’s model put Earth at the centre. Planets sometimes seem to loop backwards against the stars (**retrograde motion**), so each planet rode a small circle, an **epicycle**, carried around a larger one."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What did Aristotle use as evidence that Earth is round?",
+							"choices": [
+								"Its round shadow on the Moon",
+								"Photos from space",
+								"The Sun rising in the east",
+								"The phases of Venus"
+							],
+							"answer": 0,
+							"why": "Only a sphere always casts a round shadow."
+						},
+						{
+							"q": "Ptolemy’s epicycles were meant to explain…",
+							"choices": [
+								"the seasons",
+								"retrograde motion of planets",
+								"Moon phases",
+								"eclipses"
+							],
+							"answer": 1,
+							"why": "Circles on circles let planets loop backwards."
+						},
+						{
+							"q": "Who proposed a Sun-centred system in ancient Greece?",
+							"choices": [
+								"Aristarchus",
+								"Ptolemy",
+								"Aristotle",
+								"Hipparchus"
+							],
+							"answer": 0,
+							"why": "Aristarchus of Samos, around 270 BC."
+						}
+					]
+				},
+				{
+					"id": "copernican-revolution",
+					"title": "Copernicus to Newton",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In 1543 Copernicus put the Sun at the centre. Retrograde motion became simple: Earth, on a faster inner orbit, overtakes Mars, so Mars seems to slide backward for a while."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-8,
+									8
+								],
+								"y": [
+									-110,
+									110
+								],
+								"xLabel": "months from opposition",
+								"yLabel": "direction of Mars (°)",
+								"fns": [
+									{
+										"expr": "atan2(1.524*sin(2*pi*x/(12*1.881)) - sin(2*pi*x/12), 1.524*cos(2*pi*x/(12*1.881)) - cos(2*pi*x/12))*180/pi",
+										"label": "Mars against the stars"
+									}
+								]
+							},
+							"caption": "Mars normally drifts one way (the curve rises). Around month 0, as Earth overtakes it, the curve dips: retrograde motion. (Circular orbits, for simplicity.)"
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "The Copernican revolution",
+								"events": [
+									{
+										"year": 1543,
+										"label": "Copernicus publishes",
+										"detail": "On the Revolutions of the Heavenly Spheres puts the Sun at the centre."
+									},
+									{
+										"year": 1572,
+										"label": "Tycho’s new star",
+										"detail": "Tycho Brahe showed a new star (a supernova) lay far beyond the Moon: the heavens can change."
+									},
+									{
+										"year": 1609,
+										"label": "Kepler’s first two laws",
+										"detail": "Using Tycho’s precise data on Mars, Kepler found that orbits are ellipses."
+									},
+									{
+										"year": 1610,
+										"label": "Galileo’s telescope",
+										"detail": "He saw four moons orbiting Jupiter and, later that year, Venus showing a full set of phases, which Ptolemy’s model cannot produce."
+									},
+									{
+										"year": 1619,
+										"label": "Kepler’s third law",
+										"detail": "Links each planet’s orbital period to its distance from the Sun."
+									},
+									{
+										"year": 1687,
+										"label": "Newton’s Principia",
+										"detail": "One law of gravity explains falling objects, the Moon and the planets."
+									},
+									{
+										"year": 1781,
+										"label": "Herschel finds Uranus",
+										"detail": "The first planet discovered with a telescope."
+									},
+									{
+										"year": 1838,
+										"label": "First star distance",
+										"detail": "Friedrich Bessel measured the parallax of the star 61 Cygni."
+									},
+									{
+										"year": 1846,
+										"label": "Neptune found",
+										"detail": "Predicted by Le Verrier from Uranus’s wobbles, then spotted by Galle."
+									}
+								]
+							},
+							"caption": "Click through the events in order."
+						},
+						{
+							"t": "note",
+							"text": "Tycho measured positions to about 1 to 2 arcminutes, without a telescope. That precision let Kepler see that circles did not fit."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In the Sun-centred model, why does Mars sometimes go backward?",
+							"choices": [
+								"Mars reverses its orbit",
+								"Earth overtakes Mars on its faster inner orbit",
+								"Mars rides an epicycle",
+								"Mars’s moons pull it"
+							],
+							"answer": 1,
+							"why": "Passing a slower planet makes it seem to drift backward."
+						},
+						{
+							"q": "Which observation by Galileo ruled out Ptolemy’s model?",
+							"choices": [
+								"Venus showing a full set of phases",
+								"The Sun rising in the east",
+								"Stars twinkling",
+								"The Moon having phases"
+							],
+							"answer": 0,
+							"why": "Full phases need Venus to go around the Sun."
+						},
+						{
+							"q": "Whose observations did Kepler use to find his laws?",
+							"choices": [
+								"Tycho Brahe’s",
+								"Galileo’s",
+								"Newton’s",
+								"Ptolemy’s"
+							],
+							"answer": 0,
+							"why": "Tycho’s precise naked-eye data on Mars."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "gravity",
+			"title": "Gravity and orbits",
+			"track": "main",
+			"stage": "Gravity and light",
+			"summary": "Kepler’s three laws and Newton’s gravity.",
+			"lessons": [
+				{
+					"id": "keplers-laws",
+					"title": "Kepler’s laws",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "From Tycho’s Mars data, Kepler found three rules that every planet follows."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Orbits are **ellipses**, with the Sun at one focus.",
+								"A line from the Sun to a planet sweeps out **equal areas in equal times**: planets move faster when closer.",
+								"The square of the period is proportional to the cube of the average distance: T² = a³ (T in years, a in AU, around the Sun)."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Orbit",
+							"props": {
+								"e": 0.5,
+								"showAreas": true
+							},
+							"caption": "Watch the planet speed up near the star; the shaded slices take equal time and have equal area. Slide e to 0 for a circle."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Eccentricity e",
+									"how stretched an orbit is: 0 is a circle. Earth 0.017, Mars 0.093, Mercury 0.206."
+								],
+								[
+									"Semi-major axis a",
+									"half the long axis of the ellipse: the planet’s average distance."
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Where in its orbit does a planet move fastest?",
+							"choices": [
+								"Farthest from the Sun",
+								"Closest to the Sun",
+								"Same speed everywhere",
+								"Halfway out"
+							],
+							"answer": 1,
+							"why": "Equal areas in equal times means faster when closer."
+						},
+						{
+							"q": "A planet orbits the Sun at 4 AU. What is its period?",
+							"choices": [
+								"4 years",
+								"8 years",
+								"16 years",
+								"64 years"
+							],
+							"answer": 1,
+							"why": "T² = 4³ = 64, so T = 8 years."
+						},
+						{
+							"q": "Earth’s eccentricity is 0.017. Its orbit is…",
+							"choices": [
+								"nearly circular",
+								"very stretched",
+								"tilted 17°",
+								"backwards"
+							],
+							"answer": 0,
+							"why": "An eccentricity near 0 is almost a circle."
+						}
+					]
+				},
+				{
+					"id": "newtons-gravity",
+					"title": "Newton’s gravity",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Newton showed that one force explains both a falling apple and the orbiting Moon. Every mass pulls on every other mass."
+						},
+						{
+							"t": "math",
+							"text": "F = G·m₁·m₂ / r²",
+							"note": "G = 6.674 × 10⁻¹¹ N·m²/kg². Double the distance and the force drops to a quarter."
+						},
+						{
+							"t": "p",
+							"text": "An orbit is falling while moving sideways fast enough to keep missing. Newton’s version of Kepler’s third law adds the central mass M, so we can weigh a star or planet by timing what orbits it."
+						},
+						{
+							"t": "math",
+							"text": "T² = a³ / M",
+							"note": "T in years, a in AU, M in solar masses"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "a",
+										"label": "orbit size",
+										"unit": "AU",
+										"min": 0.1,
+										"max": 40,
+										"step": 0.01,
+										"value": 1
+									},
+									{
+										"name": "M",
+										"label": "star’s mass",
+										"unit": "Suns",
+										"min": 0.1,
+										"max": 10,
+										"step": 0.1,
+										"value": 1
+									}
+								],
+								"outputs": [
+									{
+										"label": "period",
+										"expr": "sqrt(a^3/M)",
+										"unit": "years",
+										"digits": 3
+									},
+									{
+										"label": "orbital speed",
+										"expr": "29.78*sqrt(M/a)",
+										"unit": "km/s",
+										"digits": 3,
+										"max": 100
+									}
+								],
+								"note": "Earth: 1 AU, 1 year, 29.8 km/s."
+							},
+							"caption": "Try Jupiter: set a = 5.2 AU and get about 11.9 years. Then make the star heavier and watch the year shrink."
+						}
+					],
+					"quiz": [
+						{
+							"q": "If the distance between two masses triples, the force becomes…",
+							"choices": [
+								"1/3 as strong",
+								"1/9 as strong",
+								"3 times stronger",
+								"9 times stronger"
+							],
+							"answer": 1,
+							"why": "Gravity goes as 1/r², and 3² = 9."
+						},
+						{
+							"q": "A planet orbits a 4-solar-mass star at 1 AU. Its period is…",
+							"choices": [
+								"4 years",
+								"2 years",
+								"1 year",
+								"0.5 years"
+							],
+							"answer": 3,
+							"why": "T = √(1³/4) = 0.5 years."
+						},
+						{
+							"q": "Why doesn’t the International Space Station fall to Earth?",
+							"choices": [
+								"There is no gravity up there",
+								"It is falling, but moving sideways fast enough to keep missing",
+								"Its engines hold it up",
+								"Earth’s magnetic field supports it"
+							],
+							"answer": 1,
+							"why": "Gravity there is still about 90% of surface gravity; orbit is free fall."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "light",
+			"title": "Light and telescopes",
+			"track": "main",
+			"stage": "Gravity and light",
+			"summary": "The electromagnetic spectrum and the telescopes that collect it.",
+			"lessons": [
+				{
+					"id": "light",
+					"title": "Light, our messenger",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Almost everything we know about the universe arrives as light. Light is an electromagnetic wave, and its wavelength sets its type. Visible light is a thin slice, from about 400 to 700 nm."
+						},
+						{
+							"t": "visual",
+							"v": "EmSpectrum",
+							"props": {
+								"wavelength": 5.5e-7
+							},
+							"caption": "Slide from radio to gamma rays. Shorter wavelength means higher frequency and more energy per photon."
+						},
+						{
+							"t": "math",
+							"text": "c = λ · f   and   E = h · f",
+							"note": "c = 299,792 km/s; h is Planck’s constant"
+						},
+						{
+							"t": "p",
+							"text": "Earth’s air lets through visible light and most radio waves but blocks gamma rays, X-rays, most ultraviolet and much of the infrared. To see those, telescopes go to space."
+						},
+						{
+							"t": "list",
+							"items": [
+								"**Radio and microwave:** cold gas, pulsars, the afterglow of the Big Bang.",
+								"**Infrared:** cool objects and stars forming inside dust clouds.",
+								"**Visible:** stars and the gas they light up.",
+								"**Ultraviolet and X-ray:** very hot gas, such as near black holes.",
+								"**Gamma rays:** the most violent explosions."
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which carries the most energy per photon?",
+							"choices": [
+								"Radio",
+								"Infrared",
+								"Visible",
+								"X-ray"
+							],
+							"answer": 3,
+							"why": "Shorter wavelength means more energy; X-rays are shortest here."
+						},
+						{
+							"q": "Which light reaches the ground easily?",
+							"choices": [
+								"X-rays",
+								"Visible and radio",
+								"Ultraviolet",
+								"Gamma rays"
+							],
+							"answer": 1,
+							"why": "The atmosphere has windows for visible light and radio."
+						},
+						{
+							"q": "If a wave’s wavelength doubles, its frequency…",
+							"choices": [
+								"doubles",
+								"halves",
+								"stays the same",
+								"quadruples"
+							],
+							"answer": 1,
+							"why": "c = λf is fixed, so f halves."
+						}
+					]
+				},
+				{
+					"id": "telescopes",
+					"title": "Telescopes",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A telescope does two jobs: it gathers light, to see fainter things, and it resolves detail. Both improve with a bigger **aperture** D. Collecting area grows as D², so twice the width gathers four times the light."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "D",
+										"label": "aperture",
+										"unit": "cm",
+										"min": 1,
+										"max": 1000,
+										"step": 1,
+										"value": 10
+									},
+									{
+										"name": "w",
+										"label": "wavelength",
+										"unit": "nm",
+										"min": 300,
+										"max": 1000,
+										"step": 10,
+										"value": 550
+									}
+								],
+								"outputs": [
+									{
+										"label": "sharpest detail",
+										"expr": "0.025164*w/D",
+										"unit": "arcsec",
+										"digits": 3,
+										"max": 5
+									},
+									{
+										"label": "light gathered vs your eye",
+										"expr": "(D*10/7)^2",
+										"unit": "×",
+										"digits": 3
+									}
+								],
+								"note": "Hubble’s mirror is 240 cm; JWST’s is 650 cm. The air blurs ground views to about 1″ unless corrected."
+							},
+							"caption": "Double the aperture: detail gets twice as fine and light gathered grows four times."
+						},
+						{
+							"t": "math",
+							"text": "θ ≈ 1.22 · λ / D",
+							"note": "smallest resolvable angle, in radians"
+						},
+						{
+							"t": "p",
+							"text": "Radio waves are long, so radio telescopes need huge dishes. Linking dishes far apart (**interferometry**) gives the sharpness of one giant dish; the Event Horizon Telescope used an Earth-sized network to image black holes."
+						},
+						{
+							"t": "p",
+							"text": "Space telescopes escape the air’s blur and absorption. Hubble (1990) sees ultraviolet, visible and near-infrared light; JWST (2021) sees infrared from about 1.5 million km beyond Earth."
+						},
+						{
+							"t": "note",
+							"text": "Aperture matters more than magnification. A bigger mirror shows more; extra magnification only enlarges the blur."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Doubling a telescope’s aperture gathers how much more light?",
+							"choices": [
+								"2 times",
+								"4 times",
+								"8 times",
+								"The same"
+							],
+							"answer": 1,
+							"why": "Area grows as D², and 2² = 4."
+						},
+						{
+							"q": "Why are radio telescopes so big?",
+							"choices": [
+								"Radio waves are long, so sharp images need wide apertures",
+								"Radio sources are bright",
+								"To block noise",
+								"To keep them cool"
+							],
+							"answer": 0,
+							"why": "Resolution depends on λ/D, and λ is large for radio."
+						},
+						{
+							"q": "Why does JWST observe infrared from space?",
+							"choices": [
+								"Earth’s air absorbs much infrared and glows in it",
+								"It is closer to the stars",
+								"There is no gravity there",
+								"It is cheaper"
+							],
+							"answer": 0,
+							"why": "Above the air it avoids absorption and the air’s warm infrared glow."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "spectra",
+			"title": "Spectra: what light tells us",
+			"track": "main",
+			"stage": "Gravity and light",
+			"summary": "Spectral lines reveal what stars are made of and how they move.",
+			"lessons": [
+				{
+					"id": "atoms-and-spectra",
+					"title": "Atoms and spectral lines",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Spread starlight into a rainbow, a **spectrum**, and it shows dark or bright lines. Electrons in atoms can only have certain energies. Dropping to a lower level emits a photon of exact energy; absorbing that photon lifts the electron back up."
+						},
+						{
+							"t": "visual",
+							"v": "EnergyLevels",
+							"props": {
+								"upper": 3,
+								"lower": 2
+							},
+							"caption": "Pick 3 → 2 for hydrogen’s red H-alpha line (656 nm). Try jumps down to level 1: they land in the ultraviolet (Lyman series)."
+						},
+						{
+							"t": "math",
+							"text": "Eₙ = −13.6 eV / n²",
+							"note": "energy levels of hydrogen"
+						},
+						{
+							"t": "list",
+							"items": [
+								"**Continuous spectrum:** a hot, dense object glows at all colours.",
+								"**Emission lines:** a hot, thin gas glows only at its own wavelengths.",
+								"**Absorption lines:** cooler gas in front of a hot source removes those same wavelengths."
+							]
+						},
+						{
+							"t": "p",
+							"text": "Lines are fingerprints: each element has its own pattern, so spectra tell us what stars are made of. Helium was discovered in the Sun’s spectrum in 1868, decades before it was found on Earth (1895)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Dark lines in a star’s spectrum come from…",
+							"choices": [
+								"cooler gas absorbing specific wavelengths",
+								"dust in the telescope",
+								"the star emitting extra light",
+								"a scratched lens"
+							],
+							"answer": 0,
+							"why": "Atoms in the star’s outer layers absorb their own wavelengths."
+						},
+						{
+							"q": "A hydrogen electron drops from n = 2 to n = 1. The photon is…",
+							"choices": [
+								"radio",
+								"infrared",
+								"ultraviolet",
+								"red light"
+							],
+							"answer": 2,
+							"why": "That is Lyman-alpha at 121.6 nm."
+						},
+						{
+							"q": "Where was helium first discovered?",
+							"choices": [
+								"In a lab",
+								"In the Sun’s spectrum",
+								"On the Moon",
+								"In a meteorite"
+							],
+							"answer": 1,
+							"why": "Its unknown yellow line showed up in sunlight in 1868."
+						}
+					]
+				},
+				{
+					"id": "doppler",
+					"title": "The Doppler shift",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "When a light source moves away, its waves are stretched: lines shift to longer, redder wavelengths (**redshift**). Moving toward us, they shift bluer (**blueshift**). The size of the shift gives the speed along our line of sight."
+						},
+						{
+							"t": "math",
+							"text": "v = c · Δλ / λ₀",
+							"note": "for speeds much less than c; λ₀ is the rest wavelength"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "v",
+										"label": "speed (+ away, − toward)",
+										"unit": "km/s",
+										"min": -3000,
+										"max": 3000,
+										"step": 10,
+										"value": 100
+									},
+									{
+										"name": "l0",
+										"label": "rest wavelength",
+										"unit": "nm",
+										"min": 400,
+										"max": 700,
+										"step": 0.1,
+										"value": 656.3
+									}
+								],
+								"outputs": [
+									{
+										"label": "observed wavelength",
+										"expr": "l0*(1 + v/299792)",
+										"unit": "nm",
+										"digits": 5
+									},
+									{
+										"label": "shift",
+										"expr": "l0*v/299792",
+										"unit": "nm",
+										"digits": 3
+									}
+								],
+								"note": "H-alpha rests at 656.3 nm."
+							},
+							"caption": "Make v negative to see a blueshift. Even 3,000 km/s moves H-alpha only about 6.6 nm."
+						},
+						{
+							"t": "p",
+							"text": "Doppler shifts reveal stars orbiting each other, galaxies spinning, planets tugging on their stars and the expansion of the universe."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A line appears at a longer wavelength than normal. The source is…",
+							"choices": [
+								"approaching",
+								"moving away",
+								"hotter",
+								"larger"
+							],
+							"answer": 1,
+							"why": "Longer wavelength is a redshift: motion away."
+						},
+						{
+							"q": "The Doppler shift measures motion…",
+							"choices": [
+								"along our line of sight",
+								"across the sky",
+								"in all directions equally",
+								"only for planets"
+							],
+							"answer": 0,
+							"why": "Only motion toward or away changes the wavelength."
+						},
+						{
+							"q": "H-alpha (656.3 nm) is seen at 656.4 nm. The speed is about…",
+							"choices": [
+								"46 km/s away",
+								"46 km/s toward",
+								"4,600 km/s away",
+								"0.1 km/s away"
+							],
+							"answer": 0,
+							"why": "v = 299,792 × 0.1/656.3 ≈ 46 km/s, and longer means away."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "planets",
+			"title": "The planets",
+			"track": "main",
+			"stage": "The solar system",
+			"summary": "A tour of the rocky planets and the giants.",
+			"lessons": [
+				{
+					"id": "rocky-planets",
+					"title": "The rocky planets",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The four inner planets, Mercury, Venus, Earth and Mars, are small, dense and rocky, with few or no moons."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Mercury (0.39 AU)",
+									"smallest planet, almost no atmosphere; about 430 °C by day and −180 °C at night."
+								],
+								[
+									"Venus (0.72 AU)",
+									"thick carbon-dioxide air and a 465 °C surface, the hottest planet; it spins slowly backwards."
+								],
+								[
+									"Earth (1 AU)",
+									"liquid water on the surface, and life."
+								],
+								[
+									"Mars (1.52 AU)",
+									"thin CO₂ air, a cold desert with polar ice caps and Olympus Mons, the largest volcano known; two small moons."
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "M",
+										"label": "mass",
+										"unit": "Earths",
+										"min": 0.01,
+										"max": 2,
+										"step": 0.001,
+										"value": 0.107
+									},
+									{
+										"name": "R",
+										"label": "radius",
+										"unit": "Earths",
+										"min": 0.2,
+										"max": 2,
+										"step": 0.001,
+										"value": 0.532
+									}
+								],
+								"outputs": [
+									{
+										"label": "surface gravity",
+										"expr": "9.81*M/R^2",
+										"unit": "m/s²",
+										"digits": 3,
+										"max": 30
+									},
+									{
+										"label": "you would weigh",
+										"expr": "100*M/R^2",
+										"unit": "% of Earth weight",
+										"digits": 3
+									}
+								],
+								"note": "Mercury 0.055 and 0.383; Venus 0.815 and 0.949; Mars 0.107 and 0.532."
+							},
+							"caption": "It starts on Mars (about 3.7 m/s²). Halve the radius at the same mass: gravity grows four times."
+						},
+						{
+							"t": "note",
+							"text": "Venus is hotter than Mercury though farther from the Sun: its thick CO₂ air traps heat (a runaway greenhouse)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which planet has the hottest surface?",
+							"choices": [
+								"Mercury",
+								"Venus",
+								"Mars",
+								"Earth"
+							],
+							"answer": 1,
+							"why": "Venus’s greenhouse atmosphere keeps it near 465 °C."
+						},
+						{
+							"q": "A planet with Earth’s mass but half its radius has surface gravity…",
+							"choices": [
+								"half of Earth’s",
+								"the same as Earth’s",
+								"twice Earth’s",
+								"four times Earth’s"
+							],
+							"answer": 3,
+							"why": "g ∝ M/R², and (1/2)² = 1/4."
+						},
+						{
+							"q": "What do the rocky planets share?",
+							"choices": [
+								"Small size, high density and solid surfaces",
+								"Bright rings",
+								"Mostly hydrogen and helium",
+								"Dozens of moons"
+							],
+							"answer": 0,
+							"why": "They formed from rock and metal near the Sun."
+						}
+					]
+				},
+				{
+					"id": "giant-planets",
+					"title": "The giant planets",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Beyond the asteroid belt orbit the giants. **Jupiter** and **Saturn** are gas giants, mostly hydrogen and helium. **Uranus** and **Neptune** are ice giants, with more water, ammonia and methane beneath their hydrogen–helium air. All four have rings and many moons."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Jupiter (5.2 AU)",
+									"largest planet, 318 Earth masses; its Great Red Spot is a storm wider than Earth."
+								],
+								[
+									"Saturn (9.5 AU)",
+									"bright rings of ice; less dense than water."
+								],
+								[
+									"Uranus (19.2 AU)",
+									"tipped about 98°, so it rolls around the Sun on its side."
+								],
+								[
+									"Neptune (30.1 AU)",
+									"the strongest winds measured on any planet, over 2,000 km/h."
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "M",
+										"label": "mass",
+										"unit": "Earths",
+										"min": 0.1,
+										"max": 400,
+										"step": 0.1,
+										"value": 95.2
+									},
+									{
+										"name": "R",
+										"label": "radius",
+										"unit": "Earths",
+										"min": 0.3,
+										"max": 12,
+										"step": 0.01,
+										"value": 9.14
+									}
+								],
+								"outputs": [
+									{
+										"label": "average density",
+										"expr": "5.51*M/R^3",
+										"unit": "g/cm³",
+										"digits": 3,
+										"max": 6
+									}
+								],
+								"note": "Water is 1 g/cm³; Earth is 5.51."
+							},
+							"caption": "Saturn starts at about 0.69 g/cm³, less than water. Try Jupiter: 317.8 Earths and 10.97 radii."
+						},
+						{
+							"t": "p",
+							"text": "Some moons may suit life better than any planet but Earth: **Europa** and **Enceladus** hide oceans under their ice, and **Titan** has lakes of liquid methane."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Gas giants are mostly made of…",
+							"choices": [
+								"rock",
+								"iron",
+								"hydrogen and helium",
+								"water ice"
+							],
+							"answer": 2,
+							"why": "Jupiter and Saturn are mostly hydrogen and helium."
+						},
+						{
+							"q": "Saturn’s average density is about 0.7 g/cm³. That is…",
+							"choices": [
+								"less than water",
+								"the same as Earth",
+								"more than iron",
+								"zero"
+							],
+							"answer": 0,
+							"why": "Water is 1 g/cm³."
+						},
+						{
+							"q": "Which planet is tipped almost onto its side?",
+							"choices": [
+								"Neptune",
+								"Uranus",
+								"Saturn",
+								"Mars"
+							],
+							"answer": 1,
+							"why": "Uranus’s axis is tilted about 98°."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "origins",
+			"title": "Origins and small bodies",
+			"track": "main",
+			"stage": "The solar system",
+			"summary": "How the solar system formed, and the asteroids and comets left over.",
+			"lessons": [
+				{
+					"id": "formation",
+					"title": "How the solar system formed",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "About 4.6 billion years ago a cloud of gas and dust collapsed. It spun faster as it shrank and flattened into a disk, with the young Sun at the centre. That is why the planets orbit in nearly one plane, all in the same direction."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"A cloud of gas and dust collapses.",
+								"It flattens into a spinning disk around the young Sun.",
+								"Dust grains stick together into kilometre-sized **planetesimals**.",
+								"Planetesimals collide and grow into planets.",
+								"The young Sun’s wind clears away the leftover gas."
+							]
+						},
+						{
+							"t": "p",
+							"text": "Near the Sun only rock and metal could stay solid. Beyond the **frost line**, ices froze too, giving far more building material, so giant cores grew big enough to pull in hydrogen and helium."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0.2,
+									40
+								],
+								"y": [
+									0,
+									700
+								],
+								"xLabel": "distance from the Sun (AU)",
+								"yLabel": "temperature (K)",
+								"fns": [
+									{
+										"expr": "280/sqrt(x)",
+										"label": "temperature (simple model)"
+									},
+									{
+										"expr": "150",
+										"label": "ice stays solid below about 150 K"
+									}
+								],
+								"points": [
+									{
+										"x": 1,
+										"y": 280,
+										"label": "Earth"
+									},
+									{
+										"x": 5.2,
+										"y": 122.8,
+										"label": "Jupiter"
+									}
+								]
+							},
+							"caption": "Find where the curves cross, about 3.5 AU in this simple model: inside, only rock and metal; outside, ice as well."
+						},
+						{
+							"t": "note",
+							"text": "The Sun holds about 99.8% of the solar system’s mass."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why do the planets orbit in nearly the same plane?",
+							"choices": [
+								"They formed from a flat, spinning disk",
+								"Jupiter pulled them into line",
+								"By chance",
+								"The Sun’s magnetic field"
+							],
+							"answer": 0,
+							"why": "A collapsing, spinning cloud flattens into a disk."
+						},
+						{
+							"q": "Why did giant planets form in the outer solar system?",
+							"choices": [
+								"Ice could freeze there, giving more material for big cores",
+								"They were captured later",
+								"The Sun pushed them out",
+								"Heavy things drift outward"
+							],
+							"answer": 0,
+							"why": "Beyond the frost line, solids were far more plentiful."
+						},
+						{
+							"q": "How old is the solar system?",
+							"choices": [
+								"4.6 million years",
+								"4.6 billion years",
+								"13.8 billion years",
+								"10,000 years"
+							],
+							"answer": 1,
+							"why": "Meteorites date it to about 4.6 billion years."
+						}
+					]
+				},
+				{
+					"id": "small-bodies",
+					"title": "Asteroids, comets and dwarf planets",
+					"blocks": [
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Asteroids",
+									"rocky and metal leftovers, most in the belt between Mars and Jupiter."
+								],
+								[
+									"Comets",
+									"icy bodies; near the Sun their ice turns to gas, making a glowing head and tails that point away from the Sun."
+								],
+								[
+									"Kuiper Belt",
+									"icy bodies beyond Neptune, about 30 to 50 AU out; Pluto lives here."
+								],
+								[
+									"Oort Cloud",
+									"a vast, distant shell of icy bodies thought to be the source of long-period comets."
+								],
+								[
+									"Meteor / meteorite",
+									"a meteor is the streak of light as a bit of rock burns up in the air; a meteorite is a piece that reaches the ground."
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "q",
+										"label": "closest to Sun (perihelion)",
+										"unit": "AU",
+										"min": 0.1,
+										"max": 5,
+										"step": 0.01,
+										"value": 0.59
+									},
+									{
+										"name": "Q",
+										"label": "farthest from Sun (aphelion)",
+										"unit": "AU",
+										"min": 5,
+										"max": 100,
+										"step": 0.1,
+										"value": 35.1
+									}
+								],
+								"outputs": [
+									{
+										"label": "average distance a",
+										"expr": "(q + Q)/2",
+										"unit": "AU",
+										"digits": 3
+									},
+									{
+										"label": "eccentricity",
+										"expr": "(Q - q)/(Q + q)",
+										"digits": 3,
+										"max": 1
+									},
+									{
+										"label": "period",
+										"expr": "((q + Q)/2)^1.5",
+										"unit": "years",
+										"digits": 3
+									}
+								],
+								"note": "Kepler’s third law: T² = a³."
+							},
+							"caption": "Halley’s Comet starts loaded: 0.59 and 35.1 AU give a 75-year orbit. Push the aphelion out and watch the period grow."
+						},
+						{
+							"t": "p",
+							"text": "A **dwarf planet** is round and orbits the Sun but has not cleared its path of other bodies. In 2006 the IAU defined the word “planet”, and Pluto, which shares its zone with many Kuiper Belt objects, became a dwarf planet, like Ceres and Eris."
+						},
+						{
+							"t": "note",
+							"text": "Meteor showers happen when Earth crosses the dusty trail of a comet. The Perseids each August come from Comet Swift–Tuttle."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which way does a comet’s tail point?",
+							"choices": [
+								"Behind it along its path",
+								"Away from the Sun",
+								"Toward the Sun",
+								"Toward Earth"
+							],
+							"answer": 1,
+							"why": "Sunlight and the solar wind push the gas and dust away from the Sun."
+						},
+						{
+							"q": "Why is Pluto called a dwarf planet?",
+							"choices": [
+								"It is too far away",
+								"It has not cleared its orbital zone",
+								"It is not round",
+								"It has no moons"
+							],
+							"answer": 1,
+							"why": "Pluto shares its zone with many Kuiper Belt objects."
+						},
+						{
+							"q": "A meteorite is…",
+							"choices": [
+								"the streak of light in the sky",
+								"a space rock that reaches the ground",
+								"any small body in space",
+								"part of a comet’s tail"
+							],
+							"answer": 1,
+							"why": "Meteors are the light; meteorites are what land."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "sun",
+			"title": "The Sun",
+			"track": "main",
+			"stage": "The solar system",
+			"summary": "Our star’s layers and the fusion that powers it.",
+			"lessons": [
+				{
+					"id": "inside-the-sun",
+					"title": "Inside the Sun",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The Sun is an ordinary star: a ball of hot plasma 109 times Earth’s width and 333,000 times its mass, shining for about 4.6 billion years so far."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Core",
+									"about 15 million K; fusion happens here."
+								],
+								[
+									"Radiative zone",
+									"energy works outward as light, bouncing around for many thousands of years."
+								],
+								[
+									"Convection zone",
+									"hot gas rises, cools and sinks, like boiling water."
+								],
+								[
+									"Photosphere",
+									"the visible surface, about 5,800 K."
+								],
+								[
+									"Corona",
+									"the thin outer atmosphere, over a million K, seen during total eclipses."
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "In the core, hydrogen nuclei fuse into helium. Four protons become one helium nucleus that weighs about 0.7% less; the missing mass becomes energy, by E = mc²."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "m",
+										"label": "hydrogen fused per second",
+										"unit": "million tonnes",
+										"min": 100,
+										"max": 1000,
+										"step": 10,
+										"value": 600
+									}
+								],
+								"outputs": [
+									{
+										"label": "mass turned into energy",
+										"expr": "m*0.007",
+										"unit": "million tonnes/s",
+										"digits": 3
+									},
+									{
+										"label": "power output",
+										"expr": "m*1e9*0.007*2.998e8^2",
+										"unit": "W",
+										"digits": 3
+									}
+								],
+								"note": "The real Sun fuses about 600 million tonnes of hydrogen a second and shines at about 3.8 × 10²⁶ W."
+							},
+							"caption": "Each second about 4 million tonnes of matter vanish into sunlight. Slide the fusion rate and watch the power follow."
+						},
+						{
+							"t": "p",
+							"text": "**Sunspots** are cooler, darker patches where magnetic fields block convection; their number rises and falls in an 11-year cycle. Flares and eruptions from the Sun can trigger auroras and disturb satellites."
+						},
+						{
+							"t": "note",
+							"text": "Never look at the Sun through binoculars or a telescope without a certified solar filter over the front."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Where in the Sun does fusion happen?",
+							"choices": [
+								"Corona",
+								"Core",
+								"Photosphere",
+								"Convection zone"
+							],
+							"answer": 1,
+							"why": "Only the core is hot and dense enough, at about 15 million K."
+						},
+						{
+							"q": "Where does the Sun’s energy come from?",
+							"choices": [
+								"Burning hydrogen with oxygen",
+								"A small loss of mass in fusion",
+								"Magnetic fields",
+								"Its slow cooling"
+							],
+							"answer": 1,
+							"why": "Helium weighs less than the hydrogen that made it; that mass becomes energy."
+						},
+						{
+							"q": "Why do sunspots look dark?",
+							"choices": [
+								"They are holes in the Sun",
+								"They are cooler than their surroundings",
+								"Clouds cover them",
+								"Planets cast shadows"
+							],
+							"answer": 1,
+							"why": "They are still hot, but cooler than the surface around them."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "measuring-stars",
+			"title": "Measuring the stars",
+			"track": "main",
+			"stage": "Stars",
+			"summary": "Distance by parallax; brightness, magnitudes and colour.",
+			"lessons": [
+				{
+					"id": "parallax",
+					"title": "Distance by parallax",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Hold up a finger and blink each eye: it jumps against the background. Nearby stars do the same as Earth orbits the Sun. Seen six months apart, they shift slightly against far-off stars."
+						},
+						{
+							"t": "math",
+							"text": "d = 1 / p",
+							"note": "d in parsecs, p (half the yearly shift) in arcseconds; 1 parsec = 3.26 light-years"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "p",
+										"label": "parallax",
+										"unit": "arcsec",
+										"min": 0.001,
+										"max": 1,
+										"step": 0.001,
+										"value": 0.768
+									}
+								],
+								"outputs": [
+									{
+										"label": "distance",
+										"expr": "1/p",
+										"unit": "parsecs",
+										"digits": 3
+									},
+									{
+										"label": "distance",
+										"expr": "3.2616/p",
+										"unit": "light-years",
+										"digits": 3
+									}
+								],
+								"note": "Proxima Centauri: 0.768″, so 1.30 pc. The Gaia spacecraft has measured parallaxes of over a billion stars."
+							},
+							"caption": "Shrink the parallax: smaller shifts mean farther stars."
+						},
+						{
+							"t": "note",
+							"text": "One arcsecond is 1/3600 of a degree, about the width of a coin seen from 4 km away. The first star parallax was measured in 1838."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A star with a parallax of 0.1″ is how far away?",
+							"choices": [
+								"0.1 parsec",
+								"1 parsec",
+								"10 parsecs",
+								"100 parsecs"
+							],
+							"answer": 2,
+							"why": "d = 1/0.1 = 10 parsecs."
+						},
+						{
+							"q": "More distant stars have…",
+							"choices": [
+								"larger parallax",
+								"smaller parallax",
+								"the same parallax",
+								"no link to parallax"
+							],
+							"answer": 1,
+							"why": "The farther the star, the smaller its shift."
+						},
+						{
+							"q": "Parallax works because…",
+							"choices": [
+								"Earth moves around the Sun, changing our viewpoint",
+								"stars move",
+								"light bends near the Sun",
+								"the air shimmers"
+							],
+							"answer": 0,
+							"why": "Viewing from opposite sides of the orbit gives a baseline of 2 AU."
+						}
+					]
+				},
+				{
+					"id": "brightness-and-colour",
+					"title": "Brightness, magnitude and colour",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "How bright a star looks depends on its true power, its **luminosity**, and its distance. Light spreads over a growing sphere, so brightness falls as 1/d²: twice as far, a quarter as bright."
+						},
+						{
+							"t": "p",
+							"text": "Astronomers use **magnitudes**: smaller numbers are brighter, and 5 magnitudes is exactly 100 times in brightness. Sirius is −1.46; in a dark sky the faintest stars you can see are about 6. **Absolute magnitude** is how bright a star would look from 10 parsecs."
+						},
+						{
+							"t": "p",
+							"text": "Colour gives temperature. A hot object glows at all wavelengths, peaking at a wavelength that gets shorter as it gets hotter. Red stars are cool (about 3,000 K), the Sun is about 5,800 K, and blue stars are over 10,000 K."
+						},
+						{
+							"t": "math",
+							"text": "λ(peak) = 2,898 μm·K ÷ T",
+							"note": "Wien’s law: the Sun peaks near 0.5 μm, in visible light"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0.1,
+									3
+								],
+								"y": [
+									0,
+									1.1
+								],
+								"xLabel": "wavelength (μm)",
+								"yLabel": "relative brightness",
+								"fns": [
+									{
+										"expr": "(2898/(x*5800))^5*142.32/(exp(14388/(x*5800)) - 1)",
+										"label": "Sun, 5,800 K"
+									},
+									{
+										"expr": "(2898/(x*T))^5*142.32/(exp(14388/(x*T)) - 1)",
+										"label": "star at temperature T"
+									}
+								],
+								"params": [
+									{
+										"name": "T",
+										"label": "temperature (K)",
+										"min": 2500,
+										"max": 30000,
+										"step": 100,
+										"value": 3500
+									}
+								],
+								"points": [
+									{
+										"x": 0.4,
+										"y": 0,
+										"label": "violet"
+									},
+									{
+										"x": 0.7,
+										"y": 0,
+										"label": "red"
+									}
+								]
+							},
+							"caption": "Each curve is scaled to the same peak height so you can compare where it peaks. Slide T up: the peak moves to shorter, bluer wavelengths."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Star A has magnitude 1 and star B magnitude 6. Which is true?",
+							"choices": [
+								"A looks 100 times brighter",
+								"B looks 100 times brighter",
+								"A looks 5 times brighter",
+								"They look equally bright"
+							],
+							"answer": 0,
+							"why": "Smaller is brighter, and 5 magnitudes is a factor of 100."
+						},
+						{
+							"q": "A star is moved 3 times farther away. It looks…",
+							"choices": [
+								"1/3 as bright",
+								"1/9 as bright",
+								"3 times brighter",
+								"just as bright"
+							],
+							"answer": 1,
+							"why": "Brightness falls as 1/d², and 3² = 9."
+						},
+						{
+							"q": "Compared with a red star, a blue star is…",
+							"choices": [
+								"hotter",
+								"cooler",
+								"always closer",
+								"always bigger"
+							],
+							"answer": 0,
+							"why": "Hotter objects peak at shorter, bluer wavelengths."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "hr-diagram",
+			"title": "The HR diagram",
+			"track": "main",
+			"stage": "Stars",
+			"summary": "Plotting luminosity against temperature sorts the stars.",
+			"lessons": [
+				{
+					"id": "hr-diagram",
+					"title": "Sorting the stars",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Around 1910 Ejnar Hertzsprung and Henry Norris Russell plotted stars’ luminosity against temperature. Instead of a random scatter, stars fall into a few groups."
+						},
+						{
+							"t": "visual",
+							"v": "HRDiagram",
+							"props": {
+								"mass": 1
+							},
+							"caption": "Slide the mass. Heavier main-sequence stars sit higher and to the left: hotter, far brighter and much shorter-lived."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Main sequence",
+									"stars fusing hydrogen in their cores, about 90% of stars; a star’s place on it is set by its mass."
+								],
+								[
+									"Giants and supergiants",
+									"cool but huge, so very bright (upper right)."
+								],
+								[
+									"White dwarfs",
+									"hot but tiny, so dim (lower left)."
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "M",
+										"label": "star’s mass",
+										"unit": "Suns",
+										"min": 0.1,
+										"max": 20,
+										"step": 0.1,
+										"value": 1
+									}
+								],
+								"outputs": [
+									{
+										"label": "luminosity (rough)",
+										"expr": "M^3.5",
+										"unit": "Suns",
+										"digits": 3
+									},
+									{
+										"label": "lifetime (rough)",
+										"expr": "10*M^(-2.5)",
+										"unit": "billion years",
+										"digits": 3
+									}
+								],
+								"note": "Rough rules for main-sequence stars: L ≈ M^3.5 and lifetime ≈ 10 billion years × M^−2.5."
+							},
+							"caption": "Mass is destiny: try 10 Suns (tens of millions of years) and 0.1 Suns (trillions of years)."
+						},
+						{
+							"t": "note",
+							"text": "On the HR diagram, temperature runs hot on the left by tradition. Most stars are red dwarfs, too faint to see without a telescope."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Main-sequence stars are fusing…",
+							"choices": [
+								"hydrogen in their cores",
+								"helium in their cores",
+								"nothing",
+								"iron"
+							],
+							"answer": 0,
+							"why": "That stage lasts most of a star’s life."
+						},
+						{
+							"q": "Why are white dwarfs in the lower left?",
+							"choices": [
+								"They are hot but tiny",
+								"They are cool and large",
+								"They are far away",
+								"They are very young"
+							],
+							"answer": 0,
+							"why": "Hot means left; small surface area means dim."
+						},
+						{
+							"q": "Compared with the Sun, a 10-solar-mass star lives…",
+							"choices": [
+								"much shorter",
+								"much longer",
+								"about as long",
+								"forever"
+							],
+							"answer": 0,
+							"why": "It burns fuel thousands of times faster: about 30 million years."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "star-birth",
+			"title": "Star birth",
+			"track": "main",
+			"stage": "Stars",
+			"summary": "From cold clouds to new stars.",
+			"lessons": [
+				{
+					"id": "star-birth",
+					"title": "How stars are born",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Stars form in cold, dense clouds of gas and dust called **molecular clouds**, at about 10 to 20 K. When a clump becomes dense enough, gravity beats gas pressure and it collapses."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"A clump collapses and heats up.",
+								"A **protostar** glows from the heat of contraction, wrapped in a dusty disk; jets shoot out from its poles.",
+								"Its core reaches about 10 million K and hydrogen fusion begins.",
+								"Its light and wind clear the cocoon: a new main-sequence star."
+							]
+						},
+						{
+							"t": "p",
+							"text": "Dust blocks visible light, but infrared passes through. So infrared telescopes like JWST can watch stars forming inside their clouds."
+						},
+						{
+							"t": "visual",
+							"v": "EmSpectrum",
+							"props": {
+								"wavelength": 0.000002,
+								"highlight": "infrared"
+							},
+							"caption": "Compare infrared (about 1 to 30 μm here) with visible light at 0.4 to 0.7 μm."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Orion Nebula",
+									"the nearest large star-forming region, about 1,350 light-years away, visible to the eye in Orion’s sword."
+								],
+								[
+									"Brown dwarf",
+									"below about 0.08 solar masses a collapsing ball never gets hot enough for steady hydrogen fusion."
+								],
+								[
+									"Open cluster",
+									"a group of stars born together, such as the Pleiades."
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Where do stars form?",
+							"choices": [
+								"In hot, thin gas",
+								"In cold, dense molecular clouds",
+								"Inside black holes",
+								"In planets’ atmospheres"
+							],
+							"answer": 1,
+							"why": "Cold, dense gas can collapse under its own gravity."
+						},
+						{
+							"q": "Why use infrared to study star birth?",
+							"choices": [
+								"Infrared passes through dust",
+								"Protostars give off only radio",
+								"Infrared is colder",
+								"The air is clear in infrared"
+							],
+							"answer": 0,
+							"why": "Dust blocks visible light but not infrared."
+						},
+						{
+							"q": "A ball of gas under about 0.08 solar masses becomes…",
+							"choices": [
+								"a brown dwarf",
+								"a white dwarf",
+								"a neutron star",
+								"a red giant"
+							],
+							"answer": 0,
+							"why": "It never sustains hydrogen fusion."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "star-death",
+			"title": "How stars die",
+			"track": "main",
+			"stage": "Stars",
+			"summary": "White dwarfs, supernovae and neutron stars.",
+			"lessons": [
+				{
+					"id": "sun-like-stars",
+					"title": "The death of a Sun-like star",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "When a star like the Sun runs low on hydrogen in its core, the core shrinks and heats while the outer layers swell: it becomes a **red giant**. The Sun will do this in about 5 billion years, swallowing Mercury and Venus and perhaps Earth."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Core hydrogen runs out; hydrogen burns in a shell and the star swells into a red giant.",
+								"The core reaches about 100 million K and fuses helium into carbon and oxygen.",
+								"The outer layers drift off as a glowing **planetary nebula**.",
+								"The bare core remains as a **white dwarf**, which slowly cools and fades."
+							]
+						},
+						{
+							"t": "p",
+							"text": "A white dwarf packs roughly half to a whole Sun’s mass into an Earth-sized ball. It has no fusion; pressure from tightly packed electrons holds it up, but only up to 1.4 solar masses (the Chandrasekhar limit)."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "M",
+										"label": "mass",
+										"unit": "Suns",
+										"min": 0.2,
+										"max": 1.4,
+										"step": 0.01,
+										"value": 0.6
+									},
+									{
+										"name": "R",
+										"label": "radius",
+										"unit": "km",
+										"min": 3000,
+										"max": 20000,
+										"step": 100,
+										"value": 8700
+									}
+								],
+								"outputs": [
+									{
+										"label": "density",
+										"expr": "M*1.989e33/(4/3*pi*(R*1e5)^3)",
+										"unit": "g/cm³",
+										"digits": 3
+									},
+									{
+										"label": "one teaspoon (5 cm³) weighs",
+										"expr": "M*1.989e33/(4/3*pi*(R*1e5)^3)*5/1e6",
+										"unit": "tonnes",
+										"digits": 3
+									}
+								],
+								"note": "Earth’s radius is 6,371 km; water is 1 g/cm³."
+							},
+							"caption": "A typical white dwarf: a teaspoon weighs a couple of tonnes. Shrink the radius and watch it soar."
+						},
+						{
+							"t": "note",
+							"text": "Planetary nebulae have nothing to do with planets: in early telescopes they looked like the round disks of planets."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What will the Sun finally become?",
+							"choices": [
+								"A black hole",
+								"A neutron star",
+								"A white dwarf",
+								"A supernova"
+							],
+							"answer": 2,
+							"why": "Its mass is too low for a supernova; the core is left as a white dwarf."
+						},
+						{
+							"q": "A planetary nebula is…",
+							"choices": [
+								"a disk where planets form",
+								"the outer layers shed by a dying star",
+								"a gas giant",
+								"a cloud of comets"
+							],
+							"answer": 1,
+							"why": "The name is a historical accident."
+						},
+						{
+							"q": "What holds a white dwarf up against gravity?",
+							"choices": [
+								"Fusion",
+								"Pressure from tightly packed electrons",
+								"Fast rotation",
+								"Its magnetic field"
+							],
+							"answer": 1,
+							"why": "Electron pressure works up to 1.4 solar masses."
+						}
+					]
+				},
+				{
+					"id": "massive-stars",
+					"title": "Supernovae and neutron stars",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Stars above about 8 solar masses go further. Their cores fuse carbon, neon, oxygen and silicon in layers, like an onion, until the centre is iron. Fusing iron releases no energy, so the core can no longer hold itself up."
+						},
+						{
+							"t": "p",
+							"text": "In under a second the iron core collapses and the star’s outer layers blast away in a **supernova** that can briefly outshine a whole galaxy. Left behind is a **neutron star** or, for the heaviest cores, a black hole."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "M",
+										"label": "mass",
+										"unit": "Suns",
+										"min": 1.1,
+										"max": 2.2,
+										"step": 0.05,
+										"value": 1.4
+									},
+									{
+										"name": "R",
+										"label": "radius",
+										"unit": "km",
+										"min": 8,
+										"max": 16,
+										"step": 0.5,
+										"value": 12
+									}
+								],
+								"outputs": [
+									{
+										"label": "density",
+										"expr": "M*1.989e33/(4/3*pi*(R*1e5)^3)",
+										"unit": "g/cm³",
+										"digits": 3
+									},
+									{
+										"label": "one teaspoon (5 cm³) weighs",
+										"expr": "M*1.989e33/(4/3*pi*(R*1e5)^3)*5/1e15",
+										"unit": "billion tonnes",
+										"digits": 3
+									}
+								],
+								"note": "A neutron star squeezes more than the Sun’s mass into a ball the size of a city."
+							},
+							"caption": "A teaspoon of neutron star weighs billions of tonnes. Change the radius to see how sensitive that is."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Pulsar",
+									"a spinning neutron star whose beams sweep past us like a lighthouse; first found in 1967 by Jocelyn Bell Burnell."
+								],
+								[
+									"Type Ia supernova",
+									"a white dwarf that gains mass from a companion (or merges with one) and explodes; they peak at nearly the same brightness, so they mark distances."
+								],
+								[
+									"Crab Nebula",
+									"the remains of the supernova seen in 1054."
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "The carbon in you and the iron in your blood were made in stars. Many of the heaviest elements, like gold, come from neutron-star mergers and supernovae."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A massive star’s core collapses once its core is made of…",
+							"choices": [
+								"hydrogen",
+								"helium",
+								"iron",
+								"carbon"
+							],
+							"answer": 2,
+							"why": "Fusing iron releases no energy."
+						},
+						{
+							"q": "A pulsar is…",
+							"choices": [
+								"a spinning neutron star",
+								"a pulsing red giant",
+								"a black hole",
+								"a comet"
+							],
+							"answer": 0,
+							"why": "Its beams sweep past Earth with each spin."
+						},
+						{
+							"q": "Where was the gold in jewellery most likely made?",
+							"choices": [
+								"In the Big Bang",
+								"In neutron-star mergers or supernovae",
+								"In the Sun",
+								"In Earth’s core"
+							],
+							"answer": 1,
+							"why": "Ordinary fusion stops at iron; heavier elements need these extreme events."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "black-holes",
+			"title": "Black holes",
+			"track": "main",
+			"stage": "Stars",
+			"summary": "Where gravity wins: event horizons and how we find black holes.",
+			"lessons": [
+				{
+					"id": "black-holes",
+					"title": "Black holes",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **black hole** is a region where gravity is so strong that nothing, not even light, can escape. Its boundary is the **event horizon**."
+						},
+						{
+							"t": "math",
+							"text": "r = 2GM / c²",
+							"note": "the event-horizon (Schwarzschild) radius: about 3 km per solar mass"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "M",
+										"label": "mass",
+										"unit": "Suns",
+										"min": 1,
+										"max": 100,
+										"step": 0.5,
+										"value": 10
+									}
+								],
+								"outputs": [
+									{
+										"label": "event-horizon radius",
+										"expr": "2.953*M",
+										"unit": "km",
+										"digits": 3
+									},
+									{
+										"label": "diameter",
+										"expr": "5.906*M",
+										"unit": "km",
+										"digits": 3
+									}
+								],
+								"note": "The Milky Way’s central black hole, about 4 million Suns, has a radius of about 12 million km."
+							},
+							"caption": "To become a black hole, the Sun (M = 1) would have to shrink to a 3 km radius."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Stellar black hole",
+									"left by a collapsed massive star: from about 5 to tens of solar masses."
+								],
+								[
+									"Supermassive black hole",
+									"millions to billions of solar masses, at the centres of galaxies; ours is Sagittarius A*."
+								],
+								[
+									"Accretion disk",
+									"gas spiralling in, heated to millions of degrees so it glows in X-rays."
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "We find black holes by their effects: stars orbiting an unseen mass, X-rays from hot gas, and gravitational waves from merging pairs, first detected in 2015. In 2019 the Event Horizon Telescope imaged the shadow of the black hole in galaxy M87; Sagittarius A* followed in 2022."
+						},
+						{
+							"t": "note",
+							"text": "Black holes don’t suck things in from far away. If the Sun were replaced by a black hole of the same mass, Earth’s orbit would not change."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is the event-horizon radius of a 10-solar-mass black hole?",
+							"choices": [
+								"3 km",
+								"30 km",
+								"300 km",
+								"3,000 km"
+							],
+							"answer": 1,
+							"why": "About 3 km per solar mass gives about 30 km."
+						},
+						{
+							"q": "If the Sun became a black hole of the same mass, Earth would…",
+							"choices": [
+								"be pulled in",
+								"keep the same orbit",
+								"fly away",
+								"spin faster"
+							],
+							"answer": 1,
+							"why": "Gravity far away depends only on the mass."
+						},
+						{
+							"q": "The first gravitational waves detected (2015) came from…",
+							"choices": [
+								"two black holes merging",
+								"a supernova",
+								"the Big Bang",
+								"the Sun"
+							],
+							"answer": 0,
+							"why": "LIGO caught two black holes spiralling together."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "galaxies",
+			"title": "Galaxies",
+			"track": "main",
+			"stage": "Galaxies and cosmology",
+			"summary": "Our Milky Way, and the galaxies beyond it.",
+			"lessons": [
+				{
+					"id": "milky-way",
+					"title": "Our galaxy, the Milky Way",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "On a dark night a faint band crosses the sky: the disk of our own galaxy, seen from inside. The Milky Way is a barred spiral of roughly 100 to 400 billion stars, about 100,000 light-years across."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Disk",
+									"spiral arms with gas, dust, young stars and the Sun."
+								],
+								[
+									"Bulge and bar",
+									"a dense centre of mostly older stars."
+								],
+								[
+									"Halo",
+									"sparse old stars and globular clusters, plus dark matter."
+								],
+								[
+									"Sagittarius A*",
+									"the black hole at the very centre, about 4 million solar masses."
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "The Sun lies about 26,000 light-years from the centre and orbits it at about 230 km/s."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "r",
+										"label": "distance from centre",
+										"unit": "light-years",
+										"min": 1000,
+										"max": 60000,
+										"step": 500,
+										"value": 26000
+									},
+									{
+										"name": "v",
+										"label": "orbital speed",
+										"unit": "km/s",
+										"min": 100,
+										"max": 300,
+										"step": 5,
+										"value": 230
+									}
+								],
+								"outputs": [
+									{
+										"label": "time for one orbit",
+										"expr": "2*pi*r*9.461e12/v/3.156e13",
+										"unit": "million years",
+										"digits": 3
+									}
+								],
+								"note": "One lap is a “galactic year”: roughly 200 to 250 million years for the Sun."
+							},
+							"caption": "The Sun has made only about 20 laps since it formed. Move closer to the centre and the lap gets shorter."
+						},
+						{
+							"t": "note",
+							"text": "In 1918 Harlow Shapley used globular clusters to show that the Sun is far from the galaxy’s centre."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The Milky Way band in the night sky is…",
+							"choices": [
+								"a cloud in our atmosphere",
+								"the disk of our galaxy seen from inside",
+								"another galaxy",
+								"a comet trail"
+							],
+							"answer": 1,
+							"why": "We see the disk edge-on from within it."
+						},
+						{
+							"q": "Where is the Sun in the galaxy?",
+							"choices": [
+								"At the centre",
+								"In the disk, about 26,000 light-years out",
+								"In the halo",
+								"Outside it"
+							],
+							"answer": 1,
+							"why": "Shapley first showed we are far from the centre."
+						},
+						{
+							"q": "About how long does the Sun take to orbit the galaxy?",
+							"choices": [
+								"1 million years",
+								"About 230 million years",
+								"4.6 billion years",
+								"13.8 billion years"
+							],
+							"answer": 1,
+							"why": "A galactic year is roughly 200 to 250 million years."
+						}
+					]
+				},
+				{
+					"id": "other-galaxies",
+					"title": "A universe of galaxies",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Until the 1920s many astronomers thought the Milky Way was the whole universe. In the mid-1920s Edwin Hubble used **Cepheid variable stars** to measure the distance to the Andromeda “nebula” and showed it was a separate galaxy far beyond ours."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Spiral",
+									"a disk with arms, gas and new stars (the Milky Way, Andromeda)."
+								],
+								[
+									"Elliptical",
+									"a smooth ball of older stars with little gas."
+								],
+								[
+									"Irregular",
+									"no clear shape, often small (the Magellanic Clouds)."
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ScaleOfUniverse",
+							"props": {
+								"start": 21
+							},
+							"caption": "Start at a galaxy (10²¹ m is about 100,000 light-years) and zoom out to the observable universe."
+						},
+						{
+							"t": "p",
+							"text": "Galaxies gather in groups and clusters. Ours, the **Local Group**, includes Andromeda (2.5 million light-years away), the Triangulum Galaxy and dozens of dwarf galaxies. The observable universe holds hundreds of billions of galaxies or more."
+						},
+						{
+							"t": "note",
+							"text": "Andromeda is approaching at about 110 km/s and may merge with the Milky Way billions of years from now."
+						}
+					],
+					"quiz": [
+						{
+							"q": "How did Hubble show Andromeda is a separate galaxy?",
+							"choices": [
+								"He measured the distance to its Cepheid variable stars",
+								"From its colour",
+								"From its spin",
+								"From its size alone"
+							],
+							"answer": 0,
+							"why": "Cepheids put it far outside the Milky Way."
+						},
+						{
+							"q": "Which kind of galaxy has little gas and mostly old stars?",
+							"choices": [
+								"Spiral",
+								"Elliptical",
+								"Irregular",
+								"Barred spiral"
+							],
+							"answer": 1,
+							"why": "Ellipticals have largely stopped making stars."
+						},
+						{
+							"q": "What is the Local Group?",
+							"choices": [
+								"Our group of galaxies",
+								"The stars near the Sun",
+								"The Sun’s planets",
+								"A star cluster"
+							],
+							"answer": 0,
+							"why": "It includes the Milky Way, Andromeda and Triangulum."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "expanding-universe",
+			"title": "The expanding universe",
+			"track": "main",
+			"stage": "Galaxies and cosmology",
+			"summary": "Hubble’s law: the farther a galaxy, the faster it recedes.",
+			"lessons": [
+				{
+					"id": "hubbles-law",
+					"title": "Hubble’s law",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In 1929 Edwin Hubble, building on Vesto Slipher’s redshifts and Georges Lemaître’s 1927 work, showed that distant galaxies are redshifted, and the farther away they are, the faster they recede."
+						},
+						{
+							"t": "math",
+							"text": "v = H₀ · d",
+							"note": "H₀ ≈ 70 km/s per megaparsec (measurements range from about 67 to 73); 1 Mpc = 3.26 million light-years"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									500
+								],
+								"y": [
+									0,
+									45000
+								],
+								"xLabel": "distance (Mpc)",
+								"yLabel": "speed away (km/s)",
+								"fns": [
+									{
+										"expr": "H*x",
+										"label": "v = H₀ d"
+									}
+								],
+								"params": [
+									{
+										"name": "H",
+										"label": "H₀ (km/s per Mpc)",
+										"min": 50,
+										"max": 90,
+										"step": 1,
+										"value": 70
+									}
+								]
+							},
+							"caption": "At 70, a galaxy 100 Mpc away recedes at 7,000 km/s. Make the line steeper: faster expansion."
+						},
+						{
+							"t": "p",
+							"text": "Galaxies are not flying through space away from us. Space itself is stretching, carrying galaxies apart and stretching their light to longer wavelengths. Every galaxy sees the same thing, so there is no centre."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "H",
+										"label": "H₀",
+										"unit": "km/s per Mpc",
+										"min": 50,
+										"max": 90,
+										"step": 1,
+										"value": 70
+									}
+								],
+								"outputs": [
+									{
+										"label": "Hubble time 1/H₀",
+										"expr": "977.8/H",
+										"unit": "billion years",
+										"digits": 3,
+										"max": 20
+									}
+								],
+								"note": "Run the expansion backward: 1/H₀ ≈ 14 billion years, close to the measured age of 13.8 billion years."
+							},
+							"caption": "A bigger H₀ means a younger universe."
+						},
+						{
+							"t": "note",
+							"text": "Think of raisin bread rising: every raisin moves away from every other, and the farther apart two raisins are, the faster they separate."
+						}
+					],
+					"quiz": [
+						{
+							"q": "With H₀ = 70, how fast does a galaxy 200 Mpc away recede?",
+							"choices": [
+								"14,000 km/s",
+								"7,000 km/s",
+								"270 km/s",
+								"3,500 km/s"
+							],
+							"answer": 0,
+							"why": "v = 70 × 200 = 14,000 km/s."
+						},
+						{
+							"q": "What causes the redshift of distant galaxies?",
+							"choices": [
+								"Space stretching while the light travels",
+								"Galaxies cooling",
+								"Dust in the way",
+								"Earth’s gravity"
+							],
+							"answer": 0,
+							"why": "The stretching of space stretches the light."
+						},
+						{
+							"q": "Where is the centre of the expansion?",
+							"choices": [
+								"The Milky Way",
+								"Andromeda",
+								"There is none; every place sees the same",
+								"The Sun"
+							],
+							"answer": 2,
+							"why": "Space expands everywhere at once."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "cosmology",
+			"title": "The Big Bang and the dark universe",
+			"track": "main",
+			"stage": "Galaxies and cosmology",
+			"summary": "The hot early universe, its afterglow, and dark matter and dark energy.",
+			"lessons": [
+				{
+					"id": "big-bang",
+					"title": "The Big Bang and its afterglow",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "If space is expanding, the universe was once hotter and denser. The **Big Bang** theory describes how it evolved from an extremely hot, dense state 13.8 billion years ago. It was not an explosion into space: space itself expanded everywhere."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"First seconds: protons, neutrons and electrons form.",
+								"First few minutes: hydrogen and helium nuclei form, about 75% and 25% by mass.",
+								"380,000 years: the universe cools to about 3,000 K, atoms form and light travels freely.",
+								"A few hundred million years: the first stars and galaxies light up.",
+								"13.8 billion years: today."
+							]
+						},
+						{
+							"t": "p",
+							"text": "The light set free at 380,000 years still arrives from every direction, stretched about 1,100 times into microwaves: the **cosmic microwave background** (CMB), discovered by Arno Penzias and Robert Wilson in 1965. Its temperature is 2.725 K, the same everywhere to about 1 part in 100,000."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0.1,
+									6
+								],
+								"y": [
+									0,
+									1.1
+								],
+								"xLabel": "wavelength (mm)",
+								"yLabel": "relative brightness",
+								"fns": [
+									{
+										"expr": "(2.898/(x*T))^5*142.32/(exp(14.388/(x*T)) - 1)",
+										"label": "glow at temperature T"
+									}
+								],
+								"params": [
+									{
+										"name": "T",
+										"label": "temperature (K)",
+										"min": 1.5,
+										"max": 6,
+										"step": 0.005,
+										"value": 2.725
+									}
+								]
+							},
+							"caption": "At 2.725 K the glow peaks near 1 mm, in microwaves. Raise T: the peak moves shorter, as it was when the universe was younger and hotter."
+						}
+					],
+					"quiz": [
+						{
+							"q": "How old is the universe?",
+							"choices": [
+								"4.6 billion years",
+								"13.8 billion years",
+								"100 billion years",
+								"Infinitely old"
+							],
+							"answer": 1,
+							"why": "Measured from the CMB and the expansion rate."
+						},
+						{
+							"q": "What is the cosmic microwave background?",
+							"choices": [
+								"Light from 380,000 years after the Big Bang, stretched into microwaves",
+								"Radio noise from stars",
+								"Heat from the Milky Way",
+								"Light from the first stars"
+							],
+							"answer": 0,
+							"why": "It was released when atoms first formed."
+						},
+						{
+							"q": "The Big Bang made mostly…",
+							"choices": [
+								"hydrogen and helium",
+								"carbon and oxygen",
+								"iron",
+								"gold"
+							],
+							"answer": 0,
+							"why": "Heavier elements came later, from stars."
+						}
+					]
+				},
+				{
+					"id": "dark-universe",
+					"title": "Dark matter and dark energy",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In the 1970s Vera Rubin and others measured how fast stars orbit in spiral galaxies. Far from the centre, where visible matter thins out, stars should slow down, like the outer planets. Instead their speeds stay flat."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									30
+								],
+								"y": [
+									0,
+									300
+								],
+								"xLabel": "distance from centre (kpc)",
+								"yLabel": "orbital speed (km/s)",
+								"fns": [
+									{
+										"expr": "447*x/(x^2 + 9)^0.75",
+										"label": "expected from visible matter"
+									},
+									{
+										"expr": "220*(1 - exp(-x/1.5))",
+										"label": "measured (stays flat)"
+									}
+								]
+							},
+							"caption": "Typical shapes. Compare the curves far out: the measured speeds stay high, so unseen mass must be pulling."
+						},
+						{
+							"t": "p",
+							"text": "**Dark matter** is mass that pulls with gravity but gives off no light. Evidence also comes from galaxy clusters (Fritz Zwicky, 1933), gravitational lensing and the pattern in the CMB. No one yet knows what it is."
+						},
+						{
+							"t": "p",
+							"text": "In 1998 two teams studying distant Type Ia supernovae found that the expansion of the universe is speeding up. The unknown cause is called **dark energy**."
+						},
+						{
+							"t": "list",
+							"items": [
+								"Ordinary matter (atoms): about 5%",
+								"Dark matter: about 27%",
+								"Dark energy: about 68%"
+							]
+						},
+						{
+							"t": "note",
+							"text": "“Dark” means unseen and unexplained. Recent surveys hint that dark energy may change over time; this is being actively tested."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Flat rotation curves suggest that galaxies…",
+							"choices": [
+								"contain more mass than we can see",
+								"are very young",
+								"slow down light",
+								"have heavier stars"
+							],
+							"answer": 0,
+							"why": "Fast outer orbits need extra unseen mass."
+						},
+						{
+							"q": "Dark energy was proposed because…",
+							"choices": [
+								"distant supernovae showed the expansion is speeding up",
+								"galaxies spin too fast",
+								"the CMB is too cold",
+								"black holes are too common"
+							],
+							"answer": 0,
+							"why": "Type Ia supernovae looked fainter, so farther, than expected."
+						},
+						{
+							"q": "About how much of the universe is ordinary matter?",
+							"choices": [
+								"5%",
+								"27%",
+								"68%",
+								"100%"
+							],
+							"answer": 0,
+							"why": "Everything made of atoms is only about 5%."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "exoplanets",
+			"title": "Exoplanets",
+			"track": "main",
+			"stage": "Exoplanets",
+			"summary": "Finding planets around other stars: transits and wobbles.",
+			"lessons": [
+				{
+					"id": "transits",
+					"title": "The transit method",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Exoplanets** are planets around other stars. The first around a Sun-like star, 51 Pegasi b, was found in 1995; today more than 6,000 are confirmed. Most are found indirectly, by their effect on their star."
+						},
+						{
+							"t": "p",
+							"text": "If a planet’s orbit is edge-on to us, it passes in front of its star once per orbit and blocks a little light. The dip’s depth gives the planet’s size: depth = (planet radius ÷ star radius)²."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-12,
+									12
+								],
+								"y": [
+									98.4,
+									100.2
+								],
+								"xLabel": "time (hours)",
+								"yLabel": "star brightness (%)",
+								"fns": [
+									{
+										"expr": "100 - 100*(r/109.2)^2*(step(x + w/2) - step(x - w/2))",
+										"label": "light curve"
+									}
+								],
+								"params": [
+									{
+										"name": "r",
+										"label": "planet radius (Earths)",
+										"min": 1,
+										"max": 13,
+										"step": 0.1,
+										"value": 11.2
+									},
+									{
+										"name": "w",
+										"label": "transit length (hours)",
+										"min": 1,
+										"max": 13,
+										"step": 0.5,
+										"value": 6
+									}
+								]
+							},
+							"caption": "A Jupiter-sized planet dims a Sun-like star by about 1%. Shrink it to 1 Earth radius: the dip falls to 0.008%, barely visible."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Kepler (2009–2018)",
+									"stared at one patch of sky and found thousands of planets."
+								],
+								[
+									"TESS (2018–)",
+									"scans nearly the whole sky for planets around bright, nearby stars."
+								],
+								[
+									"JWST",
+									"reads starlight that filters through a transiting planet’s atmosphere."
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "A planet with 1/10 of its star’s radius makes a dip of…",
+							"choices": [
+								"10%",
+								"1%",
+								"0.1%",
+								"0.01%"
+							],
+							"answer": 1,
+							"why": "(1/10)² = 1/100 = 1%."
+						},
+						{
+							"q": "Why can’t transits find every planet?",
+							"choices": [
+								"The orbit must be nearly edge-on to us",
+								"Planets are too dark",
+								"Stars are too bright",
+								"It only works for moons"
+							],
+							"answer": 0,
+							"why": "Most orbits are tilted so the planet never crosses the star."
+						},
+						{
+							"q": "When was the first planet around a Sun-like star found?",
+							"choices": [
+								"1965",
+								"1995",
+								"2009",
+								"2018"
+							],
+							"answer": 1,
+							"why": "51 Pegasi b, in 1995."
+						}
+					]
+				},
+				{
+					"id": "radial-velocity",
+					"title": "The wobble method",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A planet and its star both orbit their shared centre of mass, so the star wobbles. Its spectral lines shift back and forth by the Doppler effect."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									20
+								],
+								"y": [
+									-150,
+									150
+								],
+								"xLabel": "time (days)",
+								"yLabel": "star’s speed toward / away (m/s)",
+								"fns": [
+									{
+										"expr": "K*sin(2*pi*x/P)",
+										"label": "radial velocity"
+									}
+								],
+								"params": [
+									{
+										"name": "K",
+										"label": "wobble speed K (m/s)",
+										"min": 1,
+										"max": 120,
+										"step": 1,
+										"value": 56
+									},
+									{
+										"name": "P",
+										"label": "orbital period (days)",
+										"min": 1,
+										"max": 20,
+										"step": 0.01,
+										"value": 4.23
+									}
+								]
+							},
+							"caption": "This is 51 Pegasi b: K ≈ 56 m/s, P = 4.23 days. Jupiter makes the Sun wobble only about 13 m/s, over 12 years."
+						},
+						{
+							"t": "p",
+							"text": "The period gives the orbit’s size (Kepler’s third law), and the wobble’s size gives a lower limit on the planet’s mass. Massive planets close to their stars, **hot Jupiters**, make the biggest wobbles and were found first."
+						},
+						{
+							"t": "p",
+							"text": "Combine both methods: a transit gives the size, the wobble gives the mass, and together they give density, showing whether a planet is rocky or gassy."
+						},
+						{
+							"t": "note",
+							"text": "Earth moves the Sun by only about 9 cm/s, far slower than a walk."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The wobble method measures…",
+							"choices": [
+								"the star’s speed toward and away from us",
+								"a dip in brightness",
+								"a direct photo",
+								"radio signals"
+							],
+							"answer": 0,
+							"why": "Doppler shifts in the star’s spectrum."
+						},
+						{
+							"q": "Which planet is easiest to find by wobble?",
+							"choices": [
+								"A massive planet close to its star",
+								"A small planet far out",
+								"An Earth twin",
+								"A moon"
+							],
+							"answer": 0,
+							"why": "Heavy, close planets tug their stars hardest and fastest."
+						},
+						{
+							"q": "Transit plus wobble together give a planet’s…",
+							"choices": [
+								"density",
+								"age",
+								"colour",
+								"magnetic field"
+							],
+							"answer": 0,
+							"why": "Size from the transit, mass from the wobble."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "life",
+			"title": "The search for life",
+			"track": "main",
+			"stage": "Exoplanets",
+			"summary": "Habitable zones, promising worlds and how we look for life.",
+			"lessons": [
+				{
+					"id": "search-for-life",
+					"title": "Where could life be?",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Life as we know it needs liquid water. The **habitable zone** is the range of distances from a star where a planet could keep liquid water on its surface. Brighter stars push it farther out."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "L",
+										"label": "star’s luminosity",
+										"unit": "Suns",
+										"min": 0.001,
+										"max": 10,
+										"step": 0.001,
+										"value": 1
+									}
+								],
+								"outputs": [
+									{
+										"label": "inner edge (rough)",
+										"expr": "0.95*sqrt(L)",
+										"unit": "AU",
+										"digits": 3
+									},
+									{
+										"label": "outer edge (rough)",
+										"expr": "1.37*sqrt(L)",
+										"unit": "AU",
+										"digits": 3
+									}
+								],
+								"note": "Light falls as 1/d², so the zone scales with √L."
+							},
+							"caption": "Try a red dwarf at 0.001 Suns: its zone is only about 0.03 to 0.04 AU out, far closer than Mercury."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Mars",
+									"water flowed there long ago; did microbes?"
+								],
+								[
+									"Europa",
+									"an ocean under the ice of this moon of Jupiter."
+								],
+								[
+									"Enceladus",
+									"a moon of Saturn spraying water from a hidden ocean."
+								],
+								[
+									"Titan",
+									"Saturn’s moon with thick air and methane lakes."
+								],
+								[
+									"TRAPPIST-1",
+									"a red dwarf about 40 light-years away with seven Earth-sized planets, several in its habitable zone."
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "**Biosignatures** are gases life could make, such as oxygen together with methane; telescopes look for them in exoplanet atmospheres. SETI searches for radio or laser signals from technology."
+						},
+						{
+							"t": "math",
+							"text": "N = R* × fp × ne × fl × fi × fc × L",
+							"note": "the Drake equation (1961): a way to organise guesses about how many civilisations we could detect; most factors are unknown"
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is the habitable zone?",
+							"choices": [
+								"Where liquid water could exist on a planet’s surface",
+								"Where life has been confirmed",
+								"The Sun’s corona",
+								"Earth’s tropics"
+							],
+							"answer": 0,
+							"why": "Not too hot, not too cold for surface water."
+						},
+						{
+							"q": "Around a dimmer star, the habitable zone is…",
+							"choices": [
+								"closer to the star",
+								"farther from the star",
+								"the same distance",
+								"missing"
+							],
+							"answer": 0,
+							"why": "Less light means a planet must be closer to stay warm."
+						},
+						{
+							"q": "Which moon has an ocean beneath its ice?",
+							"choices": [
+								"Europa",
+								"Phobos",
+								"Earth’s Moon",
+								"Io"
+							],
+							"answer": 0,
+							"why": "Europa’s ice shell covers a salty ocean."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "observing",
+			"title": "Observing the sky",
+			"track": "main",
+			"stage": "Observing",
+			"summary": "Practical tips for seeing it yourself.",
+			"lessons": [
+				{
+					"id": "observing",
+					"title": "Getting started",
+					"blocks": [
+						{
+							"t": "steps",
+							"items": [
+								"Get dark: away from city lights, and on a night near new moon for faint objects.",
+								"Let your eyes adapt for 20 to 30 minutes; use only red light.",
+								"Learn a few bright patterns with a star chart, planisphere or app.",
+								"Start with binoculars (7×50 or 10×50): the Moon, Jupiter’s moons, the Pleiades, the Orion Nebula, the Andromeda Galaxy.",
+								"For faint objects, look slightly to one side (averted vision)."
+							]
+						},
+						{
+							"t": "p",
+							"text": "For a telescope, aperture matters most. Magnification is the telescope’s focal length divided by the eyepiece’s. The most useful magnification is about 2 times the aperture in millimetres; beyond that the view gets dim and blurry."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "F",
+										"label": "telescope focal length",
+										"unit": "mm",
+										"min": 300,
+										"max": 3000,
+										"step": 10,
+										"value": 1200
+									},
+									{
+										"name": "f",
+										"label": "eyepiece focal length",
+										"unit": "mm",
+										"min": 4,
+										"max": 40,
+										"step": 1,
+										"value": 25
+									},
+									{
+										"name": "D",
+										"label": "aperture",
+										"unit": "mm",
+										"min": 50,
+										"max": 400,
+										"step": 5,
+										"value": 200
+									}
+								],
+								"outputs": [
+									{
+										"label": "magnification",
+										"expr": "F/f",
+										"unit": "×",
+										"digits": 3
+									},
+									{
+										"label": "most useful magnification",
+										"expr": "2*D",
+										"unit": "×",
+										"digits": 3
+									},
+									{
+										"label": "exit pupil (beam reaching your eye)",
+										"expr": "D*f/F",
+										"unit": "mm",
+										"digits": 3,
+										"max": 8
+									}
+								],
+								"note": "If the magnification passes the useful limit, use a longer eyepiece."
+							},
+							"caption": "Swap eyepieces: a shorter one magnifies more but dims the view (smaller exit pupil)."
+						},
+						{
+							"t": "list",
+							"items": [
+								"**Quadrantids:** peak around January 3–4.",
+								"**Perseids:** peak around August 12–13.",
+								"**Geminids:** peak around December 13–14."
+							]
+						},
+						{
+							"t": "note",
+							"text": "Never point binoculars or a telescope at the Sun without a certified solar filter over the front. It can blind you instantly."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A 1,000 mm telescope with a 10 mm eyepiece magnifies…",
+							"choices": [
+								"10×",
+								"100×",
+								"1,000×",
+								"10,000×"
+							],
+							"answer": 1,
+							"why": "1,000 ÷ 10 = 100."
+						},
+						{
+							"q": "How long do your eyes take to adapt to the dark?",
+							"choices": [
+								"About 1 minute",
+								"About 20 to 30 minutes",
+								"About 3 hours",
+								"No time, with red light"
+							],
+							"answer": 1,
+							"why": "Red light protects adaptation but doesn’t speed it up."
+						},
+						{
+							"q": "What matters most in a telescope?",
+							"choices": [
+								"Magnification",
+								"Aperture",
+								"Tube colour",
+								"Tripod height"
+							],
+							"answer": 1,
+							"why": "Aperture sets how much light and detail you get."
+						}
+					]
+				}
+			]
+		}
+	]
+}

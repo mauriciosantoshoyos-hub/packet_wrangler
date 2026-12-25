@@ -1,0 +1,5003 @@
+{
+	"id": "physics",
+	"title": "Physics",
+	"icon": "⚛",
+	"hue": 265,
+	"position": 1,
+	"summary": "Physics with calculus, from units and motion to quantum mechanics and the nucleus.",
+	"tracks": [
+		{
+			"id": "main",
+			"title": "Core path"
+		}
+	],
+	"units": [
+		{
+			"id": "measurement",
+			"title": "Measurement and units",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Numbers with units, SI base units, prefixes and checking equations by their units.",
+			"lessons": [
+				{
+					"id": "units-and-scale",
+					"title": "Units, prefixes and scale",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Every measured quantity is **a number times a unit**: 3 m, 2.5 s, 70 kg. Physics uses the SI system, built from seven base units; every other unit is made from them."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"metre (m)",
+									"length"
+								],
+								[
+									"kilogram (kg)",
+									"mass"
+								],
+								[
+									"second (s)",
+									"time"
+								],
+								[
+									"ampere (A)",
+									"electric current"
+								],
+								[
+									"kelvin (K)",
+									"temperature"
+								],
+								[
+									"mole (mol)",
+									"amount of substance"
+								],
+								[
+									"candela (cd)",
+									"luminous intensity"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "Prefixes scale a unit by powers of ten: nano (10⁻⁹), micro (10⁻⁶), milli (10⁻³), kilo (10³), mega (10⁶), giga (10⁹). Physics spans an enormous range of sizes."
+						},
+						{
+							"t": "visual",
+							"v": "ScaleOfUniverse",
+							"props": {
+								"start": 0
+							},
+							"caption": "Drag from 1 m down to a proton, then out to the observable universe: about 41 powers of ten."
+						},
+						{
+							"t": "p",
+							"text": "**Dimensional analysis**: both sides of an equation must have the same units. For distance = speed × time, the units are m = (m/s)·s. A mismatch means the equation is wrong."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "v",
+										"label": "speed",
+										"unit": "km/h",
+										"min": 0,
+										"max": 200,
+										"step": 1,
+										"value": 72
+									}
+								],
+								"outputs": [
+									{
+										"label": "speed",
+										"expr": "v/3.6",
+										"unit": "m/s",
+										"digits": 3,
+										"max": 56
+									},
+									{
+										"label": "speed",
+										"expr": "v/1.609",
+										"unit": "mph",
+										"digits": 3,
+										"max": 125
+									}
+								],
+								"note": "1 km/h = 1000 m / 3600 s = 1/3.6 m/s"
+							},
+							"caption": "Slide the speed: divide km/h by 3.6 to get m/s."
+						},
+						{
+							"t": "note",
+							"text": "Convert everything to SI units (m, kg, s) before you plug numbers into a formula. Most mistakes in physics problems are unit mistakes."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which of these is an SI base unit?",
+							"choices": [
+								"kilogram",
+								"newton",
+								"joule",
+								"watt"
+							],
+							"answer": 0,
+							"why": "The newton, joule and watt are all built from base units; the kilogram is one of the seven base units."
+						},
+						{
+							"q": "What is 72 km/h in m/s?",
+							"choices": [
+								"20 m/s",
+								"7.2 m/s",
+								"72 m/s",
+								"259 m/s"
+							],
+							"answer": 0,
+							"why": "72 ÷ 3.6 = 20 m/s."
+						},
+						{
+							"q": "A formula you derived gives a distance in m/s. What does that tell you?",
+							"choices": [
+								"You need to multiply by 3.6",
+								"Nothing, units do not matter",
+								"There is an error, since the units must match",
+								"The answer is a speed, which is fine"
+							],
+							"answer": 2,
+							"why": "A distance must come out in metres; wrong units always signal a mistake."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "vectors",
+			"title": "Vectors",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Quantities with direction: components, adding vectors, dot and cross products.",
+			"lessons": [
+				{
+					"id": "vector-basics",
+					"title": "Vectors and components",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **scalar** has size only (mass, time, speed). A **vector** has size and direction (displacement, velocity, force), drawn as an arrow. Any 2-D vector splits into x and y components."
+						},
+						{
+							"t": "math",
+							"text": "Ax = A cos θ,   Ay = A sin θ,   A = √(Ax² + Ay²)",
+							"note": "θ is measured from the +x axis"
+						},
+						{
+							"t": "p",
+							"text": "To add vectors, add their components, or draw them tip to tail: the sum (the **resultant**) runs from the first tail to the last tip."
+						},
+						{
+							"t": "visual",
+							"v": "VectorAdd",
+							"props": {
+								"a": [
+									4,
+									30
+								],
+								"b": [
+									3,
+									110
+								],
+								"mode": "add"
+							},
+							"caption": "Change the lengths and angles of a and b and watch the resultant and its components."
+						},
+						{
+							"t": "p",
+							"text": "The **dot product** A·B = AB cos θ = AxBx + AyBy is a scalar: how much two vectors point the same way (it gives work). The **cross product** A×B has size AB sin θ and points perpendicular to both by the right-hand rule (it gives torque and magnetic force)."
+						},
+						{
+							"t": "visual",
+							"v": "VectorAdd",
+							"props": {
+								"a": [
+									4,
+									20
+								],
+								"b": [
+									3,
+									80
+								],
+								"mode": "dot"
+							},
+							"caption": "Set the angle between the vectors to 90°: the dot product is zero. Past 90° it turns negative."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which of these is a vector?",
+							"choices": [
+								"Velocity",
+								"Mass",
+								"Temperature",
+								"Speed"
+							],
+							"answer": 0,
+							"why": "Velocity has a direction; speed is just its size."
+						},
+						{
+							"q": "A displacement is 3 m east plus 4 m north. How far is it from the start?",
+							"choices": [
+								"7 m",
+								"5 m",
+								"1 m",
+								"12 m"
+							],
+							"answer": 1,
+							"why": "√(3² + 4²) = √25 = 5 m."
+						},
+						{
+							"q": "What is the dot product of two perpendicular vectors?",
+							"choices": [
+								"Zero",
+								"It depends on their order",
+								"The product of their lengths",
+								"One"
+							],
+							"answer": 0,
+							"why": "cos 90° = 0, so A·B = 0."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "motion-1d",
+			"title": "Motion in one dimension",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Position, velocity and acceleration as derivatives; constant acceleration and free fall.",
+			"lessons": [
+				{
+					"id": "velocity-acceleration",
+					"title": "Velocity and acceleration",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Position x(t) says where something is at each time. **Velocity** is how fast position changes: the slope of the x–t graph. **Acceleration** is how fast velocity changes."
+						},
+						{
+							"t": "math",
+							"text": "v = dx/dt,   a = dv/dt = d²x/dt²",
+							"note": "Average velocity is Δx/Δt; the derivative is its limit as Δt → 0."
+						},
+						{
+							"t": "see",
+							"subject": "math",
+							"text": "Derivatives are taught in the mathematics subject."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									5
+								],
+								"y": [
+									0,
+									30
+								],
+								"xLabel": "time t (s)",
+								"yLabel": "position x (m)",
+								"fns": [
+									{
+										"expr": "0.5*a*x^2",
+										"label": "x = ½at²"
+									}
+								],
+								"params": [
+									{
+										"name": "a",
+										"label": "acceleration (m/s²)",
+										"min": 0.4,
+										"max": 2.4,
+										"step": 0.2,
+										"value": 2
+									},
+									{
+										"name": "x0",
+										"label": "time of tangent (s)",
+										"min": 0,
+										"max": 5,
+										"step": 0.1,
+										"value": 2
+									}
+								],
+								"tangent": {
+									"fn": 0,
+									"at": "x0"
+								}
+							},
+							"caption": "Drag the tangent along the curve: its slope is the velocity, and it grows steadily because the acceleration is constant."
+						},
+						{
+							"t": "note",
+							"text": "Velocity has a sign: negative means moving toward −x. Speed is the size of velocity and is never negative."
+						}
+					],
+					"quiz": [
+						{
+							"q": "On a position–time graph, what is the velocity?",
+							"choices": [
+								"The slope of the curve",
+								"The height of the curve",
+								"The area under the curve",
+								"The curvature only"
+							],
+							"answer": 0,
+							"why": "Velocity is dx/dt, the slope."
+						},
+						{
+							"q": "If x(t) = 3t² (metres), what is the velocity at t = 2 s?",
+							"choices": [
+								"12 m/s",
+								"3 m/s",
+								"24 m/s",
+								"6 m/s"
+							],
+							"answer": 0,
+							"why": "v = dx/dt = 6t = 12 m/s."
+						},
+						{
+							"q": "A ball thrown straight up is at its highest point. Which is true?",
+							"choices": [
+								"v is maximum",
+								"a = 0 but v ≠ 0",
+								"v = 0 and a = 0",
+								"v = 0 and a = −9.81 m/s²"
+							],
+							"answer": 3,
+							"why": "It stops for an instant, but gravity still accelerates it downward."
+						}
+					]
+				},
+				{
+					"id": "constant-acceleration",
+					"title": "Constant acceleration and free fall",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "When acceleration a is constant, integrating once gives velocity and twice gives position. These equations solve most simple motion problems."
+						},
+						{
+							"t": "math",
+							"text": "v = v₀ + at,   x = x₀ + v₀t + ½at²,   v² = v₀² + 2aΔx"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									5
+								],
+								"y": [
+									-80,
+									80
+								],
+								"xLabel": "time t (s)",
+								"yLabel": "position x (m)",
+								"fns": [
+									{
+										"expr": "v0*x + 0.5*a*x^2",
+										"label": "x = v₀t + ½at²"
+									}
+								],
+								"params": [
+									{
+										"name": "v0",
+										"label": "starting velocity v₀ (m/s)",
+										"min": -5,
+										"max": 5,
+										"step": 0.5,
+										"value": 5
+									},
+									{
+										"name": "a",
+										"label": "acceleration a (m/s²)",
+										"min": -4,
+										"max": 4,
+										"step": 0.5,
+										"value": -2
+									}
+								]
+							},
+							"caption": "Start with v₀ > 0 and a < 0: the object slows, turns around at the top of the curve and comes back."
+						},
+						{
+							"t": "p",
+							"text": "Near Earth's surface, with air resistance ignored, every object falls with the same acceleration **g ≈ 9.81 m/s²**, whatever its mass."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "h",
+										"label": "drop height",
+										"unit": "m",
+										"min": 0,
+										"max": 100,
+										"step": 1,
+										"value": 20
+									}
+								],
+								"outputs": [
+									{
+										"label": "fall time",
+										"expr": "sqrt(2*h/9.81)",
+										"unit": "s",
+										"digits": 3,
+										"max": 4.6
+									},
+									{
+										"label": "impact speed",
+										"expr": "sqrt(2*9.81*h)",
+										"unit": "m/s",
+										"digits": 3,
+										"max": 45
+									}
+								],
+								"note": "From h = ½gt² and v² = 2gh, starting from rest"
+							},
+							"caption": "Four times the height gives only twice the fall time."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A car starts from rest and accelerates at 2 m/s² for 5 s. How fast is it going?",
+							"choices": [
+								"25 m/s",
+								"7 m/s",
+								"2.5 m/s",
+								"10 m/s"
+							],
+							"answer": 3,
+							"why": "v = v₀ + at = 0 + 2 × 5 = 10 m/s."
+						},
+						{
+							"q": "How far did that car travel in the 5 s?",
+							"choices": [
+								"25 m",
+								"50 m",
+								"5 m",
+								"10 m"
+							],
+							"answer": 0,
+							"why": "x = ½at² = ½ × 2 × 25 = 25 m."
+						},
+						{
+							"q": "A stone dropped from 20 m takes how long compared with one dropped from 5 m?",
+							"choices": [
+								"4 times as long",
+								"Twice as long",
+								"The same time",
+								"16 times as long"
+							],
+							"answer": 1,
+							"why": "Fall time is √(2h/g), so 4 times the height gives √4 = 2 times the time."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "motion-2d",
+			"title": "Motion in two dimensions",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Projectiles and circular motion: treat x and y separately.",
+			"lessons": [
+				{
+					"id": "projectiles",
+					"title": "Projectile motion",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A projectile moves in x and y **independently**. Horizontally nothing pushes it (no air resistance), so vx stays constant. Vertically it is in free fall with acceleration −g."
+						},
+						{
+							"t": "math",
+							"text": "x = v₀ cos θ · t,   y = v₀ sin θ · t − ½ g t²"
+						},
+						{
+							"t": "math",
+							"text": "R = v₀² sin 2θ / g",
+							"note": "Range on level ground; largest at θ = 45°"
+						},
+						{
+							"t": "visual",
+							"v": "Projectile",
+							"props": {
+								"speed": 20,
+								"angle": 45,
+								"g": 9.81
+							},
+							"caption": "Launch at 30° and then at 60°: the ranges match, because sin 60° = sin 120°."
+						},
+						{
+							"t": "note",
+							"text": "At the top of the path the vertical velocity is zero, but the horizontal velocity is not. The path is a parabola."
+						}
+					],
+					"quiz": [
+						{
+							"q": "At the highest point of a projectile's path, its velocity is:",
+							"choices": [
+								"Horizontal, equal to v₀ cos θ",
+								"Vertical",
+								"Zero",
+								"Equal to v₀"
+							],
+							"answer": 0,
+							"why": "Only the vertical part is zero there; the horizontal part never changes."
+						},
+						{
+							"q": "On level ground with no air resistance, which launch angle gives the longest range?",
+							"choices": [
+								"90°",
+								"45°",
+								"60°",
+								"30°"
+							],
+							"answer": 1,
+							"why": "R ∝ sin 2θ, which is largest at 2θ = 90°."
+						},
+						{
+							"q": "One ball is dropped and another fired horizontally from the same height at the same moment. Which lands first?",
+							"choices": [
+								"It depends on the firing speed",
+								"The dropped ball",
+								"The fired ball",
+								"They land together"
+							],
+							"answer": 3,
+							"why": "Vertical motion is independent of horizontal motion, so both fall the same height in the same time."
+						}
+					]
+				},
+				{
+					"id": "circular-motion",
+					"title": "Circular motion",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "An object moving in a circle at constant speed is still **accelerating**, because its direction keeps changing. The acceleration points to the centre: **centripetal** acceleration."
+						},
+						{
+							"t": "math",
+							"text": "a = v²/r = ω²r,   F = m·v²/r,   T = 2πr/v",
+							"note": "ω is the angular speed in rad/s; T is the time for one lap"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "m",
+										"label": "mass",
+										"unit": "kg",
+										"min": 0.1,
+										"max": 5,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "v",
+										"label": "speed",
+										"unit": "m/s",
+										"min": 1,
+										"max": 20,
+										"step": 0.5,
+										"value": 5
+									},
+									{
+										"name": "r",
+										"label": "radius",
+										"unit": "m",
+										"min": 0.5,
+										"max": 10,
+										"step": 0.5,
+										"value": 2
+									}
+								],
+								"outputs": [
+									{
+										"label": "centripetal acceleration",
+										"expr": "v^2/r",
+										"unit": "m/s²",
+										"digits": 3,
+										"max": 800
+									},
+									{
+										"label": "force needed",
+										"expr": "m*v^2/r",
+										"unit": "N",
+										"digits": 3,
+										"max": 4000
+									},
+									{
+										"label": "period",
+										"expr": "2*pi*r/v",
+										"unit": "s",
+										"digits": 3,
+										"max": 63
+									}
+								]
+							},
+							"caption": "Double the speed: the force needed goes up four times."
+						},
+						{
+							"t": "p",
+							"text": "Something real must supply that inward force: string tension, friction on a car's tyres, or gravity for a satellite. If it vanishes, the object flies off in a straight line along the tangent."
+						},
+						{
+							"t": "note",
+							"text": "In an inertial frame there is no outward “centrifugal force”. The outward push you feel in a turning car is your body trying to keep going straight."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A ball whirls on a string at constant speed. Which way does its acceleration point?",
+							"choices": [
+								"Toward the centre",
+								"Away from the centre",
+								"It has no acceleration",
+								"Along its velocity"
+							],
+							"answer": 0,
+							"why": "The velocity changes direction toward the centre, so the acceleration points inward."
+						},
+						{
+							"q": "At the same radius, the speed is doubled. The force needed:",
+							"choices": [
+								"Doubles",
+								"Halves",
+								"Stays the same",
+								"Quadruples"
+							],
+							"answer": 3,
+							"why": "F = mv²/r, so doubling v multiplies F by 4."
+						},
+						{
+							"q": "If the string breaks, the ball moves:",
+							"choices": [
+								"Straight outward from the centre",
+								"Toward the centre",
+								"In a smaller circle",
+								"In a straight line along the tangent"
+							],
+							"answer": 3,
+							"why": "With no net force it keeps its velocity at that moment, which is tangent to the circle."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "newtons-laws",
+			"title": "Newton's laws",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Force, mass and acceleration; free-body diagrams.",
+			"lessons": [
+				{
+					"id": "three-laws",
+					"title": "The three laws of motion",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Newton set out three laws in the *Principia* (1687). They connect force to change of motion."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"**First law (inertia):** with zero net force, an object keeps a constant velocity (which may be zero).",
+								"**Second law:** the net force equals mass times acceleration, F = m·a (as vectors). More generally F = dp/dt.",
+								"**Third law:** if A pushes B, B pushes A with an equal and opposite force. The two forces act on different objects."
+							]
+						},
+						{
+							"t": "math",
+							"text": "F_net = m·a",
+							"note": "Unit: newton, 1 N = 1 kg·m/s²"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "F",
+										"label": "net force",
+										"unit": "N",
+										"min": 0,
+										"max": 100,
+										"step": 1,
+										"value": 20
+									},
+									{
+										"name": "m",
+										"label": "mass",
+										"unit": "kg",
+										"min": 1,
+										"max": 50,
+										"step": 1,
+										"value": 5
+									}
+								],
+								"outputs": [
+									{
+										"label": "acceleration",
+										"expr": "F/m",
+										"unit": "m/s²",
+										"digits": 3,
+										"max": 100
+									}
+								]
+							},
+							"caption": "Keep the force fixed and raise the mass: the acceleration falls in proportion."
+						},
+						{
+							"t": "note",
+							"text": "Third-law pairs never cancel each other, because they act on different bodies. Only forces on the *same* body add up to the net force."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A puck slides on frictionless ice with no forces on it. What happens?",
+							"choices": [
+								"It keeps moving at constant velocity",
+								"It curves",
+								"It slows down and stops",
+								"It speeds up"
+							],
+							"answer": 0,
+							"why": "First law: zero net force means constant velocity."
+						},
+						{
+							"q": "A 20 N net force acts on a 5 kg box. Its acceleration is:",
+							"choices": [
+								"0.25 m/s²",
+								"4 m/s²",
+								"100 m/s²",
+								"15 m/s²"
+							],
+							"answer": 1,
+							"why": "a = F/m = 20/5 = 4 m/s²."
+						},
+						{
+							"q": "A truck hits a small car. During the impact, the force on the car is:",
+							"choices": [
+								"Larger than the force on the truck",
+								"Zero",
+								"Smaller than the force on the truck",
+								"Equal in size to the force on the truck"
+							],
+							"answer": 3,
+							"why": "Third law: the forces are equal and opposite; the car accelerates more because its mass is smaller."
+						}
+					]
+				},
+				{
+					"id": "free-body-diagrams",
+					"title": "Free-body diagrams",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "To solve a force problem, draw only the object you care about and every force acting **on** it. Common forces:"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"weight W = mg",
+									"gravity, straight down"
+								],
+								[
+									"normal force N",
+									"a surface pushing out, perpendicular to it"
+								],
+								[
+									"tension T",
+									"a rope pulling along its length"
+								],
+								[
+									"friction f",
+									"along a surface, opposing sliding"
+								]
+							]
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Isolate the object and draw its forces as arrows.",
+								"Pick axes (often one along the motion).",
+								"Add the force components on each axis.",
+								"Set the sum equal to m·a on each axis and solve."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "VectorAdd",
+							"props": {
+								"a": [
+									4,
+									0
+								],
+								"b": [
+									3,
+									90
+								],
+								"mode": "add"
+							},
+							"caption": "Treat a and b as two forces on one object: the resultant is the net force, and the object accelerates along it."
+						},
+						{
+							"t": "p",
+							"text": "Example: in a lift accelerating upward at a, the floor must push harder than your weight: N − mg = ma, so N = m(g + a). A scale reads N, your “apparent weight”."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "m",
+										"label": "your mass",
+										"unit": "kg",
+										"min": 40,
+										"max": 100,
+										"step": 1,
+										"value": 70
+									},
+									{
+										"name": "a",
+										"label": "lift acceleration (up is +)",
+										"unit": "m/s²",
+										"min": -9.81,
+										"max": 5,
+										"step": 0.01,
+										"value": 2
+									}
+								],
+								"outputs": [
+									{
+										"label": "scale reading N",
+										"expr": "m*(9.81 + a)",
+										"unit": "N",
+										"digits": 4,
+										"max": 1500
+									},
+									{
+										"label": "as mass",
+										"expr": "m*(9.81 + a)/9.81",
+										"unit": "kg",
+										"digits": 3,
+										"max": 155
+									}
+								]
+							},
+							"caption": "Set a = −9.81 m/s²: the lift is in free fall and you feel weightless."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A book rests on a table. Which forces act on the book?",
+							"choices": [
+								"Weight, normal force and a forward force",
+								"Weight only",
+								"Weight and the normal force from the table",
+								"The normal force only"
+							],
+							"answer": 2,
+							"why": "Gravity pulls it down and the table pushes it up; they balance."
+						},
+						{
+							"q": "A lift accelerates downward. Your scale reading is:",
+							"choices": [
+								"Equal to your weight",
+								"More than your weight",
+								"Less than your weight",
+								"Zero always"
+							],
+							"answer": 2,
+							"why": "N = m(g + a) with a negative, so N < mg."
+						},
+						{
+							"q": "Is the normal force always equal to mg?",
+							"choices": [
+								"Yes, always",
+								"Only on slopes",
+								"No, it adjusts to whatever the situation needs",
+								"Only when moving"
+							],
+							"answer": 2,
+							"why": "It depends on the other forces and the acceleration, e.g. on a slope or in a lift."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "friction-inclines",
+			"title": "Friction and inclines",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Static and kinetic friction, and blocks on slopes.",
+			"lessons": [
+				{
+					"id": "friction-and-slopes",
+					"title": "Friction on a slope",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Friction acts along a surface and opposes sliding. **Static** friction holds an object still, up to a limit. Once it slides, **kinetic** friction acts, usually a bit weaker."
+						},
+						{
+							"t": "math",
+							"text": "f_s ≤ μ_s·N,   f_k = μ_k·N",
+							"note": "μ is the coefficient of friction, which depends on the two surfaces"
+						},
+						{
+							"t": "p",
+							"text": "On a slope at angle θ, split the weight along and across the slope: mg sin θ pulls it down the slope, mg cos θ presses it into the surface, so N = mg cos θ."
+						},
+						{
+							"t": "math",
+							"text": "a = g(sin θ − μ_k cos θ)",
+							"note": "Sliding down; it starts to slide once tan θ > μ_s"
+						},
+						{
+							"t": "visual",
+							"v": "InclinedPlane",
+							"props": {
+								"angle": 30,
+								"m": 2,
+								"mu": 0.3
+							},
+							"caption": "Raise the angle until the block starts to slide, then check that tan θ has just passed μ."
+						},
+						{
+							"t": "note",
+							"text": "The acceleration on a slope does not depend on the mass: mass cancels from every term."
+						}
+					],
+					"quiz": [
+						{
+							"q": "On a slope at angle θ, the normal force on a block is:",
+							"choices": [
+								"mg sin θ",
+								"mg cos θ",
+								"mg tan θ",
+								"mg"
+							],
+							"answer": 1,
+							"why": "The normal force balances the part of the weight perpendicular to the slope."
+						},
+						{
+							"q": "A block with μ_s = 0.5 sits on a slope. Roughly when does it start to slide?",
+							"choices": [
+								"At 45°",
+								"At 10°",
+								"Never",
+								"When tan θ > 0.5, about 27°"
+							],
+							"answer": 3,
+							"why": "Sliding starts when mg sin θ > μ_s mg cos θ, i.e. tan θ > μ_s; tan⁻¹(0.5) ≈ 27°."
+						},
+						{
+							"q": "Doubling the mass of a sliding block on a slope changes its acceleration by:",
+							"choices": [
+								"Nothing",
+								"Making it four times",
+								"Halving it",
+								"Doubling it"
+							],
+							"answer": 0,
+							"why": "a = g(sin θ − μ_k cos θ) has no mass in it."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "work-energy",
+			"title": "Work and energy",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Work as force times distance, kinetic and potential energy, conservation and power.",
+			"lessons": [
+				{
+					"id": "work-kinetic-energy",
+					"title": "Work and kinetic energy",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A force does **work** when it moves something along its direction. For a constant force, W = F·d = Fd cos θ. For a varying force, add up small pieces: an integral, the area under the force–distance graph."
+						},
+						{
+							"t": "math",
+							"text": "W = ∫ F dx",
+							"note": "Unit: joule, 1 J = 1 N·m"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									2
+								],
+								"y": [
+									0,
+									100
+								],
+								"xLabel": "stretch x (m)",
+								"yLabel": "force F (N)",
+								"fns": [
+									{
+										"expr": "k*x",
+										"label": "F = kx"
+									}
+								],
+								"params": [
+									{
+										"name": "k",
+										"label": "spring constant k (N/m)",
+										"min": 10,
+										"max": 50,
+										"step": 1,
+										"value": 30
+									},
+									{
+										"name": "d",
+										"label": "stretch d (m)",
+										"min": 0,
+										"max": 2,
+										"step": 0.05,
+										"value": 1
+									}
+								],
+								"area": {
+									"fn": 0,
+									"from": 0,
+									"to": "d"
+								}
+							},
+							"caption": "The shaded triangle is the work to stretch a spring: ½kd². Double d and the work goes up four times."
+						},
+						{
+							"t": "p",
+							"text": "The **work–energy theorem**: the net work on an object equals its change in kinetic energy."
+						},
+						{
+							"t": "math",
+							"text": "W_net = ΔKE,   KE = ½·m·v²"
+						},
+						{
+							"t": "see",
+							"subject": "math",
+							"text": "Integrals as areas are taught in the mathematics subject."
+						}
+					],
+					"quiz": [
+						{
+							"q": "You carry a box horizontally at constant speed. How much work does the upward force of your arms do on it?",
+							"choices": [
+								"mg × distance",
+								"Negative work",
+								"Zero",
+								"It depends on speed"
+							],
+							"answer": 2,
+							"why": "The force is perpendicular to the motion, so cos 90° = 0."
+						},
+						{
+							"q": "On a force–distance graph, the work done is:",
+							"choices": [
+								"The distance only",
+								"The highest force",
+								"The slope",
+								"The area under the curve"
+							],
+							"answer": 3,
+							"why": "W = ∫F dx, which is the area."
+						},
+						{
+							"q": "A car's speed doubles. Its kinetic energy:",
+							"choices": [
+								"Halves",
+								"Doubles",
+								"Stays the same",
+								"Quadruples"
+							],
+							"answer": 3,
+							"why": "KE = ½mv², so doubling v multiplies KE by 4."
+						}
+					]
+				},
+				{
+					"id": "energy-conservation",
+					"title": "Potential energy, conservation and power",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Potential energy** is stored energy of position: mgh for height near Earth, ½kx² for a spring. With only conservative forces (gravity, springs), total mechanical energy stays constant; it just moves between kinetic and potential."
+						},
+						{
+							"t": "math",
+							"text": "KE + PE = constant,   so falling from height h:  v = √(2gh)"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "m",
+										"label": "mass",
+										"unit": "kg",
+										"min": 1,
+										"max": 100,
+										"step": 1,
+										"value": 10
+									},
+									{
+										"name": "h",
+										"label": "height",
+										"unit": "m",
+										"min": 0,
+										"max": 50,
+										"step": 0.5,
+										"value": 10
+									}
+								],
+								"outputs": [
+									{
+										"label": "potential energy mgh",
+										"expr": "m*9.81*h",
+										"unit": "J",
+										"digits": 4,
+										"max": 50000
+									},
+									{
+										"label": "speed at the bottom",
+										"expr": "sqrt(2*9.81*h)",
+										"unit": "m/s",
+										"digits": 3,
+										"max": 32
+									}
+								]
+							},
+							"caption": "Change the mass: the energy changes, but the speed at the bottom does not."
+						},
+						{
+							"t": "p",
+							"text": "Friction is not conservative: it turns mechanical energy into heat. Total energy, counting heat, is always conserved."
+						},
+						{
+							"t": "math",
+							"text": "P = dW/dt = F·v",
+							"note": "Power is the rate of doing work. Unit: watt, 1 W = 1 J/s; 1 horsepower ≈ 746 W"
+						}
+					],
+					"quiz": [
+						{
+							"q": "A ball rolls (without friction) down a 5 m ramp from rest. Its speed at the bottom is about:",
+							"choices": [
+								"49 m/s",
+								"9.9 m/s",
+								"98 m/s",
+								"5 m/s"
+							],
+							"answer": 1,
+							"why": "v = √(2 × 9.81 × 5) ≈ 9.9 m/s."
+						},
+						{
+							"q": "A heavy and a light ball slide down the same frictionless slope from rest. At the bottom:",
+							"choices": [
+								"Neither moves",
+								"The light one is faster",
+								"They have the same speed",
+								"The heavy one is faster"
+							],
+							"answer": 2,
+							"why": "v = √(2gh) does not depend on mass."
+						},
+						{
+							"q": "A motor lifts 100 kg by 2 m in 4 s. Its power is about:",
+							"choices": [
+								"50 W",
+								"200 W",
+								"1960 W",
+								"490 W"
+							],
+							"answer": 3,
+							"why": "P = mgh/t = 100 × 9.81 × 2 / 4 ≈ 490 W."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "momentum",
+			"title": "Momentum and collisions",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Momentum, impulse, and conservation of momentum in collisions.",
+			"lessons": [
+				{
+					"id": "momentum-impulse",
+					"title": "Momentum and impulse",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Momentum** p = m·v is “quantity of motion”, a vector. Newton's second law in full is F = dp/dt. A force acting over time gives an **impulse**, which equals the change in momentum."
+						},
+						{
+							"t": "math",
+							"text": "J = ∫ F dt = Δp",
+							"note": "Unit: N·s = kg·m/s"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									0,
+									14
+								],
+								"xLabel": "time (ms)",
+								"yLabel": "force (kN)",
+								"fns": [
+									{
+										"expr": "J/(w*sqrt(2*pi))*exp(-(x - 5)^2/(2*w^2))",
+										"label": "force pulse"
+									}
+								],
+								"params": [
+									{
+										"name": "J",
+										"label": "impulse (N·s)",
+										"min": 5,
+										"max": 10,
+										"step": 0.5,
+										"value": 10
+									},
+									{
+										"name": "w",
+										"label": "pulse width",
+										"min": 0.3,
+										"max": 1.6,
+										"step": 0.1,
+										"value": 0.6
+									}
+								],
+								"area": {
+									"fn": 0,
+									"from": 0,
+									"to": 10
+								}
+							},
+							"caption": "Widen the pulse: the peak force drops but the area, the impulse, stays the same."
+						},
+						{
+							"t": "p",
+							"text": "So the same change in momentum can come from a big force for a short time or a small force for a long time. Airbags, crumple zones and bending your knees on landing all stretch out the time to cut the force."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which has more momentum: a 1,000 kg car at 1 m/s or a 0.1 kg ball at 100 m/s?",
+							"choices": [
+								"They are equal",
+								"The car",
+								"The ball",
+								"Neither has momentum"
+							],
+							"answer": 1,
+							"why": "Car: 1,000 kg·m/s; ball: 10 kg·m/s."
+						},
+						{
+							"q": "Impulse equals:",
+							"choices": [
+								"Mass times acceleration",
+								"Change in momentum",
+								"Change in kinetic energy",
+								"Force divided by time"
+							],
+							"answer": 1,
+							"why": "J = ∫F dt = Δp."
+						},
+						{
+							"q": "Why does an airbag reduce injury?",
+							"choices": [
+								"It removes the impulse",
+								"It adds energy",
+								"It increases the stopping time, so the force is smaller",
+								"It reduces the change in momentum"
+							],
+							"answer": 2,
+							"why": "The momentum change is fixed; spreading it over more time lowers the force."
+						}
+					]
+				},
+				{
+					"id": "collisions",
+					"title": "Conservation of momentum and collisions",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In a collision the objects push on each other with equal and opposite forces (third law), so with no outside force the **total momentum is conserved**."
+						},
+						{
+							"t": "math",
+							"text": "m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"elastic",
+									"kinetic energy is also conserved (billiard balls, nearly)"
+								],
+								[
+									"inelastic",
+									"some kinetic energy turns into heat, sound and deformation"
+								],
+								[
+									"perfectly inelastic",
+									"the objects stick together; the most kinetic energy is lost"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "m1",
+										"label": "moving mass m₁",
+										"unit": "kg",
+										"min": 0.5,
+										"max": 10,
+										"step": 0.5,
+										"value": 2
+									},
+									{
+										"name": "m2",
+										"label": "mass at rest m₂",
+										"unit": "kg",
+										"min": 0.5,
+										"max": 10,
+										"step": 0.5,
+										"value": 2
+									},
+									{
+										"name": "u",
+										"label": "initial speed of m₁",
+										"unit": "m/s",
+										"min": 1,
+										"max": 10,
+										"step": 0.5,
+										"value": 4
+									}
+								],
+								"outputs": [
+									{
+										"label": "elastic: m₁ after",
+										"expr": "(m1 - m2)/(m1 + m2)*u",
+										"unit": "m/s",
+										"digits": 3,
+										"max": 10
+									},
+									{
+										"label": "elastic: m₂ after",
+										"expr": "2*m1/(m1 + m2)*u",
+										"unit": "m/s",
+										"digits": 3,
+										"max": 20
+									},
+									{
+										"label": "stuck together: speed",
+										"expr": "m1*u/(m1 + m2)",
+										"unit": "m/s",
+										"digits": 3,
+										"max": 10
+									},
+									{
+										"label": "stuck: fraction of KE lost",
+										"expr": "m2/(m1 + m2)",
+										"digits": 3,
+										"max": 1
+									}
+								],
+								"note": "Head-on collision in one dimension; negative means bouncing back"
+							},
+							"caption": "Make the masses equal: in the elastic case m₁ stops dead and m₂ takes all its speed, like a Newton's cradle."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A 2 kg cart at 3 m/s hits and sticks to a 1 kg cart at rest. Their speed afterwards is:",
+							"choices": [
+								"1.5 m/s",
+								"2 m/s",
+								"3 m/s",
+								"1 m/s"
+							],
+							"answer": 1,
+							"why": "Momentum 6 kg·m/s shared by 3 kg gives 2 m/s."
+						},
+						{
+							"q": "In every collision with no external force, what is always conserved?",
+							"choices": [
+								"Speed of each object",
+								"Kinetic energy",
+								"Velocity of each object",
+								"Total momentum"
+							],
+							"answer": 3,
+							"why": "Momentum is always conserved; kinetic energy only in elastic collisions."
+						},
+						{
+							"q": "Two equal masses collide elastically head-on, one at rest. Afterwards:",
+							"choices": [
+								"Both stop",
+								"The moving one stops and the other moves off with its speed",
+								"Both bounce back",
+								"Both move at half speed"
+							],
+							"answer": 1,
+							"why": "With m₁ = m₂, the formulas give v₁′ = 0 and v₂′ = u."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "rotation",
+			"title": "Rotation and torque",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Angular motion, torque, moment of inertia and angular momentum.",
+			"lessons": [
+				{
+					"id": "rotational-motion",
+					"title": "Angular motion",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Rotation has its own versions of position, velocity and acceleration: angle θ (in radians), angular velocity ω = dθ/dt, and angular acceleration α = dω/dt. One turn is 2π radians."
+						},
+						{
+							"t": "math",
+							"text": "s = rθ,   v = ωr,   a_t = αr",
+							"note": "Points farther from the axis move faster"
+						},
+						{
+							"t": "visual",
+							"v": "UnitCircle",
+							"props": {
+								"angle": 30,
+								"showWave": false
+							},
+							"caption": "Drag the angle: on a circle of radius 1, the arc length in metres equals the angle in radians."
+						},
+						{
+							"t": "p",
+							"text": "With constant α, the same equations as straight-line motion hold: ω = ω₀ + αt and θ = ω₀t + ½αt²."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "rpm",
+										"label": "rotation rate",
+										"unit": "rev/min",
+										"min": 0,
+										"max": 3000,
+										"step": 10,
+										"value": 600
+									},
+									{
+										"name": "r",
+										"label": "radius",
+										"unit": "m",
+										"min": 0.05,
+										"max": 1,
+										"step": 0.05,
+										"value": 0.3
+									}
+								],
+								"outputs": [
+									{
+										"label": "angular velocity ω",
+										"expr": "rpm*2*pi/60",
+										"unit": "rad/s",
+										"digits": 4,
+										"max": 315
+									},
+									{
+										"label": "rim speed v = ωr",
+										"expr": "rpm*2*pi/60*r",
+										"unit": "m/s",
+										"digits": 4,
+										"max": 315
+									}
+								]
+							},
+							"caption": "Double the radius at the same rate: the rim speed doubles."
+						}
+					],
+					"quiz": [
+						{
+							"q": "How many radians are in one full turn?",
+							"choices": [
+								"360",
+								"180",
+								"2π",
+								"1"
+							],
+							"answer": 2,
+							"why": "A full circle is 360° = 2π rad."
+						},
+						{
+							"q": "A wheel spins at ω = 10 rad/s. A point 0.5 m from the axis moves at:",
+							"choices": [
+								"0.05 m/s",
+								"10 m/s",
+								"20 m/s",
+								"5 m/s"
+							],
+							"answer": 3,
+							"why": "v = ωr = 10 × 0.5 = 5 m/s."
+						},
+						{
+							"q": "On a spinning record, a point near the edge compared with one near the centre has:",
+							"choices": [
+								"Lower ω",
+								"The same ω and speed",
+								"Higher ω and the same speed",
+								"The same ω and higher speed"
+							],
+							"answer": 3,
+							"why": "All points share ω, but v = ωr grows with r."
+						}
+					]
+				},
+				{
+					"id": "torque-angular-momentum",
+					"title": "Torque and angular momentum",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Torque** is the turning effect of a force: bigger when the force is larger, farther from the axis, and more perpendicular to the lever arm. Torque causes angular acceleration, resisted by the **moment of inertia** I."
+						},
+						{
+							"t": "math",
+							"text": "τ = rF sin φ,   τ = I·α,   I = Σ m·r²",
+							"note": "Solid disc: I = ½MR². Hoop: I = MR²."
+						},
+						{
+							"t": "p",
+							"text": "**Angular momentum** L = Iω is conserved when no outside torque acts. A skater who pulls in their arms lowers I, so ω rises. Rotational kinetic energy is ½Iω²."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "I1",
+										"label": "arms out: I₁",
+										"unit": "kg·m²",
+										"min": 1,
+										"max": 6,
+										"step": 0.1,
+										"value": 4
+									},
+									{
+										"name": "w1",
+										"label": "spin rate ω₁",
+										"unit": "rad/s",
+										"min": 1,
+										"max": 10,
+										"step": 0.5,
+										"value": 2
+									},
+									{
+										"name": "I2",
+										"label": "arms in: I₂",
+										"unit": "kg·m²",
+										"min": 0.5,
+										"max": 6,
+										"step": 0.1,
+										"value": 1.5
+									}
+								],
+								"outputs": [
+									{
+										"label": "new spin rate ω₂ = I₁ω₁/I₂",
+										"expr": "I1*w1/I2",
+										"unit": "rad/s",
+										"digits": 3,
+										"max": 120
+									},
+									{
+										"label": "kinetic energy ratio KE₂/KE₁",
+										"expr": "I1/I2",
+										"digits": 3,
+										"max": 12
+									}
+								]
+							},
+							"caption": "Shrink I₂: the spin speeds up and the kinetic energy grows, supplied by the work of pulling the arms in."
+						},
+						{
+							"t": "note",
+							"text": "A door handle is far from the hinge for a reason: the same push gives more torque at a larger r."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Where should you push a door to open it most easily?",
+							"choices": [
+								"At the edge far from the hinge",
+								"It makes no difference",
+								"Near the hinge",
+								"In the middle"
+							],
+							"answer": 0,
+							"why": "Torque = rF, so a larger r gives more torque for the same force."
+						},
+						{
+							"q": "A skater pulls in their arms and halves their moment of inertia. Their spin rate:",
+							"choices": [
+								"Halves",
+								"Quadruples",
+								"Doubles",
+								"Stays the same"
+							],
+							"answer": 2,
+							"why": "L = Iω is conserved, so halving I doubles ω."
+						},
+						{
+							"q": "A hoop and a solid disc have the same mass and radius. Which has the larger moment of inertia?",
+							"choices": [
+								"They are the same",
+								"It depends on speed",
+								"The hoop",
+								"The disc"
+							],
+							"answer": 2,
+							"why": "The hoop has all its mass at radius R: I = MR² versus ½MR²."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "gravitation",
+			"title": "Gravitation and orbits",
+			"track": "main",
+			"stage": "Mechanics",
+			"summary": "Newton's law of gravity, Kepler's laws and orbital speed.",
+			"lessons": [
+				{
+					"id": "universal-gravitation",
+					"title": "Newton's law of gravitation",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Every mass attracts every other mass. The force grows with both masses and falls with the **square** of the distance between their centres."
+						},
+						{
+							"t": "math",
+							"text": "F = G·m₁·m₂ / r²",
+							"note": "G = 6.674 × 10⁻¹¹ N·m²/kg², first measured by Cavendish in 1798"
+						},
+						{
+							"t": "p",
+							"text": "At Earth's surface this gives g = GM/R² ≈ 9.81 m/s². Farther out, g falls as 1/r²."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									1,
+									8
+								],
+								"y": [
+									0,
+									10
+								],
+								"xLabel": "distance from Earth's centre (Earth radii)",
+								"yLabel": "g (m/s²)",
+								"fns": [
+									{
+										"expr": "9.81/x^2",
+										"label": "g = 9.81/r²"
+									}
+								],
+								"points": [
+									{
+										"x": 1,
+										"y": 9.81,
+										"label": "surface"
+									},
+									{
+										"x": 1.066,
+										"y": 8.63,
+										"label": "space station (about 420 km up)"
+									},
+									{
+										"x": 2,
+										"y": 2.45,
+										"label": "2 radii: ¼ of g"
+									}
+								]
+							},
+							"caption": "Find 2 Earth radii: twice as far, a quarter of the pull. Astronauts in orbit still feel about 90 % of g; they float because they are falling."
+						},
+						{
+							"t": "math",
+							"text": "v_escape = √(2GM/R) ≈ 11.2 km/s for Earth",
+							"note": "The launch speed needed to never come back (ignoring air)"
+						}
+					],
+					"quiz": [
+						{
+							"q": "If the distance between two masses doubles, the gravitational force becomes:",
+							"choices": [
+								"Double",
+								"The same",
+								"Half",
+								"A quarter"
+							],
+							"answer": 3,
+							"why": "F ∝ 1/r², so 2× distance gives ¼ the force."
+						},
+						{
+							"q": "Why do astronauts float on the space station?",
+							"choices": [
+								"They and the station are falling together around Earth",
+								"There is no gravity in space",
+								"The station shields gravity",
+								"The Moon pulls them up"
+							],
+							"answer": 0,
+							"why": "Gravity there is still about 90 % of surface g; everything is in free fall together."
+						},
+						{
+							"q": "Doubling one of the two masses changes the force by:",
+							"choices": [
+								"Quadrupling it",
+								"Doubling it",
+								"Halving it",
+								"Nothing"
+							],
+							"answer": 1,
+							"why": "F is proportional to each mass."
+						}
+					]
+				},
+				{
+					"id": "orbits-kepler",
+					"title": "Orbits and Kepler's laws",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Kepler (1609, 1619) found three rules for planets from careful observations. Newton later showed that all three follow from his law of gravity."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Orbits are ellipses with the Sun at one focus.",
+								"A line from Sun to planet sweeps out equal areas in equal times, so planets move fastest when closest.",
+								"The square of the period is proportional to the cube of the orbit's size: T² ∝ a³."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Orbit",
+							"props": {
+								"e": 0.5,
+								"showAreas": true
+							},
+							"caption": "Raise the eccentricity: the planet races past the star and crawls at the far end, but each shaded slice has the same area."
+						},
+						{
+							"t": "math",
+							"text": "Circular orbit:  v = √(GM/r),   T = 2π√(r³/GM)"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "h",
+										"label": "altitude above Earth",
+										"unit": "km",
+										"min": 200,
+										"max": 36000,
+										"step": 100,
+										"value": 400
+									}
+								],
+								"outputs": [
+									{
+										"label": "orbital speed",
+										"expr": "sqrt(3.986e14/(6.371e6 + h*1000))",
+										"unit": "m/s",
+										"digits": 4,
+										"max": 8000
+									},
+									{
+										"label": "period",
+										"expr": "2*pi*(6.371e6 + h*1000)^1.5/sqrt(3.986e14)/60",
+										"unit": "min",
+										"digits": 4,
+										"max": 1500
+									}
+								],
+								"note": "GM of Earth = 3.986 × 10¹⁴ m³/s², radius 6,371 km"
+							},
+							"caption": "At 400 km a lap takes about 92 minutes. Near 35,800 km it takes a day: a geostationary orbit."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Where in its elliptical orbit does a planet move fastest?",
+							"choices": [
+								"Closest to the Sun",
+								"Halfway",
+								"Farthest from the Sun",
+								"Speed is constant"
+							],
+							"answer": 0,
+							"why": "Equal areas in equal times means it must move faster when the radius is short."
+						},
+						{
+							"q": "A planet's orbit is 4 times larger (semi-major axis) than another's. Its period is:",
+							"choices": [
+								"16 times longer",
+								"2 times longer",
+								"4 times longer",
+								"8 times longer"
+							],
+							"answer": 3,
+							"why": "T² ∝ a³, so T ∝ a^1.5 = 4^1.5 = 8."
+						},
+						{
+							"q": "A higher circular orbit has:",
+							"choices": [
+								"The same speed",
+								"Higher speed and longer period",
+								"Higher speed and shorter period",
+								"Lower speed and longer period"
+							],
+							"answer": 3,
+							"why": "v = √(GM/r) falls with r, and the path is longer, so T grows."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "oscillations",
+			"title": "Oscillations",
+			"track": "main",
+			"stage": "Waves and heat",
+			"summary": "Simple harmonic motion, pendulums, damping and resonance.",
+			"lessons": [
+				{
+					"id": "simple-harmonic-motion",
+					"title": "Simple harmonic motion",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "When the restoring force is proportional to the displacement, the motion is **simple harmonic**: a smooth sine-wave swing. A mass on a spring is the classic case."
+						},
+						{
+							"t": "math",
+							"text": "F = −kx   ⇒   m·d²x/dt² = −kx"
+						},
+						{
+							"t": "math",
+							"text": "x(t) = A cos(ωt + φ),   ω = √(k/m),   T = 2π√(m/k)",
+							"note": "A is the amplitude, φ the starting phase, T the period"
+						},
+						{
+							"t": "visual",
+							"v": "Oscillator",
+							"props": {
+								"m": 1,
+								"k": 10,
+								"damping": 0,
+								"amplitude": 1,
+								"showEnergy": true
+							},
+							"caption": "Change the amplitude: the period stays the same. Raise k or lower m: it speeds up. Watch the energy swap between kinetic and potential."
+						},
+						{
+							"t": "p",
+							"text": "The total energy ½kA² stays constant: all potential at the turning points, all kinetic at the centre."
+						},
+						{
+							"t": "see",
+							"subject": "math",
+							"text": "Solving m·x″ = −kx is a second-order differential equation, taught in the mathematics subject."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The mass on a spring is made 4 times larger. The period:",
+							"choices": [
+								"Stays the same",
+								"Quadruples",
+								"Halves",
+								"Doubles"
+							],
+							"answer": 3,
+							"why": "T = 2π√(m/k), so 4 times m gives √4 = 2 times T."
+						},
+						{
+							"q": "You double the amplitude of a spring oscillator. The period:",
+							"choices": [
+								"Halves",
+								"Stays the same",
+								"Quadruples",
+								"Doubles"
+							],
+							"answer": 1,
+							"why": "In SHM the period does not depend on amplitude."
+						},
+						{
+							"q": "Where is the mass moving fastest?",
+							"choices": [
+								"At the centre, x = 0",
+								"Its speed is constant",
+								"At the turning points",
+								"Halfway out"
+							],
+							"answer": 0,
+							"why": "All the energy is kinetic at x = 0."
+						}
+					]
+				},
+				{
+					"id": "pendulum-damping-resonance",
+					"title": "Pendulums, damping and resonance",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A simple pendulum swinging through small angles is also simple harmonic. Its period depends only on its length and on g, not on the mass."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "len",
+										"label": "pendulum length",
+										"unit": "m",
+										"min": 0.1,
+										"max": 3,
+										"step": 0.05,
+										"value": 1
+									}
+								],
+								"outputs": [
+									{
+										"label": "period T = 2π√(L/g)",
+										"expr": "2*pi*sqrt(len/9.81)",
+										"unit": "s",
+										"digits": 3,
+										"max": 3.5
+									}
+								]
+							},
+							"caption": "A 1 m pendulum takes about 2 s per full swing. Quadruple the length to double the period."
+						},
+						{
+							"t": "p",
+							"text": "Real oscillators lose energy to friction: **damping**. The amplitude then shrinks exponentially."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									-1.1,
+									1.1
+								],
+								"xLabel": "time t (s)",
+								"yLabel": "displacement x (m)",
+								"fns": [
+									{
+										"expr": "exp(-b*x/2)*cos(sqrt(10 - b^2/4)*x)",
+										"label": "x = e^(−bt/2m) cos ω′t"
+									},
+									{
+										"expr": "exp(-b*x/2)",
+										"label": "envelope"
+									}
+								],
+								"params": [
+									{
+										"name": "b",
+										"label": "damping b (kg/s)",
+										"min": 0,
+										"max": 2,
+										"step": 0.1,
+										"value": 0.4
+									}
+								]
+							},
+							"caption": "Here m = 1 kg and k = 10 N/m. Raise b and the swings die out faster."
+						},
+						{
+							"t": "p",
+							"text": "Push an oscillator periodically and it responds most strongly when you push at its natural frequency: **resonance**. Pushing a swing in time with it, and tuning a radio to one station, both use resonance."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A pendulum is made 4 times longer. Its period:",
+							"choices": [
+								"Stays the same",
+								"Doubles",
+								"Halves",
+								"Quadruples"
+							],
+							"answer": 1,
+							"why": "T = 2π√(L/g), so 4L gives 2T."
+						},
+						{
+							"q": "The same pendulum taken to the Moon (weaker g) swings:",
+							"choices": [
+								"More slowly",
+								"At the same rate",
+								"Not at all",
+								"Faster"
+							],
+							"answer": 0,
+							"why": "Smaller g makes T = 2π√(L/g) longer."
+						},
+						{
+							"q": "Resonance happens when the driving force:",
+							"choices": [
+								"Matches the natural frequency",
+								"Is at twice the natural frequency",
+								"Stops",
+								"Is very strong"
+							],
+							"answer": 0,
+							"why": "Pushes in step with the natural motion add up each cycle."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "waves",
+			"title": "Waves and sound",
+			"track": "main",
+			"stage": "Waves and heat",
+			"summary": "Travelling waves, superposition, standing waves and sound.",
+			"lessons": [
+				{
+					"id": "travelling-waves",
+					"title": "Travelling and standing waves",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A wave carries energy from place to place without carrying matter along. In a **transverse** wave the medium moves across the direction of travel (a string, light); in a **longitudinal** wave it moves along it (sound)."
+						},
+						{
+							"t": "math",
+							"text": "y(x, t) = A sin(kx − ωt),   k = 2π/λ,   ω = 2πf,   v = fλ"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									12
+								],
+								"y": [
+									-2.5,
+									2.5
+								],
+								"xLabel": "position x (m)",
+								"yLabel": "displacement y",
+								"fns": [
+									{
+										"expr": "A*sin(2*pi*(x/lam - f*t))",
+										"label": "y = A sin(kx − ωt)"
+									}
+								],
+								"params": [
+									{
+										"name": "A",
+										"label": "amplitude A",
+										"min": 0.5,
+										"max": 2,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "lam",
+										"label": "wavelength λ (m)",
+										"min": 1,
+										"max": 6,
+										"step": 0.5,
+										"value": 4
+									},
+									{
+										"name": "f",
+										"label": "frequency f (Hz)",
+										"min": 0.1,
+										"max": 1,
+										"step": 0.05,
+										"value": 0.5
+									}
+								],
+								"animate": {
+									"speed": 1
+								}
+							},
+							"caption": "Press play. Each period a crest moves one wavelength, so the speed is fλ. Raise f or λ and it moves faster."
+						},
+						{
+							"t": "p",
+							"text": "When waves overlap, their displacements add: **superposition**. Crest on crest builds up (constructive), crest on trough cancels (destructive). Two equal waves moving in opposite directions make a **standing wave** with fixed nodes."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									12.57
+								],
+								"y": [
+									-2.2,
+									2.2
+								],
+								"xLabel": "position x",
+								"yLabel": "displacement",
+								"fns": [
+									{
+										"expr": "sin(x - t)",
+										"label": "moving right"
+									},
+									{
+										"expr": "sin(x + t)",
+										"label": "moving left"
+									},
+									{
+										"expr": "sin(x - t) + sin(x + t)",
+										"label": "sum: standing wave"
+									}
+								],
+								"animate": {
+									"speed": 1
+								}
+							},
+							"caption": "Press play: the sum never moves at x = 0, π, 2π, 3π, 4π. These are the nodes."
+						},
+						{
+							"t": "math",
+							"text": "fₙ = n·v / (2L),   n = 1, 2, 3, …",
+							"note": "Standing waves on a string of length L fixed at both ends: the harmonics of a guitar string"
+						}
+					],
+					"quiz": [
+						{
+							"q": "A wave has frequency 2 Hz and wavelength 3 m. Its speed is:",
+							"choices": [
+								"0.67 m/s",
+								"6 m/s",
+								"5 m/s",
+								"1.5 m/s"
+							],
+							"answer": 1,
+							"why": "v = fλ = 2 × 3 = 6 m/s."
+						},
+						{
+							"q": "In a standing wave, a point at a node:",
+							"choices": [
+								"Moves along the string",
+								"Moves at the wave speed",
+								"Moves the most",
+								"Never moves"
+							],
+							"answer": 3,
+							"why": "At a node the two waves always cancel."
+						},
+						{
+							"q": "Destructive interference happens where:",
+							"choices": [
+								"Two troughs meet",
+								"Waves travel in the same direction",
+								"Two crests meet",
+								"A crest meets a trough"
+							],
+							"answer": 3,
+							"why": "Opposite displacements add to zero."
+						}
+					]
+				},
+				{
+					"id": "sound",
+					"title": "Sound",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Sound is a longitudinal pressure wave, so it needs a medium. It travels about **343 m/s** in air at 20 °C, about 1,480 m/s in water and roughly 5,000 to 6,000 m/s in steel. People hear from about 20 Hz to 20 kHz."
+						},
+						{
+							"t": "math",
+							"text": "β = 10·log₁₀(I / I₀) dB,   I₀ = 10⁻¹² W/m²",
+							"note": "Every +10 dB is 10 times the intensity"
+						},
+						{
+							"t": "p",
+							"text": "When a source moves toward you, its waves bunch up and you hear a higher pitch; moving away, a lower one. This is the **Doppler effect**."
+						},
+						{
+							"t": "math",
+							"text": "f′ = f · (v + v_o) / (v − v_s)",
+							"note": "v is the speed of sound; v_o is the observer's speed toward the source; v_s is the source's speed toward the observer"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "f",
+										"label": "siren frequency",
+										"unit": "Hz",
+										"min": 100,
+										"max": 1000,
+										"step": 10,
+										"value": 440
+									},
+									{
+										"name": "vs",
+										"label": "source speed",
+										"unit": "m/s",
+										"min": 0,
+										"max": 100,
+										"step": 1,
+										"value": 30
+									}
+								],
+								"outputs": [
+									{
+										"label": "heard while approaching",
+										"expr": "f*343/(343 - vs)",
+										"unit": "Hz",
+										"digits": 4,
+										"max": 1500
+									},
+									{
+										"label": "heard while moving away",
+										"expr": "f*343/(343 + vs)",
+										"unit": "Hz",
+										"digits": 4,
+										"max": 1500
+									}
+								],
+								"note": "Observer standing still, speed of sound 343 m/s"
+							},
+							"caption": "Raise the source speed and watch the two pitches spread apart."
+						},
+						{
+							"t": "note",
+							"text": "Sound takes about 3 s to travel 1 km. Count the seconds from lightning to thunder and divide by 3 for the distance in kilometres."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why can't sound travel through empty space?",
+							"choices": [
+								"It needs a medium to compress",
+								"It is too slow",
+								"Space is too cold",
+								"It can, just quietly"
+							],
+							"answer": 0,
+							"why": "Sound is a pressure wave in a material; a vacuum has nothing to compress."
+						},
+						{
+							"q": "A 60 dB sound has how many times the intensity of a 40 dB sound?",
+							"choices": [
+								"20",
+								"1000",
+								"100",
+								"1.5"
+							],
+							"answer": 2,
+							"why": "20 dB more is 10² = 100 times the intensity."
+						},
+						{
+							"q": "An ambulance drives toward you, then past you. Its siren sounds:",
+							"choices": [
+								"Higher throughout",
+								"Higher, then lower",
+								"The same throughout",
+								"Lower, then higher"
+							],
+							"answer": 1,
+							"why": "Approaching sources sound higher; receding ones sound lower."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "fluids",
+			"title": "Fluids",
+			"track": "main",
+			"stage": "Waves and heat",
+			"summary": "Pressure, buoyancy and flowing fluids, in brief.",
+			"lessons": [
+				{
+					"id": "pressure-buoyancy-flow",
+					"title": "Pressure, buoyancy and flow",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Pressure** is force per area, P = F/A, measured in pascals (1 Pa = 1 N/m²). In a fluid at rest, pressure grows with depth because of the weight of fluid above."
+						},
+						{
+							"t": "math",
+							"text": "P = P₀ + ρgh",
+							"note": "P₀ ≈ 101.3 kPa at sea level; in water, about +1 atmosphere per 10 m"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "h",
+										"label": "depth in water",
+										"unit": "m",
+										"min": 0,
+										"max": 100,
+										"step": 1,
+										"value": 10
+									}
+								],
+								"outputs": [
+									{
+										"label": "pressure",
+										"expr": "101.325 + 1000*9.81*h/1000",
+										"unit": "kPa",
+										"digits": 4,
+										"max": 1100
+									},
+									{
+										"label": "pressure",
+										"expr": "(101325 + 9810*h)/101325",
+										"unit": "atm",
+										"digits": 3,
+										"max": 11
+									}
+								]
+							},
+							"caption": "At 10 m down the pressure is already about double the surface pressure."
+						},
+						{
+							"t": "p",
+							"text": "**Archimedes' principle**: a submerged object is pushed up by a force equal to the weight of the fluid it displaces, F_b = ρ_fluid·V·g. It floats if its average density is less than the fluid's."
+						},
+						{
+							"t": "p",
+							"text": "In steady flow the same volume passes every point each second, so a fluid speeds up where a pipe narrows (A₁v₁ = A₂v₂). **Bernoulli's equation** adds that faster flow means lower pressure."
+						},
+						{
+							"t": "math",
+							"text": "P + ½ρv² + ρgh = constant",
+							"note": "Along a streamline, for steady flow without friction"
+						}
+					],
+					"quiz": [
+						{
+							"q": "About what is the total pressure 20 m under water?",
+							"choices": [
+								"2 atm",
+								"20 atm",
+								"3 atm",
+								"1 atm"
+							],
+							"answer": 2,
+							"why": "1 atm of air plus about 1 atm per 10 m of water gives about 3 atm."
+						},
+						{
+							"q": "A floating object is pushed up by a buoyant force equal to:",
+							"choices": [
+								"The water pressure at the surface",
+								"The weight of the water it displaces",
+								"Its volume",
+								"Twice its weight"
+							],
+							"answer": 1,
+							"why": "That is Archimedes' principle; when floating, this also equals its weight."
+						},
+						{
+							"q": "Water flows into a section of pipe with half the area. Its speed:",
+							"choices": [
+								"Quadruples",
+								"Stays the same",
+								"Doubles",
+								"Halves"
+							],
+							"answer": 2,
+							"why": "A₁v₁ = A₂v₂, so halving A doubles v."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "thermodynamics",
+			"title": "Heat and thermodynamics",
+			"track": "main",
+			"stage": "Waves and heat",
+			"summary": "Temperature, ideal gases, heat, the first and second laws, entropy and engines.",
+			"lessons": [
+				{
+					"id": "temperature-gases",
+					"title": "Temperature and ideal gases",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Temperature** measures the average random kinetic energy of a material's particles. The kelvin scale starts at absolute zero, where that motion is at its minimum: T(K) = T(°C) + 273.15."
+						},
+						{
+							"t": "math",
+							"text": "PV = nRT = Nk_BT",
+							"note": "R = 8.314 J/(mol·K), k_B = 1.381 × 10⁻²³ J/K; T must be in kelvin"
+						},
+						{
+							"t": "visual",
+							"v": "GasBox",
+							"props": {
+								"n": 40,
+								"temperature": 300
+							},
+							"caption": "Heat the gas: faster particles hit the walls harder and more often, so the pressure rises. Shrink the box and it rises too."
+						},
+						{
+							"t": "math",
+							"text": "average kinetic energy per molecule = (3/2)·k_B·T"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "n",
+										"label": "amount of gas",
+										"unit": "mol",
+										"min": 0.1,
+										"max": 5,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "T",
+										"label": "temperature",
+										"unit": "K",
+										"min": 100,
+										"max": 600,
+										"step": 1,
+										"value": 273
+									},
+									{
+										"name": "V",
+										"label": "volume",
+										"unit": "L",
+										"min": 5,
+										"max": 50,
+										"step": 0.1,
+										"value": 22.4
+									}
+								],
+								"outputs": [
+									{
+										"label": "pressure P = nRT/V",
+										"expr": "n*8.314*T/V",
+										"unit": "kPa",
+										"digits": 4,
+										"max": 5000
+									}
+								]
+							},
+							"caption": "With 1 mol at 273 K in 22.4 L you get about 101 kPa, one atmosphere."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is 27 °C in kelvin?",
+							"choices": [
+								"300 K",
+								"246 K",
+								"27 K",
+								"327 K"
+							],
+							"answer": 0,
+							"why": "27 + 273 = 300 K."
+						},
+						{
+							"q": "A sealed, rigid tank of gas is heated from 300 K to 600 K. Its pressure:",
+							"choices": [
+								"Quadruples",
+								"Doubles",
+								"Stays the same",
+								"Halves"
+							],
+							"answer": 1,
+							"why": "At fixed V and n, P is proportional to absolute T."
+						},
+						{
+							"q": "Warming air from 10 °C to 20 °C raises the average molecular kinetic energy by about:",
+							"choices": [
+								"3.5 %",
+								"100 %",
+								"50 %",
+								"10 %"
+							],
+							"answer": 0,
+							"why": "KE ∝ T in kelvin: 293/283 ≈ 1.035."
+						}
+					]
+				},
+				{
+					"id": "heat-first-law",
+					"title": "Heat and the first law",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Heat** Q is energy that flows because of a temperature difference. How much it warms something depends on the mass and the **specific heat** c; changing phase takes **latent heat** with no temperature change."
+						},
+						{
+							"t": "math",
+							"text": "Q = m·c·ΔT,   Q = m·L",
+							"note": "Water: c ≈ 4,186 J/(kg·K); melting ice L ≈ 334 kJ/kg; boiling L ≈ 2,260 kJ/kg"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"conduction",
+									"through a material, by particle collisions"
+								],
+								[
+									"convection",
+									"carried by a moving fluid"
+								],
+								[
+									"radiation",
+									"by electromagnetic waves: P = εσAT⁴, σ = 5.67 × 10⁻⁸ W/(m²·K⁴)"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "The **first law of thermodynamics** is conservation of energy: the internal energy U rises by the heat added minus the work the system does. A gas does work W = ∫P dV, the area under its P–V curve."
+						},
+						{
+							"t": "math",
+							"text": "ΔU = Q − W"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0.5,
+									5
+								],
+								"y": [
+									0,
+									1000
+								],
+								"xLabel": "volume V (L)",
+								"yLabel": "pressure P (kPa)",
+								"fns": [
+									{
+										"expr": "c/x",
+										"label": "isotherm P = nRT/V"
+									}
+								],
+								"params": [
+									{
+										"name": "c",
+										"label": "nRT (J)",
+										"min": 200,
+										"max": 500,
+										"step": 10,
+										"value": 300
+									},
+									{
+										"name": "v1",
+										"label": "start volume (L)",
+										"min": 0.5,
+										"max": 5,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "v2",
+										"label": "end volume (L)",
+										"min": 0.5,
+										"max": 5,
+										"step": 0.1,
+										"value": 3
+									}
+								],
+								"area": {
+									"fn": 0,
+									"from": "v1",
+									"to": "v2"
+								}
+							},
+							"caption": "The shaded area (kPa × L = J) is the work done by the gas as it expands at constant temperature: nRT·ln(V₂/V₁)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "About how much heat warms 1 kg of water by 10 K?",
+							"choices": [
+								"4.2 kJ",
+								"42 kJ",
+								"420 kJ",
+								"0.42 kJ"
+							],
+							"answer": 1,
+							"why": "Q = 1 × 4,186 × 10 ≈ 41.9 kJ."
+						},
+						{
+							"q": "A gas takes in 500 J of heat and does 200 J of work. Its internal energy changes by:",
+							"choices": [
+								"+300 J",
+								"−300 J",
+								"+200 J",
+								"+700 J"
+							],
+							"answer": 0,
+							"why": "ΔU = Q − W = 500 − 200 = 300 J."
+						},
+						{
+							"q": "How does the Sun's heat reach Earth?",
+							"choices": [
+								"Conduction",
+								"All three equally",
+								"Radiation",
+								"Convection"
+							],
+							"answer": 2,
+							"why": "Space is nearly empty, so only electromagnetic radiation crosses it."
+						}
+					]
+				},
+				{
+					"id": "entropy-engines",
+					"title": "Entropy and heat engines",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **second law**: heat flows on its own only from hot to cold. Put another way, the **entropy** of an isolated system never decreases. Entropy counts how many microscopic arrangements fit what we see; disorder is overwhelmingly more likely."
+						},
+						{
+							"t": "math",
+							"text": "ΔS = Q / T",
+							"note": "Entropy change when heat Q flows reversibly at temperature T (kelvin)"
+						},
+						{
+							"t": "p",
+							"text": "A **heat engine** takes heat Q_h from a hot source, turns part into work W and dumps the rest Q_c into a cold sink. The second law forbids turning all the heat into work. The best possible engine is the ideal **Carnot** engine."
+						},
+						{
+							"t": "math",
+							"text": "η = W / Q_h,   η_max = 1 − T_c / T_h"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "Th",
+										"label": "hot temperature T_h",
+										"unit": "K",
+										"min": 400,
+										"max": 1500,
+										"step": 10,
+										"value": 800
+									},
+									{
+										"name": "Tc",
+										"label": "cold temperature T_c",
+										"unit": "K",
+										"min": 250,
+										"max": 400,
+										"step": 5,
+										"value": 300
+									}
+								],
+								"outputs": [
+									{
+										"label": "Carnot efficiency",
+										"expr": "100*(1 - Tc/Th)",
+										"unit": "%",
+										"digits": 3,
+										"max": 100
+									}
+								]
+							},
+							"caption": "Raise T_h or lower T_c to improve the limit. It can never reach 100 % with T_c above absolute zero."
+						},
+						{
+							"t": "note",
+							"text": "A refrigerator moves heat from cold to hot, but only by using work. That does not break the second law, because the total entropy still rises."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A Carnot engine runs between 600 K and 300 K. Its efficiency is:",
+							"choices": [
+								"100 %",
+								"200 %",
+								"33 %",
+								"50 %"
+							],
+							"answer": 3,
+							"why": "1 − 300/600 = 0.5."
+						},
+						{
+							"q": "Why can no heat engine be 100 % efficient?",
+							"choices": [
+								"Energy is not conserved",
+								"Friction can never be removed",
+								"The second law requires some heat to go to the cold sink",
+								"Engines run too fast"
+							],
+							"answer": 2,
+							"why": "Even a frictionless ideal engine must reject heat; η_max = 1 − T_c/T_h < 1."
+						},
+						{
+							"q": "An ice cube melts in a warm room. The total entropy of ice plus room:",
+							"choices": [
+								"Stays the same",
+								"Increases",
+								"Becomes zero",
+								"Decreases"
+							],
+							"answer": 1,
+							"why": "Spontaneous heat flow from hot to cold raises total entropy."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "electrostatics",
+			"title": "Electric charge and fields",
+			"track": "main",
+			"stage": "Electricity, magnetism and light",
+			"summary": "Charge, Coulomb's law, electric fields and Gauss's law.",
+			"lessons": [
+				{
+					"id": "charge-coulomb",
+					"title": "Charge and Coulomb's law",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Charge comes in two kinds, positive and negative: like charges repel, unlike attract. Charge is **conserved** and comes in whole multiples of e = 1.602 × 10⁻¹⁹ C (a proton is +e, an electron −e). In **conductors** charge moves freely; in **insulators** it stays put."
+						},
+						{
+							"t": "math",
+							"text": "F = k·q₁·q₂ / r²",
+							"note": "k = 1/(4πε₀) = 8.99 × 10⁹ N·m²/C². Coulomb measured it in 1785."
+						},
+						{
+							"t": "visual",
+							"v": "ElectricField",
+							"props": {
+								"q1": 2,
+								"q2": -2,
+								"separation": 10
+							},
+							"caption": "Halve the separation: the force goes up four times. Make both charges positive: attraction turns into repulsion."
+						},
+						{
+							"t": "p",
+							"text": "It is the same inverse-square form as gravity, but far stronger: between a proton and an electron the electric pull is about 10³⁹ times the gravitational pull. Gravity rules at large scales only because big objects are almost exactly neutral."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Two charges are moved three times farther apart. The force between them becomes:",
+							"choices": [
+								"3 times larger",
+								"9 times larger",
+								"1/3 as large",
+								"1/9 as large"
+							],
+							"answer": 3,
+							"why": "F ∝ 1/r², so 3 times r gives 1/9 of F."
+						},
+						{
+							"q": "A balloon rubbed on hair becomes negatively charged. What happened?",
+							"choices": [
+								"Charge was created",
+								"It gained electrons from the hair",
+								"It lost electrons",
+								"It gained protons"
+							],
+							"answer": 1,
+							"why": "Electrons move between materials; protons stay in the nuclei, and total charge is conserved."
+						},
+						{
+							"q": "Which statement about charge is true?",
+							"choices": [
+								"It is not conserved",
+								"It can take any value at all",
+								"Neutrons carry −e",
+								"It comes in whole multiples of e"
+							],
+							"answer": 3,
+							"why": "Free charges are always whole multiples of the elementary charge."
+						}
+					]
+				},
+				{
+					"id": "electric-field",
+					"title": "The electric field",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A charge sets up an **electric field** E around it: the force a small test charge q would feel, per unit charge. A point charge Q gives a field that points away from it if Q is positive."
+						},
+						{
+							"t": "math",
+							"text": "E = F / q,   E = kQ / r²",
+							"note": "Unit: N/C, the same as V/m"
+						},
+						{
+							"t": "p",
+							"text": "**Field lines** start on positive charges and end on negative ones; they are crowded where the field is strong and never cross. Fields from several charges add as vectors."
+						},
+						{
+							"t": "visual",
+							"v": "ElectricField",
+							"props": {
+								"q1": 2,
+								"q2": 2,
+								"separation": 10
+							},
+							"caption": "With two equal positive charges, find the point midway where the fields cancel. Then flip one sign and watch lines run from + to −."
+						},
+						{
+							"t": "math",
+							"text": "∮ E·dA = Q_enc / ε₀",
+							"note": "Gauss's law: the field flowing out of any closed surface measures the charge inside. ε₀ = 8.854 × 10⁻¹² C²/(N·m²)"
+						},
+						{
+							"t": "note",
+							"text": "Inside a conductor at rest the field is zero and any extra charge sits on its surface. That is why a metal car body shields you from lightning (a Faraday cage)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Near an isolated positive charge, the electric field points:",
+							"choices": [
+								"Nowhere, it is zero",
+								"Toward the charge",
+								"Around it in circles",
+								"Away from the charge"
+							],
+							"answer": 3,
+							"why": "The field shows the force on a positive test charge, which is repelled."
+						},
+						{
+							"q": "An electron sits in a field that points east. It is pushed:",
+							"choices": [
+								"East",
+								"Not at all",
+								"West",
+								"North"
+							],
+							"answer": 2,
+							"why": "A negative charge feels a force opposite to E."
+						},
+						{
+							"q": "At twice the distance from a point charge, the field is:",
+							"choices": [
+								"Half",
+								"Double",
+								"The same",
+								"A quarter"
+							],
+							"answer": 3,
+							"why": "E = kQ/r² falls as the square of distance."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "potential-circuits",
+			"title": "Potential and circuits",
+			"track": "main",
+			"stage": "Electricity, magnetism and light",
+			"summary": "Voltage, capacitors, current, resistance and simple circuits.",
+			"lessons": [
+				{
+					"id": "electric-potential",
+					"title": "Electric potential and capacitors",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Electric potential** V is electric potential energy per unit charge; the volt is 1 J/C. A charge q moving through a potential difference ΔV gains or loses energy qΔV. The field points “downhill” in potential."
+						},
+						{
+							"t": "math",
+							"text": "ΔV = −∫ E·dl,   E = −dV/dx,   point charge: V = kQ/r"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0.5,
+									5
+								],
+								"y": [
+									-8,
+									8
+								],
+								"xLabel": "distance r",
+								"yLabel": "V and E (scaled units)",
+								"fns": [
+									{
+										"expr": "q/x",
+										"label": "potential V ∝ q/r"
+									},
+									{
+										"expr": "q/x^2",
+										"label": "field E ∝ q/r²"
+									}
+								],
+								"params": [
+									{
+										"name": "q",
+										"label": "charge q",
+										"min": 0.5,
+										"max": 2,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "r0",
+										"label": "tangent at r",
+										"min": 0.6,
+										"max": 5,
+										"step": 0.1,
+										"value": 1.5
+									}
+								],
+								"tangent": {
+									"fn": 0,
+									"at": "r0"
+								}
+							},
+							"caption": "Move the tangent on the potential curve: its slope is exactly minus the field at that point."
+						},
+						{
+							"t": "p",
+							"text": "Equipotential surfaces are perpendicular to field lines. In a uniform field, V = E·d. An **electronvolt** (eV) is the energy an electron gains crossing 1 V: 1.602 × 10⁻¹⁹ J."
+						},
+						{
+							"t": "math",
+							"text": "C = Q/V,   parallel plates: C = ε₀A/d,   stored energy U = ½CV²",
+							"note": "A capacitor stores charge on two separated plates; unit: farad (F)"
+						}
+					],
+					"quiz": [
+						{
+							"q": "An electron is accelerated through 100 V. It gains:",
+							"choices": [
+								"100 eV",
+								"100 J",
+								"1 eV",
+								"1.6 J"
+							],
+							"answer": 0,
+							"why": "Energy = qΔV = e × 100 V = 100 eV."
+						},
+						{
+							"q": "How is the electric field related to the potential?",
+							"choices": [
+								"E = −dV/dx",
+								"E = V·x",
+								"They are unrelated",
+								"E = ∫V dx"
+							],
+							"answer": 0,
+							"why": "The field is minus the slope of the potential."
+						},
+						{
+							"q": "The voltage on a capacitor doubles. Its stored energy:",
+							"choices": [
+								"Halves",
+								"Quadruples",
+								"Stays the same",
+								"Doubles"
+							],
+							"answer": 1,
+							"why": "U = ½CV², so doubling V gives 4 times U."
+						}
+					]
+				},
+				{
+					"id": "current-circuits",
+					"title": "Current, resistance and circuits",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Current** is the rate charge flows, I = dQ/dt, measured in amperes (1 A = 1 C/s). By convention it flows from + to −; in metal wires the electrons actually drift the other way."
+						},
+						{
+							"t": "math",
+							"text": "V = I·R,   R = ρL/A,   P = I·V = I²R = V²/R",
+							"note": "Ohm's law; ρ is the material's resistivity"
+						},
+						{
+							"t": "visual",
+							"v": "Circuit",
+							"props": {
+								"kind": "series",
+								"v": 9,
+								"r1": 100,
+								"r2": 200
+							},
+							"caption": "In series the same current passes through both resistors and the voltage splits in proportion to resistance."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"series",
+									"R = R₁ + R₂; same current through each"
+								],
+								[
+									"parallel",
+									"1/R = 1/R₁ + 1/R₂; same voltage across each"
+								],
+								[
+									"junction rule",
+									"current into a junction equals current out (charge is conserved)"
+								],
+								[
+									"loop rule",
+									"voltages around any closed loop add to zero (energy is conserved)"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "Circuit",
+							"props": {
+								"kind": "parallel",
+								"v": 9,
+								"r1": 100,
+								"r2": 200
+							},
+							"caption": "In parallel each resistor gets the full 9 V, and the total current is the sum of both branches."
+						},
+						{
+							"t": "see",
+							"subject": "electronics",
+							"text": "The electronics subject goes much further: real components, op amps, filters and radio circuits."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A 12 V battery drives current through a 4 Ω resistor. The current is:",
+							"choices": [
+								"0.33 A",
+								"48 A",
+								"3 A",
+								"16 A"
+							],
+							"answer": 2,
+							"why": "I = V/R = 12/4 = 3 A."
+						},
+						{
+							"q": "Two 100 Ω resistors in parallel have a total resistance of:",
+							"choices": [
+								"100 Ω",
+								"50 Ω",
+								"200 Ω",
+								"25 Ω"
+							],
+							"answer": 1,
+							"why": "1/R = 1/100 + 1/100 = 1/50."
+						},
+						{
+							"q": "A 10 Ω resistor carries 2 A. It turns electrical energy into heat at:",
+							"choices": [
+								"5 W",
+								"200 W",
+								"40 W",
+								"20 W"
+							],
+							"answer": 2,
+							"why": "P = I²R = 4 × 10 = 40 W."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "magnetism",
+			"title": "Magnetism and induction",
+			"track": "main",
+			"stage": "Electricity, magnetism and light",
+			"summary": "Magnetic forces, fields from currents, Faraday's law and generators.",
+			"lessons": [
+				{
+					"id": "magnetic-force",
+					"title": "Magnetic forces and fields",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A magnetic field B pushes on **moving** charges, at right angles to both the velocity and the field. Because the force is always sideways, it changes direction but never speed: charged particles circle."
+						},
+						{
+							"t": "math",
+							"text": "F = q·v × B,   |F| = qvB sin θ,   radius r = mv / (|q|B)",
+							"note": "B is measured in tesla (T)"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "v",
+										"label": "electron speed (× 10⁶ m/s)",
+										"min": 0.1,
+										"max": 10,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "B",
+										"label": "field",
+										"unit": "mT",
+										"min": 0.1,
+										"max": 10,
+										"step": 0.1,
+										"value": 1
+									}
+								],
+								"outputs": [
+									{
+										"label": "circle radius",
+										"expr": "9.109e-31*v*1e6/(1.602e-19*B*1e-3)*100",
+										"unit": "cm",
+										"digits": 3,
+										"max": 60
+									}
+								]
+							},
+							"caption": "A stronger field bends the electron into a tighter circle; a faster electron makes a wider one."
+						},
+						{
+							"t": "p",
+							"text": "Currents make magnetic fields (Ørsted, 1820). Around a long straight wire the field lines are circles; the right-hand rule gives their direction. A wire carrying current in a field feels F = I L × B, which is how electric motors work."
+						},
+						{
+							"t": "math",
+							"text": "B = μ₀I / (2πr)",
+							"note": "Long straight wire; μ₀ ≈ 1.257 × 10⁻⁶ T·m/A (about 4π × 10⁻⁷)"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "I",
+										"label": "current",
+										"unit": "A",
+										"min": 0,
+										"max": 100,
+										"step": 1,
+										"value": 10
+									},
+									{
+										"name": "r",
+										"label": "distance from wire",
+										"unit": "m",
+										"min": 0.01,
+										"max": 1,
+										"step": 0.01,
+										"value": 0.05
+									}
+								],
+								"outputs": [
+									{
+										"label": "field B",
+										"expr": "2e-7*I/r*1e6",
+										"unit": "μT",
+										"digits": 4,
+										"max": 2000
+									},
+									{
+										"label": "compared with Earth's field (about 50 μT)",
+										"expr": "2e-7*I/r*1e6/50",
+										"unit": "×",
+										"digits": 3,
+										"max": 40
+									}
+								]
+							},
+							"caption": "10 A at 5 cm gives 40 μT, about as strong as Earth's own field, which is why wires can deflect a compass."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A charge moves parallel to a magnetic field. The magnetic force on it is:",
+							"choices": [
+								"Along its motion",
+								"Opposite its motion",
+								"Zero",
+								"Maximum"
+							],
+							"answer": 2,
+							"why": "sin 0° = 0, so no force."
+						},
+						{
+							"q": "A magnetic force on a moving charge changes its:",
+							"choices": [
+								"Speed only",
+								"Both speed and direction",
+								"Charge",
+								"Direction only"
+							],
+							"answer": 3,
+							"why": "The force is perpendicular to the velocity, so it does no work."
+						},
+						{
+							"q": "The current in a long wire doubles. At the same distance, the field:",
+							"choices": [
+								"Doubles",
+								"Stays the same",
+								"Halves",
+								"Quadruples"
+							],
+							"answer": 0,
+							"why": "B = μ₀I/(2πr) is proportional to I."
+						}
+					]
+				},
+				{
+					"id": "induction",
+					"title": "Induction and generators",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Faraday (1831) found the reverse link: a **changing** magnetic flux through a loop drives a current. Flux Φ measures how much field passes through the loop."
+						},
+						{
+							"t": "math",
+							"text": "Φ = B·A·cos θ,   ε = −N·dΦ/dt",
+							"note": "Faraday's law; ε is the induced voltage (emf), N the number of turns, Φ in webers (Wb)"
+						},
+						{
+							"t": "p",
+							"text": "**Lenz's law** is the minus sign: the induced current always opposes the change that caused it. Otherwise energy would come from nowhere."
+						},
+						{
+							"t": "p",
+							"text": "In a **generator** a coil turns in a field, so Φ = BA cos ωt and the emf is ε = NBAω sin ωt: alternating current."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									-2.2,
+									2.2
+								],
+								"xLabel": "time t",
+								"yLabel": "flux and emf (scaled)",
+								"fns": [
+									{
+										"expr": "cos(w*x)",
+										"label": "flux Φ"
+									},
+									{
+										"expr": "w*sin(w*x)",
+										"label": "emf ε = −dΦ/dt"
+									}
+								],
+								"params": [
+									{
+										"name": "w",
+										"label": "turning speed ω",
+										"min": 0.5,
+										"max": 2,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "x0",
+										"label": "tangent at t",
+										"min": 0,
+										"max": 10,
+										"step": 0.1,
+										"value": 1.6
+									}
+								],
+								"tangent": {
+									"fn": 0,
+									"at": "x0"
+								}
+							},
+							"caption": "Move the tangent: the emf is largest where the flux crosses zero and changes fastest. Turn faster and the emf grows."
+						},
+						{
+							"t": "math",
+							"text": "V₂ / V₁ = N₂ / N₁",
+							"note": "A transformer: two coils sharing changing flux; it works only with AC"
+						}
+					],
+					"quiz": [
+						{
+							"q": "A magnet is held still inside a coil. The induced emf is:",
+							"choices": [
+								"Zero",
+								"Alternating",
+								"Equal to B",
+								"Large"
+							],
+							"answer": 0,
+							"why": "Only a changing flux induces an emf."
+						},
+						{
+							"q": "The north pole of a magnet is pushed toward a coil. The induced current makes the coil's near end:",
+							"choices": [
+								"Both poles at once",
+								"A north pole, pushing back",
+								"A south pole, pulling the magnet in",
+								"Neither pole"
+							],
+							"answer": 1,
+							"why": "Lenz's law: the induced field opposes the approach."
+						},
+						{
+							"q": "A transformer has 100 turns in and 1,000 turns out, with 12 V AC in. The output is:",
+							"choices": [
+								"120 V",
+								"12 V",
+								"1.2 V",
+								"1,200 V"
+							],
+							"answer": 0,
+							"why": "V₂ = V₁ × N₂/N₁ = 12 × 10 = 120 V."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "em-waves",
+			"title": "Maxwell's equations and radio waves",
+			"track": "main",
+			"stage": "Electricity, magnetism and light",
+			"summary": "The four equations, light as an electromagnetic wave, and how antennas make radio waves.",
+			"lessons": [
+				{
+					"id": "maxwell-light",
+					"title": "Maxwell's equations and light",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In the 1860s Maxwell brought all of electricity and magnetism into four equations. He added one new piece: a **changing electric field** also makes a magnetic field."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"Gauss's law: ∮E·dA = Q/ε₀",
+									"charges make electric fields"
+								],
+								[
+									"Gauss for magnetism: ∮B·dA = 0",
+									"there are no magnetic monopoles"
+								],
+								[
+									"Faraday: ∮E·dl = −dΦ_B/dt",
+									"a changing B makes E"
+								],
+								[
+									"Ampère–Maxwell: ∮B·dl = μ₀I + μ₀ε₀ dΦ_E/dt",
+									"currents and a changing E make B"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "A changing E makes B, and a changing B makes E, so the two can sustain each other and travel through empty space as a wave. E and B are perpendicular to each other and to the direction of travel, with E = cB. The predicted speed was the measured speed of light: **light is an electromagnetic wave**."
+						},
+						{
+							"t": "math",
+							"text": "c = 1 / √(μ₀ε₀) ≈ 2.998 × 10⁸ m/s"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "eps",
+										"label": "ε₀ (× 10⁻¹² F/m)",
+										"min": 4,
+										"max": 16,
+										"step": 0.001,
+										"value": 8.854
+									},
+									{
+										"name": "mu",
+										"label": "μ₀ (× 10⁻⁶ T·m/A)",
+										"min": 0.6,
+										"max": 2.5,
+										"step": 0.0001,
+										"value": 1.2566
+									}
+								],
+								"outputs": [
+									{
+										"label": "wave speed",
+										"expr": "1/sqrt(eps*1e-12*mu*1e-6)",
+										"unit": "m/s",
+										"digits": 4,
+										"max": 700000000
+									}
+								]
+							},
+							"caption": "With the real values the result is the speed of light, from two constants measured with charges and magnets on a bench."
+						},
+						{
+							"t": "visual",
+							"v": "EmSpectrum",
+							"props": {
+								"wavelength": 5.5e-7
+							},
+							"caption": "Every band, from radio through visible light (about 400 to 700 nm) to gamma rays, is the same kind of wave at a different frequency. Drag across the whole range."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What did Maxwell add to the existing laws?",
+							"choices": [
+								"A changing electric field makes a magnetic field",
+								"Coulomb's law",
+								"Magnetic monopoles",
+								"Ohm's law"
+							],
+							"answer": 0,
+							"why": "This displacement-current term is what allows self-sustaining waves."
+						},
+						{
+							"q": "What does Gauss's law for magnetism, ∮B·dA = 0, tell you?",
+							"choices": [
+								"Magnetic flux can never change",
+								"Magnetic fields are always zero",
+								"Only iron can be magnetic",
+								"There are no isolated magnetic poles (monopoles)"
+							],
+							"answer": 3,
+							"why": "As much field leaves any closed surface as enters it, so field lines never start or end."
+						},
+						{
+							"q": "Radio waves and X-rays differ in:",
+							"choices": [
+								"Their frequency and wavelength",
+								"Their speed in a vacuum",
+								"Needing a medium",
+								"Being electric versus magnetic"
+							],
+							"answer": 0,
+							"why": "All electromagnetic waves travel at c in a vacuum; only frequency differs."
+						}
+					]
+				},
+				{
+					"id": "radio-waves",
+					"title": "How radio waves are made",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A charge at rest has a steady field; moving at constant velocity, its field simply moves with it. When a charge **accelerates**, the change in its field spreads outward at c as a ripple: **radiation**. Electrons driven back and forth in an antenna at frequency f send out waves of that same frequency."
+						},
+						{
+							"t": "math",
+							"text": "λ = c / f"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "f",
+										"label": "frequency",
+										"unit": "MHz",
+										"min": 1,
+										"max": 1000,
+										"step": 1,
+										"value": 100
+									}
+								],
+								"outputs": [
+									{
+										"label": "wavelength λ",
+										"expr": "299.8/f",
+										"unit": "m",
+										"digits": 3,
+										"max": 300
+									},
+									{
+										"label": "half-wave dipole ≈ λ/2",
+										"expr": "299.8/f/2",
+										"unit": "m",
+										"digits": 3,
+										"max": 150
+									},
+									{
+										"label": "quarter-wave rod ≈ λ/4",
+										"expr": "299.8/f/4",
+										"unit": "m",
+										"digits": 3,
+										"max": 75
+									}
+								]
+							},
+							"caption": "FM radio near 100 MHz has λ ≈ 3 m; Wi-Fi at 2,400 MHz would be 12.5 cm. Slide down to 1 MHz (AM radio): 300 m."
+						},
+						{
+							"t": "p",
+							"text": "**Antennas in principle.** A straight wire about half a wavelength long (a **half-wave dipole**) resonates: current sloshes end to end like a standing wave, radiating most strongly broadside and not at all straight off its ends. A quarter-wave rod above a ground plane does the same job. Real antennas are cut slightly shorter than these ideal lengths."
+						},
+						{
+							"t": "p",
+							"text": "Receiving is the reverse: the passing wave's electric field pushes the antenna's electrons, making a tiny current at the same frequency. An antenna works best lined up with the wave's electric field (its **polarization**). A tuned LC circuit then picks out one frequency."
+						},
+						{
+							"t": "visual",
+							"v": "Circuit",
+							"props": {
+								"kind": "lc",
+								"l": 1e-7,
+								"c": 2.5e-11
+							},
+							"caption": "Change L or C to move the resonant frequency f = 1/(2π√LC), the way a receiver tunes to one station. These values sit near 100 MHz."
+						},
+						{
+							"t": "note",
+							"text": "Hands-on radio, real antennas, bands and operating, lives in the separate Total Spectrum Tutorial app. This lesson covers the physics behind it."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is the wavelength of a 100 MHz radio wave?",
+							"choices": [
+								"3 m",
+								"0.3 m",
+								"300 m",
+								"30 m"
+							],
+							"answer": 0,
+							"why": "λ = c/f = 3 × 10⁸ / 10⁸ = 3 m."
+						},
+						{
+							"q": "What makes an antenna radiate?",
+							"choices": [
+								"The metal's magnetism",
+								"Charges moving at constant velocity",
+								"Accelerating charges oscillating back and forth",
+								"Charges at rest"
+							],
+							"answer": 2,
+							"why": "Only accelerating charges radiate electromagnetic waves."
+						},
+						{
+							"q": "About how long is an ideal half-wave dipole for 150 MHz?",
+							"choices": [
+								"4 m",
+								"2 m",
+								"1 m",
+								"0.5 m"
+							],
+							"answer": 2,
+							"why": "λ = 300/150 = 2 m, and half of that is 1 m."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "optics",
+			"title": "Optics",
+			"track": "main",
+			"stage": "Electricity, magnetism and light",
+			"summary": "Reflection, refraction, lenses, interference and diffraction.",
+			"lessons": [
+				{
+					"id": "refraction-lenses",
+					"title": "Reflection, refraction and lenses",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In a uniform material light travels in straight rays. At a mirror, the angle of reflection equals the angle of incidence, both measured from the **normal** (the line perpendicular to the surface)."
+						},
+						{
+							"t": "p",
+							"text": "Light is slower in materials: the **refractive index** is n = c/v (water 1.33, glass about 1.5). Crossing a boundary at an angle, the ray bends; n also varies a little with colour, so prisms split white light and rainbows form."
+						},
+						{
+							"t": "math",
+							"text": "n₁ sin θ₁ = n₂ sin θ₂",
+							"note": "Snell's law"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "n1",
+										"label": "index of first medium n₁",
+										"min": 1,
+										"max": 2,
+										"step": 0.01,
+										"value": 1.5
+									},
+									{
+										"name": "n2",
+										"label": "index of second medium n₂",
+										"min": 1,
+										"max": 2,
+										"step": 0.01,
+										"value": 1
+									},
+									{
+										"name": "a1",
+										"label": "incoming angle θ₁",
+										"unit": "°",
+										"min": 0,
+										"max": 89,
+										"step": 1,
+										"value": 30
+									}
+								],
+								"outputs": [
+									{
+										"label": "outgoing angle θ₂",
+										"expr": "asin(min(1, n1*sin(a1*pi/180)/n2))*180/pi",
+										"unit": "°",
+										"digits": 3,
+										"max": 90
+									},
+									{
+										"label": "critical angle (90 means none)",
+										"expr": "asin(min(1, n2/n1))*180/pi",
+										"unit": "°",
+										"digits": 3,
+										"max": 90
+									}
+								]
+							},
+							"caption": "Glass to air: raise θ₁ past about 42° and θ₂ hits 90°. The light can no longer leave and reflects completely: total internal reflection, which keeps light inside optical fibres."
+						},
+						{
+							"t": "math",
+							"text": "1/f = 1/d_o + 1/d_i,   magnification m = −d_i / d_o",
+							"note": "Thin lens; d_o is the object distance, d_i the image distance, f the focal length"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "f",
+										"label": "focal length",
+										"unit": "cm",
+										"min": 5,
+										"max": 20,
+										"step": 1,
+										"value": 10
+									},
+									{
+										"name": "u",
+										"label": "object distance",
+										"unit": "cm",
+										"min": 25,
+										"max": 100,
+										"step": 1,
+										"value": 30
+									}
+								],
+								"outputs": [
+									{
+										"label": "image distance",
+										"expr": "1/(1/f - 1/u)",
+										"unit": "cm",
+										"digits": 3,
+										"max": 100
+									},
+									{
+										"label": "magnification",
+										"expr": "-(1/(1/f - 1/u))/u",
+										"unit": "×",
+										"digits": 3,
+										"max": 4
+									}
+								]
+							},
+							"caption": "Bring the object closer to the focal point: the image moves away and grows. A negative magnification means the image is upside down."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Light passes from air into water at an angle. It bends:",
+							"choices": [
+								"Toward the normal",
+								"Back into the air",
+								"Away from the normal",
+								"Not at all"
+							],
+							"answer": 0,
+							"why": "Water has the higher index, so θ₂ < θ₁."
+						},
+						{
+							"q": "An object sits 20 cm from a convex lens with f = 10 cm. The image is at:",
+							"choices": [
+								"Infinity",
+								"10 cm",
+								"40 cm",
+								"20 cm"
+							],
+							"answer": 3,
+							"why": "1/d_i = 1/10 − 1/20 = 1/20, so d_i = 20 cm (inverted, same size)."
+						},
+						{
+							"q": "Total internal reflection can happen when light goes:",
+							"choices": [
+								"From air into glass",
+								"From glass into air, beyond the critical angle",
+								"Only in a vacuum",
+								"At any angle into a mirror"
+							],
+							"answer": 1,
+							"why": "It needs n₁ > n₂ and θ₁ above the critical angle."
+						}
+					]
+				},
+				{
+					"id": "interference-diffraction",
+					"title": "Interference and diffraction",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Because light is a wave, it interferes. In the early 1800s Thomas Young shone light through two narrow slits and saw bright and dark bands, **fringes**, on a screen."
+						},
+						{
+							"t": "math",
+							"text": "d sin θ = mλ  (bright, m = 0, ±1, ±2, …),   fringe spacing Δy ≈ λL/d",
+							"note": "d is the slit spacing, L the distance to the screen"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-10,
+									10
+								],
+								"y": [
+									0,
+									1.2
+								],
+								"xLabel": "position on screen (mm)",
+								"yLabel": "brightness",
+								"fns": [
+									{
+										"expr": "cos(pi*d*x/(lam*L*0.001))^2",
+										"label": "two-slit pattern"
+									}
+								],
+								"params": [
+									{
+										"name": "lam",
+										"label": "wavelength λ (nm)",
+										"min": 400,
+										"max": 700,
+										"step": 10,
+										"value": 550
+									},
+									{
+										"name": "d",
+										"label": "slit spacing d (mm)",
+										"min": 0.1,
+										"max": 0.5,
+										"step": 0.05,
+										"value": 0.25
+									},
+									{
+										"name": "L",
+										"label": "screen distance L (m)",
+										"min": 0.5,
+										"max": 2,
+										"step": 0.1,
+										"value": 1
+									}
+								]
+							},
+							"caption": "Red light (700 nm) spreads the fringes more than blue (400 nm). Move the slits closer together and the fringes spread too."
+						},
+						{
+							"t": "p",
+							"text": "**Diffraction**: waves spread out after passing an edge or an opening, most strongly when the opening is about as wide as the wavelength. A single slit of width a has dark bands at a sin θ = mλ. A **diffraction grating** with thousands of slits makes sharp lines that split light into a spectrum."
+						},
+						{
+							"t": "note",
+							"text": "Radio waves, metres long, bend around buildings and hills; light, under a micrometre, casts sharp shadows. Diffraction depends on wavelength compared with the size of the obstacle."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In a two-slit experiment, red light gives fringes that are:",
+							"choices": [
+								"Closer together than blue",
+								"Farther apart than blue",
+								"The same as blue",
+								"Absent"
+							],
+							"answer": 1,
+							"why": "Δy = λL/d, and red has the longer wavelength."
+						},
+						{
+							"q": "The two slits are moved closer together. The fringes:",
+							"choices": [
+								"Spread farther apart",
+								"Disappear",
+								"Stay the same",
+								"Squeeze closer"
+							],
+							"answer": 0,
+							"why": "Smaller d gives larger Δy."
+						},
+						{
+							"q": "Young's fringes were strong evidence that light:",
+							"choices": [
+								"Has mass",
+								"Travels instantly",
+								"Behaves as a wave",
+								"Is made of particles only"
+							],
+							"answer": 2,
+							"why": "Interference is a wave effect."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "relativity",
+			"title": "Special relativity",
+			"track": "main",
+			"stage": "Modern physics",
+			"summary": "Einstein's two postulates, time dilation, length contraction and E = mc².",
+			"lessons": [
+				{
+					"id": "time-dilation",
+					"title": "The postulates and time dilation",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In 1905 Einstein built special relativity on two postulates:"
+						},
+						{
+							"t": "steps",
+							"items": [
+								"The laws of physics are the same in every inertial (non-accelerating) frame.",
+								"Light in a vacuum travels at the same speed c for every observer, however the source moves."
+							]
+						},
+						{
+							"t": "p",
+							"text": "Keeping c the same for everyone forces space and time to adjust. Moving clocks run slow, moving objects are shorter along their motion, and events that are simultaneous for one observer need not be for another."
+						},
+						{
+							"t": "math",
+							"text": "Δt = γ·Δt₀,   L = L₀ / γ,   γ = 1 / √(1 − v²/c²)",
+							"note": "Δt₀ and L₀ are measured in the object's own rest frame"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									0.99
+								],
+								"y": [
+									0,
+									8
+								],
+								"xLabel": "speed v / c",
+								"yLabel": "γ",
+								"fns": [
+									{
+										"expr": "1/sqrt(1 - x^2)",
+										"label": "γ = 1/√(1 − v²/c²)"
+									}
+								],
+								"points": [
+									{
+										"x": 0.5,
+										"y": 1.155,
+										"label": "0.5c: γ ≈ 1.15"
+									},
+									{
+										"x": 0.866,
+										"y": 2,
+										"label": "0.866c: γ = 2"
+									},
+									{
+										"x": 0.99,
+										"y": 7.09,
+										"label": "0.99c: γ ≈ 7.1"
+									}
+								]
+							},
+							"caption": "γ stays near 1 until about half light speed, then shoots up: everyday speeds show no visible effect."
+						},
+						{
+							"t": "note",
+							"text": "Muons made high in the atmosphere live only about 2.2 μs at rest, long enough to cover about 660 m even at nearly light speed. Yet many reach the ground, because seen from Earth their clocks run slow."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A ship flies at 0.866c (γ = 2). One hour passes on the ship's clock. On Earth, how long passes?",
+							"choices": [
+								"30 minutes",
+								"2 hours",
+								"4 hours",
+								"1 hour"
+							],
+							"answer": 1,
+							"why": "Δt = γΔt₀ = 2 × 1 h."
+						},
+						{
+							"q": "Which is one of Einstein's postulates?",
+							"choices": [
+								"Time is absolute",
+								"Space is filled with an ether",
+								"Mass is always conserved",
+								"The speed of light is the same for all observers"
+							],
+							"answer": 3,
+							"why": "The constancy of c, together with the principle of relativity."
+						},
+						{
+							"q": "A rocket flies past you at high speed. Its length along its motion, as you measure it, is:",
+							"choices": [
+								"Shorter than its rest length",
+								"Zero",
+								"Longer than its rest length",
+								"Equal to its rest length"
+							],
+							"answer": 0,
+							"why": "Length contraction: L = L₀/γ."
+						}
+					]
+				},
+				{
+					"id": "mass-energy",
+					"title": "Momentum, energy and E = mc²",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "At high speeds momentum and energy grow faster than Newton's formulas say, without limit as v approaches c. That is why nothing with mass can reach light speed."
+						},
+						{
+							"t": "math",
+							"text": "p = γmv,   E = γmc²,   KE = (γ − 1)mc²"
+						},
+						{
+							"t": "math",
+							"text": "E₀ = mc²,   E² = (pc)² + (mc²)²",
+							"note": "Even at rest a mass has energy mc². A photon has no mass and E = pc."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "m",
+										"label": "mass converted",
+										"unit": "g",
+										"min": 0.1,
+										"max": 10,
+										"step": 0.1,
+										"value": 1
+									}
+								],
+								"outputs": [
+									{
+										"label": "energy E = mc²",
+										"expr": "m*1e-3*8.988e16",
+										"unit": "J",
+										"digits": 3,
+										"max": 900000000000000
+									},
+									{
+										"label": "as TNT",
+										"expr": "m*1e-3*8.988e16/4.184e12",
+										"unit": "kilotons",
+										"digits": 3,
+										"max": 215
+									}
+								]
+							},
+							"caption": "One gram of mass is about 9 × 10¹³ J, roughly 21 kilotons of TNT."
+						},
+						{
+							"t": "p",
+							"text": "In nuclear reactions the products weigh slightly less than what went in; the missing mass comes out as energy, E = Δm·c²."
+						},
+						{
+							"t": "note",
+							"text": "At everyday speeds γ ≈ 1 and (γ − 1)mc² ≈ ½mv², so Newton's mechanics is an excellent approximation."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why can't a spaceship be pushed up to light speed?",
+							"choices": [
+								"Space has friction",
+								"It would become a photon",
+								"The energy needed grows without limit as v → c",
+								"Fuel runs out"
+							],
+							"answer": 2,
+							"why": "E = γmc² and γ → ∞ as v → c."
+						},
+						{
+							"q": "The rest energy of 1 kg is about:",
+							"choices": [
+								"9 × 10⁸ J",
+								"3 × 10⁸ J",
+								"9 × 10¹⁶ J",
+								"1 J"
+							],
+							"answer": 2,
+							"why": "mc² = 1 × (3 × 10⁸)² = 9 × 10¹⁶ J."
+						},
+						{
+							"q": "A photon has:",
+							"choices": [
+								"Mass equal to E/c",
+								"Mass but no momentum",
+								"Neither mass nor momentum",
+								"No mass but momentum p = E/c"
+							],
+							"answer": 3,
+							"why": "With m = 0, E² = (pc)² gives p = E/c."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "quantum-revolution",
+			"title": "The quantum revolution",
+			"track": "main",
+			"stage": "Modern physics",
+			"summary": "Blackbody radiation, the photoelectric effect, photons and matter waves.",
+			"lessons": [
+				{
+					"id": "blackbody-photoelectric",
+					"title": "Blackbody light and the photoelectric effect",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Hot objects glow with a spectrum that depends only on temperature: a **blackbody** spectrum. Classical physics predicted endless energy at short wavelengths, the “ultraviolet catastrophe”. In 1900 Planck matched the data by assuming energy is exchanged in packets, **quanta**, of size E = hf."
+						},
+						{
+							"t": "math",
+							"text": "E = h·f,   h = 6.626 × 10⁻³⁴ J·s;   Wien: λ_peak·T = 2.898 × 10⁻³ m·K"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0.05,
+									3
+								],
+								"y": [
+									0,
+									1.7
+								],
+								"xLabel": "wavelength (μm)",
+								"yLabel": "brightness (5000 K peak = 1)",
+								"fns": [
+									{
+										"expr": "142.3*(0.5796/x)^5/(exp(14388/(x*T)) - 1)",
+										"label": "Planck's law"
+									}
+								],
+								"params": [
+									{
+										"name": "T",
+										"label": "temperature T (K)",
+										"min": 3000,
+										"max": 5500,
+										"step": 100,
+										"value": 5000
+									}
+								]
+							},
+							"caption": "Heat it up: the curve grows sharply and its peak shifts to shorter wavelengths, from red-hot toward white-hot. The Sun, near 5,800 K, peaks around 0.5 μm."
+						},
+						{
+							"t": "p",
+							"text": "**Photoelectric effect**: light knocks electrons out of a metal, but only above a threshold frequency, however bright the light. Brighter light gives more electrons, not faster ones. Einstein (1905) explained it: light itself comes in **photons** of energy hf, and one photon frees one electron."
+						},
+						{
+							"t": "math",
+							"text": "KE_max = hf − φ",
+							"note": "φ is the metal's work function, the energy needed to free an electron"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									20
+								],
+								"y": [
+									0,
+									8
+								],
+								"xLabel": "light frequency (× 10¹⁴ Hz)",
+								"yLabel": "max electron energy (eV)",
+								"fns": [
+									{
+										"expr": "max(0, 0.4136*x - phi)",
+										"label": "KE_max = hf − φ"
+									}
+								],
+								"params": [
+									{
+										"name": "phi",
+										"label": "work function φ (eV)",
+										"min": 1,
+										"max": 5,
+										"step": 0.1,
+										"value": 2.3
+									}
+								]
+							},
+							"caption": "Below the threshold f₀ = φ/h no electrons come out at all. The slope is Planck's constant, the same for every metal."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A star is hotter than the Sun. Its blackbody peak lies at:",
+							"choices": [
+								"The same wavelength",
+								"Longer wavelengths",
+								"Shorter wavelengths",
+								"Radio wavelengths"
+							],
+							"answer": 2,
+							"why": "Wien's law: λ_peak ∝ 1/T."
+						},
+						{
+							"q": "Light below the threshold frequency is made much brighter. What happens?",
+							"choices": [
+								"More electrons come out",
+								"The metal melts first",
+								"Electrons come out faster",
+								"Still no electrons come out"
+							],
+							"answer": 3,
+							"why": "Each photon still lacks the energy to free an electron."
+						},
+						{
+							"q": "What is the energy of a photon of frequency 5 × 10¹⁴ Hz? (h = 4.136 × 10⁻¹⁵ eV·s)",
+							"choices": [
+								"2.07 eV",
+								"3.3 eV",
+								"0.48 eV",
+								"20.7 eV"
+							],
+							"answer": 0,
+							"why": "E = hf = 4.136 × 10⁻¹⁵ × 5 × 10¹⁴ ≈ 2.07 eV."
+						}
+					]
+				},
+				{
+					"id": "matter-waves",
+					"title": "Photons and matter waves",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Photons also carry momentum, p = h/λ. Compton (1923) showed it: X-rays bouncing off electrons come out with longer wavelengths, just as billiard-ball collisions predict."
+						},
+						{
+							"t": "p",
+							"text": "In 1924 de Broglie proposed the reverse: **matter has a wavelength**. Davisson and Germer (1927) confirmed it by diffracting electrons off a crystal."
+						},
+						{
+							"t": "math",
+							"text": "λ = h / p"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "V",
+										"label": "electron accelerated through",
+										"unit": "V",
+										"min": 1,
+										"max": 1000,
+										"step": 1,
+										"value": 100
+									},
+									{
+										"name": "m",
+										"label": "ball mass",
+										"unit": "kg",
+										"min": 0.05,
+										"max": 1,
+										"step": 0.01,
+										"value": 0.15
+									},
+									{
+										"name": "s",
+										"label": "ball speed",
+										"unit": "m/s",
+										"min": 1,
+										"max": 50,
+										"step": 1,
+										"value": 40
+									}
+								],
+								"outputs": [
+									{
+										"label": "electron wavelength",
+										"expr": "6.626e-34/sqrt(2*9.109e-31*1.602e-19*V)*1e9",
+										"unit": "nm",
+										"digits": 3,
+										"max": 1.3
+									},
+									{
+										"label": "ball wavelength",
+										"expr": "6.626e-34/(m*s)",
+										"unit": "m",
+										"digits": 3
+									}
+								]
+							},
+							"caption": "A 100 V electron has λ ≈ 0.12 nm, about the size of an atom. A thrown ball's wavelength is around 10⁻³⁴ m, far too small to ever notice."
+						},
+						{
+							"t": "p",
+							"text": "So light and matter both show **wave–particle duality**: they interfere like waves but are detected in single lumps. Wave effects show up when λ is comparable to the sizes involved."
+						},
+						{
+							"t": "note",
+							"text": "Electron microscopes use these short wavelengths to see details far smaller than visible light can show."
+						}
+					],
+					"quiz": [
+						{
+							"q": "An electron is sped up. Its de Broglie wavelength:",
+							"choices": [
+								"Gets shorter",
+								"Becomes zero",
+								"Stays the same",
+								"Gets longer"
+							],
+							"answer": 0,
+							"why": "λ = h/p, and p grows with speed."
+						},
+						{
+							"q": "Why don't baseballs visibly diffract through doorways?",
+							"choices": [
+								"They are too slow",
+								"They have no wavelength",
+								"Their wavelength is about 10⁻³⁴ m, far smaller than any opening",
+								"Only charged things diffract"
+							],
+							"answer": 2,
+							"why": "Diffraction needs openings comparable to λ."
+						},
+						{
+							"q": "What did the Davisson–Germer experiment show?",
+							"choices": [
+								"Light is a particle",
+								"The speed of light is constant",
+								"Electrons diffract like waves",
+								"Atoms have nuclei"
+							],
+							"answer": 2,
+							"why": "Electron diffraction from a crystal confirmed matter waves."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "quantum-mechanics",
+			"title": "Quantum mechanics",
+			"track": "main",
+			"stage": "Modern physics",
+			"summary": "The wavefunction, Schrödinger's equation, the particle in a box, uncertainty, tunnelling and spin.",
+			"lessons": [
+				{
+					"id": "wavefunction",
+					"title": "The wavefunction and Schrödinger's equation",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In quantum mechanics a particle's state is a **wavefunction** ψ(x, t). It does not say exactly where the particle is; instead |ψ|² is the **probability density** for finding it at x (Born, 1926)."
+						},
+						{
+							"t": "math",
+							"text": "P(a ≤ x ≤ b) = ∫ₐᵇ |ψ|² dx,   with ∫ |ψ|² dx = 1 over all x"
+						},
+						{
+							"t": "math",
+							"text": "iħ ∂ψ/∂t = −(ħ²/2m) ∂²ψ/∂x² + V(x)ψ",
+							"note": "The Schrödinger equation (1926); ħ = h/2π = 1.055 × 10⁻³⁴ J·s"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-10,
+									10
+								],
+								"y": [
+									-1.2,
+									1.2
+								],
+								"xLabel": "position x",
+								"yLabel": "ψ and |ψ|² (unnormalised)",
+								"fns": [
+									{
+										"expr": "exp(-x^2/(2*s^2))*cos(k*x)",
+										"label": "real part of ψ"
+									},
+									{
+										"expr": "exp(-x^2/s^2)",
+										"label": "|ψ|²"
+									}
+								],
+								"params": [
+									{
+										"name": "s",
+										"label": "packet width",
+										"min": 0.5,
+										"max": 4,
+										"step": 0.1,
+										"value": 2
+									},
+									{
+										"name": "k",
+										"label": "wave number k (p = ħk)",
+										"min": 0,
+										"max": 4,
+										"step": 0.1,
+										"value": 2
+									}
+								]
+							},
+							"caption": "A wave packet: |ψ|² shows where the particle is likely to be found, and k sets its momentum. Squeeze the width and fewer wiggles fit inside."
+						},
+						{
+							"t": "p",
+							"text": "States of definite energy obey the time-independent form, −(ħ²/2m)ψ″ + Vψ = Eψ. When a particle is confined, only certain energies give acceptable solutions: **energy is quantized**."
+						},
+						{
+							"t": "see",
+							"subject": "math",
+							"text": "Partial derivatives and differential equations are in the mathematics subject."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does |ψ|² tell you?",
+							"choices": [
+								"The probability density of finding the particle",
+								"Its charge",
+								"The particle's exact position",
+								"Its energy"
+							],
+							"answer": 0,
+							"why": "That is the Born rule."
+						},
+						{
+							"q": "What does normalising ψ mean?",
+							"choices": [
+								"Removing its phase",
+								"Making it real",
+								"Setting the energy to zero",
+								"Making the total probability equal 1"
+							],
+							"answer": 3,
+							"why": "The particle must be found somewhere: ∫|ψ|² dx = 1."
+						},
+						{
+							"q": "Why does confining a particle quantize its energy?",
+							"choices": [
+								"Only certain wave shapes fit the boundary conditions",
+								"Measurement disturbs it",
+								"Energy is always quantized classically",
+								"The walls absorb energy"
+							],
+							"answer": 0,
+							"why": "Requiring ψ to vanish at the walls allows only particular solutions."
+						}
+					]
+				},
+				{
+					"id": "particle-in-a-box",
+					"title": "The particle in a box",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The simplest quantum system: a particle trapped between two walls a distance L apart that it cannot pass. ψ must be zero at both walls, so only a whole number of half-wavelengths fits, like a guitar string."
+						},
+						{
+							"t": "math",
+							"text": "ψₙ(x) = √(2/L)·sin(nπx/L),   Eₙ = n²h² / (8mL²),   n = 1, 2, 3, …"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									1
+								],
+								"y": [
+									-1.2,
+									1.2
+								],
+								"xLabel": "position x / L",
+								"yLabel": "ψ and |ψ|² (scaled)",
+								"fns": [
+									{
+										"expr": "sin(n*pi*x)",
+										"label": "ψₙ"
+									},
+									{
+										"expr": "sin(n*pi*x)^2",
+										"label": "|ψₙ|²"
+									}
+								],
+								"params": [
+									{
+										"name": "n",
+										"label": "level n",
+										"min": 1,
+										"max": 6,
+										"step": 1,
+										"value": 1
+									}
+								]
+							},
+							"caption": "Step n up: each level adds one half-wave and one node, a point where the particle is never found."
+						},
+						{
+							"t": "p",
+							"text": "The lowest energy is not zero: a confined particle can never sit perfectly still (**zero-point energy**). Squeezing the box raises every level as 1/L²."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "w",
+										"label": "box width L",
+										"unit": "nm",
+										"min": 0.2,
+										"max": 2,
+										"step": 0.05,
+										"value": 1
+									},
+									{
+										"name": "n",
+										"label": "level n",
+										"min": 1,
+										"max": 5,
+										"step": 1,
+										"value": 1
+									}
+								],
+								"outputs": [
+									{
+										"label": "electron energy Eₙ",
+										"expr": "n^2*0.376/w^2",
+										"unit": "eV",
+										"digits": 3,
+										"max": 240
+									}
+								]
+							},
+							"caption": "An electron in a 1 nm box has a ground state of about 0.38 eV. Halve the box and the energy goes up four times."
+						},
+						{
+							"t": "note",
+							"text": "Quantum dots, tiny crystals a few nanometres across, glow in colours set by their size for exactly this reason."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The ground-state energy of a particle in a box is:",
+							"choices": [
+								"Infinite",
+								"Negative",
+								"Zero",
+								"Greater than zero"
+							],
+							"answer": 3,
+							"why": "E₁ = h²/(8mL²) > 0: zero-point energy."
+						},
+						{
+							"q": "The box is made half as wide. The energy levels:",
+							"choices": [
+								"Halve",
+								"Double",
+								"Do not change",
+								"Quadruple"
+							],
+							"answer": 3,
+							"why": "Eₙ ∝ 1/L²."
+						},
+						{
+							"q": "What is E₃ / E₁?",
+							"choices": [
+								"6",
+								"9",
+								"3",
+								"27"
+							],
+							"answer": 1,
+							"why": "Eₙ ∝ n², so 3² = 9."
+						}
+					]
+				},
+				{
+					"id": "uncertainty-tunnelling",
+					"title": "Uncertainty and tunnelling",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Heisenberg (1927): position and momentum cannot both be sharply defined at once."
+						},
+						{
+							"t": "math",
+							"text": "Δx·Δp ≥ ħ/2"
+						},
+						{
+							"t": "p",
+							"text": "This is not clumsy measurement; it is built into waves. A short wave packet must be made from many wavelengths, and since p = h/λ, a spread of wavelengths is a spread of momenta."
+						},
+						{
+							"t": "p",
+							"text": "**Tunnelling**: a particle meeting a barrier higher than its energy has a wavefunction that decays inside the barrier but does not drop to zero. If the barrier is thin, some of the wave gets through."
+						},
+						{
+							"t": "math",
+							"text": "T ≈ e^(−2κd),   κ = √(2m(V₀ − E)) / ħ",
+							"note": "d is the barrier width; V₀ − E is how far the barrier rises above the particle's energy"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									1
+								],
+								"y": [
+									0,
+									1
+								],
+								"xLabel": "barrier width d (nm)",
+								"yLabel": "chance an electron gets through",
+								"fns": [
+									{
+										"expr": "exp(-10.25*sqrt(U)*x)",
+										"label": "T ≈ e^(−2κd)"
+									}
+								],
+								"params": [
+									{
+										"name": "U",
+										"label": "barrier height above E, V₀ − E (eV)",
+										"min": 0.1,
+										"max": 5,
+										"step": 0.1,
+										"value": 1
+									}
+								]
+							},
+							"caption": "For an electron, each extra 0.1 nm of a 1 eV barrier cuts the chance by about a factor of 3. Raise the barrier and it falls even faster."
+						},
+						{
+							"t": "note",
+							"text": "Tunnelling explains alpha decay, lets the scanning tunnelling microscope image single atoms, and is how flash memory stores charge."
+						}
+					],
+					"quiz": [
+						{
+							"q": "You confine a particle to a smaller region (smaller Δx). Its momentum spread Δp:",
+							"choices": [
+								"Grows",
+								"Shrinks",
+								"Stays the same",
+								"Becomes zero"
+							],
+							"answer": 0,
+							"why": "Δx·Δp ≥ ħ/2, so smaller Δx forces larger Δp."
+						},
+						{
+							"q": "A barrier's width is doubled. The tunnelling probability T becomes:",
+							"choices": [
+								"Its square, so much smaller",
+								"Half",
+								"Unchanged",
+								"Double"
+							],
+							"answer": 0,
+							"why": "e^(−2κ·2d) = (e^(−2κd))²."
+						},
+						{
+							"q": "The uncertainty principle comes from:",
+							"choices": [
+								"Relativity",
+								"Imperfect instruments",
+								"Temperature",
+								"The wave nature of particles"
+							],
+							"answer": 3,
+							"why": "It is a property of waves, not of our tools."
+						}
+					]
+				},
+				{
+					"id": "spin",
+					"title": "Spin and the exclusion principle",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In 1922 Stern and Gerlach sent silver atoms through an uneven magnetic field. Classically they expected a smear; the beam split into exactly **two** spots. Angular momentum along any axis is quantized."
+						},
+						{
+							"t": "p",
+							"text": "The electron has a built-in angular momentum, **spin ½**: measured along any axis it is always +ħ/2 or −ħ/2, “up” or “down”. It is not a tiny spinning ball; spin is an intrinsic property, like charge, and it makes the electron a small magnet."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"fermions",
+									"half-integer spin (electrons, protons, neutrons); no two identical ones share a state"
+								],
+								[
+									"bosons",
+									"integer spin (photons have spin 1); many can share one state, as in a laser"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "The **Pauli exclusion principle**: no two identical fermions can be in the same quantum state. So each orbital holds at most two electrons, with opposite spins, and electrons fill shells outward. This builds the periodic table and keeps matter from collapsing."
+						},
+						{
+							"t": "visual",
+							"v": "AtomShells",
+							"props": {
+								"z": 11
+							},
+							"caption": "Step through the elements: each shell fills before the next starts, and a new shell begins after neon (z = 10)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What did the Stern–Gerlach experiment show?",
+							"choices": [
+								"No deflection",
+								"Atoms have no magnetism",
+								"A continuous smear",
+								"Exactly two separate spots"
+							],
+							"answer": 3,
+							"why": "The spin component along the field takes only two values."
+						},
+						{
+							"q": "An electron's spin measured along any axis gives:",
+							"choices": [
+								"Only +ħ",
+								"Zero",
+								"Only +ħ/2 or −ħ/2",
+								"Any value"
+							],
+							"answer": 2,
+							"why": "Spin ½ has two possible outcomes along any axis."
+						},
+						{
+							"q": "At most how many electrons can share one orbital?",
+							"choices": [
+								"2",
+								"Any number",
+								"1",
+								"8"
+							],
+							"answer": 0,
+							"why": "Pauli exclusion: two, with opposite spins."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "atoms-nuclei",
+			"title": "Atoms and nuclei",
+			"track": "main",
+			"stage": "Modern physics",
+			"summary": "The hydrogen atom, spectra, nuclear structure, binding energy and radioactivity.",
+			"lessons": [
+				{
+					"id": "hydrogen-atom",
+					"title": "The hydrogen atom and spectra",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Rutherford (1911), interpreting Geiger and Marsden's gold-foil results, found that an atom's positive charge and nearly all its mass sit in a tiny **nucleus**; the atom is mostly empty space."
+						},
+						{
+							"t": "p",
+							"text": "Bohr (1913) proposed that hydrogen's electron occupies only certain energy levels. Jumping down a level, it emits a photon carrying exactly the energy difference; absorbing that photon lifts it back up."
+						},
+						{
+							"t": "math",
+							"text": "Eₙ = −13.6 eV / n²,   hf = E_upper − E_lower"
+						},
+						{
+							"t": "visual",
+							"v": "EnergyLevels",
+							"props": {
+								"upper": 3,
+								"lower": 2
+							},
+							"caption": "3 → 2 gives the red 656 nm line of the visible Balmer series. Try jumps down to n = 1: these Lyman lines are ultraviolet."
+						},
+						{
+							"t": "p",
+							"text": "Schrödinger's equation gives the same energies, plus the shapes of the **orbitals**, labelled by quantum numbers n, l, m_l and the spin m_s. This is the foundation of chemistry."
+						}
+					],
+					"quiz": [
+						{
+							"q": "How much energy does it take to remove hydrogen's electron from the ground state?",
+							"choices": [
+								"1.89 eV",
+								"3.4 eV",
+								"13.6 eV",
+								"10.2 eV"
+							],
+							"answer": 2,
+							"why": "It must go from E₁ = −13.6 eV up to 0."
+						},
+						{
+							"q": "What is the energy of hydrogen's n = 2 level?",
+							"choices": [
+								"−27.2 eV",
+								"−13.6 eV",
+								"−3.4 eV",
+								"−6.8 eV"
+							],
+							"answer": 2,
+							"why": "−13.6 / 2² = −3.4 eV."
+						},
+						{
+							"q": "An electron drops from n = 3 to n = 2. The photon has energy:",
+							"choices": [
+								"12.1 eV",
+								"3.4 eV",
+								"0.66 eV",
+								"1.89 eV"
+							],
+							"answer": 3,
+							"why": "−1.51 − (−3.40) ≈ 1.89 eV, red light at 656 nm."
+						}
+					]
+				},
+				{
+					"id": "nuclei-radioactivity",
+					"title": "Nuclei and radioactivity",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A nucleus is made of protons and neutrons (the neutron was found by Chadwick in 1932), held together by the **strong force**, which overcomes the protons' repulsion but reaches only about a femtometre (10⁻¹⁵ m). Nuclei are about 10⁵ times smaller than atoms."
+						},
+						{
+							"t": "p",
+							"text": "A nucleus weighs less than its separate parts; the difference, Δm·c², is its **binding energy**. Binding energy per nucleon peaks near iron-56, at about 8.8 MeV, so fusing light nuclei and splitting very heavy ones both release energy."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"alpha decay",
+									"emits a helium-4 nucleus (2 protons, 2 neutrons)"
+								],
+								[
+									"beta-minus decay",
+									"a neutron turns into a proton, emitting an electron and an antineutrino"
+								],
+								[
+									"gamma decay",
+									"an excited nucleus emits a high-energy photon"
+								]
+							]
+						},
+						{
+							"t": "math",
+							"text": "N(t) = N₀·e^(−λt) = N₀·(½)^(t / t½),   t½ = ln 2 / λ"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									0,
+									100
+								],
+								"xLabel": "time",
+								"yLabel": "% of nuclei left",
+								"fns": [
+									{
+										"expr": "100*0.5^(x/h)",
+										"label": "N = N₀(½)^(t/t½)"
+									}
+								],
+								"params": [
+									{
+										"name": "h",
+										"label": "half-life t½",
+										"min": 0.5,
+										"max": 5,
+										"step": 0.1,
+										"value": 2
+									}
+								]
+							},
+							"caption": "After each half-life, half of what is left remains: 50 %, 25 %, 12.5 %. Shorten the half-life and the curve drops faster."
+						},
+						{
+							"t": "note",
+							"text": "Carbon-14 has a half-life of about 5,730 years, so it can date once-living material up to roughly 50,000 years old."
+						}
+					],
+					"quiz": [
+						{
+							"q": "After three half-lives, what fraction of a radioactive sample remains?",
+							"choices": [
+								"1/9",
+								"1/6",
+								"1/3",
+								"1/8"
+							],
+							"answer": 3,
+							"why": "½ × ½ × ½ = 1/8."
+						},
+						{
+							"q": "In beta-minus decay, the atomic number:",
+							"choices": [
+								"Drops by 1",
+								"Drops by 2",
+								"Stays the same",
+								"Rises by 1"
+							],
+							"answer": 3,
+							"why": "A neutron becomes a proton, so there is one more proton."
+						},
+						{
+							"q": "Why do both fusion of light nuclei and fission of heavy nuclei release energy?",
+							"choices": [
+								"The products are more tightly bound per nucleon",
+								"Neutrons carry energy in from outside",
+								"Both are chemical reactions",
+								"Both create new mass"
+							],
+							"answer": 0,
+							"why": "Moving toward the iron peak increases binding energy per nucleon, releasing the difference."
+						}
+					]
+				}
+			]
+		}
+	]
+}

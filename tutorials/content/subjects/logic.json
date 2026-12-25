@@ -1,0 +1,3214 @@
+{
+	"id": "logic",
+	"title": "Logic",
+	"icon": "∴",
+	"hue": 330,
+	"position": 10,
+	"summary": "From what an argument is to fallacies, truth tables, proofs, quantifiers, paradoxes and Gödel.",
+	"tracks": [
+		{
+			"id": "main",
+			"title": "Core path"
+		}
+	],
+	"units": [
+		{
+			"id": "what-is-logic",
+			"title": "What logic is",
+			"track": "main",
+			"stage": "Arguments",
+			"summary": "Logic studies which conclusions follow from which reasons.",
+			"lessons": [
+				{
+					"id": "logic-and-statements",
+					"title": "Logic and statements",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Logic** is the study of good reasoning: which conclusions really follow from the reasons given. It does not ask whether you *feel* convinced, only whether the support is there."
+						},
+						{
+							"t": "p",
+							"text": "Logic works with **statements** (also called propositions): sentences that are either true or false. \"Paris is in France\" is a statement. \"Close the door!\" and \"Is it raining?\" are not, because they are neither true nor false."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"All humans are mortal.",
+									"Socrates is a human."
+								],
+								"conclusion": "Socrates is mortal.",
+								"form": "categorical syllogism",
+								"valid": true
+							},
+							"caption": "The classic first argument. Click a premise to doubt it and see that the conclusion no longer has full support."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"statement",
+									"a sentence that is true or false"
+								],
+								[
+									"truth value",
+									"true (T) or false (F)"
+								],
+								[
+									"argument",
+									"statements offered as reasons (premises) for another statement (the conclusion)"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Logic checks the *link* between reasons and conclusion. Whether each reason is actually true is a separate question, often for science or experience."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which of these is a statement?",
+							"choices": [
+								"Please pass the salt.",
+								"Is the shop open?",
+								"Water boils at 100 °C at sea level.",
+								"Wow!"
+							],
+							"answer": 2,
+							"why": "Only the claim about water can be true or false."
+						},
+						{
+							"q": "What does logic mainly examine?",
+							"choices": [
+								"Whether people are persuaded",
+								"Whether the reasons support the conclusion",
+								"Whether a sentence is grammatical",
+								"Whether a claim is popular"
+							],
+							"answer": 1,
+							"why": "Logic is about support, not persuasion or popularity."
+						},
+						{
+							"q": "\"There are exactly 10²⁰ grains of sand on Earth.\" Is this a statement?",
+							"choices": [
+								"Yes, it is true or false even if we cannot check",
+								"No, because nobody knows if it is true",
+								"No, numbers cannot be true or false",
+								"Only if it is true"
+							],
+							"answer": 0,
+							"why": "A statement has a truth value whether or not we know it."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "arguments",
+			"title": "Arguments",
+			"track": "main",
+			"stage": "Arguments",
+			"summary": "Premises, conclusions and the three kinds of reasoning.",
+			"lessons": [
+				{
+					"id": "premises-and-conclusions",
+					"title": "Premises and conclusions",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "An **argument** is a set of **premises** offered as reasons for a **conclusion**. Not every set of sentences is an argument: a story or an explanation of something already accepted is not trying to prove anything."
+						},
+						{
+							"t": "p",
+							"text": "Indicator words help you find the parts. Before a conclusion: *therefore, so, hence, thus, it follows that*. Before a premise: *because, since, given that, for*."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If the battery is dead, the car will not start.",
+									"The battery is dead."
+								],
+								"conclusion": "The car will not start.",
+								"valid": true
+							},
+							"caption": "Premises point into the conclusion. Doubt one premise and the support breaks."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Find the conclusion: what is the speaker trying to get you to accept?",
+								"Find the premises: what is offered in support?",
+								"Add any unstated premise the argument clearly relies on.",
+								"Write it out: premises above a line, conclusion below."
+							]
+						},
+						{
+							"t": "note",
+							"text": "Arguments often hide a premise. \"She is a lawyer, so she went to law school\" assumes \"All lawyers went to law school\", which may not be true everywhere."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In \"Since it rained all night, the pitch will be muddy\", what is the conclusion?",
+							"choices": [
+								"It rained all night.",
+								"There is no conclusion.",
+								"Since",
+								"The pitch will be muddy."
+							],
+							"answer": 3,
+							"why": "\"Since\" marks the premise, so the other part is the conclusion."
+						},
+						{
+							"q": "Which word usually signals a premise?",
+							"choices": [
+								"therefore",
+								"hence",
+								"because",
+								"so"
+							],
+							"answer": 2,
+							"why": "\"Because\" introduces a reason; the others introduce conclusions."
+						},
+						{
+							"q": "\"The milk smells sour, so it has gone off.\" What unstated premise does this rely on?",
+							"choices": [
+								"Milk is white.",
+								"Milk that smells sour has usually gone off.",
+								"The milk was bought today.",
+								"Sour things are healthy."
+							],
+							"answer": 1,
+							"why": "The link from smell to spoilage is assumed, not stated."
+						}
+					]
+				},
+				{
+					"id": "three-kinds-of-reasoning",
+					"title": "Deduction, induction, abduction",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Deduction** aims at certainty: if the premises are true, the conclusion *must* be true. **Induction** aims at likelihood: the premises make the conclusion probable, generalising from cases. **Abduction** is inference to the best explanation: choose the hypothesis that best explains the evidence."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"deduction",
+									"All metals conduct; copper is a metal; so copper conducts."
+								],
+								[
+									"induction",
+									"Every swan I have seen is white; so all swans are white."
+								],
+								[
+									"abduction",
+									"The grass is wet; rain would explain it best; so it probably rained."
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Every swan observed in Europe for centuries was white."
+								],
+								"conclusion": "All swans are white.",
+								"form": "inductive generalisation",
+								"valid": false
+							},
+							"caption": "Strong evidence, but not a guarantee: black swans were found in Australia. The premise can be true while the conclusion is false."
+						},
+						{
+							"t": "note",
+							"text": "Induction and abduction can be very good reasoning, they just do not guarantee their conclusions. Science relies on both."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"The window is broken and there is a ball on the floor, so a ball probably broke it.\" Which kind of reasoning is this?",
+							"choices": [
+								"Abduction",
+								"Induction by generalisation",
+								"Deduction",
+								"None, it is not reasoning"
+							],
+							"answer": 0,
+							"why": "It picks the best explanation of the evidence."
+						},
+						{
+							"q": "Which kind of argument aims to make its conclusion certain, given true premises?",
+							"choices": [
+								"All three equally",
+								"Inductive",
+								"Abductive",
+								"Deductive"
+							],
+							"answer": 3,
+							"why": "Deduction aims at a conclusion that must be true if the premises are."
+						},
+						{
+							"q": "\"The sun has risen every day on record, so it will rise tomorrow.\" This is:",
+							"choices": [
+								"A valid deduction",
+								"An abduction",
+								"An induction",
+								"A contradiction"
+							],
+							"answer": 2,
+							"why": "It projects a past pattern onto a new case."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "validity-soundness",
+			"title": "Validity and soundness",
+			"track": "main",
+			"stage": "Arguments",
+			"summary": "When an argument's form guarantees its conclusion, and when it is also true.",
+			"lessons": [
+				{
+					"id": "validity",
+					"title": "Validity",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A deductive argument is **valid** when it is *impossible* for all the premises to be true while the conclusion is false. Validity is about the form of the link, not about whether the premises are actually true."
+						},
+						{
+							"t": "p",
+							"text": "So a valid argument can have false premises: \"All fish can fly; a trout is a fish; so a trout can fly\" is valid. And an invalid argument can have a true conclusion."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"All cats are mammals.",
+									"Rex is a mammal."
+								],
+								"conclusion": "Rex is a cat.",
+								"valid": false
+							},
+							"caption": "Every statement here might be true, yet the form is invalid: Rex could be a dog. Compare with the Socrates argument."
+						},
+						{
+							"t": "note",
+							"text": "Test validity with a **counterexample**: keep the same form, swap in new words, and try to make the premises true and the conclusion false. If you can, the form is invalid."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"All fish can fly; a trout is a fish; so a trout can fly.\" This argument is:",
+							"choices": [
+								"Invalid, because the conclusion is false",
+								"Valid, with a false premise",
+								"Invalid, because a premise is false",
+								"Valid and sound"
+							],
+							"answer": 1,
+							"why": "If the premises were true the conclusion would have to be; the first premise is just false."
+						},
+						{
+							"q": "An argument is valid if:",
+							"choices": [
+								"It is impossible for the premises to be true and the conclusion false",
+								"Its premises are true",
+								"Its conclusion is true",
+								"Most people accept it"
+							],
+							"answer": 0,
+							"why": "That is the definition of validity."
+						},
+						{
+							"q": "\"All A are B; x is B; so x is A.\" Which counterexample shows it is invalid?",
+							"choices": [
+								"All dogs bark; Fido barks; so Fido barks.",
+								"All dogs are animals; Fido is a dog; so Fido is an animal.",
+								"No dogs are cats; Tom is a cat; so Tom is not a dog.",
+								"All dogs are animals; Tom the cat is an animal; so Tom is a dog."
+							],
+							"answer": 3,
+							"why": "Same form, true premises, false conclusion."
+						}
+					]
+				},
+				{
+					"id": "soundness-and-strength",
+					"title": "Soundness, strength and cogency",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **sound** argument is valid *and* has all true premises. A sound argument always has a true conclusion. To attack a valid argument, you must deny a premise."
+						},
+						{
+							"t": "p",
+							"text": "Inductive arguments are judged on a scale. An argument is **strong** if true premises would make the conclusion probable, and **cogent** if it is strong and its premises are actually true."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"valid",
+									"true premises would guarantee the conclusion"
+								],
+								[
+									"sound",
+									"valid + all premises true"
+								],
+								[
+									"strong",
+									"true premises would make the conclusion probable"
+								],
+								[
+									"cogent",
+									"strong + all premises true"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"All squares have four sides.",
+									"This tile is a square."
+								],
+								"conclusion": "This tile has four sides.",
+								"valid": true
+							},
+							"caption": "Valid form; if the tile really is a square, the argument is also sound. Doubt the second premise to see what you would have to challenge."
+						}
+					],
+					"quiz": [
+						{
+							"q": "If an argument is sound, its conclusion is:",
+							"choices": [
+								"Probably true",
+								"Possibly false",
+								"Certainly true",
+								"Unknown"
+							],
+							"answer": 2,
+							"why": "Valid form plus true premises guarantees a true conclusion."
+						},
+						{
+							"q": "A valid argument has a false conclusion. What follows?",
+							"choices": [
+								"It is not valid after all",
+								"At least one premise is false",
+								"All premises are false",
+								"Nothing follows"
+							],
+							"answer": 1,
+							"why": "If all premises were true, a valid form would force a true conclusion."
+						},
+						{
+							"q": "Which word describes a strong inductive argument with true premises?",
+							"choices": [
+								"Cogent",
+								"Valid",
+								"Sound",
+								"Circular"
+							],
+							"answer": 0,
+							"why": "Cogent is the inductive counterpart of sound."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "fallacies",
+			"title": "Informal fallacies",
+			"track": "main",
+			"stage": "Informal logic",
+			"summary": "Common ways arguments go wrong: relevance, ambiguity, presumption.",
+			"lessons": [
+				{
+					"id": "fallacies-of-relevance",
+					"title": "Fallacies of relevance",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **fallacy** is a common pattern of bad reasoning. In fallacies of **relevance**, the premises may be true, but they have nothing to do with whether the conclusion is true."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"ad hominem",
+									"attacking the person instead of their argument: \"Ignore her tax plan, she's a hypocrite.\""
+								],
+								[
+									"straw man",
+									"replacing someone's view with a weaker version and refuting that: \"You want less defence spending? So you want us defenceless.\""
+								],
+								[
+									"appeal to authority (misused)",
+									"citing someone outside their expertise, or as if one expert settles a disputed question: \"A famous actor says this diet cures diabetes.\""
+								],
+								[
+									"red herring",
+									"switching to a different topic to dodge the question"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Dr. Lee argues for a sugar tax.",
+									"Dr. Lee was rude to a reporter."
+								],
+								"conclusion": "A sugar tax is a bad idea.",
+								"form": "ad hominem",
+								"valid": false
+							},
+							"caption": "Doubt the second premise or keep it: either way it gives no reason about the tax itself."
+						},
+						{
+							"t": "note",
+							"text": "Not every mention of a person is a fallacy. A witness's record of lying is relevant to whether to trust their testimony, and relying on real experts in their own field is reasonable evidence."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"You can't trust his climate figures, he drives a big car.\" This is:",
+							"choices": [
+								"Straw man",
+								"Post hoc",
+								"False dilemma",
+								"Ad hominem"
+							],
+							"answer": 3,
+							"why": "It attacks the person, not the figures."
+						},
+						{
+							"q": "A says \"We should cut meat portions in school meals.\" B replies \"A wants to ban meat for everyone!\" B commits:",
+							"choices": [
+								"Ad hominem",
+								"Equivocation",
+								"Straw man",
+								"Begging the question"
+							],
+							"answer": 2,
+							"why": "B refutes a distorted, more extreme version of A's view."
+						},
+						{
+							"q": "Which appeal to authority is reasonable?",
+							"choices": [
+								"A footballer on vaccine safety",
+								"A survey of medical research on vaccine safety",
+								"A celebrity on interest rates",
+								"A novelist on quantum physics"
+							],
+							"answer": 1,
+							"why": "Relying on relevant expertise is good evidence; the others are outside their field."
+						}
+					]
+				},
+				{
+					"id": "ambiguity-and-presumption",
+					"title": "Ambiguity and presumption",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Fallacies of **ambiguity** trade on a word or phrase with two meanings. Fallacies of **presumption** sneak in an unjustified assumption."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"equivocation",
+									"a word shifts meaning mid-argument: \"A feather is light; what is light is not dark; so a feather is not dark.\""
+								],
+								[
+									"false dilemma",
+									"offering two options when there are more: \"Either we ban cars or the city chokes.\""
+								],
+								[
+									"begging the question",
+									"assuming the conclusion in a premise: \"He is honest, because he told me he never lies.\""
+								],
+								[
+									"slippery slope",
+									"claiming one step leads to a disaster without showing each link will happen"
+								],
+								[
+									"post hoc",
+									"\"after this, so because of this\": \"I wore my lucky socks and we won, so the socks helped.\""
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"The end of a thing is its perfection.",
+									"Death is the end of life."
+								],
+								"conclusion": "Death is the perfection of life.",
+								"form": "equivocation on \"end\"",
+								"valid": false
+							},
+							"caption": "\"End\" means *goal* in the first premise and *last point* in the second. With one meaning held fixed, the argument falls apart."
+						},
+						{
+							"t": "note",
+							"text": "A slope argument is fine when each step is backed by evidence. The fallacy is assuming the chain without support."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"I took vitamin C and my cold went away a week later, so vitamin C cured it.\" This is:",
+							"choices": [
+								"Post hoc",
+								"Straw man",
+								"Equivocation",
+								"Ad hominem"
+							],
+							"answer": 0,
+							"why": "It infers cause from order in time; colds end on their own."
+						},
+						{
+							"q": "\"You're either with us or against us.\" This is most likely:",
+							"choices": [
+								"Begging the question",
+								"Red herring",
+								"Slippery slope",
+								"False dilemma"
+							],
+							"answer": 3,
+							"why": "It ignores neutral or mixed positions."
+						},
+						{
+							"q": "\"The new parking rule is unfair because it is unjust.\" What is wrong?",
+							"choices": [
+								"Equivocation",
+								"Post hoc",
+								"Begging the question",
+								"Nothing"
+							],
+							"answer": 2,
+							"why": "\"Unjust\" just restates \"unfair\", so the premise assumes the conclusion."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "categorical-statements",
+			"title": "Categorical statements",
+			"track": "main",
+			"stage": "Categorical logic",
+			"summary": "The four A, E, I, O statements and how they relate.",
+			"lessons": [
+				{
+					"id": "aeio",
+					"title": "A, E, I and O",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Aristotle's logic is built from **categorical statements**, which relate two classes: a subject S and a predicate P. There are exactly four kinds, named by vowels."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"A: All S are P",
+									"universal affirmative: \"All swans are white.\""
+								],
+								[
+									"E: No S are P",
+									"universal negative: \"No swans are white.\""
+								],
+								[
+									"I: Some S are P",
+									"particular affirmative: \"Some swans are white.\""
+								],
+								[
+									"O: Some S are not P",
+									"particular negative: \"Some swans are not white.\""
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "In a Venn diagram, **shading** a region means \"nothing is here\". \"All S are P\" shades the part of S outside P. \"Some S are P\" puts an X in the overlap, meaning \"at least one thing is here\"."
+						},
+						{
+							"t": "visual",
+							"v": "VennDiagram",
+							"props": {
+								"sets": 2,
+								"labels": [
+									"Swans",
+									"White things"
+								],
+								"shade": [
+									"S"
+								]
+							},
+							"caption": "This shows \"All swans are white\": the swans-outside-white region is empty. Click regions to draw \"No swans are white\" instead (shade the overlap)."
+						},
+						{
+							"t": "note",
+							"text": "\"Some\" in logic means *at least one*. \"Some swans are white\" is true even if all of them are."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"No reptiles are mammals\" is which type?",
+							"choices": [
+								"A",
+								"E",
+								"I",
+								"O"
+							],
+							"answer": 1,
+							"why": "Universal negative is E."
+						},
+						{
+							"q": "To draw \"All S are P\" on a Venn diagram you:",
+							"choices": [
+								"Shade S outside P",
+								"Shade the overlap",
+								"Put an X in the overlap",
+								"Shade P outside S"
+							],
+							"answer": 0,
+							"why": "Nothing can be in S without being in P."
+						},
+						{
+							"q": "\"Some students are not tired\" is which type?",
+							"choices": [
+								"A",
+								"E",
+								"I",
+								"O"
+							],
+							"answer": 3,
+							"why": "Particular negative is O."
+						}
+					]
+				},
+				{
+					"id": "square-of-opposition",
+					"title": "The square of opposition",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **square of opposition** shows how A, E, I and O constrain each other when they share the same S and P."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"contradictories (A–O, E–I)",
+									"exactly one is true: \"All S are P\" vs \"Some S are not P\""
+								],
+								[
+									"contraries (A–E)",
+									"cannot both be true, can both be false"
+								],
+								[
+									"subcontraries (I–O)",
+									"cannot both be false, can both be true"
+								],
+								[
+									"subalternation (A→I, E→O)",
+									"if the universal is true, the particular is true"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "VennDiagram",
+							"props": {
+								"sets": 2,
+								"labels": [
+									"Students",
+									"Tired people"
+								],
+								"shade": [
+									"S"
+								]
+							},
+							"caption": "Shaded: \"All students are tired\" (A). Its contradictory O, \"Some students are not tired\", needs an X in exactly the shaded region, so the two can never both hold."
+						},
+						{
+							"t": "note",
+							"text": "The contraries, subcontraries and subalternation assume S is not empty (the traditional view). Modern logic lets S be empty: \"All unicorns are white\" is then true and \"Some unicorns are white\" false. Only the contradictories survive in every case."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"All dogs bark\" is false. What can you conclude about \"Some dogs do not bark\"?",
+							"choices": [
+								"It is false",
+								"Nothing",
+								"It is true",
+								"It is both"
+							],
+							"answer": 2,
+							"why": "A and O are contradictories, so exactly one is true."
+						},
+						{
+							"q": "Can \"All S are P\" and \"No S are P\" both be false?",
+							"choices": [
+								"No, never",
+								"Yes, they are contraries",
+								"Only if S is empty",
+								"Only if P is empty"
+							],
+							"answer": 1,
+							"why": "Contraries can both be false, e.g. when some S are P and some are not."
+						},
+						{
+							"q": "Which relation holds even when the subject class is empty?",
+							"choices": [
+								"Contradictories",
+								"Subcontraries",
+								"Contraries",
+								"Subalternation"
+							],
+							"answer": 0,
+							"why": "Only contradiction survives the modern (Boolean) reading."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "syllogisms",
+			"title": "Syllogisms",
+			"track": "main",
+			"stage": "Categorical logic",
+			"summary": "Three-term arguments and how to test them with three circles.",
+			"lessons": [
+				{
+					"id": "syllogism-parts",
+					"title": "Parts of a syllogism",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **categorical syllogism** has two premises and a conclusion, all categorical statements, using exactly three terms, each appearing twice."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"major term",
+									"the predicate of the conclusion"
+								],
+								[
+									"minor term",
+									"the subject of the conclusion"
+								],
+								[
+									"middle term",
+									"appears in both premises but not in the conclusion; it links the other two"
+								],
+								[
+									"mood",
+									"the letters of the three statements, e.g. AAA"
+								],
+								[
+									"figure",
+									"where the middle term sits in the premises (four patterns)"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"All mammals are animals.",
+									"All dogs are mammals."
+								],
+								"conclusion": "All dogs are animals.",
+								"form": "Barbara (AAA, first figure)",
+								"valid": true
+							},
+							"caption": "Here \"mammals\" is the middle term. Doubt either premise and the link from dogs to animals is lost."
+						},
+						{
+							"t": "note",
+							"text": "Medieval students memorised valid forms by names whose vowels give the mood: **Barbara** (AAA), **Celarent** (EAE), **Darii** (AII), **Ferio** (EIO)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In \"All M are P; All S are M; so All S are P\", which is the middle term?",
+							"choices": [
+								"S",
+								"P",
+								"There is none",
+								"M"
+							],
+							"answer": 3,
+							"why": "M appears in both premises but not the conclusion."
+						},
+						{
+							"q": "The major term is:",
+							"choices": [
+								"The subject of the conclusion",
+								"The term in both premises",
+								"The predicate of the conclusion",
+								"The first word"
+							],
+							"answer": 2,
+							"why": "The major term is the conclusion's predicate."
+						},
+						{
+							"q": "\"No M are P; All S are M; so No S are P\" has mood:",
+							"choices": [
+								"AAA",
+								"EAE",
+								"AII",
+								"EIO"
+							],
+							"answer": 1,
+							"why": "E premise, A premise, E conclusion: Celarent."
+						}
+					]
+				},
+				{
+					"id": "venn-test",
+					"title": "Testing syllogisms with Venn diagrams",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "To test a syllogism, draw three overlapping circles, one per term. Draw **only the premises**, shading first, then any X. Then look: if the conclusion is already drawn, the syllogism is valid. You never draw the conclusion."
+						},
+						{
+							"t": "visual",
+							"v": "VennDiagram",
+							"props": {
+								"sets": 3,
+								"labels": [
+									"Dogs",
+									"Mammals",
+									"Animals"
+								],
+								"shade": [
+									"M",
+									"DM",
+									"D",
+									"DA"
+								]
+							},
+							"caption": "Premises of Barbara drawn: \"All mammals are animals\" and \"All dogs are mammals\". Every part of Dogs outside Animals is shaded, so \"All dogs are animals\" is already shown: valid."
+						},
+						{
+							"t": "visual",
+							"v": "VennDiagram",
+							"props": {
+								"sets": 3,
+								"labels": [
+									"Dogs",
+									"Cats",
+									"Mammals"
+								],
+								"shade": [
+									"D",
+									"DC",
+									"C"
+								]
+							},
+							"caption": "\"All dogs are mammals; all cats are mammals; so all dogs are cats.\" The premises are drawn, but the Dogs-and-Mammals-not-Cats region is open. The conclusion is not forced: invalid."
+						},
+						{
+							"t": "note",
+							"text": "The second example commits the **undistributed middle**: the middle term (mammals) never covers its whole class, so it cannot link dogs to cats."
+						}
+					],
+					"quiz": [
+						{
+							"q": "When testing a syllogism with a Venn diagram, you draw:",
+							"choices": [
+								"Only the premises",
+								"Only the conclusion",
+								"Premises and conclusion",
+								"Only the universal statements"
+							],
+							"answer": 0,
+							"why": "If the premises alone already show the conclusion, it is valid."
+						},
+						{
+							"q": "Why shade before placing an X?",
+							"choices": [
+								"Shading is prettier",
+								"It does not matter",
+								"An X cancels shading",
+								"Shading can rule out regions, so the X goes where it must"
+							],
+							"answer": 3,
+							"why": "Drawing universals first tells you which region an X is forced into."
+						},
+						{
+							"q": "\"All A are B; all C are B; so all A are C\" is:",
+							"choices": [
+								"Valid (Barbara)",
+								"Valid only if B is empty",
+								"Invalid: undistributed middle",
+								"An abduction"
+							],
+							"answer": 2,
+							"why": "B never covers its whole class, so A and C are not linked."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "connectives",
+			"title": "Connectives and truth tables",
+			"track": "main",
+			"stage": "Propositional logic",
+			"summary": "Building statements with not, and, or, if and iff, and checking them row by row.",
+			"lessons": [
+				{
+					"id": "five-connectives",
+					"title": "The five connectives",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Propositional logic** treats whole statements as letters p, q, r and joins them with **connectives**. The truth of the whole depends only on the truth of the parts."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"¬p (not)",
+									"true when p is false. In the app: `!p`"
+								],
+								[
+									"p ∧ q (and)",
+									"true only when both are true. `p & q`"
+								],
+								[
+									"p ∨ q (or)",
+									"true when at least one is true (inclusive). `p | q`"
+								],
+								[
+									"p → q (if…then)",
+									"false only when p is true and q is false. `p -> q`"
+								],
+								[
+									"p ↔ q (if and only if)",
+									"true when p and q have the same value. `p <-> q`"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "p & q",
+								"editable": true
+							},
+							"caption": "Only the T-T row is true. Now type `p | q`, then `p -> q`, then `p <-> q` and compare the columns."
+						},
+						{
+							"t": "note",
+							"text": "Logical \"or\" is **inclusive**: \"p or q\" is true when both are true. For \"one or the other but not both\", write `(p | q) & !(p & q)`."
+						}
+					],
+					"quiz": [
+						{
+							"q": "When is p ∨ q false?",
+							"choices": [
+								"When p is false",
+								"When both are false",
+								"When both are true",
+								"Never"
+							],
+							"answer": 1,
+							"why": "Inclusive or needs only one true part."
+						},
+						{
+							"q": "When is p → q false?",
+							"choices": [
+								"p true, q false",
+								"p false, q true",
+								"both false",
+								"both true"
+							],
+							"answer": 0,
+							"why": "A conditional fails only when the condition holds and the result does not."
+						},
+						{
+							"q": "p ↔ q is true when:",
+							"choices": [
+								"q is false",
+								"Exactly one is true",
+								"p is true",
+								"p and q are both true or both false"
+							],
+							"answer": 3,
+							"why": "The biconditional says they match."
+						}
+					]
+				},
+				{
+					"id": "building-truth-tables",
+					"title": "Building truth tables",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **truth table** lists every combination of truth values for the letters, then works out the formula for each row. With n letters there are 2ⁿ rows."
+						},
+						{
+							"t": "math",
+							"text": "rows = 2ⁿ",
+							"note": "1 letter: 2 rows, 2 letters: 4, 3 letters: 8"
+						},
+						{
+							"t": "steps",
+							"items": [
+								"List the letters and write all 2ⁿ rows of T and F.",
+								"Work out the innermost parts first (negations, brackets).",
+								"Combine outward until you reach the main connective.",
+								"The main connective's column is the value of the whole formula."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "(p | q) & !(p & q)",
+								"editable": true
+							},
+							"caption": "This is exclusive or: true when exactly one of p, q is true. Click each row and check it by hand."
+						},
+						{
+							"t": "note",
+							"text": "The **main connective** is the one applied last. In `!(p & q)` it is the `!`; in `!p & q` it is the `&`."
+						}
+					],
+					"quiz": [
+						{
+							"q": "How many rows does a truth table for p, q, r need?",
+							"choices": [
+								"3",
+								"6",
+								"8",
+								"9"
+							],
+							"answer": 2,
+							"why": "2³ = 8."
+						},
+						{
+							"q": "What is the main connective of ¬(p ∧ q)?",
+							"choices": [
+								"∧",
+								"¬",
+								"p",
+								"There is none"
+							],
+							"answer": 1,
+							"why": "The negation applies to the whole bracket, last."
+						},
+						{
+							"q": "If p is true and q is false, what is (p ∨ q) ∧ ¬(p ∧ q)?",
+							"choices": [
+								"True",
+								"False",
+								"Undefined",
+								"Depends on r"
+							],
+							"answer": 0,
+							"why": "p ∨ q is true and p ∧ q is false, so its negation is true; true and true is true."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "tautologies-equivalence",
+			"title": "Tautologies and equivalence",
+			"track": "main",
+			"stage": "Propositional logic",
+			"summary": "Formulas true in every row, false in every row, and pairs that always agree.",
+			"lessons": [
+				{
+					"id": "tautologies",
+					"title": "Tautologies and contradictions",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **tautology** is true in every row of its truth table: it is true by form alone. A **contradiction** is false in every row. Anything else is **contingent**: its truth depends on the facts."
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "p | !p",
+								"editable": true
+							},
+							"caption": "Law of excluded middle: true in every row. Now try `p & !p` (a contradiction) and `p -> q` (contingent)."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"tautology",
+									"all T: p ∨ ¬p"
+								],
+								[
+									"contradiction",
+									"all F: p ∧ ¬p"
+								],
+								[
+									"contingent",
+									"some T, some F: p → q"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Link to validity: an argument with premises A, B and conclusion C is valid exactly when (A ∧ B) → C is a tautology."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which is a tautology?",
+							"choices": [
+								"p ∧ q",
+								"p ∨ q",
+								"p ∧ ¬p",
+								"p → p"
+							],
+							"answer": 3,
+							"why": "p → p cannot have a true antecedent and false consequent."
+						},
+						{
+							"q": "A formula that is false in every row is:",
+							"choices": [
+								"A tautology",
+								"Contingent",
+								"A contradiction",
+								"Valid"
+							],
+							"answer": 2,
+							"why": "That is the definition of a contradiction."
+						},
+						{
+							"q": "An argument with premises A, B and conclusion C is valid exactly when:",
+							"choices": [
+								"A ∧ B ∧ C is a tautology",
+								"(A ∧ B) → C is a tautology",
+								"C is a tautology",
+								"A and B are contingent"
+							],
+							"answer": 1,
+							"why": "No row may make the premises true and the conclusion false."
+						}
+					]
+				},
+				{
+					"id": "equivalence-de-morgan",
+					"title": "Equivalence and De Morgan's laws",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Two formulas are **logically equivalent** when they have the same value in every row. Equivalently, A ↔ B is a tautology. You can swap equivalent formulas anywhere without changing truth."
+						},
+						{
+							"t": "math",
+							"text": "¬(p ∧ q) ⇔ ¬p ∨ ¬q",
+							"note": "De Morgan: \"not both\" is \"at least one is not\""
+						},
+						{
+							"t": "math",
+							"text": "¬(p ∨ q) ⇔ ¬p ∧ ¬q",
+							"note": "De Morgan: \"neither\" is \"not this and not that\""
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "!(p & q) <-> (!p | !q)",
+								"editable": true
+							},
+							"caption": "All rows true, so the two sides are equivalent. Change it to `!(p & q) <-> (!p & !q)` to see the common mistake fail."
+						},
+						{
+							"t": "list",
+							"items": [
+								"Double negation: ¬¬p ⇔ p",
+								"Commutation: p ∧ q ⇔ q ∧ p, p ∨ q ⇔ q ∨ p",
+								"Distribution: p ∧ (q ∨ r) ⇔ (p ∧ q) ∨ (p ∧ r)"
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "By De Morgan, \"It is not the case that it is cold and wet\" means:",
+							"choices": [
+								"It is not cold or not wet",
+								"It is not cold and not wet",
+								"It is cold or wet",
+								"It is warm and dry"
+							],
+							"answer": 0,
+							"why": "¬(p ∧ q) ⇔ ¬p ∨ ¬q."
+						},
+						{
+							"q": "¬(p ∨ q) is equivalent to:",
+							"choices": [
+								"¬p ∨ ¬q",
+								"¬p → q",
+								"p ∧ q",
+								"¬p ∧ ¬q"
+							],
+							"answer": 3,
+							"why": "\"Neither p nor q\" is \"not p and not q\"."
+						},
+						{
+							"q": "Two formulas A and B are equivalent when:",
+							"choices": [
+								"A → B is contingent",
+								"A ∧ B is a contradiction",
+								"A ↔ B is a tautology",
+								"They use the same letters"
+							],
+							"answer": 2,
+							"why": "They agree in every row."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "conditionals",
+			"title": "Conditionals",
+			"track": "main",
+			"stage": "Propositional logic",
+			"summary": "If-then statements, their relatives, and necessary and sufficient conditions.",
+			"lessons": [
+				{
+					"id": "material-conditional",
+					"title": "The material conditional",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In logic, p → q (the **material conditional**) is false only when p is true and q is false. In particular, if p is false, p → q is true: a promise is not broken when its condition never comes up."
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "p -> q",
+								"editable": true
+							},
+							"caption": "Read the rows as \"If you finish your homework (p), you get dessert (q)\". Only row T, F breaks the promise."
+						},
+						{
+							"t": "math",
+							"text": "p → q ⇔ ¬p ∨ q",
+							"note": "Check it: type `(p -> q) <-> (!p | q)` in the table"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"p is sufficient for q",
+									"p → q"
+								],
+								[
+									"q is necessary for p",
+									"p → q"
+								],
+								[
+									"p only if q",
+									"p → q"
+								],
+								[
+									"p if q",
+									"q → p"
+								],
+								[
+									"p if and only if q",
+									"p ↔ q"
+								],
+								[
+									"p unless q",
+									"¬q → p, which is equivalent to p ∨ q"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"If it is a square, it has four sides.\" What makes this false?",
+							"choices": [
+								"A square with four sides",
+								"A square without four sides",
+								"A non-square with four sides",
+								"A non-square with three sides"
+							],
+							"answer": 1,
+							"why": "Only a true antecedent with a false consequent falsifies it."
+						},
+						{
+							"q": "\"You may vote only if you are registered\" is:",
+							"choices": [
+								"vote → registered",
+								"registered → vote",
+								"vote ↔ registered",
+								"¬vote → registered"
+							],
+							"answer": 0,
+							"why": "\"p only if q\" is p → q: registration is necessary."
+						},
+						{
+							"q": "p → q is equivalent to:",
+							"choices": [
+								"q → p",
+								"¬p → ¬q",
+								"p ∨ ¬q",
+								"¬p ∨ q"
+							],
+							"answer": 3,
+							"why": "It is false only when p is true and q false, exactly like ¬p ∨ q."
+						}
+					]
+				},
+				{
+					"id": "converse-inverse-contrapositive",
+					"title": "Converse, inverse, contrapositive",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "From p → q you can form three relatives. Only one says the same thing."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"conditional",
+									"p → q: If it rains, the street is wet."
+								],
+								[
+									"converse",
+									"q → p: If the street is wet, it rained."
+								],
+								[
+									"inverse",
+									"¬p → ¬q: If it does not rain, the street is not wet."
+								],
+								[
+									"contrapositive",
+									"¬q → ¬p: If the street is not wet, it did not rain."
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "(p -> q) <-> (!q -> !p)",
+								"editable": true
+							},
+							"caption": "A tautology: a conditional and its contrapositive always agree. Now try `(p -> q) <-> (q -> p)` to see the converse differ."
+						},
+						{
+							"t": "note",
+							"text": "The converse and the inverse are equivalent to *each other* (each is the other's contrapositive), but not to the original. A street cleaner can wet the street without rain."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The contrapositive of \"If x is a dog, x is a mammal\" is:",
+							"choices": [
+								"If x is a mammal, x is a dog",
+								"If x is not a dog, x is not a mammal",
+								"If x is not a mammal, x is not a dog",
+								"x is a dog and a mammal"
+							],
+							"answer": 2,
+							"why": "Swap and negate both parts."
+						},
+						{
+							"q": "Which is equivalent to the converse q → p?",
+							"choices": [
+								"The original p → q",
+								"The inverse ¬p → ¬q",
+								"The contrapositive ¬q → ¬p",
+								"p ∧ q"
+							],
+							"answer": 1,
+							"why": "The inverse is the contrapositive of the converse."
+						},
+						{
+							"q": "A conditional is true. Must its converse be true?",
+							"choices": [
+								"No",
+								"Yes, always",
+								"Only if both parts are false",
+								"Only for universal statements"
+							],
+							"answer": 0,
+							"why": "All dogs are mammals, but not every mammal is a dog."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "rules-of-inference",
+			"title": "Rules of inference",
+			"track": "main",
+			"stage": "Propositional logic",
+			"summary": "Valid argument forms you can use as proof steps, and two look-alikes that fail.",
+			"lessons": [
+				{
+					"id": "mp-mt",
+					"title": "Modus ponens and modus tollens",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **rule of inference** is a valid form you may apply in one step. The two most important both start from a conditional."
+						},
+						{
+							"t": "math",
+							"text": "p → q, p ⊢ q",
+							"note": "modus ponens: affirm the antecedent"
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If it is raining, the ground is wet.",
+									"It is raining."
+								],
+								"conclusion": "The ground is wet.",
+								"form": "modus ponens",
+								"valid": true
+							},
+							"caption": "The basic step of reasoning. Doubt either premise to see that both are needed."
+						},
+						{
+							"t": "math",
+							"text": "p → q, ¬q ⊢ ¬p",
+							"note": "modus tollens: deny the consequent"
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If it is raining, the ground is wet.",
+									"The ground is not wet."
+								],
+								"conclusion": "It is not raining.",
+								"form": "modus tollens",
+								"valid": true
+							},
+							"caption": "If rain would wet the ground and the ground is dry, there is no rain. Check the form in a truth table: `((p -> q) & !q) -> !p` is a tautology."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"If the alarm is set, it rings at 7. The alarm is set.\" What follows by modus ponens?",
+							"choices": [
+								"The alarm is not set",
+								"Nothing",
+								"It is 7",
+								"It rings at 7"
+							],
+							"answer": 3,
+							"why": "Affirm the antecedent, conclude the consequent."
+						},
+						{
+							"q": "\"If the plant gets light, it grows. It did not grow.\" What follows by modus tollens?",
+							"choices": [
+								"It got light",
+								"It will grow",
+								"It did not get light",
+								"Nothing"
+							],
+							"answer": 2,
+							"why": "Deny the consequent, conclude the negated antecedent."
+						},
+						{
+							"q": "Which formula is the tautology behind modus tollens?",
+							"choices": [
+								"((p -> q) & q) -> p",
+								"((p -> q) & !q) -> !p",
+								"((p -> q) & !p) -> !q",
+								"(p -> q) -> (q -> p)"
+							],
+							"answer": 1,
+							"why": "The other options are fallacies or the converse."
+						}
+					]
+				},
+				{
+					"id": "hs-ds",
+					"title": "Hypothetical and disjunctive syllogism",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Two more workhorse rules chain conditionals and eliminate options."
+						},
+						{
+							"t": "math",
+							"text": "p → q, q → r ⊢ p → r",
+							"note": "hypothetical syllogism: chain the conditionals"
+						},
+						{
+							"t": "math",
+							"text": "p ∨ q, ¬p ⊢ q",
+							"note": "disjunctive syllogism: rule out one option"
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"The key is in the kitchen or in the car.",
+									"The key is not in the kitchen."
+								],
+								"conclusion": "The key is in the car.",
+								"form": "disjunctive syllogism",
+								"valid": true
+							},
+							"caption": "Doubt the first premise: if there were a third place, the conclusion would no longer follow. That is how false dilemmas hide inside valid forms."
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "((p -> q) & (q -> r)) -> (p -> r)",
+								"editable": true
+							},
+							"caption": "Hypothetical syllogism checked over all 8 rows: a tautology, so the form is valid."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"If I save, I can travel. If I travel, I will see Rome.\" What follows?",
+							"choices": [
+								"If I save, I will see Rome",
+								"I will see Rome",
+								"If I see Rome, I saved",
+								"I save"
+							],
+							"answer": 0,
+							"why": "Hypothetical syllogism chains p → q and q → r into p → r."
+						},
+						{
+							"q": "\"Either the bulb is broken or the switch is off. The switch is not off.\" What follows?",
+							"choices": [
+								"The switch is on and the bulb works",
+								"The switch is off",
+								"Nothing",
+								"The bulb is broken"
+							],
+							"answer": 3,
+							"why": "Disjunctive syllogism removes one option."
+						},
+						{
+							"q": "\"Either p or q. p.\" Can you conclude ¬q?",
+							"choices": [
+								"Yes, by disjunctive syllogism",
+								"Yes, by modus ponens",
+								"No, \"or\" is inclusive, so both could be true",
+								"Only if q is false"
+							],
+							"answer": 2,
+							"why": "Affirming one disjunct does not rule out the other."
+						}
+					]
+				},
+				{
+					"id": "formal-fallacies",
+					"title": "Formal fallacies",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **formal fallacy** is an invalid form that looks valid. Two look-alikes of modus ponens and modus tollens are very common."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"affirming the consequent",
+									"p → q, q ⊢ p (invalid)"
+								],
+								[
+									"denying the antecedent",
+									"p → q, ¬p ⊢ ¬q (invalid)"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"If it is raining, the ground is wet.",
+									"The ground is wet."
+								],
+								"conclusion": "It is raining.",
+								"form": "affirming the consequent",
+								"valid": false
+							},
+							"caption": "True premises, yet the conclusion can be false: a sprinkler could wet the ground."
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "((p -> q) & !p) -> !q",
+								"editable": true
+							},
+							"caption": "Denying the antecedent is not a tautology: find the row (p false, q true) where the premises hold and the conclusion fails. Then try `((p -> q) & q) -> p`."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"If he is a surgeon, he went to medical school. He went to medical school. So he is a surgeon.\" This is:",
+							"choices": [
+								"Modus ponens",
+								"Affirming the consequent",
+								"Modus tollens",
+								"Denying the antecedent"
+							],
+							"answer": 1,
+							"why": "It infers the antecedent from the consequent."
+						},
+						{
+							"q": "\"If you study, you pass. You did not study, so you will not pass.\" This is:",
+							"choices": [
+								"Denying the antecedent",
+								"Valid",
+								"Disjunctive syllogism",
+								"Affirming the consequent"
+							],
+							"answer": 0,
+							"why": "You might pass anyway; denying p does not deny q."
+						},
+						{
+							"q": "Which row shows affirming the consequent is invalid?",
+							"choices": [
+								"p true, q true",
+								"p false, q false",
+								"p true, q false",
+								"p false, q true"
+							],
+							"answer": 3,
+							"why": "Premises p → q and q are true there, but the conclusion p is false."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "natural-deduction",
+			"title": "Natural deduction",
+			"track": "main",
+			"stage": "Propositional logic",
+			"summary": "Step-by-step proofs, with assumptions you can open and close.",
+			"lessons": [
+				{
+					"id": "direct-proofs",
+					"title": "Direct proofs",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **proof** is a numbered list of lines. Each line is a premise or follows from earlier lines by a rule, cited on the right. The last line is the conclusion. Unlike truth tables, proofs stay short as the number of letters grows."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"p → q   (premise)",
+								"q → r   (premise)",
+								"p   (premise)",
+								"q   (modus ponens, 1, 3)",
+								"r   (modus ponens, 2, 4)"
+							]
+						},
+						{
+							"t": "p",
+							"text": "Another, using two rules: from p ∨ q, p → r and ¬r, prove q."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"p ∨ q   (premise)",
+								"p → r   (premise)",
+								"¬r   (premise)",
+								"¬p   (modus tollens, 2, 3)",
+								"q   (disjunctive syllogism, 1, 4)"
+							]
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "((p | q) & (p -> r) & !r) -> q",
+								"editable": true
+							},
+							"caption": "The truth table agrees with the proof: a tautology. Proofs and tables are two routes to the same answer."
+						},
+						{
+							"t": "note",
+							"text": "Work backwards: ask what you need on the line before the conclusion, then what you need for that."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In a proof, each line must be:",
+							"choices": [
+								"True in the real world",
+								"Shorter than the last",
+								"A premise or follow from earlier lines by a rule",
+								"A tautology"
+							],
+							"answer": 2,
+							"why": "That is what makes the proof checkable."
+						},
+						{
+							"q": "From \"¬q\" and \"p → q\", which rule gives \"¬p\"?",
+							"choices": [
+								"Modus ponens",
+								"Modus tollens",
+								"Disjunctive syllogism",
+								"Hypothetical syllogism"
+							],
+							"answer": 1,
+							"why": "Deny the consequent, conclude the negated antecedent."
+						},
+						{
+							"q": "From \"p ∨ q\" and \"¬q\", what follows in one step?",
+							"choices": [
+								"p",
+								"¬p",
+								"q",
+								"p ∧ q"
+							],
+							"answer": 0,
+							"why": "Disjunctive syllogism rules out q."
+						}
+					]
+				},
+				{
+					"id": "conditional-proof-reductio",
+					"title": "Conditional proof and reductio",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Conditional proof**: to prove p → r, assume p, derive r, then close the assumption and write p → r. Lines inside the assumption cannot be used after it is closed."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"p → q   (premise)",
+								"q → r   (premise)",
+								"| p   (assumption for conditional proof)",
+								"| q   (modus ponens, 1, 3)",
+								"| r   (modus ponens, 2, 4)",
+								"p → r   (conditional proof, 3–5)"
+							]
+						},
+						{
+							"t": "p",
+							"text": "**Reductio ad absurdum** (indirect proof): to prove ¬p, assume p and derive a contradiction. Since a contradiction can never be true, the assumption must be false."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"p → q   (premise)",
+								"p → ¬q   (premise)",
+								"| p   (assumption for reductio)",
+								"| q   (modus ponens, 1, 3)",
+								"| ¬q   (modus ponens, 2, 3)",
+								"| q ∧ ¬q   (conjunction, 4, 5): contradiction",
+								"¬p   (reductio, 3–6)"
+							]
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "((p -> q) & (p -> !q)) -> !p",
+								"editable": true
+							},
+							"caption": "The reductio above, checked as a tautology. If p were true, q and ¬q would both have to be true."
+						}
+					],
+					"quiz": [
+						{
+							"q": "To prove \"p → r\" by conditional proof, you first:",
+							"choices": [
+								"Assume r",
+								"Prove p",
+								"Assume ¬r",
+								"Assume p"
+							],
+							"answer": 3,
+							"why": "Assume the antecedent and aim for the consequent."
+						},
+						{
+							"q": "In reductio, what do you derive from the assumption?",
+							"choices": [
+								"The conclusion",
+								"A tautology",
+								"A contradiction",
+								"A conditional"
+							],
+							"answer": 2,
+							"why": "A contradiction shows the assumption is false."
+						},
+						{
+							"q": "After a conditional-proof assumption is closed, may later lines cite the lines inside it?",
+							"choices": [
+								"Yes, freely",
+								"No, only the finished conditional",
+								"Only the first one",
+								"Only if they are premises"
+							],
+							"answer": 1,
+							"why": "Those lines depended on an assumption that is no longer in force."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "quantifiers",
+			"title": "Quantifiers",
+			"track": "main",
+			"stage": "Predicate logic",
+			"summary": "\"All\" and \"some\" inside statements, and how to negate them.",
+			"lessons": [
+				{
+					"id": "forall-exists",
+					"title": "All and some",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Propositional logic cannot see inside \"All humans are mortal\". **Predicate logic** can: it uses **predicates** (Hx: x is human), **names** (s for Socrates), **variables** (x, y) and two **quantifiers**."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"∀x",
+									"for every x (\"all\", \"every\", \"each\")"
+								],
+								[
+									"∃x",
+									"there is at least one x (\"some\", \"there exists\")"
+								],
+								[
+									"Hx",
+									"x has property H"
+								],
+								[
+									"Lxy",
+									"x stands in relation L to y, e.g. x loves y"
+								]
+							]
+						},
+						{
+							"t": "math",
+							"text": "All dogs bark: ∀x(Dx → Bx)",
+							"note": "universal statements use →"
+						},
+						{
+							"t": "math",
+							"text": "Some dogs bark: ∃x(Dx ∧ Bx)",
+							"note": "existential statements use ∧"
+						},
+						{
+							"t": "visual",
+							"v": "VennDiagram",
+							"props": {
+								"sets": 2,
+								"labels": [
+									"Dogs",
+									"Barkers"
+								],
+								"shade": [
+									"D"
+								]
+							},
+							"caption": "∀x(Dx → Bx): no x is a dog without barking. Click to put \"some dogs bark\" in the overlap instead."
+						},
+						{
+							"t": "note",
+							"text": "Common slips: ∀x(Dx ∧ Bx) says *everything* is a barking dog. ∃x(Dx → Bx) is true as soon as anything is not a dog."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"Every student passed\" is:",
+							"choices": [
+								"∀x(Sx → Px)",
+								"∃x(Sx ∧ Px)",
+								"∀x(Sx ∧ Px)",
+								"∃x(Sx → Px)"
+							],
+							"answer": 0,
+							"why": "Universal statements pair ∀ with →."
+						},
+						{
+							"q": "\"Some birds cannot fly\" is:",
+							"choices": [
+								"¬∃x(Bx ∧ Fx)",
+								"∀x(Bx → ¬Fx)",
+								"∃x(Bx → ¬Fx)",
+								"∃x(Bx ∧ ¬Fx)"
+							],
+							"answer": 3,
+							"why": "Existential statements pair ∃ with ∧."
+						},
+						{
+							"q": "Why is ∀x(Dx ∧ Bx) wrong for \"All dogs bark\"?",
+							"choices": [
+								"It says some dogs bark",
+								"It is the same thing",
+								"It says everything is a dog that barks",
+								"It uses the wrong letter"
+							],
+							"answer": 2,
+							"why": "With ∧, every object would have to be a dog."
+						}
+					]
+				},
+				{
+					"id": "negating-quantifiers",
+					"title": "Negating quantifiers",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "To negate a quantified statement, flip the quantifier and push the ¬ inside."
+						},
+						{
+							"t": "math",
+							"text": "¬∀x Fx ⇔ ∃x ¬Fx",
+							"note": "\"Not everything is F\" = \"something is not F\""
+						},
+						{
+							"t": "math",
+							"text": "¬∃x Fx ⇔ ∀x ¬Fx",
+							"note": "\"Nothing is F\" = \"everything is not F\""
+						},
+						{
+							"t": "p",
+							"text": "Why: with just two objects a and b, ∀x Fx is Fa ∧ Fb and ∃x Fx is Fa ∨ Fb. The quantifier rules are De Morgan's laws, stretched over every object."
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "!(p & q) <-> (!p | !q)",
+								"editable": true
+							},
+							"caption": "Let p mean \"a is F\" and q \"b is F\". Not all are F exactly when at least one is not. Try `!(p | q) <-> (!p & !q)` for \"nothing is F\"."
+						},
+						{
+							"t": "list",
+							"items": [
+								"\"Not all dogs bark\" ⇔ ∃x(Dx ∧ ¬Bx): some dog does not bark",
+								"\"No dogs bark\" ⇔ ∀x(Dx → ¬Bx) ⇔ ¬∃x(Dx ∧ Bx)"
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "The negation of \"Everyone is invited\" is:",
+							"choices": [
+								"No one is invited",
+								"Someone is not invited",
+								"Everyone is not invited",
+								"Someone is invited"
+							],
+							"answer": 1,
+							"why": "¬∀x Ix ⇔ ∃x ¬Ix."
+						},
+						{
+							"q": "¬∃x(Cx ∧ Lx) says:",
+							"choices": [
+								"No C are L",
+								"Some C are L",
+								"All C are L",
+								"Some C are not L"
+							],
+							"answer": 0,
+							"why": "There is nothing that is both C and L."
+						},
+						{
+							"q": "Which is the negation of ∀x(Dx → Bx)?",
+							"choices": [
+								"∀x(Dx → ¬Bx)",
+								"¬∃x Dx",
+								"∃x(Dx → ¬Bx)",
+								"∃x(Dx ∧ ¬Bx)"
+							],
+							"answer": 3,
+							"why": "Flip to ∃ and negate Dx → Bx, which gives Dx ∧ ¬Bx."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "multiple-quantifiers",
+			"title": "Multiple quantifiers and identity",
+			"track": "main",
+			"stage": "Predicate logic",
+			"summary": "Order matters when quantifiers stack; identity lets logic count and describe.",
+			"lessons": [
+				{
+					"id": "nested-quantifiers",
+					"title": "Order of quantifiers",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "With relations, statements often need two quantifiers, and their **order** changes the meaning."
+						},
+						{
+							"t": "math",
+							"text": "∀x∃y Lxy",
+							"note": "everyone loves someone (maybe a different someone each)"
+						},
+						{
+							"t": "math",
+							"text": "∃y∀x Lxy",
+							"note": "there is one person whom everyone loves"
+						},
+						{
+							"t": "p",
+							"text": "The second implies the first, but not the other way round. Over whole numbers, ∀x∃y (y > x) is true (every number has a bigger one), but ∃y∀x (y > x) is false (no number is bigger than all)."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Everyone has someone they love."
+								],
+								"conclusion": "There is someone whom everyone loves.",
+								"form": "quantifier shift (∀∃ to ∃∀)",
+								"valid": false
+							},
+							"caption": "Invalid: each person could love a different person. Swapping the order of mixed quantifiers is a classic slip."
+						},
+						{
+							"t": "note",
+							"text": "Quantifiers of the same kind can swap freely: ∀x∀y ⇔ ∀y∀x and ∃x∃y ⇔ ∃y∃x."
+						}
+					],
+					"quiz": [
+						{
+							"q": "\"Every lock has a key that opens it\" is best written:",
+							"choices": [
+								"∃y∀x Oyx",
+								"∃x∃y Oyx",
+								"∀x(Lx → ∃y(Ky ∧ Oyx))",
+								"∀y∀x Oyx"
+							],
+							"answer": 2,
+							"why": "For each lock there is some key, possibly different per lock."
+						},
+						{
+							"q": "Over whole numbers, which is true?",
+							"choices": [
+								"∃y∀x (y > x)",
+								"∀x∃y (y > x)",
+								"Both",
+								"Neither"
+							],
+							"answer": 1,
+							"why": "Every number has a larger one, but none is larger than all."
+						},
+						{
+							"q": "Does ∃y∀x Lxy imply ∀x∃y Lxy?",
+							"choices": [
+								"Yes",
+								"No",
+								"Only if the domain is empty",
+								"Only for numbers"
+							],
+							"answer": 0,
+							"why": "If one y is loved by all, then everyone loves someone, namely that y."
+						}
+					]
+				},
+				{
+					"id": "identity-descriptions",
+					"title": "Identity and definite descriptions",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Adding **identity** (=) lets logic say two names pick out one thing, and count. **Leibniz's law**: if a = b, whatever is true of a is true of b."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Hesperus is Phosphorus.",
+									"Hesperus shines in the evening."
+								],
+								"conclusion": "Phosphorus shines in the evening.",
+								"form": "substitution of identicals",
+								"valid": true
+							},
+							"caption": "Both names (the evening star and the morning star) refer to the planet Venus, so what holds of one holds of the other."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"at least two F",
+									"∃x∃y(Fx ∧ Fy ∧ x ≠ y)"
+								],
+								[
+									"exactly one F",
+									"∃x(Fx ∧ ∀y(Fy → y = x))"
+								],
+								[
+									"at most one F",
+									"∀x∀y((Fx ∧ Fy) → x = y)"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "**Definite descriptions**: Russell (1905) read \"The present King of France is bald\" as \"there is exactly one present King of France, and he is bald\". With no such king, the statement is simply false, not meaningless."
+						},
+						{
+							"t": "math",
+							"text": "∃x(Kx ∧ ∀y(Ky → y = x) ∧ Bx)",
+							"note": "Russell's analysis: existence, uniqueness, predication"
+						}
+					],
+					"quiz": [
+						{
+							"q": "Leibniz's law says that if a = b, then:",
+							"choices": [
+								"a and b have different properties",
+								"a and b are both sets",
+								"a is a part of b",
+								"whatever is true of a is true of b"
+							],
+							"answer": 3,
+							"why": "Identical things share all their properties."
+						},
+						{
+							"q": "On Russell's analysis, \"The present King of France is bald\" is:",
+							"choices": [
+								"True",
+								"Meaningless",
+								"False",
+								"Both true and false"
+							],
+							"answer": 2,
+							"why": "It claims a unique king exists, and none does."
+						},
+						{
+							"q": "Which says \"there are at least two F\"?",
+							"choices": [
+								"∃x Fx",
+								"∃x∃y(Fx ∧ Fy ∧ x ≠ y)",
+								"∃x∃y(Fx ∧ Fy)",
+								"∀x Fx"
+							],
+							"answer": 1,
+							"why": "Without x ≠ y, x and y could be the same object."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "sets-and-logic",
+			"title": "Sets and logic",
+			"track": "main",
+			"stage": "Predicate logic",
+			"summary": "Set operations are logical connectives in disguise.",
+			"lessons": [
+				{
+					"id": "sets-as-logic",
+					"title": "Sets as logic",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **set** is a collection of things; x ∈ A means x is a member of A. Each set operation is defined by a connective."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"A ∪ B (union)",
+									"x ∈ A ∨ x ∈ B"
+								],
+								[
+									"A ∩ B (intersection)",
+									"x ∈ A ∧ x ∈ B"
+								],
+								[
+									"A − B (difference)",
+									"x ∈ A ∧ ¬(x ∈ B)"
+								],
+								[
+									"Aᶜ (complement)",
+									"¬(x ∈ A)"
+								],
+								[
+									"A ⊆ B (subset)",
+									"∀x(x ∈ A → x ∈ B)"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "VennDiagram",
+							"props": {
+								"sets": 2,
+								"labels": [
+									"A",
+									"B"
+								],
+								"op": "union"
+							},
+							"caption": "Use the picker to switch between union (or), intersection (and), difference (and not) and complement (not)."
+						},
+						{
+							"t": "math",
+							"text": "(A ∪ B)ᶜ = Aᶜ ∩ Bᶜ",
+							"note": "De Morgan's law for sets, from ¬(p ∨ q) ⇔ ¬p ∧ ¬q"
+						},
+						{
+							"t": "see",
+							"subject": "math",
+							"text": "Sets, functions and more in Mathematics."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Intersection corresponds to which connective?",
+							"choices": [
+								"∧",
+								"∨",
+								"¬",
+								"→"
+							],
+							"answer": 0,
+							"why": "x is in A ∩ B when it is in A and in B."
+						},
+						{
+							"q": "A ⊆ B means:",
+							"choices": [
+								"∃x(x ∈ A ∧ x ∈ B)",
+								"A and B share nothing",
+								"∀x(x ∈ B → x ∈ A)",
+								"∀x(x ∈ A → x ∈ B)"
+							],
+							"answer": 3,
+							"why": "Every member of A is a member of B."
+						},
+						{
+							"q": "(A ∩ B)ᶜ equals:",
+							"choices": [
+								"Aᶜ ∩ Bᶜ",
+								"A ∪ B",
+								"Aᶜ ∪ Bᶜ",
+								"A − B"
+							],
+							"answer": 2,
+							"why": "De Morgan: not (in both) means not in A or not in B."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "proof-techniques",
+			"title": "Proof techniques in maths",
+			"track": "main",
+			"stage": "Beyond the basics",
+			"summary": "Direct proof, contrapositive, contradiction and induction.",
+			"lessons": [
+				{
+					"id": "direct-contrapositive",
+					"title": "Direct and contrapositive proof",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Mathematicians prove \"if P then Q\" in a few standard ways. In a **direct proof**, assume P and reason step by step to Q."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Claim: if n is even, then n² is even.",
+								"Assume n is even, so n = 2k for some whole number k.",
+								"Then n² = 4k² = 2(2k²).",
+								"So n² is twice a whole number: even."
+							]
+						},
+						{
+							"t": "p",
+							"text": "In a **proof by contrapositive**, prove ¬Q → ¬P instead, which is equivalent."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Claim: if n² is even, then n is even.",
+								"Contrapositive: if n is odd, then n² is odd.",
+								"Assume n = 2k + 1. Then n² = 4k² + 4k + 1 = 2(2k² + 2k) + 1.",
+								"So n² is odd, which proves the original claim."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "(p -> q) <-> (!q -> !p)",
+								"editable": true
+							},
+							"caption": "Why the method works: a conditional and its contrapositive agree in every row."
+						},
+						{
+							"t": "see",
+							"subject": "math",
+							"text": "Practise these on real problems in Mathematics."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A proof by contrapositive of \"if P then Q\" proves:",
+							"choices": [
+								"If Q then P",
+								"If not Q then not P",
+								"If not P then not Q",
+								"P and Q"
+							],
+							"answer": 1,
+							"why": "The contrapositive ¬Q → ¬P is equivalent to P → Q."
+						},
+						{
+							"q": "In a direct proof of \"if P then Q\", you start by:",
+							"choices": [
+								"Assuming P",
+								"Assuming Q",
+								"Assuming not Q",
+								"Checking examples"
+							],
+							"answer": 0,
+							"why": "Assume the hypothesis and derive the conclusion."
+						},
+						{
+							"q": "Why is checking many even numbers not a proof that n² is even whenever n is even?",
+							"choices": [
+								"Examples are always wrong",
+								"It is a proof",
+								"Even numbers are infinite so nothing can be proved",
+								"A proof must cover every case, not just those checked"
+							],
+							"answer": 3,
+							"why": "Examples are induction in the everyday sense; a proof must rule out every counterexample."
+						}
+					]
+				},
+				{
+					"id": "contradiction-induction",
+					"title": "Contradiction and induction",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Proof by contradiction** assumes the claim is false and derives something impossible. The classic: √2 is irrational."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Suppose √2 = a/b, a fraction in lowest terms.",
+								"Then a² = 2b², so a² is even, so a is even: a = 2c.",
+								"Then 4c² = 2b², so b² = 2c², so b is even too.",
+								"Both even contradicts \"lowest terms\". So √2 is not a fraction."
+							]
+						},
+						{
+							"t": "p",
+							"text": "**Mathematical induction** proves a statement for every whole number n ≥ 1: prove it for n = 1 (the **base case**), then prove that if it holds for n, it holds for n + 1 (the **inductive step**). Like dominoes, every case then falls."
+						},
+						{
+							"t": "math",
+							"text": "1 + 2 + … + n = n(n + 1)/2",
+							"note": "Base: 1 = 1·2/2. Step: n(n+1)/2 + (n+1) = (n+1)(n+2)/2"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "n",
+										"label": "n",
+										"min": 1,
+										"max": 100,
+										"step": 1,
+										"value": 10
+									}
+								],
+								"outputs": [
+									{
+										"label": "1 + 2 + … + n",
+										"expr": "n*(n+1)/2",
+										"digits": 0,
+										"max": 5050
+									},
+									{
+										"label": "next sum: add n + 1",
+										"expr": "(n+1)*(n+2)/2",
+										"digits": 0,
+										"max": 5151
+									}
+								],
+								"note": "n = 4: 1 + 2 + 3 + 4 = 10 = 4·5/2"
+							},
+							"caption": "Slide n and check a few sums by hand. The inductive step is why the second bar is always the first plus n + 1."
+						},
+						{
+							"t": "note",
+							"text": "Mathematical induction is deductive, despite the name: given the base case and the step, the conclusion is certain."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In a proof by contradiction, you begin by assuming:",
+							"choices": [
+								"The claim",
+								"A base case",
+								"The negation of the claim",
+								"The contrapositive"
+							],
+							"answer": 2,
+							"why": "Then you show that assumption leads to the impossible."
+						},
+						{
+							"q": "In induction, the inductive step shows:",
+							"choices": [
+								"The statement for n = 1",
+								"If it holds for n, it holds for n + 1",
+								"It holds for large n",
+								"It holds for some n"
+							],
+							"answer": 1,
+							"why": "Together with the base case this covers every n."
+						},
+						{
+							"q": "Mathematical induction is a kind of:",
+							"choices": [
+								"Deductive reasoning",
+								"Inductive (probable) reasoning",
+								"Abduction",
+								"Fallacy"
+							],
+							"answer": 0,
+							"why": "Its conclusion follows with certainty from the base case and step."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "modal-logic",
+			"title": "Modal logic",
+			"track": "main",
+			"stage": "Beyond the basics",
+			"summary": "Necessity, possibility and possible worlds.",
+			"lessons": [
+				{
+					"id": "necessity-possibility",
+					"title": "Necessity and possibility",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Modal logic** adds two operators: □p, \"necessarily p\", and ◇p, \"possibly p\". They are linked like ∀ and ∃."
+						},
+						{
+							"t": "math",
+							"text": "◇p ⇔ ¬□¬p",
+							"note": "\"possibly p\" = \"not necessarily not p\""
+						},
+						{
+							"t": "p",
+							"text": "The standard reading uses **possible worlds**: ways things could have been. □p is true when p is true in every possible world (that the actual world can \"see\"); ◇p is true when p is true in at least one. \"2 + 2 = 4\" is necessary; \"Paris is the capital of France\" is true but not necessary."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"K",
+									"□(p → q) → (□p → □q): necessity passes through conditionals"
+								],
+								[
+									"T",
+									"□p → p: what is necessary is true"
+								],
+								[
+									"S5",
+									"◇p → □◇p: what is possible is necessarily possible"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"It is possible that it will snow tomorrow."
+								],
+								"conclusion": "It will snow tomorrow.",
+								"form": "◇p ⊢ p",
+								"valid": false
+							},
+							"caption": "Invalid: possibility does not give truth. Compare □p → p (axiom T), which is valid on the usual reading."
+						},
+						{
+							"t": "note",
+							"text": "Possible-worlds semantics was developed around 1959–1963, notably by Saul Kripke. The same tools model knowledge, obligation and time."
+						}
+					],
+					"quiz": [
+						{
+							"q": "◇p means:",
+							"choices": [
+								"p is true in every possible world",
+								"p is known",
+								"p is false",
+								"p is true in at least one possible world"
+							],
+							"answer": 3,
+							"why": "Possibility is truth in some possible world."
+						},
+						{
+							"q": "Which is equivalent to □p?",
+							"choices": [
+								"¬□p",
+								"◇¬p",
+								"¬◇¬p",
+								"◇p"
+							],
+							"answer": 2,
+							"why": "Necessarily p = not possibly not p."
+						},
+						{
+							"q": "\"Water is wet, so it is possible that water is wet.\" Is this valid?",
+							"choices": [
+								"No: truth does not give possibility",
+								"Yes: p → ◇p",
+								"Only in S5",
+								"Only for necessary truths"
+							],
+							"answer": 1,
+							"why": "If p is true in the actual world, it is true in some world (given T)."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "inductive-logic",
+			"title": "Inductive logic and probability",
+			"track": "main",
+			"stage": "Beyond the basics",
+			"summary": "How evidence makes conclusions more or less likely.",
+			"lessons": [
+				{
+					"id": "evidence-and-probability",
+					"title": "Evidence and probability",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Inductive arguments are graded by how probable their premises make the conclusion. A generalisation is stronger with a **larger** and more **representative** sample."
+						},
+						{
+							"t": "visual",
+							"v": "Sampler",
+							"props": {
+								"mode": "coin"
+							},
+							"caption": "Flip a few coins: the heads fraction swings wildly. Flip hundreds: it settles near ½. Small samples mislead."
+						},
+						{
+							"t": "list",
+							"items": [
+								"P(not A) = 1 − P(A)",
+								"P(A or B) = P(A) + P(B) − P(A and B)",
+								"P(A and B) = P(A) · P(B) when A and B are independent"
+							]
+						},
+						{
+							"t": "p",
+							"text": "**Bayes's rule** says how much evidence should shift a belief. A positive test for a rare condition can still leave it unlikely, because false positives from the many healthy people outnumber true ones."
+						},
+						{
+							"t": "visual",
+							"v": "BayesBox",
+							"props": {
+								"prevalence": 0.01,
+								"sensitivity": 0.9,
+								"falsePositive": 0.09
+							},
+							"caption": "With 1% prevalence, most positives are false. Raise the prevalence and watch P(condition | positive) climb."
+						},
+						{
+							"t": "see",
+							"subject": "statistics",
+							"text": "Probability, sampling and Bayes in depth in Statistics."
+						}
+					],
+					"quiz": [
+						{
+							"q": "After 5 heads in a row, a fair coin's chance of heads next is:",
+							"choices": [
+								"½",
+								"Less than ½",
+								"More than ½",
+								"Zero"
+							],
+							"answer": 0,
+							"why": "Flips are independent; expecting tails is the gambler's fallacy."
+						},
+						{
+							"q": "Which makes an inductive generalisation stronger?",
+							"choices": [
+								"A smaller sample",
+								"A vivid single story",
+								"Only surprising cases",
+								"A larger, representative sample"
+							],
+							"answer": 3,
+							"why": "Big, unbiased samples track the whole population better."
+						},
+						{
+							"q": "A test is accurate but the condition is very rare. A positive result means:",
+							"choices": [
+								"The condition is certain",
+								"The test is broken",
+								"The condition may still be unlikely",
+								"Nothing at all"
+							],
+							"answer": 2,
+							"why": "With a low base rate, false positives can outnumber true positives."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "paradoxes",
+			"title": "Paradoxes",
+			"track": "main",
+			"stage": "Beyond the basics",
+			"summary": "Arguments that seem sound but end in absurdity: liar, sorites, Russell.",
+			"lessons": [
+				{
+					"id": "liar-sorites-russell",
+					"title": "Liar, sorites and Russell",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **paradox** is an argument from apparently true premises, by apparently valid steps, to an unacceptable conclusion. Something has to give, and finding what teaches us about logic."
+						},
+						{
+							"t": "p",
+							"text": "**The liar**: \"This sentence is false.\" If it is true, it is false; if it is false, it is true. Written as L ↔ ¬L, it has no consistent truth value."
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "p <-> !p",
+								"editable": true
+							},
+							"caption": "Let p be the liar sentence. Every row is false: no assignment works. That is a contradiction."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"1,000,000 grains of sand make a heap.",
+									"If n grains make a heap, then n − 1 grains make a heap."
+								],
+								"conclusion": "One grain of sand makes a heap.",
+								"form": "sorites (repeated modus ponens)",
+								"valid": true
+							},
+							"caption": "**The sorites**: the steps are valid, so a premise must go. Doubt the second one: most responses say vague words like \"heap\" have no sharp cut-off."
+						},
+						{
+							"t": "p",
+							"text": "**Russell's paradox** (1901): let R be the set of all sets that are not members of themselves. Then R ∈ R if and only if R ∉ R. It showed that \"any property defines a set\" is inconsistent. Modern set theory (ZF) allows only sets carved out of sets already given."
+						},
+						{
+							"t": "math",
+							"text": "R = {x : x ∉ x}  ⇒  R ∈ R ⇔ R ∉ R"
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why is the liar sentence a problem?",
+							"choices": [
+								"It is too long",
+								"Assuming it true makes it false and vice versa",
+								"It is a tautology",
+								"It has no words"
+							],
+							"answer": 1,
+							"why": "Neither truth value can be consistently assigned."
+						},
+						{
+							"q": "In the sorites argument, the steps are valid. So:",
+							"choices": [
+								"At least one premise must be false or not simply true",
+								"The conclusion is true",
+								"Logic is broken",
+								"Heaps do not exist"
+							],
+							"answer": 0,
+							"why": "Valid form plus false conclusion means a premise fails."
+						},
+						{
+							"q": "Russell's paradox concerns:",
+							"choices": [
+								"Infinite heaps",
+								"The largest number",
+								"Sentences about the future",
+								"The set of all sets that are not members of themselves"
+							],
+							"answer": 3,
+							"why": "R ∈ R ⇔ R ∉ R."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "metalogic",
+			"title": "Metalogic",
+			"track": "main",
+			"stage": "Beyond the basics",
+			"summary": "Logic about logic: soundness, completeness, decidability and Gödel.",
+			"lessons": [
+				{
+					"id": "soundness-completeness",
+					"title": "Soundness, completeness, decidability",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Metalogic** studies logical systems themselves. It separates **proof** (⊢, what the rules can derive) from **truth** (⊨, what holds under every interpretation)."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"soundness",
+									"if ⊢ A then ⊨ A: the rules prove only valid things"
+								],
+								[
+									"completeness",
+									"if ⊨ A then ⊢ A: the rules can prove every valid thing"
+								],
+								[
+									"decidable",
+									"a mechanical method always answers yes or no in finite time"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "Propositional logic is sound, complete and **decidable**: a truth table settles any formula. First-order (predicate) logic is sound and complete (Gödel, 1929), but **undecidable** (Church and Turing, 1936): no method can always tell whether a formula is valid."
+						},
+						{
+							"t": "visual",
+							"v": "TruthTable",
+							"props": {
+								"formula": "((p -> q) -> p) -> p",
+								"editable": true
+							},
+							"caption": "Peirce's law: a tautology that is hard to see at a glance. The table decides it mechanically. Type any formula; the table always finishes."
+						},
+						{
+							"t": "note",
+							"text": "Completeness of first-order logic and Gödel's later *incompleteness* theorems are different senses of \"complete\": the first is about logic, the second about theories of arithmetic."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A proof system is sound when:",
+							"choices": [
+								"It can prove every valid formula",
+								"It is decidable",
+								"Everything it proves is valid",
+								"It has no rules"
+							],
+							"answer": 2,
+							"why": "Soundness: no false theorems."
+						},
+						{
+							"q": "Which is decidable?",
+							"choices": [
+								"Full first-order logic",
+								"Propositional logic",
+								"Both",
+								"Neither"
+							],
+							"answer": 1,
+							"why": "Truth tables decide every propositional formula; first-order validity is undecidable."
+						},
+						{
+							"q": "Completeness of first-order logic says:",
+							"choices": [
+								"Every valid formula can be proved",
+								"Every true arithmetic statement can be proved",
+								"Validity is decidable",
+								"Logic is consistent"
+							],
+							"answer": 0,
+							"why": "It links ⊨ to ⊢ for pure logic, not arithmetic."
+						}
+					]
+				},
+				{
+					"id": "godel",
+					"title": "Gödel's incompleteness theorems",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In 1931 Kurt Gödel showed limits on any formal theory that is consistent, has a mechanical list of axioms, and can express basic arithmetic."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"first theorem",
+									"there are arithmetic sentences such a theory can neither prove nor disprove"
+								],
+								[
+									"second theorem",
+									"such a theory cannot prove its own consistency"
+								]
+							]
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Code formulas and proofs as numbers, so arithmetic can talk about provability.",
+								"Build a sentence G that says, in effect, \"G is not provable in this theory\".",
+								"If the theory proved G, it would prove something false about itself.",
+								"So, if the theory is sound, G is unprovable, and therefore G is true."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"The theory proves only true sentences.",
+									"G is true exactly when the theory cannot prove G."
+								],
+								"conclusion": "G is true, and the theory cannot prove G.",
+								"form": "simplified Gödel argument",
+								"valid": true
+							},
+							"caption": "This simple version assumes the theory is sound. Gödel's real proof needs less (a form of consistency, sharpened by Rosser in 1936)."
+						},
+						{
+							"t": "note",
+							"text": "What it does not say: that maths is broken or that truth is relative. Adding G as an axiom just gives a new theory with its own unprovable sentence."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Gödel's first incompleteness theorem applies to theories that are:",
+							"choices": [
+								"Any set of sentences",
+								"Inconsistent",
+								"Only propositional logic",
+								"Consistent, mechanically axiomatised and able to express basic arithmetic"
+							],
+							"answer": 3,
+							"why": "All three conditions are needed."
+						},
+						{
+							"q": "The second incompleteness theorem says such a theory cannot:",
+							"choices": [
+								"Prove any theorem",
+								"Express addition",
+								"Prove its own consistency",
+								"Be written down"
+							],
+							"answer": 2,
+							"why": "Consistency cannot be proved from within."
+						},
+						{
+							"q": "If you add the Gödel sentence G as a new axiom:",
+							"choices": [
+								"The theory becomes complete",
+								"The new theory has its own unprovable sentence",
+								"The theory becomes inconsistent",
+								"G becomes false"
+							],
+							"answer": 1,
+							"why": "The theorem applies again to the new theory."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "logic-computing",
+			"title": "Logic in computing",
+			"track": "main",
+			"stage": "Beyond the basics",
+			"summary": "Boolean algebra and logic gates: logic built into hardware.",
+			"lessons": [
+				{
+					"id": "boolean-gates",
+					"title": "Boolean algebra and gates",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "George Boole treated logic as algebra with values 1 (true) and 0 (false). Claude Shannon showed in 1937 that this algebra describes switching circuits. Every computer chip is built from **logic gates** that compute connectives."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"AND",
+									"p ∧ q, written p·q"
+								],
+								[
+									"OR",
+									"p ∨ q, written p + q"
+								],
+								[
+									"NOT",
+									"¬p, written p̄"
+								],
+								[
+									"XOR",
+									"exclusive or: (p ∨ q) ∧ ¬(p ∧ q)"
+								],
+								[
+									"NAND",
+									"¬(p ∧ q): every other gate can be built from NAND alone"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "LogicGates",
+							"props": {
+								"gate": "NAND"
+							},
+							"caption": "Click the inputs. NAND is false only when both inputs are 1. Switch to HALF_ADDER: XOR gives the sum bit and AND the carry."
+						},
+						{
+							"t": "math",
+							"text": "¬p = p NAND p",
+							"note": "one way NAND builds NOT"
+						},
+						{
+							"t": "see",
+							"subject": "computer-science",
+							"text": "See how gates become adders and CPUs in Computer Science."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In Boolean algebra, AND corresponds to:",
+							"choices": [
+								"Multiplication",
+								"Addition",
+								"Subtraction",
+								"Division"
+							],
+							"answer": 0,
+							"why": "1·1 = 1 and any 0 gives 0, just like AND."
+						},
+						{
+							"q": "NAND is called universal because:",
+							"choices": [
+								"It is the fastest gate",
+								"It has three inputs",
+								"It is always true",
+								"All other gates can be built from it"
+							],
+							"answer": 3,
+							"why": "NOT, AND and OR can all be made from NANDs."
+						},
+						{
+							"q": "In a half adder, the carry bit comes from which gate?",
+							"choices": [
+								"OR",
+								"XOR",
+								"AND",
+								"NOT"
+							],
+							"answer": 2,
+							"why": "The carry is 1 only when both input bits are 1."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "history",
+			"title": "A short history of logic",
+			"track": "main",
+			"stage": "Beyond the basics",
+			"summary": "From Aristotle's syllogisms to Gödel and Turing.",
+			"lessons": [
+				{
+					"id": "history-timeline",
+					"title": "From Aristotle to Turing",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Logic has two great eras: Aristotle's term logic, which ruled for two thousand years, and modern symbolic logic, which began in the 19th century and led to the computer."
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Milestones in logic",
+								"events": [
+									{
+										"year": -350,
+										"label": "Aristotle",
+										"detail": "Prior Analytics (c. 350 BC) sets out the syllogism: the first formal logic."
+									},
+									{
+										"year": -240,
+										"label": "Chrysippus and the Stoics",
+										"detail": "Stoic logic (3rd century BC) studies connectives like \"if\" and \"or\": early propositional logic, including modus ponens."
+									},
+									{
+										"year": 520,
+										"label": "Boethius",
+										"detail": "Translates and comments on Aristotle's logic in Latin (early 500s), the West's main logic texts for centuries."
+									},
+									{
+										"year": 1027,
+										"label": "Avicenna (Ibn Sina)",
+										"detail": "Develops Aristotelian logic further, including logic of time and necessity (early 1000s)."
+									},
+									{
+										"year": 1323,
+										"label": "William of Ockham",
+										"detail": "Summa Logicae (c. 1323): medieval logic of terms, reference and consequences at its height."
+									},
+									{
+										"year": 1666,
+										"label": "Leibniz",
+										"detail": "De Arte Combinatoria (1666) begins his dream of a symbolic language in which reasoning becomes calculation."
+									},
+									{
+										"year": 1854,
+										"label": "Boole",
+										"detail": "The Laws of Thought: logic as algebra with 1 and 0."
+									},
+									{
+										"year": 1879,
+										"label": "Frege",
+										"detail": "Begriffsschrift introduces quantifiers and a full formal language: the birth of predicate logic."
+									},
+									{
+										"year": 1901,
+										"label": "Russell's paradox",
+										"detail": "Russell finds a contradiction in naive set theory, and in 1902 writes to Frege about it."
+									},
+									{
+										"year": 1910,
+										"label": "Principia Mathematica",
+										"detail": "Whitehead and Russell try to derive mathematics from logic (1910–1913)."
+									},
+									{
+										"year": 1931,
+										"label": "Gödel",
+										"detail": "Incompleteness theorems: limits of formal systems for arithmetic."
+									},
+									{
+										"year": 1936,
+										"label": "Turing",
+										"detail": "\"On Computable Numbers\": the Turing machine and the undecidable halting problem."
+									},
+									{
+										"year": 1937,
+										"label": "Shannon",
+										"detail": "Master's thesis shows Boolean algebra designs switching circuits."
+									}
+								]
+							},
+							"caption": "Click each event. Notice the jump from term logic (Aristotle to Ockham) to symbolic logic (Boole onward)."
+						},
+						{
+							"t": "note",
+							"text": "Aristotle's syllogistic and Stoic propositional logic were rivals in ancient times; modern logic contains both as small parts."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Who introduced quantifiers in a full formal language?",
+							"choices": [
+								"Aristotle",
+								"Frege",
+								"Boole",
+								"Ockham"
+							],
+							"answer": 1,
+							"why": "Frege's Begriffsschrift (1879)."
+						},
+						{
+							"q": "Which ancient school studied connectives like \"if\" and \"or\"?",
+							"choices": [
+								"The Stoics",
+								"The Pythagoreans",
+								"The Epicureans",
+								"The Sophists"
+							],
+							"answer": 0,
+							"why": "Stoic logic was an early propositional logic."
+						},
+						{
+							"q": "Whose work connected Boolean algebra to circuits?",
+							"choices": [
+								"Gödel",
+								"Russell",
+								"Leibniz",
+								"Shannon"
+							],
+							"answer": 3,
+							"why": "Shannon's 1937 thesis applied it to switching circuits."
+						}
+					]
+				}
+			]
+		}
+	]
+}

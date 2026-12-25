@@ -1,0 +1,4430 @@
+{
+	"id": "computer-science",
+	"title": "Computer science",
+	"icon": "λ",
+	"hue": 290,
+	"position": 6,
+	"summary": "From bits and logic gates to algorithms, the internet and the limits of computing, with branches into AI and encryption.",
+	"tracks": [
+		{
+			"id": "main",
+			"title": "Core path"
+		},
+		{
+			"id": "ai",
+			"title": "Artificial intelligence",
+			"from": "graphs"
+		},
+		{
+			"id": "crypto",
+			"title": "Encryption",
+			"from": "binary"
+		}
+	],
+	"units": [
+		{
+			"id": "what-is-a-computer",
+			"title": "What a computer is",
+			"track": "main",
+			"stage": "Data and logic",
+			"summary": "A machine that follows instructions to turn input into output.",
+			"lessons": [
+				{
+					"id": "input-process-output",
+					"title": "Input, process, output",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **computer** is a machine that follows a list of instructions, a **program**, to turn input into output. It only does simple steps, such as add, compare or copy two numbers, but it does billions of them each second."
+						},
+						{
+							"t": "list",
+							"items": [
+								"**Input**: keyboard, mouse, camera, network, sensors.",
+								"**Processing**: the CPU carries out the program's instructions.",
+								"**Memory and storage**: hold the program and its data.",
+								"**Output**: screen, speaker, printer, network."
+							]
+						},
+						{
+							"t": "note",
+							"text": "**Hardware** is the physical machine; **software** is the programs it runs. The same hardware can run any program you load, which is what makes a computer general purpose."
+						},
+						{
+							"t": "p",
+							"text": "The ideas are older than electronics: Babbage designed a programmable machine in the 1830s, and Turing described what any computer can do in 1936."
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Milestones in computing",
+								"events": [
+									{
+										"year": 1837,
+										"label": "Analytical Engine",
+										"detail": "Charles Babbage designs a mechanical, programmable computer. It was never fully built."
+									},
+									{
+										"year": 1843,
+										"label": "First published program",
+										"detail": "Ada Lovelace publishes notes with a method for the Analytical Engine to compute Bernoulli numbers."
+									},
+									{
+										"year": 1936,
+										"label": "Turing machine",
+										"detail": "Alan Turing describes a simple abstract machine that can carry out any step-by-step computation."
+									},
+									{
+										"year": 1945,
+										"label": "ENIAC",
+										"detail": "One of the first general-purpose electronic computers is completed in the USA. It filled a large room."
+									},
+									{
+										"year": 1947,
+										"label": "Transistor",
+										"detail": "Invented at Bell Labs: a tiny electrically controlled switch, the building block of every modern chip."
+									},
+									{
+										"year": 1958,
+										"label": "Integrated circuit",
+										"detail": "Jack Kilby builds several components on one piece of semiconductor: the first chip."
+									},
+									{
+										"year": 1971,
+										"label": "Microprocessor",
+										"detail": "The Intel 4004 puts a whole CPU on one chip, with about 2,300 transistors."
+									},
+									{
+										"year": 1981,
+										"label": "IBM PC",
+										"detail": "Personal computers spread into offices and homes."
+									},
+									{
+										"year": 1983,
+										"label": "TCP/IP",
+										"detail": "ARPANET switches to TCP/IP, the protocols the internet still runs on."
+									},
+									{
+										"year": 1991,
+										"label": "World Wide Web",
+										"detail": "Tim Berners-Lee's web of linked pages opens to the public."
+									},
+									{
+										"year": 2007,
+										"label": "Smartphones",
+										"detail": "The iPhone popularises the touchscreen smartphone: a computer in your pocket."
+									}
+								]
+							},
+							"caption": "Click an event to read what happened."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What makes a computer general purpose?",
+							"choices": [
+								"It is very fast",
+								"It can run any program you load into it",
+								"It has a screen",
+								"It is electronic"
+							],
+							"answer": 1,
+							"why": "Changing the program changes what the same hardware does."
+						},
+						{
+							"q": "Which part carries out the program's instructions?",
+							"choices": [
+								"The CPU",
+								"The screen",
+								"The keyboard",
+								"The power supply"
+							],
+							"answer": 0,
+							"why": "The CPU (central processing unit) is the part that executes instructions."
+						},
+						{
+							"q": "What does a computer do at each step?",
+							"choices": [
+								"Understands the whole task at once",
+								"One simple operation, such as add, compare or copy",
+								"Guesses the answer",
+								"Draws a picture"
+							],
+							"answer": 1,
+							"why": "Complex behaviour comes from many simple steps done very fast."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "binary",
+			"title": "Bits, bytes and binary",
+			"track": "main",
+			"stage": "Data and logic",
+			"summary": "Everything a computer stores is a pattern of 0s and 1s.",
+			"lessons": [
+				{
+					"id": "counting-in-binary",
+					"title": "Counting in binary",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **bit** is one binary digit: 0 or 1, off or on. Computers use two states because a switch that is either on or off is simple and reliable to build."
+						},
+						{
+							"t": "p",
+							"text": "Binary is place value in base 2. Each place is worth twice the one to its right: 1, 2, 4, 8, 16, 32, 64, 128."
+						},
+						{
+							"t": "math",
+							"text": "101010₂ = 32 + 8 + 2 = 42",
+							"note": "Add the place values where the bit is 1."
+						},
+						{
+							"t": "visual",
+							"v": "BinaryBits",
+							"props": {
+								"bits": 8,
+								"value": 42
+							},
+							"caption": "Click bits to flip them. Find 255, the largest 8-bit value, then 128 and 127."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"byte",
+									"8 bits: 256 patterns, 0 to 255"
+								],
+								[
+									"n bits",
+									"2ⁿ different patterns"
+								],
+								[
+									"hexadecimal (hex)",
+									"base 16, digits 0–9 and A–F; one hex digit is exactly 4 bits"
+								],
+								[
+									"0x2A",
+									"hex for 42: 2 × 16 + 10"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Hex is shorthand for bits: 1111 1111₂ = 0xFF = 255. A byte is always two hex digits."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is 1101₂ in decimal?",
+							"choices": [
+								"11",
+								"13",
+								"15",
+								"9"
+							],
+							"answer": 1,
+							"why": "8 + 4 + 1 = 13."
+						},
+						{
+							"q": "How many different values can 10 bits hold?",
+							"choices": [
+								"10",
+								"20",
+								"100",
+								"1,024"
+							],
+							"answer": 3,
+							"why": "2¹⁰ = 1,024."
+						},
+						{
+							"q": "Why does hex pair so well with binary?",
+							"choices": [
+								"Hex is faster to compute",
+								"Each hex digit is exactly 4 bits",
+								"Hex uses fewer bits",
+								"Computers store hex instead of binary"
+							],
+							"answer": 1,
+							"why": "16 = 2⁴, so every group of 4 bits is one hex digit."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "representing-data",
+			"title": "Representing data",
+			"track": "main",
+			"stage": "Data and logic",
+			"summary": "Text, pictures and negative numbers as bits.",
+			"lessons": [
+				{
+					"id": "text-and-images",
+					"title": "Text and images",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Bits mean nothing until we agree on a code. For text, each character gets a number: in **ASCII**, `A` is 65, `B` is 66 and `a` is 97."
+						},
+						{
+							"t": "visual",
+							"v": "BinaryBits",
+							"props": {
+								"bits": 8,
+								"value": 65
+							},
+							"caption": "65 is the code for `A`. Flip on the 32 bit to get 97, the code for `a`."
+						},
+						{
+							"t": "p",
+							"text": "**Unicode** extends this to every writing system and emoji, with over a million possible code points. **UTF-8** stores each one in 1 to 4 bytes, and plain ASCII text is already valid UTF-8."
+						},
+						{
+							"t": "p",
+							"text": "An image is a grid of **pixels**. Each pixel usually stores red, green and blue brightness, one byte each, so 0 to 255 per colour."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "w",
+										"label": "width",
+										"unit": "px",
+										"min": 1,
+										"max": 4000,
+										"step": 1,
+										"value": 1920
+									},
+									{
+										"name": "h",
+										"label": "height",
+										"unit": "px",
+										"min": 1,
+										"max": 3000,
+										"step": 1,
+										"value": 1080
+									},
+									{
+										"name": "c",
+										"label": "bytes per pixel",
+										"min": 1,
+										"max": 4,
+										"step": 1,
+										"value": 3
+									}
+								],
+								"outputs": [
+									{
+										"label": "pixels",
+										"expr": "w*h/1000000",
+										"unit": "million",
+										"digits": 3
+									},
+									{
+										"label": "raw size",
+										"expr": "w*h*c/1000000",
+										"unit": "MB",
+										"digits": 3,
+										"max": 48
+									}
+								],
+								"note": "Uncompressed. Formats like PNG and JPEG shrink this a lot."
+							},
+							"caption": "Try 3840 × 2160 (4K): about 25 MB raw at 3 bytes per pixel."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In ASCII, `A` is 65. What is `C`?",
+							"choices": [
+								"66",
+								"67",
+								"99",
+								"3"
+							],
+							"answer": 1,
+							"why": "Capital letters are numbered in order: A 65, B 66, C 67."
+						},
+						{
+							"q": "A 100 × 100 image with 3 bytes per pixel takes how much space uncompressed?",
+							"choices": [
+								"300 bytes",
+								"10,000 bytes",
+								"30,000 bytes",
+								"3,000,000 bytes"
+							],
+							"answer": 2,
+							"why": "100 × 100 × 3 = 30,000 bytes."
+						},
+						{
+							"q": "What decides whether the byte 65 means the letter A or the number 65?",
+							"choices": [
+								"The bits themselves",
+								"How the program chooses to interpret it",
+								"The size of the byte",
+								"Whether it is stored on disk"
+							],
+							"answer": 1,
+							"why": "The same bits can mean a number, a letter or a colour; the agreed code decides."
+						}
+					]
+				},
+				{
+					"id": "negative-numbers",
+					"title": "Negative numbers and decimals",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Computers store negative integers in **two's complement**: the top bit counts as minus its usual value. In 8 bits it is worth −128 instead of +128, so the range is −128 to 127."
+						},
+						{
+							"t": "math",
+							"text": "11111011₂ = −128 + 64 + 32 + 16 + 8 + 2 + 1 = −5"
+						},
+						{
+							"t": "visual",
+							"v": "BinaryBits",
+							"props": {
+								"bits": 8,
+								"value": 251,
+								"signed": true
+							},
+							"caption": "Read the same bits as unsigned (251) and signed (−5). Set all bits to 1: that is −1."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"To negate a number, flip every bit, then add 1.",
+								"5 = 00000101 → flip → 11111010 → add 1 → 11111011 = −5."
+							]
+						},
+						{
+							"t": "p",
+							"text": "With two's complement, one adder circuit handles positive and negative numbers alike, which is why nearly every CPU uses it."
+						},
+						{
+							"t": "note",
+							"text": "Fractions use **floating point**, a binary form of scientific notation. Most decimals, such as 0.1, have no exact binary form, so `0.1 + 0.2` gives 0.30000000000000004 in most languages."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In 8-bit two's complement, what is 10000000₂?",
+							"choices": [
+								"128",
+								"−128",
+								"0",
+								"−1"
+							],
+							"answer": 1,
+							"why": "Only the top bit is set, and it is worth −128."
+						},
+						{
+							"q": "How do you get −x from x in two's complement?",
+							"choices": [
+								"Set the top bit",
+								"Flip every bit, then add 1",
+								"Subtract 128",
+								"Reverse the order of the bits"
+							],
+							"answer": 1,
+							"why": "Flip-and-add-one gives the pattern that adds to x to make 0 (the final carry is dropped)."
+						},
+						{
+							"q": "Why can 0.1 + 0.2 differ slightly from 0.3 in a program?",
+							"choices": [
+								"The CPU is faulty",
+								"0.1 has no exact binary floating-point form",
+								"Decimals are stored as text",
+								"Addition is approximate in every base"
+							],
+							"answer": 1,
+							"why": "Like ⅓ in decimal, 0.1 repeats forever in binary, so it is rounded."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "logic-gates",
+			"title": "Logic gates",
+			"track": "main",
+			"stage": "Data and logic",
+			"summary": "Tiny circuits that compute true and false, and add numbers.",
+			"lessons": [
+				{
+					"id": "boolean-logic",
+					"title": "Boolean logic and gates",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Boolean logic** works with two values, true (1) and false (0). Three operations build everything: **AND** is 1 only if both inputs are 1, **OR** is 1 if either is, and **NOT** flips its input."
+						},
+						{
+							"t": "p",
+							"text": "A **logic gate** is a small circuit, made of a few transistors, that computes one of these operations on electrical signals."
+						},
+						{
+							"t": "visual",
+							"v": "LogicGates",
+							"props": {
+								"gate": "AND"
+							},
+							"caption": "Click the inputs and watch the highlighted row of the truth table. Use the picker to try OR, XOR and NAND."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"XOR",
+									"1 when the inputs differ"
+								],
+								[
+									"NAND",
+									"NOT AND: 0 only when both inputs are 1"
+								],
+								[
+									"NOR",
+									"NOT OR: 1 only when both inputs are 0"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "NAND alone can build every other gate, so in principle a whole computer could be made of NAND gates."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A AND B is 1 when…",
+							"choices": [
+								"either input is 1",
+								"both inputs are 1",
+								"the inputs differ",
+								"both inputs are 0"
+							],
+							"answer": 1,
+							"why": "AND needs every input to be true."
+						},
+						{
+							"q": "What is 1 XOR 1?",
+							"choices": [
+								"1",
+								"0",
+								"2",
+								"11"
+							],
+							"answer": 1,
+							"why": "XOR is 1 only when the inputs differ."
+						},
+						{
+							"q": "What is 1 NAND 1?",
+							"choices": [
+								"0",
+								"1"
+							],
+							"answer": 0,
+							"why": "AND gives 1, and the NOT flips it to 0."
+						}
+					]
+				},
+				{
+					"id": "adders",
+					"title": "Adding with gates",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Adding two bits gives a sum bit and a carry bit: 1 + 1 = 10₂, sum 0, carry 1. The sum is XOR of the inputs and the carry is AND. That pair of gates is a **half adder**."
+						},
+						{
+							"t": "visual",
+							"v": "LogicGates",
+							"props": {
+								"gate": "HALF_ADDER"
+							},
+							"caption": "Set both inputs to 1: sum 0, carry 1, just like 1 + 1 = 10₂."
+						},
+						{
+							"t": "p",
+							"text": "A **full adder** also takes a carry in from the column to its right. Chain 8 full adders and you can add two bytes column by column, like long addition."
+						},
+						{
+							"t": "visual",
+							"v": "LogicGates",
+							"props": {
+								"gate": "FULL_ADDER"
+							},
+							"caption": "Set all three inputs to 1: 1 + 1 + 1 = 11₂, so sum 1, carry 1."
+						},
+						{
+							"t": "note",
+							"text": "This is the start of the CPU's **ALU** (arithmetic logic unit): circuits for adding, comparing and bitwise operations."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In a half adder, which gate produces the carry?",
+							"choices": [
+								"XOR",
+								"AND",
+								"OR",
+								"NOT"
+							],
+							"answer": 1,
+							"why": "The carry is 1 only when both bits are 1, which is AND."
+						},
+						{
+							"q": "What does a full adder have that a half adder lacks?",
+							"choices": [
+								"A carry-in input",
+								"A clock",
+								"Memory",
+								"A display"
+							],
+							"answer": 0,
+							"why": "The carry-in lets adders chain column to column."
+						},
+						{
+							"q": "What is 1 + 1 + 1 in binary?",
+							"choices": [
+								"10",
+								"11",
+								"111",
+								"3"
+							],
+							"answer": 1,
+							"why": "Three is 11₂: sum bit 1, carry 1."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "cpu",
+			"title": "How a CPU works",
+			"track": "main",
+			"stage": "Hardware",
+			"summary": "Fetch an instruction, decode it, execute it, repeat.",
+			"lessons": [
+				{
+					"id": "fetch-decode-execute",
+					"title": "Fetch, decode, execute",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **CPU** runs a program stored in memory as a list of numbered instructions. It repeats one cycle over and over: **fetch** the next instruction, **decode** what it means, **execute** it."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"program counter (PC)",
+									"address of the next instruction"
+								],
+								[
+									"instruction register",
+									"holds the instruction being decoded"
+								],
+								[
+									"register",
+									"a tiny, very fast storage slot inside the CPU"
+								],
+								[
+									"accumulator",
+									"a register that holds the working result"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "CpuSim",
+							"props": {
+								"program": "add"
+							},
+							"caption": "Step through the program: watch the PC move, each instruction land in the instruction register, and the accumulator change."
+						},
+						{
+							"t": "note",
+							"text": "Programs and data share the same memory; to the CPU an instruction is just a number it decodes. This is the **stored-program** idea, also called the von Neumann architecture."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does the program counter hold?",
+							"choices": [
+								"The result of the last addition",
+								"The address of the next instruction",
+								"The number of programs running",
+								"The clock speed"
+							],
+							"answer": 1,
+							"why": "The PC points at where the next instruction will be fetched from."
+						},
+						{
+							"q": "What is the order of the instruction cycle?",
+							"choices": [
+								"Execute, fetch, decode",
+								"Decode, fetch, execute",
+								"Fetch, decode, execute",
+								"Fetch, execute, decode"
+							],
+							"answer": 2,
+							"why": "An instruction must be fetched before it can be decoded, and decoded before it runs."
+						},
+						{
+							"q": "Where are instructions kept before the CPU fetches them?",
+							"choices": [
+								"In memory, alongside data",
+								"In the screen",
+								"In the keyboard",
+								"Inside the clock"
+							],
+							"answer": 0,
+							"why": "In a stored-program computer, code and data share memory."
+						}
+					]
+				},
+				{
+					"id": "clock-and-jumps",
+					"title": "The clock, jumps and loops",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **clock** signal ticks to keep every part of the CPU in step. A 3 GHz CPU ticks 3 billion times a second, and modern CPUs overlap several instructions at once (**pipelining**)."
+						},
+						{
+							"t": "p",
+							"text": "Normally the PC just moves on to the next instruction. A **jump** sets the PC to another address instead, and a **conditional jump** does so only if a test passes. That is how loops and if-statements work."
+						},
+						{
+							"t": "visual",
+							"v": "CpuSim",
+							"props": {
+								"program": "countdown"
+							},
+							"caption": "Step through the loop: the counter drops by one, and the conditional jump sends the PC back until the counter reaches zero."
+						},
+						{
+							"t": "note",
+							"text": "Clock speed is not everything: work done per tick, the number of cores and memory speed matter too."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does a jump instruction change?",
+							"choices": [
+								"The clock speed",
+								"The program counter",
+								"Only the accumulator",
+								"The memory size"
+							],
+							"answer": 1,
+							"why": "A jump loads a new address into the PC."
+						},
+						{
+							"q": "How is a loop made at the machine level?",
+							"choices": [
+								"A special loop circuit",
+								"A conditional jump back to an earlier instruction",
+								"Copying the instructions many times",
+								"Running the clock backwards"
+							],
+							"answer": 1,
+							"why": "Jumping back repeats the instructions until the test fails."
+						},
+						{
+							"q": "How often does a 2 GHz clock tick?",
+							"choices": [
+								"2 thousand times a second",
+								"2 million times a second",
+								"2 billion times a second",
+								"Twice a second"
+							],
+							"answer": 2,
+							"why": "Giga means billion: 2 × 10⁹ ticks per second."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "memory",
+			"title": "Memory hierarchy",
+			"track": "main",
+			"stage": "Hardware",
+			"summary": "Small and fast near the CPU, big and slow further away.",
+			"lessons": [
+				{
+					"id": "memory-hierarchy",
+					"title": "Registers, cache, RAM and storage",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Fast memory is expensive and small; big memory is cheap and slow. So computers stack several layers and keep the data in use close to the CPU."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"registers",
+									"a handful of slots inside the CPU; ready within a clock tick"
+								],
+								[
+									"cache (L1, L2, L3)",
+									"kilobytes to tens of megabytes; about 1 to 20 ns"
+								],
+								[
+									"RAM",
+									"gigabytes; about 50 to 100 ns; erased when the power goes off"
+								],
+								[
+									"SSD",
+									"hundreds of gigabytes or more; about 0.1 ms; keeps data without power"
+								],
+								[
+									"hard disk",
+									"terabytes; about 5 to 10 ms"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "A **cache** keeps copies of recently used data. It works because programs show **locality**: they reuse the same data soon, and they tend to use nearby data next."
+						},
+						{
+							"t": "math",
+							"text": "average access time = hit time + miss rate × miss penalty"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "h",
+										"label": "cache hit time",
+										"unit": "ns",
+										"min": 0.5,
+										"max": 5,
+										"step": 0.5,
+										"value": 1
+									},
+									{
+										"name": "m",
+										"label": "miss rate",
+										"unit": "%",
+										"min": 0,
+										"max": 50,
+										"step": 1,
+										"value": 2
+									},
+									{
+										"name": "p",
+										"label": "miss penalty (go to RAM)",
+										"unit": "ns",
+										"min": 10,
+										"max": 200,
+										"step": 10,
+										"value": 100
+									}
+								],
+								"outputs": [
+									{
+										"label": "average access time",
+										"expr": "h + m/100*p",
+										"unit": "ns",
+										"digits": 3,
+										"max": 105
+									}
+								]
+							},
+							"caption": "Raise the miss rate from 2% to 20% and watch the average time jump from 3 ns to 21 ns."
+						},
+						{
+							"t": "note",
+							"text": "RAM is roughly 100 times slower than L1 cache, so the order in which a program touches its data can matter as much as the number of steps."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why is there a cache between the CPU and RAM?",
+							"choices": [
+								"RAM is too small",
+								"RAM is much slower than the CPU",
+								"The CPU cannot read RAM directly",
+								"Caches are cheaper than RAM"
+							],
+							"answer": 1,
+							"why": "The cache hides most of RAM's delay by keeping recent data close."
+						},
+						{
+							"q": "Locality means programs tend to…",
+							"choices": [
+								"use random addresses",
+								"reuse recent data and data near it",
+								"only use registers",
+								"never repeat work"
+							],
+							"answer": 1,
+							"why": "That pattern is what makes small caches effective."
+						},
+						{
+							"q": "Hit time 1 ns, miss rate 10%, miss penalty 100 ns. What is the average access time?",
+							"choices": [
+								"11 ns",
+								"10 ns",
+								"101 ns",
+								"1.1 ns"
+							],
+							"answer": 0,
+							"why": "1 + 0.1 × 100 = 11 ns."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "programming-basics",
+			"title": "Programming basics",
+			"track": "main",
+			"stage": "Programming",
+			"summary": "Variables, decisions, loops and functions.",
+			"lessons": [
+				{
+					"id": "variables-and-types",
+					"title": "Variables and types",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A program is written in a **programming language** that people can read; a compiler or interpreter turns it into instructions for the CPU."
+						},
+						{
+							"t": "p",
+							"text": "A **variable** is a named place in memory that holds a value. Its **type** says how to read the bits: whole number, decimal, text, true/false."
+						},
+						{
+							"t": "list",
+							"items": [
+								"`age = 30` stores 30 under the name `age`.",
+								"`age = age + 1` reads it, adds 1 and stores 31.",
+								"`name = \"Ada\"` stores text.",
+								"`done = false` stores a Boolean."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "BinaryBits",
+							"props": {
+								"bits": 8,
+								"value": 30
+							},
+							"caption": "An 8-bit variable holding 30. Click bits to change it: 255 is the most it can hold, and adding 1 to 255 wraps round to 0 (overflow)."
+						},
+						{
+							"t": "note",
+							"text": "In most languages `=` means *store*, not *equals*, so `x = x + 1` makes sense as an instruction."
+						}
+					],
+					"quiz": [
+						{
+							"q": "After `x = 5` and then `x = x * 2`, what is x?",
+							"choices": [
+								"5",
+								"10",
+								"7",
+								"2"
+							],
+							"answer": 1,
+							"why": "x * 2 is computed from the old value 5 and stored back."
+						},
+						{
+							"q": "What does a variable's type tell the computer?",
+							"choices": [
+								"Its name",
+								"How to interpret its bits and which operations make sense",
+								"Where it was typed",
+								"How long the program runs"
+							],
+							"answer": 1,
+							"why": "The same bits mean different things as an integer, text or a decimal."
+						},
+						{
+							"q": "An unsigned 8-bit variable holds 255. You add 1. What does it hold?",
+							"choices": [
+								"256",
+								"0",
+								"255",
+								"−1"
+							],
+							"answer": 1,
+							"why": "256 needs 9 bits, so the top carry is lost and the value wraps to 0."
+						}
+					]
+				},
+				{
+					"id": "control-flow-functions",
+					"title": "Decisions, loops and functions",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Programs run top to bottom unless **control flow** changes the path. An **if** chooses a branch, and a **loop** repeats a block while a condition holds."
+						},
+						{
+							"t": "list",
+							"items": [
+								"**if** `temp > 30`: print \"hot\", **else**: print \"fine\"",
+								"**while** `n > 0`: `n = n - 1`",
+								"**for** each item in a list: add it to `total`"
+							]
+						},
+						{
+							"t": "p",
+							"text": "A **function** packages steps under a name. It takes inputs (**parameters**) and returns a result. Write it once, use it anywhere: with `area(w, h) = w × h`, `area(3, 4)` returns 12."
+						},
+						{
+							"t": "visual",
+							"v": "CpuSim",
+							"props": {
+								"program": "countdown"
+							},
+							"caption": "Under the hood a while loop becomes a test and a jump back. Step through and watch the PC return to the test until the counter is zero."
+						},
+						{
+							"t": "note",
+							"text": "Small functions with clear inputs and outputs are easier to test and reuse."
+						}
+					],
+					"quiz": [
+						{
+							"q": "`n = 3`, then `while n > 0: n = n - 1`. How many times does the loop body run?",
+							"choices": [
+								"2",
+								"3",
+								"4",
+								"Forever"
+							],
+							"answer": 1,
+							"why": "n goes 3 → 2 → 1 → 0, then the test fails."
+						},
+						{
+							"q": "What does a function parameter do?",
+							"choices": [
+								"Names the function",
+								"Passes an input value in",
+								"Ends the program",
+								"Saves the program to disk"
+							],
+							"answer": 1,
+							"why": "Parameters are the function's inputs."
+						},
+						{
+							"q": "Which construct chooses between two paths?",
+							"choices": [
+								"if",
+								"while",
+								"a variable",
+								"a type"
+							],
+							"answer": 0,
+							"why": "if runs one branch or the other depending on a condition."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "recursion",
+			"title": "Recursion",
+			"track": "main",
+			"stage": "Programming",
+			"summary": "A function that solves a problem by calling itself on a smaller one.",
+			"lessons": [
+				{
+					"id": "recursion",
+					"title": "Recursion and the call stack",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **recursive** function calls itself on a smaller version of the same problem. It needs a **base case** that stops the chain."
+						},
+						{
+							"t": "math",
+							"text": "factorial(n) = n × factorial(n − 1),   factorial(0) = 1",
+							"note": "So factorial(4) = 4 × 3 × 2 × 1 × 1 = 24."
+						},
+						{
+							"t": "p",
+							"text": "Each call waits for the one it made. The computer tracks waiting calls on the **call stack**: a call pushes a frame, a return pops it. Last call in, first out."
+						},
+						{
+							"t": "visual",
+							"v": "StackQueue",
+							"props": {
+								"mode": "stack"
+							},
+							"caption": "Push five frames, for factorial(4) down to factorial(0), then pop them in reverse as each call returns."
+						},
+						{
+							"t": "note",
+							"text": "With no base case, or a problem that never gets smaller, the stack grows until the program crashes with a **stack overflow**."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What stops a recursive function from calling itself forever?",
+							"choices": [
+								"A loop counter",
+								"A base case",
+								"The compiler",
+								"The return type"
+							],
+							"answer": 1,
+							"why": "The base case answers directly without another call."
+						},
+						{
+							"q": "What is factorial(3)?",
+							"choices": [
+								"3",
+								"6",
+								"9",
+								"27"
+							],
+							"answer": 1,
+							"why": "3 × 2 × 1 = 6."
+						},
+						{
+							"q": "Computing factorial(4), which call returns first?",
+							"choices": [
+								"factorial(4)",
+								"factorial(0)",
+								"factorial(2)",
+								"They all return together"
+							],
+							"answer": 1,
+							"why": "The deepest call, the base case, returns first, then the stack unwinds."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "big-o",
+			"title": "Algorithms and Big-O",
+			"track": "main",
+			"stage": "Algorithms",
+			"summary": "Exact steps to solve a problem, and how their cost grows.",
+			"lessons": [
+				{
+					"id": "big-o",
+					"title": "Algorithms and Big-O",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "An **algorithm** is a precise, finite list of steps that solves a problem, such as finding a name in a list. Different algorithms for the same problem can differ hugely in speed."
+						},
+						{
+							"t": "p",
+							"text": "**Big-O** describes how the number of steps grows with the input size n, ignoring constant factors. O(n) means doubling n roughly doubles the work; O(n²) means it roughly quadruples it."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									1,
+									8
+								],
+								"y": [
+									0,
+									64
+								],
+								"xLabel": "input size n",
+								"yLabel": "steps",
+								"fns": [
+									{
+										"expr": "log2(x)",
+										"label": "O(log n)"
+									},
+									{
+										"expr": "x",
+										"label": "O(n)"
+									},
+									{
+										"expr": "x*log2(x)",
+										"label": "O(n log n)"
+									},
+									{
+										"expr": "x^2",
+										"label": "O(n²)"
+									}
+								]
+							},
+							"caption": "Follow the curves to the right: n² pulls away fast while log n barely rises."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"O(1)",
+									"constant: same time for any n (read one array item)"
+								],
+								[
+									"O(log n)",
+									"halve the problem each step (binary search)"
+								],
+								[
+									"O(n)",
+									"look at each item once"
+								],
+								[
+									"O(n log n)",
+									"good sorting"
+								],
+								[
+									"O(n²)",
+									"compare every pair"
+								],
+								[
+									"O(2ⁿ)",
+									"try every subset; hopeless for large n"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "For n = 1,000,000: log₂ n ≈ 20, n log₂ n ≈ 20 million, and n² = 10¹²."
+						}
+					],
+					"quiz": [
+						{
+							"q": "An O(n²) algorithm takes 1 second for n = 1,000. Roughly how long for n = 2,000?",
+							"choices": [
+								"2 s",
+								"4 s",
+								"1 s",
+								"8 s"
+							],
+							"answer": 1,
+							"why": "Doubling n multiplies n² by 4."
+						},
+						{
+							"q": "Which grows slowest?",
+							"choices": [
+								"O(n)",
+								"O(n log n)",
+								"O(log n)",
+								"O(n²)"
+							],
+							"answer": 2,
+							"why": "log n grows by just 1 each time n doubles."
+						},
+						{
+							"q": "Why does Big-O ignore constant factors?",
+							"choices": [
+								"They are always 1",
+								"It describes growth for large n, where the shape of the curve matters most",
+								"Constants cannot be measured",
+								"It only applies to sorting"
+							],
+							"answer": 1,
+							"why": "For large inputs, n² beats 100·n eventually, whatever the constants."
+						}
+					]
+				},
+				{
+					"id": "searching",
+					"title": "Searching",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Linear search** checks items one by one: O(n). If the list is **sorted**, **binary search** does far better: look at the middle, discard the half that cannot hold the target, repeat. Each step halves the range, so it takes O(log n) steps."
+						},
+						{
+							"t": "visual",
+							"v": "BinarySearch",
+							"props": {
+								"n": 31
+							},
+							"caption": "Pick a target and step through: low, mid and high close in. With 31 items binary search never needs more than 5 steps; linear search may need 31."
+						},
+						{
+							"t": "math",
+							"text": "steps ≈ log₂ n:   1,000 items → 10 steps,   1,000,000 items → 20 steps"
+						},
+						{
+							"t": "note",
+							"text": "Binary search only works on sorted data. Sorting once and then searching many times is a common trade."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Binary search needs the list to be…",
+							"choices": [
+								"short",
+								"sorted",
+								"made of numbers",
+								"stored on disk"
+							],
+							"answer": 1,
+							"why": "Only in a sorted list does the middle item tell you which half to drop."
+						},
+						{
+							"q": "About how many steps does binary search need for 1,000,000 sorted items?",
+							"choices": [
+								"20",
+								"1,000",
+								"500,000",
+								"1,000,000"
+							],
+							"answer": 0,
+							"why": "2²⁰ ≈ 1,000,000, so about 20 halvings."
+						},
+						{
+							"q": "Each binary search step…",
+							"choices": [
+								"checks the next item",
+								"halves the remaining range",
+								"sorts the list",
+								"doubles the range"
+							],
+							"answer": 1,
+							"why": "Comparing with the middle rules out half of what is left."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "sorting",
+			"title": "Sorting",
+			"track": "main",
+			"stage": "Algorithms",
+			"summary": "Putting items in order, slowly and quickly.",
+			"lessons": [
+				{
+					"id": "simple-sorts",
+					"title": "Simple sorts",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Sorting puts items in order. The simple methods compare neighbours or grow a sorted part one item at a time. They are easy to write but take O(n²) steps in the worst case."
+						},
+						{
+							"t": "list",
+							"items": [
+								"**Bubble sort**: swap neighbours that are out of order; repeat passes until none are.",
+								"**Selection sort**: find the smallest remaining item and move it to the front.",
+								"**Insertion sort**: take the next item and slide it back into place in the sorted part, like sorting cards in your hand."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "SortViz",
+							"props": {
+								"algorithm": "insertion",
+								"n": 12
+							},
+							"caption": "Run insertion sort and watch the counters, then pick bubble and selection and compare."
+						},
+						{
+							"t": "note",
+							"text": "Insertion sort is fast on lists that are already nearly sorted: close to O(n)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which sort repeatedly finds the smallest remaining item?",
+							"choices": [
+								"Bubble",
+								"Selection",
+								"Insertion",
+								"Merge"
+							],
+							"answer": 1,
+							"why": "Selection sort selects the minimum each pass."
+						},
+						{
+							"q": "What is the worst-case cost of bubble sort on n items?",
+							"choices": [
+								"O(log n)",
+								"O(n)",
+								"O(n log n)",
+								"O(n²)"
+							],
+							"answer": 3,
+							"why": "Up to n passes of up to n comparisons each."
+						},
+						{
+							"q": "On an already sorted list, insertion sort takes about…",
+							"choices": [
+								"O(n) steps",
+								"O(n²) steps",
+								"O(2ⁿ) steps",
+								"O(1) steps"
+							],
+							"answer": 0,
+							"why": "Each item is compared once with its neighbour and stays put."
+						}
+					]
+				},
+				{
+					"id": "fast-sorts",
+					"title": "Merge sort and quicksort",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Faster sorts **divide and conquer**. **Merge sort** splits the list in half, sorts each half recursively, then merges the two sorted halves in one pass. There are about log₂ n levels of splitting with O(n) merge work per level: O(n log n)."
+						},
+						{
+							"t": "p",
+							"text": "**Quicksort** picks a **pivot**, moves smaller items to its left and larger to its right, then sorts each side. It averages O(n log n) and is very fast in practice, but repeatedly bad pivots make it O(n²)."
+						},
+						{
+							"t": "visual",
+							"v": "SortViz",
+							"props": {
+								"algorithm": "merge",
+								"n": 12
+							},
+							"caption": "Run merge sort, then quick sort, and compare their comparison counts with bubble sort on the same bars."
+						},
+						{
+							"t": "note",
+							"text": "No sort that works only by comparing items can beat O(n log n) comparisons in the worst case."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why is merge sort O(n log n)?",
+							"choices": [
+								"It compares every pair",
+								"About log n levels of halving, each with O(n) merging",
+								"It uses binary search",
+								"It never compares items"
+							],
+							"answer": 1,
+							"why": "log n levels × n work per level."
+						},
+						{
+							"q": "What can make quicksort slow?",
+							"choices": [
+								"Repeatedly choosing bad pivots",
+								"Using recursion",
+								"Sorting numbers",
+								"Lists of even length"
+							],
+							"answer": 0,
+							"why": "A pivot that splits off only one item each time gives n levels: O(n²)."
+						},
+						{
+							"q": "What is the best worst-case cost any comparison sort can have?",
+							"choices": [
+								"O(n)",
+								"O(log n)",
+								"O(n log n)",
+								"O(1)"
+							],
+							"answer": 2,
+							"why": "There are n! possible orders, and telling them apart needs about n log n yes/no comparisons."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "dynamic-programming",
+			"title": "Dynamic programming",
+			"track": "main",
+			"stage": "Algorithms",
+			"summary": "Solve each small subproblem once and reuse the answer.",
+			"lessons": [
+				{
+					"id": "dynamic-programming",
+					"title": "Remember, don't recompute",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Some recursive solutions solve the same subproblem again and again. **Dynamic programming** stores each answer the first time, in a table or **memo**, and looks it up after that."
+						},
+						{
+							"t": "math",
+							"text": "fib(n) = fib(n − 1) + fib(n − 2),   fib(0) = 0,   fib(1) = 1"
+						},
+						{
+							"t": "p",
+							"text": "Plain recursion for fib(n) recomputes small values over and over, and the number of calls grows like 1.618ⁿ. With a memo, each fib(k) is computed once: about n steps."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									0,
+									130
+								],
+								"xLabel": "n",
+								"yLabel": "work",
+								"fns": [
+									{
+										"expr": "1.618^x",
+										"label": "plain recursion: grows like 1.618ⁿ"
+									},
+									{
+										"expr": "x",
+										"label": "with a memo: about n"
+									}
+								]
+							},
+							"caption": "Follow n to 10: the plain version is already far behind. At n = 50 it would need about 40 billion calls; the memo needs about 50 steps."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Define the subproblems (here fib(k) for every k ≤ n).",
+								"Write how each one builds on smaller ones.",
+								"Solve them smallest first, or recurse with a memo.",
+								"Read the answer from the table."
+							]
+						},
+						{
+							"t": "note",
+							"text": "The same idea powers route planning, spell-checkers' edit distance and DNA sequence alignment."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is the core idea of dynamic programming?",
+							"choices": [
+								"Try random answers",
+								"Store subproblem answers and reuse them",
+								"Always sort first",
+								"Use a faster CPU"
+							],
+							"answer": 1,
+							"why": "Each subproblem is solved once."
+						},
+						{
+							"q": "Why is plain recursive Fibonacci slow?",
+							"choices": [
+								"Addition is slow",
+								"It recomputes the same values many times",
+								"It uses too little memory",
+								"All recursion is slow"
+							],
+							"answer": 1,
+							"why": "fib(n − 2) is computed inside both fib(n) and fib(n − 1), and so on down."
+						},
+						{
+							"q": "With memoization, computing fib(n) takes about…",
+							"choices": [
+								"n steps",
+								"2ⁿ steps",
+								"n² steps",
+								"1 step"
+							],
+							"answer": 0,
+							"why": "There are only n + 1 distinct subproblems."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "linear-structures",
+			"title": "Arrays, lists, stacks and queues",
+			"track": "main",
+			"stage": "Data structures",
+			"summary": "Ways to keep items in a line, and what each makes fast.",
+			"lessons": [
+				{
+					"id": "arrays-and-lists",
+					"title": "Arrays and linked lists",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **data structure** arranges data so that certain operations are fast. Picking the right one often matters more than clever code."
+						},
+						{
+							"t": "p",
+							"text": "An **array** stores items side by side in memory. Item i sits at start + i × item size, so reading any item is O(1). Inserting in the middle means shifting everything after it: O(n)."
+						},
+						{
+							"t": "p",
+							"text": "A **linked list** stores each item with a pointer to the next. Inserting after a node you already hold is O(1), but reaching item i means following i links: O(n)."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"array: read item i",
+									"O(1)"
+								],
+								[
+									"array: insert in the middle",
+									"O(n)"
+								],
+								[
+									"linked list: read item i",
+									"O(n)"
+								],
+								[
+									"linked list: insert after a known node",
+									"O(1)"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Arrays are cache-friendly: neighbouring items arrive together in one cache line, so scanning an array is fast in practice."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why is reading item i of an array O(1)?",
+							"choices": [
+								"Arrays are small",
+								"Its address is computed directly from i",
+								"The CPU caches every array",
+								"Arrays are sorted"
+							],
+							"answer": 1,
+							"why": "start + i × size is one calculation, whatever i is."
+						},
+						{
+							"q": "Which is O(n) in a linked list?",
+							"choices": [
+								"Insert after a known node",
+								"Reach the i-th item",
+								"Remove the first item",
+								"Add at the front"
+							],
+							"answer": 1,
+							"why": "You must walk the links one by one."
+						},
+						{
+							"q": "Inserting at the front of a 1,000-item array needs about how many moves?",
+							"choices": [
+								"1",
+								"10",
+								"1,000",
+								"1,000,000"
+							],
+							"answer": 2,
+							"why": "Every existing item shifts one place."
+						}
+					]
+				},
+				{
+					"id": "stacks-and-queues",
+					"title": "Stacks and queues",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **stack** adds and removes at the same end: last in, first out (LIFO), like a pile of plates. Uses: the call stack, undo, matching brackets."
+						},
+						{
+							"t": "p",
+							"text": "A **queue** adds at the back and removes from the front: first in, first out (FIFO). Uses: print jobs, network packets waiting to be sent, breadth-first search."
+						},
+						{
+							"t": "visual",
+							"v": "StackQueue",
+							"props": {
+								"mode": "both"
+							},
+							"caption": "Push 1, 2, 3 onto the stack and enqueue 1, 2, 3 on the queue, then pop and dequeue: the stack gives 3 first, the queue gives 1."
+						},
+						{
+							"t": "note",
+							"text": "Both do their operations in O(1), built on an array or a linked list."
+						}
+					],
+					"quiz": [
+						{
+							"q": "You push A, B, C onto a stack. What does pop return?",
+							"choices": [
+								"A",
+								"B",
+								"C",
+								"Nothing"
+							],
+							"answer": 2,
+							"why": "The last item pushed comes off first."
+						},
+						{
+							"q": "You enqueue A, B, C. What does dequeue return?",
+							"choices": [
+								"A",
+								"B",
+								"C"
+							],
+							"answer": 0,
+							"why": "The first item in is the first out."
+						},
+						{
+							"q": "Which fits an undo button?",
+							"choices": [
+								"A queue",
+								"A stack",
+								"An unsorted array",
+								"A hash table"
+							],
+							"answer": 1,
+							"why": "The most recent action is undone first."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "hash-tables",
+			"title": "Hash tables",
+			"track": "main",
+			"stage": "Data structures",
+			"summary": "Find any item by its key in about one step.",
+			"lessons": [
+				{
+					"id": "hash-tables",
+					"title": "Hash tables",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **hash table** stores key–value pairs, like a word and its definition. A **hash function** turns the key into a number, and that number picks a slot, a **bucket**, in an array: bucket = hash mod table size."
+						},
+						{
+							"t": "visual",
+							"v": "HashViz",
+							"props": {
+								"text": "apple"
+							},
+							"caption": "Type a key and watch its hash bits. Change one letter: the hash changes completely, which spreads keys evenly over the buckets."
+						},
+						{
+							"t": "p",
+							"text": "Two keys can land in the same bucket: a **collision**. Tables keep a short list per bucket or try the next free slot, and grow when they get too full."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"lookup, insert, delete",
+									"O(1) on average"
+								],
+								[
+									"worst case",
+									"O(n), if many keys collide"
+								],
+								[
+									"load factor",
+									"items ÷ buckets; kept low (often under about 0.75) by growing the table"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Hash tables power Python's dict, JavaScript's Map and Go's map."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does the hash function do in a hash table?",
+							"choices": [
+								"Sorts the keys",
+								"Turns a key into a number that picks a bucket",
+								"Encrypts the values",
+								"Counts the items"
+							],
+							"answer": 1,
+							"why": "The hash says where to look, so no search is needed."
+						},
+						{
+							"q": "What is the average cost of looking up a key?",
+							"choices": [
+								"O(1)",
+								"O(log n)",
+								"O(n)",
+								"O(n²)"
+							],
+							"answer": 0,
+							"why": "Hash, jump to the bucket, check a few entries."
+						},
+						{
+							"q": "What is a collision?",
+							"choices": [
+								"Two keys landing in the same bucket",
+								"A key with no value",
+								"An empty table",
+								"Two values under one key"
+							],
+							"answer": 0,
+							"why": "Different keys can hash to the same bucket, so the table must handle it."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "trees-heaps",
+			"title": "Trees and heaps",
+			"track": "main",
+			"stage": "Data structures",
+			"summary": "Branching structures for sorted data and priorities.",
+			"lessons": [
+				{
+					"id": "binary-search-trees",
+					"title": "Trees and binary search trees",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **tree** links nodes parent to child, starting from one **root**, with no loops. Folders on a disk and the structure of a web page are trees."
+						},
+						{
+							"t": "p",
+							"text": "In a **binary search tree**, each node has at most two children: everything in its left subtree is smaller, everything in its right subtree is larger. A search goes left or right at each node, like binary search."
+						},
+						{
+							"t": "p",
+							"text": "If the tree is **balanced**, its height is about log₂ n, so search, insert and delete are O(log n). Inserting sorted data into a plain tree builds a chain of height n; self-balancing trees (red–black, AVL) prevent that."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									1,
+									64
+								],
+								"y": [
+									0,
+									64
+								],
+								"xLabel": "number of nodes n",
+								"yLabel": "height (steps to search)",
+								"fns": [
+									{
+										"expr": "log2(x)",
+										"label": "balanced: about log₂ n"
+									},
+									{
+										"expr": "x",
+										"label": "chain: n"
+									}
+								]
+							},
+							"caption": "At 64 nodes a balanced tree is only 6 or 7 levels deep; a chain is 64."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In a binary search tree, where are the keys smaller than a node?",
+							"choices": [
+								"In its right subtree",
+								"In its left subtree",
+								"Only at the root",
+								"Anywhere"
+							],
+							"answer": 1,
+							"why": "Smaller goes left, larger goes right."
+						},
+						{
+							"q": "What is the search cost in a balanced BST with n nodes?",
+							"choices": [
+								"O(1)",
+								"O(log n)",
+								"O(n)",
+								"O(n log n)"
+							],
+							"answer": 1,
+							"why": "Each step goes down one level, and there are about log₂ n levels."
+						},
+						{
+							"q": "You insert 1, 2, 3, …, 100 into a plain (non-balancing) BST. What happens?",
+							"choices": [
+								"It stays balanced",
+								"It becomes a chain, so search is O(n)",
+								"It sorts itself in reverse",
+								"It rejects the inserts"
+							],
+							"answer": 1,
+							"why": "Each new key is larger, so it always goes right."
+						}
+					]
+				},
+				{
+					"id": "heaps",
+					"title": "Heaps and priority queues",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **heap** is a tree, stored in an array, where every parent is smaller than its children (a min-heap). The smallest item is always at the root."
+						},
+						{
+							"t": "p",
+							"text": "Insert puts the new item at the end and swaps it upward while it is smaller than its parent. Removing the minimum moves the last item to the root and swaps it downward. Both are O(log n), because the tree stays balanced."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"priority queue",
+									"always hands out the most urgent item next; usually built on a heap"
+								],
+								[
+									"array layout",
+									"counting from 0, the children of index i are at 2i + 1 and 2i + 2"
+								],
+								[
+									"heapsort",
+									"build a heap, then remove the minimum n times: O(n log n)"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Heaps drive task schedulers, event simulations and Dijkstra's shortest-path algorithm."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Where is the smallest item in a min-heap?",
+							"choices": [
+								"At the root",
+								"At the last leaf",
+								"Anywhere",
+								"In the middle of the array"
+							],
+							"answer": 0,
+							"why": "Every parent is smaller than its children, so the root is smallest."
+						},
+						{
+							"q": "What does removing the minimum from a heap of n items cost?",
+							"choices": [
+								"O(1)",
+								"O(log n)",
+								"O(n)",
+								"O(n²)"
+							],
+							"answer": 1,
+							"why": "One item sifts down at most the height of the tree."
+						},
+						{
+							"q": "In the array layout (counting from 0), where are the children of index 3?",
+							"choices": [
+								"4 and 5",
+								"6 and 7",
+								"7 and 8",
+								"3 and 4"
+							],
+							"answer": 2,
+							"why": "2 × 3 + 1 = 7 and 2 × 3 + 2 = 8."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "graphs",
+			"title": "Graphs and graph search",
+			"track": "main",
+			"stage": "Data structures",
+			"summary": "Networks of nodes and links, explored breadth-first or depth-first.",
+			"lessons": [
+				{
+					"id": "graph-search",
+					"title": "Graphs, BFS and DFS",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **graph** is a set of nodes (vertices) joined by edges. Roads between cities, friendships, web links and routers are all graphs. Edges can have a direction and a weight such as distance."
+						},
+						{
+							"t": "p",
+							"text": "**Breadth-first search** (BFS) explores in rings: first all neighbours of the start, then their neighbours. It keeps a queue of nodes to visit and finds a path with the fewest edges."
+						},
+						{
+							"t": "visual",
+							"v": "GraphSearch",
+							"props": {
+								"mode": "bfs"
+							},
+							"caption": "Step through BFS and watch the queue: nodes are visited in order of distance from the start."
+						},
+						{
+							"t": "p",
+							"text": "**Depth-first search** (DFS) follows one path as far as it can, then backs up. It uses a stack (or recursion) and suits mazes, finding cycles and ordering tasks."
+						},
+						{
+							"t": "visual",
+							"v": "GraphSearch",
+							"props": {
+								"mode": "dfs"
+							},
+							"caption": "Same graph with DFS: the frontier is now a stack, so the search dives deep before it spreads."
+						},
+						{
+							"t": "note",
+							"text": "Both visit every node and edge once: O(V + E). For weighted edges, **Dijkstra's algorithm** finds shortest paths using a priority queue."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which data structure holds the frontier in BFS?",
+							"choices": [
+								"Stack",
+								"Queue",
+								"Heap",
+								"Hash table"
+							],
+							"answer": 1,
+							"why": "First in, first out makes the search go ring by ring."
+						},
+						{
+							"q": "In an unweighted graph, BFS finds…",
+							"choices": [
+								"the longest path",
+								"a path with the fewest edges",
+								"only cycles",
+								"a random path"
+							],
+							"answer": 1,
+							"why": "It reaches every node at distance k before any at distance k + 1."
+						},
+						{
+							"q": "Which fits finding the shortest drive when roads have different lengths?",
+							"choices": [
+								"DFS",
+								"BFS",
+								"Dijkstra's algorithm",
+								"Binary search"
+							],
+							"answer": 2,
+							"why": "Dijkstra handles weighted edges; BFS only counts edges."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "operating-systems",
+			"title": "Operating systems",
+			"track": "main",
+			"stage": "Systems",
+			"summary": "The program that shares the machine between all the others.",
+			"lessons": [
+				{
+					"id": "operating-systems",
+					"title": "Processes, scheduling and virtual memory",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **operating system** (Linux, Windows, macOS) manages the hardware and lets many programs share it safely. Programs ask it for services, such as opening a file, through **system calls**."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"process",
+									"a running program with its own memory"
+								],
+								[
+									"thread",
+									"one line of execution inside a process; threads share the process's memory"
+								],
+								[
+									"kernel",
+									"the core of the OS, running with full access to the hardware"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "The **scheduler** switches the CPU between processes many times a second, so they seem to run at once. **Round-robin** scheduling gives each ready process a short time slice in turn, taking them from a queue."
+						},
+						{
+							"t": "visual",
+							"v": "StackQueue",
+							"props": {
+								"mode": "queue"
+							},
+							"caption": "Think of the queue as the ready list: the process at the front runs for its slice, then rejoins at the back."
+						},
+						{
+							"t": "p",
+							"text": "**Virtual memory** gives each process its own private address space. The OS and hardware map those addresses to real RAM in **pages** (often 4 KB), and can move pages out to disk when RAM is full."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does the scheduler do?",
+							"choices": [
+								"Stores files",
+								"Decides which process runs on the CPU next",
+								"Connects to the internet",
+								"Compiles programs"
+							],
+							"answer": 1,
+							"why": "It shares CPU time among the ready processes."
+						},
+						{
+							"q": "Why does each process get its own virtual address space?",
+							"choices": [
+								"To make programs bigger",
+								"So processes cannot read or damage each other's memory",
+								"To speed up the clock",
+								"To avoid using RAM"
+							],
+							"answer": 1,
+							"why": "Each process sees only its own mapped pages."
+						},
+						{
+							"q": "How does a program ask the OS to open a file?",
+							"choices": [
+								"With a system call",
+								"By editing the kernel",
+								"By writing to the screen",
+								"By rebooting"
+							],
+							"answer": 0,
+							"why": "System calls are the doorway into the kernel's services."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "networking",
+			"title": "Networks and the internet",
+			"track": "main",
+			"stage": "Systems",
+			"summary": "Packets, TCP/IP, DNS and the web.",
+			"lessons": [
+				{
+					"id": "packets-tcp-ip",
+					"title": "Packets and TCP/IP",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The internet moves data in **packets**: chunks of typically up to about 1,500 bytes, each with a header saying where it is going. Routers pass packets hop by hop toward their destination, and packets of one message may take different paths."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"link (Ethernet, Wi-Fi)",
+									"moves data to the next device on the local network"
+								],
+								[
+									"IP",
+									"addresses (like 192.0.2.7) and routing across networks"
+								],
+								[
+									"TCP",
+									"reliable, ordered streams: numbers the data and resends anything lost"
+								],
+								[
+									"UDP",
+									"no guarantees but less delay: calls, games, DNS"
+								],
+								[
+									"application (HTTP, DNS, email)",
+									"what programs actually say to each other"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Each layer wraps the one above it in its own header, like envelopes inside envelopes."
+						},
+						{
+							"t": "p",
+							"text": "Two numbers set how long a transfer takes: **latency**, the delay before the first bit arrives, and **bandwidth**, how many bits per second flow after that."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "size",
+										"label": "file size",
+										"unit": "MB",
+										"min": 0.01,
+										"max": 100,
+										"step": 0.01,
+										"value": 5
+									},
+									{
+										"name": "bw",
+										"label": "bandwidth",
+										"unit": "Mbit/s",
+										"min": 10,
+										"max": 1000,
+										"step": 10,
+										"value": 100
+									},
+									{
+										"name": "lat",
+										"label": "latency",
+										"unit": "ms",
+										"min": 1,
+										"max": 300,
+										"step": 1,
+										"value": 40
+									}
+								],
+								"outputs": [
+									{
+										"label": "transfer time",
+										"expr": "lat/1000 + size*8/bw",
+										"unit": "s",
+										"digits": 3
+									}
+								],
+								"note": "Simplified: ignores handshakes and TCP slow start."
+							},
+							"caption": "For a tiny file latency dominates; for a big one bandwidth does. Try 0.01 MB, then 100 MB."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does TCP add on top of IP?",
+							"choices": [
+								"Addresses",
+								"Reliable, in-order delivery",
+								"Encryption",
+								"Extra bandwidth"
+							],
+							"answer": 1,
+							"why": "TCP numbers the data, acknowledges it and resends what is lost."
+						},
+						{
+							"q": "Why might a video call use UDP?",
+							"choices": [
+								"It encrypts better",
+								"A late packet is useless, so waiting for a resend is not worth it",
+								"UDP packets are bigger",
+								"TCP cannot carry audio"
+							],
+							"answer": 1,
+							"why": "For live audio, low delay beats perfect delivery."
+						},
+						{
+							"q": "Latency 50 ms, bandwidth 8 Mbit/s, file 1 MB. About how long does it take?",
+							"choices": [
+								"0.05 s",
+								"1.05 s",
+								"8 s",
+								"0.15 s"
+							],
+							"answer": 1,
+							"why": "0.05 s + (1 × 8 Mbit) ÷ 8 Mbit/s = 1.05 s."
+						}
+					]
+				},
+				{
+					"id": "dns-and-http",
+					"title": "DNS and the web",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "People use names like example.com, but IP needs numbers. **DNS**, the Domain Name System, is a worldwide, distributed directory that turns names into IP addresses, with caches along the way so most lookups are quick."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"You type example.com. The browser asks a DNS resolver for its IP address.",
+								"The browser connects to that address and, for https, sets up encryption with TLS.",
+								"It sends an **HTTP request**, such as `GET /index.html`.",
+								"The server replies with a status code (`200 OK`, `404 Not Found`) and the page.",
+								"The browser reads the HTML, fetches the images, styles and scripts it names, and draws the page."
+							]
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"URL",
+									"the address: scheme, host and path, e.g. https://example.com/a"
+								],
+								[
+									"HTTP methods",
+									"GET reads; POST sends data"
+								],
+								[
+									"status codes",
+									"2xx success, 3xx redirect, 4xx client error, 5xx server error"
+								]
+							]
+						},
+						{
+							"t": "see",
+							"subject": "computer-science",
+							"unit": "signatures-tls",
+							"text": "How the S in HTTPS keeps this private"
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does DNS do?",
+							"choices": [
+								"Encrypts web traffic",
+								"Turns domain names into IP addresses",
+								"Sends email",
+								"Draws web pages"
+							],
+							"answer": 1,
+							"why": "It is the internet's directory of names."
+						},
+						{
+							"q": "A server answers `404`. What does that mean?",
+							"choices": [
+								"Success",
+								"Redirect",
+								"Not found: the requested thing does not exist",
+								"The server crashed"
+							],
+							"answer": 2,
+							"why": "4xx codes are client errors; 404 means not found."
+						},
+						{
+							"q": "Which HTTP method normally just reads a page?",
+							"choices": [
+								"GET",
+								"POST",
+								"DELETE",
+								"PUT"
+							],
+							"answer": 0,
+							"why": "GET asks for a resource without changing anything."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "databases",
+			"title": "Databases and SQL",
+			"track": "main",
+			"stage": "Systems",
+			"summary": "Storing data in tables and asking questions with SQL.",
+			"lessons": [
+				{
+					"id": "databases-sql",
+					"title": "Tables, SQL and indexes",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **relational database** stores data in **tables**: rows are records and columns are fields. Each row has a **primary key** that identifies it, and tables link to each other through keys."
+						},
+						{
+							"t": "p",
+							"text": "**SQL** is the language for asking questions. You say *what* you want, and the database works out *how* to get it."
+						},
+						{
+							"t": "list",
+							"items": [
+								"`SELECT name FROM customers WHERE city = 'Paris';`",
+								"`SELECT city, COUNT(*) FROM customers GROUP BY city;`",
+								"`SELECT o.id, c.name FROM orders o JOIN customers c ON o.customer_id = c.id;`"
+							]
+						},
+						{
+							"t": "p",
+							"text": "Without help, a `WHERE` clause reads every row. An **index**, usually a B-tree (a wide, shallow search tree), finds the matching rows in about log n steps."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									1,
+									1000
+								],
+								"y": [
+									0,
+									1000
+								],
+								"xLabel": "rows in the table",
+								"yLabel": "rows examined",
+								"fns": [
+									{
+										"expr": "x",
+										"label": "full scan: every row"
+									},
+									{
+										"expr": "log2(x)",
+										"label": "index: about log₂ n"
+									}
+								]
+							},
+							"caption": "At 1,000 rows an index looks at about 10 entries instead of 1,000."
+						},
+						{
+							"t": "note",
+							"text": "**Transactions** make a group of changes all-or-nothing, so a transfer can never take money from one account without adding it to the other."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What identifies each row of a table?",
+							"choices": [
+								"Its position",
+								"Its primary key",
+								"Its first column",
+								"The table name"
+							],
+							"answer": 1,
+							"why": "A primary key is unique per row."
+						},
+						{
+							"q": "Why add an index on a column?",
+							"choices": [
+								"To save disk space",
+								"To find matching rows without scanning the whole table",
+								"To sort the output alphabetically",
+								"To encrypt the column"
+							],
+							"answer": 1,
+							"why": "The index is a search tree over that column's values."
+						},
+						{
+							"q": "What does a transaction guarantee?",
+							"choices": [
+								"The query runs faster",
+								"Its changes happen all together or not at all",
+								"The data is encrypted",
+								"No one else can read the table"
+							],
+							"answer": 1,
+							"why": "If any part fails, the whole group is rolled back."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "theory-of-computation",
+			"title": "Theory of computation",
+			"track": "main",
+			"stage": "Theory",
+			"summary": "What machines can compute, and what they cannot.",
+			"lessons": [
+				{
+					"id": "automata-turing",
+					"title": "Automata and Turing machines",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **finite automaton** has a fixed set of states and moves between them as it reads its input one symbol at a time. It has no other memory, yet it can check patterns such as *an even number of 1s*."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Start in state **Even**.",
+								"On each 1, switch between **Even** and **Odd**; on each 0, stay put.",
+								"At the end, accept if the state is **Even**.",
+								"Input 1011: Even → Odd → Odd → Even → Odd. Rejected: three 1s."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "LogicGates",
+							"props": {
+								"gate": "XOR"
+							},
+							"caption": "The Even/Odd automaton is XOR in disguise: feed each bit into XOR with the current state (Odd = 1) to get the next state."
+						},
+						{
+							"t": "p",
+							"text": "A **Turing machine** adds an unlimited tape it can read, write and move along. That is enough: by the **Church–Turing thesis**, anything computable step by step can be computed by a Turing machine, and your laptop can compute the same things, given enough memory."
+						},
+						{
+							"t": "note",
+							"text": "A finite automaton cannot check that brackets are balanced to any depth, because that needs counting without limit."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does a Turing machine have that a finite automaton lacks?",
+							"choices": [
+								"States",
+								"An unlimited read–write tape",
+								"Input",
+								"A start state"
+							],
+							"answer": 1,
+							"why": "The tape gives it unlimited memory."
+						},
+						{
+							"q": "The Even/Odd automaton reads 110. Where does it end?",
+							"choices": [
+								"Even: accepted",
+								"Odd: rejected"
+							],
+							"answer": 0,
+							"why": "Even → Odd → Even, and the 0 keeps it at Even."
+						},
+						{
+							"q": "What does the Church–Turing thesis say?",
+							"choices": [
+								"Turing machines are fast",
+								"Any step-by-step computation can be done by a Turing machine",
+								"Every problem can be solved by computer",
+								"Computers will become conscious"
+							],
+							"answer": 1,
+							"why": "It claims Turing machines capture what \"computable\" means."
+						}
+					]
+				},
+				{
+					"id": "limits-of-computing",
+					"title": "Halting and P vs NP",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Some problems no program can ever solve. The **halting problem** asks: given any program and its input, will it eventually stop? Turing proved in 1936 that no program answers this correctly for every case."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"Suppose a program H correctly says, for any program P and input, whether P halts.",
+									"Build D: given P, D asks H whether P halts on its own code, then does the opposite (loops forever if H says halts, stops if H says loops).",
+									"Run D on itself: D halts exactly when H says D does not halt, so H is wrong either way."
+								],
+								"conclusion": "So no program H can decide halting for every program.",
+								"form": "proof by contradiction",
+								"valid": true
+							},
+							"caption": "Click a premise to doubt it and see whether the conclusion still follows. Premises 2 and 3 can always be carried out, so premise 1 must be false."
+						},
+						{
+							"t": "p",
+							"text": "Among solvable problems, **P** is those solvable in polynomial time (like n²), and **NP** is those whose answers can be *checked* in polynomial time, such as a filled-in Sudoku. Whether P = NP, that is whether every quickly checkable problem is also quickly solvable, is the biggest open question in computer science."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									0,
+									1100
+								],
+								"xLabel": "n",
+								"yLabel": "steps",
+								"fns": [
+									{
+										"expr": "2^x",
+										"label": "2ⁿ: try every yes/no combination"
+									},
+									{
+										"expr": "x^2",
+										"label": "n²: polynomial"
+									}
+								]
+							},
+							"caption": "At n = 10 it is 1,024 against 100; at n = 100, 2ⁿ is about 10³⁰ while n² is 10,000."
+						},
+						{
+							"t": "note",
+							"text": "Much of cryptography relies on problems believed to be hard, like factoring large numbers. A fast method for them would break it."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What did Turing prove about the halting problem?",
+							"choices": [
+								"It is in P",
+								"No program can decide it for every program and input",
+								"It takes exponential time",
+								"It can be solved with enough memory"
+							],
+							"answer": 1,
+							"why": "The self-reference argument rules out any such program."
+						},
+						{
+							"q": "A problem is in NP when…",
+							"choices": [
+								"it cannot be solved",
+								"a proposed answer can be checked in polynomial time",
+								"it needs exponential time",
+								"it is about networks"
+							],
+							"answer": 1,
+							"why": "NP is about quick checking, not about being hard."
+						},
+						{
+							"q": "Is P = NP?",
+							"choices": [
+								"Yes, proved in 1971",
+								"No, proved in 1936",
+								"Unknown: it is still an open question",
+								"Only for small inputs"
+							],
+							"answer": 2,
+							"why": "No one has proved it either way."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "ai-intro",
+			"title": "What AI is",
+			"track": "ai",
+			"summary": "Machines doing tasks we link with intelligence, and how the field got here.",
+			"lessons": [
+				{
+					"id": "ai-history",
+					"title": "What AI is and where it came from",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Artificial intelligence** is the field of making computers do tasks that seem to need intelligence: seeing, understanding language, planning, learning. Most systems are built or trained for particular kinds of task, and even broad ones like chatbots make mistakes a person would not."
+						},
+						{
+							"t": "p",
+							"text": "There are two broad approaches. **Symbolic AI** writes rules and knowledge by hand. **Machine learning** lets the computer find patterns in examples. Most recent progress comes from machine learning with large neural networks."
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Milestones in AI",
+								"events": [
+									{
+										"year": 1950,
+										"label": "Imitation game",
+										"detail": "Alan Turing asks whether machines can think and proposes a conversation test, now called the Turing test."
+									},
+									{
+										"year": 1956,
+										"label": "The field is named",
+										"detail": "A summer workshop at Dartmouth College launches \"artificial intelligence\" as a research field."
+									},
+									{
+										"year": 1958,
+										"label": "Perceptron",
+										"detail": "Frank Rosenblatt's perceptron learns to classify simple patterns from examples."
+									},
+									{
+										"year": 1969,
+										"label": "Limits of perceptrons",
+										"detail": "Minsky and Papert show single-layer perceptrons cannot learn some simple functions, such as XOR."
+									},
+									{
+										"year": 1974,
+										"label": "First AI winter",
+										"detail": "Promises outrun results, and funding falls in the US and UK."
+									},
+									{
+										"year": 1980,
+										"label": "Expert systems",
+										"detail": "Hand-written rule systems spread in business, then prove costly to maintain."
+									},
+									{
+										"year": 1986,
+										"label": "Backpropagation",
+										"detail": "Rumelhart, Hinton and Williams popularise backpropagation for training multi-layer networks."
+									},
+									{
+										"year": 1997,
+										"label": "Deep Blue",
+										"detail": "IBM's chess computer beats world champion Garry Kasparov in a match, using massive search."
+									},
+									{
+										"year": 2012,
+										"label": "Deep learning takes off",
+										"detail": "A deep convolutional network, AlexNet, trained on GPUs, wins the ImageNet image-recognition contest by a wide margin."
+									},
+									{
+										"year": 2016,
+										"label": "AlphaGo",
+										"detail": "DeepMind's AlphaGo beats Go champion Lee Sedol, combining neural networks with search."
+									},
+									{
+										"year": 2017,
+										"label": "Transformer",
+										"detail": "The paper \"Attention Is All You Need\" introduces the transformer, the design behind today's language models."
+									},
+									{
+										"year": 2022,
+										"label": "ChatGPT",
+										"detail": "A chatbot built on a large language model brings AI chat to the general public."
+									}
+								]
+							},
+							"caption": "Click the events to follow the swings between hype, \"AI winters\" and breakthroughs."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is machine learning?",
+							"choices": [
+								"Writing every rule by hand",
+								"Finding patterns in examples instead of hand-written rules",
+								"Building faster chips",
+								"Robots that walk"
+							],
+							"answer": 1,
+							"why": "The program's behaviour comes from data rather than from rules a person wrote."
+						},
+						{
+							"q": "Which approach drives most recent AI progress?",
+							"choices": [
+								"Hand-written expert rules",
+								"Machine learning with large neural networks",
+								"Checking every possibility",
+								"Random guessing"
+							],
+							"answer": 1,
+							"why": "Deep learning since about 2012 drives most advances."
+						},
+						{
+							"q": "A chess program that plays from a hand-built rulebook is an example of…",
+							"choices": [
+								"symbolic AI",
+								"machine learning",
+								"a neural network",
+								"a language model"
+							],
+							"answer": 0,
+							"why": "Its knowledge was written by people, not learned from data."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "ai-search",
+			"title": "Search and planning",
+			"track": "ai",
+			"summary": "Finding a sequence of actions that reaches a goal.",
+			"lessons": [
+				{
+					"id": "search-planning",
+					"title": "Search, A* and games",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Many AI problems are searches: puzzles, route finding, robot plans. Describe the world as **states** (say, a board position), **actions** that change the state, a start and a goal. A solution is a path of actions from start to goal."
+						},
+						{
+							"t": "see",
+							"subject": "computer-science",
+							"unit": "graphs",
+							"text": "Review BFS and DFS"
+						},
+						{
+							"t": "p",
+							"text": "Blind search such as BFS spreads out evenly from the start. `A*` search is smarter: it always expands the state with the smallest *cost so far + estimated cost to go*. If the estimate never overestimates, as with straight-line distance on a map, `A*` finds a cheapest path."
+						},
+						{
+							"t": "math",
+							"text": "f(n) = g(n) + h(n)",
+							"note": "g: cost so far.   h: estimated cost from n to the goal."
+						},
+						{
+							"t": "visual",
+							"v": "GraphSearch",
+							"props": {
+								"mode": "bfs"
+							},
+							"caption": "Blind BFS spreads out in every direction. `A*` would head toward the goal first, guided by h."
+						},
+						{
+							"t": "p",
+							"text": "Games add an opponent. **Minimax** looks ahead in the game tree assuming each side picks its best move; chess programs like Deep Blue combined deep minimax search with pruning and a hand-tuned score for positions."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In A* search, what does h(n) estimate?",
+							"choices": [
+								"The cost already paid",
+								"The remaining cost to the goal",
+								"The number of nodes",
+								"The time used"
+							],
+							"answer": 1,
+							"why": "h is the heuristic guess of the cost still to come."
+						},
+						{
+							"q": "A* search is guaranteed to find a cheapest path when h…",
+							"choices": [
+								"never overestimates the true remaining cost",
+								"always overestimates",
+								"is random",
+								"counts the nodes visited"
+							],
+							"answer": 0,
+							"why": "An optimistic estimate never hides a better path."
+						},
+						{
+							"q": "Minimax assumes the opponent…",
+							"choices": [
+								"moves randomly",
+								"plays its best move",
+								"always passes",
+								"copies your moves"
+							],
+							"answer": 1,
+							"why": "Planning against the strongest reply guards against the worst case."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "ml-basics",
+			"title": "Machine learning basics",
+			"track": "ai",
+			"summary": "Learning patterns from examples, and checking they hold on new data.",
+			"lessons": [
+				{
+					"id": "learning-from-data",
+					"title": "Training, testing and overfitting",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In **supervised learning**, a model sees examples with answers (photos labelled cat or dog, houses with prices) and adjusts its internal numbers, its **parameters**, until it predicts the answers well."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"features",
+									"the inputs, e.g. a house's size and location"
+								],
+								[
+									"label",
+									"the answer to predict, e.g. its price"
+								],
+								[
+									"training set",
+									"examples the model learns from"
+								],
+								[
+									"test set",
+									"held-back examples, used only to measure how well it learned"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "The goal is to do well on *new* data. A model that is too flexible can memorise the training examples, noise included, and then predict new points badly. This is **overfitting**."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									5
+								],
+								"y": [
+									-1,
+									6.5
+								],
+								"xLabel": "input",
+								"yLabel": "output",
+								"points": [
+									{
+										"x": 0,
+										"y": 0.5
+									},
+									{
+										"x": 1,
+										"y": 0.8
+									},
+									{
+										"x": 2,
+										"y": 2.6
+									},
+									{
+										"x": 3,
+										"y": 2.7
+									},
+									{
+										"x": 4,
+										"y": 4.6
+									},
+									{
+										"x": 5,
+										"y": 4.9
+									}
+								],
+								"fns": [
+									{
+										"expr": "0.5 - 5.911667*x + 11.0875*x^2 - 6.175*x^3 + 1.4125*x^4 - 0.113333*x^5",
+										"label": "degree-5 curve: hits every point"
+									},
+									{
+										"expr": "0.957143*x + 0.290476",
+										"label": "best straight line"
+									}
+								]
+							},
+							"caption": "The wiggly curve has zero training error but dips below zero between x = 0 and 1, where the data never goes. The line misses each point a little and is the better bet for new data."
+						},
+						{
+							"t": "note",
+							"text": "Always measure on data the model never trained on. A big gap between training and test accuracy is the signature of overfitting."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Why keep a separate test set?",
+							"choices": [
+								"To train faster",
+								"To measure performance on data the model has not seen",
+								"To store the labels",
+								"To make the model bigger"
+							],
+							"answer": 1,
+							"why": "Training accuracy alone cannot reveal memorising."
+						},
+						{
+							"q": "A model scores 99% on training data and 60% on test data. What is the likely problem?",
+							"choices": [
+								"Underfitting",
+								"Overfitting",
+								"Nothing: it is a great model",
+								"Too much test data"
+							],
+							"answer": 1,
+							"why": "It learned the training set's quirks instead of the general pattern."
+						},
+						{
+							"q": "What are a model's parameters?",
+							"choices": [
+								"The training examples",
+								"The internal numbers adjusted during training",
+								"The test results",
+								"The labels"
+							],
+							"answer": 1,
+							"why": "Training is the search for good parameter values."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "regression",
+			"title": "Regression and gradient descent",
+			"track": "ai",
+			"summary": "Fit a line, then learn any model by walking downhill on the error.",
+			"lessons": [
+				{
+					"id": "gradient-descent",
+					"title": "Linear regression and gradient descent",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Linear regression** predicts a number with a straight line, y = w·x + b. Training means choosing the weight w and bias b that make the **loss**, the mean squared error between predictions and true answers, as small as possible."
+						},
+						{
+							"t": "visual",
+							"v": "ScatterFit",
+							"props": {
+								"slope": 1.5,
+								"intercept": 2,
+								"noise": 2,
+								"n": 20
+							},
+							"caption": "Drag the slope and intercept to shrink the residuals, then show the least-squares line and compare."
+						},
+						{
+							"t": "p",
+							"text": "For bigger models there is no neat formula, so we use **gradient descent**: find which way the loss slopes and take a small step downhill. Repeat until the steps stop helping."
+						},
+						{
+							"t": "math",
+							"text": "w ← w − η · ∂L/∂w",
+							"note": "η (eta) is the learning rate: the step size."
+						},
+						{
+							"t": "visual",
+							"v": "GradientDescent",
+							"props": {
+								"expr": "x^2",
+								"x": [
+									-3,
+									3
+								],
+								"y": [
+									-1,
+									10
+								],
+								"start": 2.5,
+								"rate": 0.1
+							},
+							"caption": "Raise the learning rate: small steps crawl, larger ones zig-zag across the valley, and too large overshoots and diverges."
+						},
+						{
+							"t": "visual",
+							"v": "GradientDescent",
+							"props": {
+								"expr": "x^4 - 3*x^2 + x",
+								"x": [
+									-2.2,
+									2.2
+								],
+								"y": [
+									-5,
+									12
+								],
+								"start": 1.5,
+								"rate": 0.02
+							},
+							"caption": "This loss has two valleys. From x = 1.5 descent settles in the shallower right valley; start at −1.5 to reach the deeper one."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does gradient descent do at each step?",
+							"choices": [
+								"Picks random parameters",
+								"Moves the parameters a small step in the direction that lowers the loss",
+								"Adds more training data",
+								"Doubles the learning rate"
+							],
+							"answer": 1,
+							"why": "The negative gradient points downhill."
+						},
+						{
+							"q": "What happens if the learning rate is far too large?",
+							"choices": [
+								"Training is slow but sure",
+								"Steps overshoot and the loss can blow up",
+								"Nothing changes",
+								"The model memorises the data"
+							],
+							"answer": 1,
+							"why": "Each step jumps past the minimum to a higher point."
+						},
+						{
+							"q": "What is the usual loss for linear regression?",
+							"choices": [
+								"Mean squared error",
+								"The number of points",
+								"The slope",
+								"The learning rate"
+							],
+							"answer": 0,
+							"why": "Squaring makes every error count as positive and punishes big misses most."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "neural-networks",
+			"title": "Neural networks",
+			"track": "ai",
+			"summary": "From one artificial neuron to deep networks trained by backpropagation.",
+			"lessons": [
+				{
+					"id": "perceptron",
+					"title": "The perceptron",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "An artificial **neuron** multiplies each input by a weight, adds them up with a bias, and passes the total through an **activation** function. The simplest, the **perceptron**, outputs 1 if the total is above zero and 0 otherwise."
+						},
+						{
+							"t": "math",
+							"text": "output = 1 if w₁x₁ + w₂x₂ + b > 0, else 0"
+						},
+						{
+							"t": "p",
+							"text": "Its decision boundary is the straight line w₁x₁ + w₂x₂ + b = 0. The **perceptron learning rule** nudges the weights toward each misclassified point. If some line separates the classes, it is guaranteed to find one."
+						},
+						{
+							"t": "visual",
+							"v": "Perceptron",
+							"props": {
+								"separable": true
+							},
+							"caption": "Drag the weights and bias to move the line, then press Train and watch the rule fix mistakes one at a time."
+						},
+						{
+							"t": "visual",
+							"v": "Perceptron",
+							"props": {
+								"separable": false
+							},
+							"caption": "Here no straight line separates the classes, so training never settles. Solving this needs more layers."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What shape is a perceptron's decision boundary in 2-D?",
+							"choices": [
+								"A circle",
+								"A straight line",
+								"Any curve",
+								"A single point"
+							],
+							"answer": 1,
+							"why": "w₁x₁ + w₂x₂ + b = 0 is the equation of a line."
+						},
+						{
+							"q": "Which function can a single perceptron NOT learn?",
+							"choices": [
+								"AND",
+								"OR",
+								"XOR",
+								"NOT"
+							],
+							"answer": 2,
+							"why": "XOR's true cases sit on opposite corners, and no line separates them."
+						},
+						{
+							"q": "The perceptron learning rule is guaranteed to finish when…",
+							"choices": [
+								"the data is linearly separable",
+								"the learning rate is 1",
+								"there are three inputs",
+								"the data is sorted"
+							],
+							"answer": 0,
+							"why": "The perceptron convergence theorem promises this."
+						}
+					]
+				},
+				{
+					"id": "deep-networks",
+					"title": "Deep networks and backpropagation",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Stack neurons in **layers**, each layer's outputs feeding the next. With nonlinear activations, even one hidden layer can approximate almost any function given enough neurons, and more layers let a network build complex features from simple ones."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-5,
+									5
+								],
+								"y": [
+									-1.5,
+									5
+								],
+								"xLabel": "total input",
+								"yLabel": "output",
+								"fns": [
+									{
+										"expr": "max(0, x)",
+										"label": "ReLU"
+									},
+									{
+										"expr": "1/(1 + exp(-x))",
+										"label": "sigmoid"
+									},
+									{
+										"expr": "tanh(x)",
+										"label": "tanh"
+									}
+								]
+							},
+							"caption": "Three common activations. Without a bend like these, any stack of layers would collapse into one linear model."
+						},
+						{
+							"t": "p",
+							"text": "**Backpropagation** trains every weight with gradient descent. A forward pass computes the output and the loss; a backward pass uses the chain rule to work out, layer by layer from the end, how much each weight contributed to the error."
+						},
+						{
+							"t": "p",
+							"text": "**Deep learning** means networks with many layers trained on lots of data, usually on GPUs. **Convolutional networks** (CNNs) for images slide small learned filters across the picture: early layers detect edges, later ones textures, parts and whole objects."
+						},
+						{
+							"t": "note",
+							"text": "Nobody writes rules into a network: what it knows lives in millions or billions of learned weights, which is also why its decisions are hard to explain."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does backpropagation compute?",
+							"choices": [
+								"The training data",
+								"How much each weight affects the loss (its gradient)",
+								"The network's layout",
+								"The test accuracy"
+							],
+							"answer": 1,
+							"why": "Those gradients tell gradient descent which way to move each weight."
+						},
+						{
+							"q": "Why do networks need nonlinear activations?",
+							"choices": [
+								"To run faster",
+								"Without them, stacked layers equal a single linear model",
+								"To save memory",
+								"To keep outputs positive"
+							],
+							"answer": 1,
+							"why": "A chain of linear maps is still one linear map."
+						},
+						{
+							"q": "What do the early layers of an image CNN typically detect?",
+							"choices": [
+								"Whole objects",
+								"Simple features such as edges",
+								"Text labels",
+								"The file size"
+							],
+							"answer": 1,
+							"why": "Complex features are built later from these simple ones."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "language-models",
+			"title": "Language models",
+			"track": "ai",
+			"summary": "Tokens, attention and predicting the next word.",
+			"lessons": [
+				{
+					"id": "next-token",
+					"title": "Tokens and next-token prediction",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **language model** reads text as **tokens**: words or pieces of words, each turned into a number. *unbelievable* might split into `un`, `believ` and `able`."
+						},
+						{
+							"t": "p",
+							"text": "It is trained on huge amounts of text to do one thing: given the tokens so far, give a probability for every possible next token. To write, it picks a token, appends it and repeats."
+						},
+						{
+							"t": "p",
+							"text": "The model outputs a score, a **logit**, for each token, and **softmax** turns the scores into probabilities that add up to 1. A **temperature** T sharpens or flattens them before a token is picked."
+						},
+						{
+							"t": "math",
+							"text": "p(i) = e^(zᵢ/T) ÷ ∑ⱼ e^(zⱼ/T)"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "a",
+										"label": "score for \"cat\"",
+										"min": -5,
+										"max": 5,
+										"step": 0.1,
+										"value": 2
+									},
+									{
+										"name": "b",
+										"label": "score for \"dog\"",
+										"min": -5,
+										"max": 5,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "c",
+										"label": "score for \"car\"",
+										"min": -5,
+										"max": 5,
+										"step": 0.1,
+										"value": -1
+									},
+									{
+										"name": "T",
+										"label": "temperature",
+										"min": 0.1,
+										"max": 3,
+										"step": 0.1,
+										"value": 1
+									}
+								],
+								"outputs": [
+									{
+										"label": "p(\"cat\")",
+										"expr": "exp(a/T)/(exp(a/T) + exp(b/T) + exp(c/T))",
+										"digits": 3,
+										"max": 1
+									},
+									{
+										"label": "p(\"dog\")",
+										"expr": "exp(b/T)/(exp(a/T) + exp(b/T) + exp(c/T))",
+										"digits": 3,
+										"max": 1
+									},
+									{
+										"label": "p(\"car\")",
+										"expr": "exp(c/T)/(exp(a/T) + exp(b/T) + exp(c/T))",
+										"digits": 3,
+										"max": 1
+									}
+								],
+								"note": "Next word after \"The ___ sat on the mat.\""
+							},
+							"caption": "Lower the temperature to 0.1: nearly all probability goes to the top token. Raise it to 3: the choices even out."
+						},
+						{
+							"t": "note",
+							"text": "Predicting the next token well across varied text forces a model to pick up grammar, facts and patterns of reasoning. It also means it can produce fluent text that is wrong."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is a language model trained to do?",
+							"choices": [
+								"Look answers up in a database",
+								"Predict the next token from the ones before",
+								"Only translate",
+								"Count words"
+							],
+							"answer": 1,
+							"why": "Everything else it does is built on next-token prediction."
+						},
+						{
+							"q": "What does lowering the temperature do?",
+							"choices": [
+								"Makes choices more random",
+								"Concentrates probability on the highest-scoring tokens",
+								"Shortens the text",
+								"Removes tokens from the vocabulary"
+							],
+							"answer": 1,
+							"why": "Dividing by a small T stretches the gaps between scores."
+						},
+						{
+							"q": "Softmax outputs always…",
+							"choices": [
+								"add up to 1",
+								"equal the logits",
+								"are whole numbers",
+								"are negative"
+							],
+							"answer": 0,
+							"why": "They form a probability distribution over tokens."
+						}
+					]
+				},
+				{
+					"id": "transformers",
+					"title": "Transformers and attention",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Meaning depends on context: *bank* differs in *river bank* and *bank loan*. **Attention** lets each token gather information from the other tokens that matter to it."
+						},
+						{
+							"t": "p",
+							"text": "Each token is a list of numbers, a **vector**. For attention, each token forms a **query** (what am I looking for?), a **key** (what do I contain?) and a **value** (what do I pass on?). The dot product of one token's query with another's key scores how relevant that token is; softmax turns the scores into weights, and the token takes the weighted mix of the values."
+						},
+						{
+							"t": "visual",
+							"v": "VectorAdd",
+							"props": {
+								"mode": "dot",
+								"a": [
+									4,
+									30
+								],
+								"b": [
+									3,
+									60
+								]
+							},
+							"caption": "Treat the vectors as a query and a key: the dot product is large when they point the same way and zero at right angles. Turn one and watch the score."
+						},
+						{
+							"t": "p",
+							"text": "A **transformer** stacks many layers of attention, each followed by a small neural network. In a language model each token attends only to earlier tokens, so training can score the prediction at every position of a text at once."
+						},
+						{
+							"t": "note",
+							"text": "Chat models are large transformers, further trained with human feedback to follow instructions. They have no built-in fact checker, and their knowledge stops at their training data unless tools such as search give them more."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does attention let a token do?",
+							"choices": [
+								"Skip the rest of the text",
+								"Weigh and gather information from other relevant tokens",
+								"Delete other tokens",
+								"Check spelling"
+							],
+							"answer": 1,
+							"why": "Each token's new vector is a relevance-weighted mix of the others."
+						},
+						{
+							"q": "In attention, how is one token's relevance to another scored?",
+							"choices": [
+								"By the dot product of query and key",
+								"By word length",
+								"By alphabetical order",
+								"By a random number"
+							],
+							"answer": 0,
+							"why": "Similar directions give a large dot product."
+						},
+						{
+							"q": "Why can a transformer language model train on every position of a text at once?",
+							"choices": [
+								"It reads only one word",
+								"Each token attends only to earlier tokens, so all next-token predictions can be scored in parallel",
+								"It ignores word order",
+								"It has no weights"
+							],
+							"answer": 1,
+							"why": "Masking the future keeps each prediction honest while computing them together."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "ai-limits-ethics",
+			"title": "Limits and ethics",
+			"track": "ai",
+			"summary": "Where AI goes wrong and how to use it responsibly.",
+			"lessons": [
+				{
+					"id": "limits-ethics",
+					"title": "Limits, risks and good practice",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "AI systems learn from data, so they inherit its gaps and biases. They can also be confidently wrong: a language model may **hallucinate**, producing a fluent answer, quote or citation that is false."
+						},
+						{
+							"t": "list",
+							"items": [
+								"**Bias**: a hiring model trained on past decisions can repeat past unfairness.",
+								"**Brittleness**: small changes to an input can flip a prediction.",
+								"**Privacy**: training data can contain personal information.",
+								"**Misuse**: deepfakes, spam and scams at scale.",
+								"**Opacity**: it is hard to explain why a network decided something."
+							]
+						},
+						{
+							"t": "p",
+							"text": "Headline accuracy can mislead. A detector that is right 99% of the time, used on something rare, can still raise mostly false alarms."
+						},
+						{
+							"t": "visual",
+							"v": "BayesBox",
+							"props": {
+								"prevalence": 0.01,
+								"sensitivity": 0.99,
+								"falsePositive": 0.01
+							},
+							"caption": "1 in 100 cases are real and the detector is 99% right both ways, yet only half its alarms are real. Lower the base rate and watch it get worse."
+						},
+						{
+							"t": "note",
+							"text": "Good practice: test on data like the real use, keep a person in charge of high-stakes decisions, check claims against sources, and say when content is AI-generated."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is a hallucination in a language model?",
+							"choices": [
+								"A slow answer",
+								"Fluent output that is false or made up",
+								"A refusal to answer",
+								"A crash"
+							],
+							"answer": 1,
+							"why": "The model produces likely-sounding text, not checked facts."
+						},
+						{
+							"q": "A 99%-accurate detector for a 1-in-1,000 event raises an alarm. The alarm is…",
+							"choices": [
+								"almost certainly real",
+								"more likely false than real",
+								"exactly 99% likely to be real",
+								"impossible to judge"
+							],
+							"answer": 1,
+							"why": "About 10 false alarms come for every real one, so roughly 9% of alarms are real."
+						},
+						{
+							"q": "Why can a model trained on past hiring decisions be unfair?",
+							"choices": [
+								"Computers dislike people",
+								"It learns and repeats patterns in the past data, including bias",
+								"It has too few parameters",
+								"It runs too slowly"
+							],
+							"answer": 1,
+							"why": "A model copies whatever its data rewards."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "why-cryptography",
+			"title": "Why cryptography",
+			"track": "crypto",
+			"summary": "Keeping messages secret, unaltered and authentic.",
+			"lessons": [
+				{
+					"id": "crypto-goals",
+					"title": "Goals and history",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Cryptography** protects information from people who should not read or change it. It is behind every padlocked web page, messaging app and card payment."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"confidentiality",
+									"only the intended people can read it (encryption)"
+								],
+								[
+									"integrity",
+									"any change is detected (hashes, MACs)"
+								],
+								[
+									"authenticity",
+									"you know who sent it (signatures)"
+								],
+								[
+									"plaintext / ciphertext",
+									"the message before and after encryption"
+								],
+								[
+									"key",
+									"the secret value that controls the encryption"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "**Kerckhoffs's principle**: assume the attacker knows your method; only the key should be secret. Good ciphers are public and heavily studied."
+						},
+						{
+							"t": "visual",
+							"v": "Timeline",
+							"props": {
+								"title": "Codes made and broken",
+								"events": [
+									{
+										"year": -50,
+										"label": "Caesar cipher",
+										"detail": "Julius Caesar is reported to have shifted each letter three places to hide his messages."
+									},
+									{
+										"year": 850,
+										"label": "Frequency analysis",
+										"detail": "The scholar al-Kindi describes breaking substitution ciphers by counting letters."
+									},
+									{
+										"year": 1553,
+										"label": "Keyword cipher",
+										"detail": "Giovan Battista Bellaso publishes the keyword cipher later credited to Vigenère."
+									},
+									{
+										"year": 1863,
+										"label": "Vigenère broken",
+										"detail": "Friedrich Kasiski publishes a general method to find the key length and break it."
+									},
+									{
+										"year": 1917,
+										"label": "XOR cipher",
+										"detail": "Gilbert Vernam's teleprinter cipher combines each bit with a key bit. With a truly random, never-reused key, this is the one-time pad."
+									},
+									{
+										"year": 1932,
+										"label": "Enigma broken",
+										"detail": "Marian Rejewski breaks the German Enigma machine; the work continues at Bletchley Park in the Second World War."
+									},
+									{
+										"year": 1949,
+										"label": "Perfect secrecy",
+										"detail": "Claude Shannon proves the one-time pad unbreakable and lays the mathematical foundations of cryptography."
+									},
+									{
+										"year": 1976,
+										"label": "Public-key idea",
+										"detail": "Whitfield Diffie and Martin Hellman show how two strangers can agree a secret key in public."
+									},
+									{
+										"year": 1977,
+										"label": "RSA",
+										"detail": "Rivest, Shamir and Adleman create a public-key system for encryption and signatures."
+									},
+									{
+										"year": 2001,
+										"label": "AES",
+										"detail": "The US adopts the Rijndael cipher as the Advanced Encryption Standard."
+									},
+									{
+										"year": 2018,
+										"label": "TLS 1.3",
+										"detail": "A faster, simpler version of the protocol behind HTTPS is published."
+									}
+								]
+							},
+							"caption": "Click through 2,000 years of codes made and broken."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which goal does a digital signature mainly provide?",
+							"choices": [
+								"Confidentiality",
+								"Authenticity",
+								"Speed",
+								"Compression"
+							],
+							"answer": 1,
+							"why": "A signature shows who produced the message (and that it was not changed)."
+						},
+						{
+							"q": "Kerckhoffs's principle says a system should stay secure even if…",
+							"choices": [
+								"the key is published",
+								"the attacker knows the method",
+								"the message is short",
+								"nobody uses it"
+							],
+							"answer": 1,
+							"why": "Security should rest on the key alone."
+						},
+						{
+							"q": "What is ciphertext?",
+							"choices": [
+								"The original message",
+								"The encrypted message",
+								"The key",
+								"A hash"
+							],
+							"answer": 1,
+							"why": "Plaintext goes in, ciphertext comes out."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "classical-ciphers",
+			"title": "Classical ciphers",
+			"track": "crypto",
+			"summary": "Shift and keyword ciphers, and how letter counts break them.",
+			"lessons": [
+				{
+					"id": "caesar-vigenere",
+					"title": "Caesar, Vigenère and frequency analysis",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **Caesar cipher** shifts every letter by the same amount. With shift 3, A → D, B → E, …, Z → C, so ATTACK AT DAWN becomes DWWDFN DW GDZQ. There are only 25 useful shifts, so an attacker can just try them all."
+						},
+						{
+							"t": "visual",
+							"v": "Cipher",
+							"props": {
+								"mode": "caesar",
+								"text": "ATTACK AT DAWN",
+								"shift": 3
+							},
+							"caption": "Change the shift and the text. The frequency bars only slide sideways: the most common letter stays the most common."
+						},
+						{
+							"t": "p",
+							"text": "That is the key to **frequency analysis**: in English, E, T and A are the most common letters, so the most common ciphertext letter is probably one of them. Any cipher that always turns a letter into the same letter falls to it."
+						},
+						{
+							"t": "p",
+							"text": "The **Vigenère cipher** uses a keyword to vary the shift letter by letter. With key KEY the shifts are 10, 4, 24, 10, 4, 24, … (A = 0), so the same letter encrypts differently in different places, and the bars flatten."
+						},
+						{
+							"t": "visual",
+							"v": "Cipher",
+							"props": {
+								"mode": "vigenere",
+								"text": "ATTACK AT DAWN",
+								"key": "KEY"
+							},
+							"caption": "Compare the bars with the Caesar ones: flatter. Make the key longer and they flatten further."
+						},
+						{
+							"t": "note",
+							"text": "Vigenère still breaks: find the key length (Kasiski, 1863), then each position in the key is a simple Caesar cipher open to frequency analysis."
+						}
+					],
+					"quiz": [
+						{
+							"q": "How many useful keys does a Caesar cipher on 26 letters have?",
+							"choices": [
+								"1",
+								"25",
+								"26!",
+								"2⁵⁶"
+							],
+							"answer": 1,
+							"why": "Shifts 1 to 25; a shift of 0 or 26 changes nothing."
+						},
+						{
+							"q": "Why does frequency analysis break the Caesar cipher?",
+							"choices": [
+								"Letters keep their frequencies, only moved to other letters",
+								"The key is printed in the message",
+								"It uses binary",
+								"Messages are always short"
+							],
+							"answer": 0,
+							"why": "The most common ciphertext letter is probably E, T or A shifted."
+						},
+						{
+							"q": "What does a Vigenère key of length 3 mean for an attacker?",
+							"choices": [
+								"The cipher is unbreakable",
+								"Every third letter uses the same shift, so each set is a Caesar cipher",
+								"The message must have three words",
+								"The message must be 3 letters long"
+							],
+							"answer": 1,
+							"why": "Split the text into 3 groups and break each one by frequency."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "xor-one-time-pad",
+			"title": "XOR and the one-time pad",
+			"track": "crypto",
+			"summary": "The one cipher proven unbreakable, and its catch.",
+			"lessons": [
+				{
+					"id": "xor-otp",
+					"title": "XOR and the one-time pad",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Computers encrypt bits, and the basic tool is **XOR** (⊕): 1 when two bits differ. XOR with a key bit of 1 flips the message bit; a key bit of 0 leaves it. XOR with the same key again undoes it."
+						},
+						{
+							"t": "math",
+							"text": "(m ⊕ k) ⊕ k = m"
+						},
+						{
+							"t": "visual",
+							"v": "LogicGates",
+							"props": {
+								"gate": "XOR"
+							},
+							"caption": "Treat one input as the key bit. XOR a message bit with it, then XOR the result with the key bit again: the message bit comes back."
+						},
+						{
+							"t": "math",
+							"text": "1011 ⊕ 0110 = 1101,   1101 ⊕ 0110 = 1011",
+							"note": "message ⊕ key = ciphertext; ciphertext ⊕ key = message"
+						},
+						{
+							"t": "p",
+							"text": "The **one-time pad** XORs the message with a truly random key as long as the message. Shannon proved that the ciphertext then reveals nothing: every message of that length is equally likely."
+						},
+						{
+							"t": "note",
+							"text": "The catch: the key must be truly random, as long as the message, kept secret and never reused. Reuse it and c₁ ⊕ c₂ = m₁ ⊕ m₂, which leaks a lot. Practical ciphers instead stretch a short key."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is 1 ⊕ 1?",
+							"choices": [
+								"0",
+								"1",
+								"2",
+								"10"
+							],
+							"answer": 0,
+							"why": "XOR is 0 when the bits are the same."
+						},
+						{
+							"q": "Why is the one-time pad rarely used?",
+							"choices": [
+								"It is easy to break",
+								"The key must be as long as the message and never reused",
+								"XOR is slow",
+								"It only works on text"
+							],
+							"answer": 1,
+							"why": "Sharing that much secret key safely is the hard part."
+						},
+						{
+							"q": "Two messages were encrypted with the same pad. What does c₁ ⊕ c₂ give an attacker?",
+							"choices": [
+								"Nothing",
+								"m₁ ⊕ m₂, which leaks information about both",
+								"The key directly",
+								"Only the key length"
+							],
+							"answer": 1,
+							"why": "The key cancels out: (m₁ ⊕ k) ⊕ (m₂ ⊕ k) = m₁ ⊕ m₂."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "modular-arithmetic",
+			"title": "Modular arithmetic",
+			"track": "crypto",
+			"summary": "Clock arithmetic, the maths under public-key cryptography.",
+			"lessons": [
+				{
+					"id": "modular-arithmetic",
+					"title": "Clock arithmetic and one-way functions",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Modular arithmetic** wraps around like a clock. a mod n is the remainder after dividing a by n: 14 mod 12 = 2, which is why 14:00 is 2 o'clock."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									24
+								],
+								"y": [
+									0,
+									12
+								],
+								"xLabel": "x",
+								"yLabel": "x mod n",
+								"fns": [
+									{
+										"expr": "mod(x, n)",
+										"label": "x mod n"
+									}
+								],
+								"params": [
+									{
+										"name": "n",
+										"label": "modulus n",
+										"min": 2,
+										"max": 12,
+										"step": 1,
+										"value": 12
+									}
+								]
+							},
+							"caption": "Slide n: the line climbs toward n, drops back to 0, and repeats."
+						},
+						{
+							"t": "p",
+							"text": "Powers mod n are easy to compute even for huge numbers, by squaring and reducing as you go. But going backwards, finding x from gˣ mod p (the **discrete logarithm**), is believed to be very hard when p is large. Likewise, multiplying two big primes is easy, but **factoring** the product is hard."
+						},
+						{
+							"t": "math",
+							"text": "3⁴ mod 7 = 81 mod 7 = 4"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "a",
+										"label": "a",
+										"min": 0,
+										"max": 30,
+										"step": 1,
+										"value": 3
+									},
+									{
+										"name": "b",
+										"label": "exponent b",
+										"min": 1,
+										"max": 10,
+										"step": 1,
+										"value": 4
+									},
+									{
+										"name": "n",
+										"label": "modulus n",
+										"min": 2,
+										"max": 26,
+										"step": 1,
+										"value": 7
+									}
+								],
+								"outputs": [
+									{
+										"label": "a mod n",
+										"expr": "mod(a, n)"
+									},
+									{
+										"label": "aᵇ mod n",
+										"expr": "mod(a^b, n)"
+									}
+								]
+							},
+							"caption": "With a = 3 and n = 7, step b from 1 to 6: the results 3, 2, 6, 4, 5, 1 jump around with no obvious pattern."
+						},
+						{
+							"t": "note",
+							"text": "These one-way functions, easy forward and hard backward, are what Diffie–Hellman and RSA are built on."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is 17 mod 5?",
+							"choices": [
+								"2",
+								"3",
+								"12",
+								"5"
+							],
+							"answer": 0,
+							"why": "17 = 3 × 5 + 2."
+						},
+						{
+							"q": "What is 2⁵ mod 7?",
+							"choices": [
+								"4",
+								"32",
+								"5",
+								"1"
+							],
+							"answer": 0,
+							"why": "32 = 4 × 7 + 4."
+						},
+						{
+							"q": "Why are modular powers useful in cryptography?",
+							"choices": [
+								"They are hard to compute",
+								"They are easy to compute but hard to reverse",
+								"They make every number prime",
+								"They need no key"
+							],
+							"answer": 1,
+							"why": "A one-way function lets the right person do easily what an attacker cannot undo."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "hashing",
+			"title": "Hashing and passwords",
+			"track": "crypto",
+			"summary": "Fingerprints for data, and how to store passwords safely.",
+			"lessons": [
+				{
+					"id": "hashing-passwords",
+					"title": "Hash functions and password storage",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **cryptographic hash function**, such as SHA-256, turns any input into a fixed-size fingerprint (256 bits for SHA-256). The same input always gives the same hash, and a tiny change gives a completely different one."
+						},
+						{
+							"t": "visual",
+							"v": "HashViz",
+							"props": {
+								"text": "hello"
+							},
+							"caption": "Change one letter and about half the bits flip: the avalanche effect. This demo uses FNV-1a, a fast 32-bit hash that is not secure; real security needs SHA-256 or similar."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"preimage resistance",
+									"given a hash, you cannot find an input that produces it"
+								],
+								[
+									"collision resistance",
+									"you cannot find two inputs with the same hash"
+								],
+								[
+									"uses",
+									"file checks, digital signatures, Git commit ids, password storage"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "Sites should never store your password. They store a hash of it combined with a random **salt**, so equal passwords get different hashes. At login they hash what you type the same way and compare."
+						},
+						{
+							"t": "note",
+							"text": "Use a deliberately slow password hash (bcrypt, scrypt or Argon2), not plain SHA-256: fast hashes let attackers test billions of guesses per second against a stolen database."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What happens to a good hash when one input character changes?",
+							"choices": [
+								"One bit changes",
+								"About half the bits change",
+								"Nothing",
+								"The hash gets longer"
+							],
+							"answer": 1,
+							"why": "That avalanche hides any link between similar inputs."
+						},
+						{
+							"q": "What is a salt for?",
+							"choices": [
+								"Making hashes shorter",
+								"Making equal passwords hash differently, defeating precomputed tables",
+								"Letting the site decrypt the password later",
+								"Speeding up login"
+							],
+							"answer": 1,
+							"why": "Each user's random salt forces an attacker to attack each hash separately."
+						},
+						{
+							"q": "Why is plain SHA-256 a poor choice for storing passwords?",
+							"choices": [
+								"It is too slow",
+								"It is so fast that guessing is cheap",
+								"It cannot hash text",
+								"It gives different results each time"
+							],
+							"answer": 1,
+							"why": "Slow, memory-hungry hashes make each guess expensive."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "symmetric-encryption",
+			"title": "Symmetric encryption",
+			"track": "crypto",
+			"summary": "One shared key to lock and unlock: block ciphers and AES.",
+			"lessons": [
+				{
+					"id": "aes",
+					"title": "Block ciphers and AES",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In **symmetric encryption** the same secret key encrypts and decrypts. It is fast and does the bulk of the work everywhere, from disk encryption to HTTPS."
+						},
+						{
+							"t": "p",
+							"text": "**AES**, the Advanced Encryption Standard, is a **block cipher**: it scrambles 128-bit blocks using a 128-, 192- or 256-bit key. Over 10 to 14 rounds it substitutes bytes, shuffles rows, mixes columns and XORs in round keys, until every output bit depends on every input bit."
+						},
+						{
+							"t": "p",
+							"text": "A block cipher needs a **mode** for long messages. Encrypting each block on its own (ECB) leaks patterns, because equal blocks give equal ciphertext. Modern systems use modes such as **GCM**, which also detects tampering."
+						},
+						{
+							"t": "p",
+							"text": "With no shortcut known, an attacker must try keys, and each extra key bit doubles the work."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "n",
+										"label": "key length",
+										"unit": "bits",
+										"min": 40,
+										"max": 256,
+										"step": 8,
+										"value": 128
+									},
+									{
+										"name": "s",
+										"label": "guesses per second (power of 10)",
+										"min": 6,
+										"max": 18,
+										"step": 1,
+										"value": 12
+									}
+								],
+								"outputs": [
+									{
+										"label": "years to try half the keys (power of 10)",
+										"expr": "(n - 1)*log10(2) - s - log10(31557600)",
+										"digits": 3
+									}
+								],
+								"note": "The universe is about 1.4 × 10¹⁰ years old."
+							},
+							"caption": "At 10¹² guesses a second, set the key to 56 bits (old DES): about −2.9, roughly 10 hours. Then try 128 bits: about 18.7, roughly 5 × 10¹⁸ years."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In symmetric encryption, the decryption key is…",
+							"choices": [
+								"the same secret key",
+								"a public key",
+								"the hash of the message",
+								"not needed"
+							],
+							"answer": 0,
+							"why": "Both sides share one secret key."
+						},
+						{
+							"q": "AES encrypts data in blocks of…",
+							"choices": [
+								"8 bits",
+								"64 bits",
+								"128 bits",
+								"1 megabyte"
+							],
+							"answer": 2,
+							"why": "AES always uses 128-bit blocks; only the key length varies."
+						},
+						{
+							"q": "Why is ECB mode a bad idea?",
+							"choices": [
+								"It is too slow",
+								"Identical plaintext blocks give identical ciphertext, revealing patterns",
+								"It needs a 512-bit key",
+								"It cannot be decrypted"
+							],
+							"answer": 1,
+							"why": "Repeated structure in the data shows through."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "public-key",
+			"title": "Public-key cryptography",
+			"track": "crypto",
+			"summary": "Agree a secret in public, and lock with a key anyone can have.",
+			"lessons": [
+				{
+					"id": "diffie-hellman",
+					"title": "Diffie–Hellman key exchange",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Symmetric encryption needs a shared key, but how can two strangers agree one when anyone can listen? **Diffie–Hellman** does it with modular powers."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Public: a prime p and a base g.",
+								"Alice picks a secret a and sends A = gᵃ mod p.",
+								"Bob picks a secret b and sends B = gᵇ mod p.",
+								"Alice computes Bᵃ mod p and Bob computes Aᵇ mod p. Both equal gᵃᵇ mod p: their shared secret."
+							]
+						},
+						{
+							"t": "math",
+							"text": "p = 23, g = 5, a = 6, b = 15:   A = 8,   B = 19,   shared secret = 2"
+						},
+						{
+							"t": "visual",
+							"v": "DiffieHellman",
+							"props": {
+								"p": 23,
+								"g": 5
+							},
+							"caption": "Move Alice's and Bob's secrets. The public values change, yet both sides always land on the same shared secret."
+						},
+						{
+							"t": "note",
+							"text": "An eavesdropper sees p, g, A and B but would need a or b, a discrete logarithm. Real systems use primes of about 2,048 bits, or elliptic curves. Plain Diffie–Hellman does not prove *who* is on the other end; signatures fix that."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does Diffie–Hellman achieve?",
+							"choices": [
+								"Two parties agree a shared secret over a public channel",
+								"It signs documents",
+								"It compresses data",
+								"It hashes passwords"
+							],
+							"answer": 0,
+							"why": "Only public values travel, yet both sides get the same secret."
+						},
+						{
+							"q": "With p = 23 and g = 5, Alice's secret is a = 3. What does she send?",
+							"choices": [
+								"10",
+								"15",
+								"125",
+								"3"
+							],
+							"answer": 0,
+							"why": "5³ = 125, and 125 mod 23 = 10."
+						},
+						{
+							"q": "What stops an eavesdropper from computing the secret?",
+							"choices": [
+								"They cannot see A and B",
+								"Finding a from gᵃ mod p (a discrete log) is infeasible for large p",
+								"The prime p is secret",
+								"The messages are too short"
+							],
+							"answer": 1,
+							"why": "Everything sent is public; the hardness of the discrete log protects a and b."
+						}
+					]
+				},
+				{
+					"id": "rsa",
+					"title": "RSA",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**RSA** gives each person a key pair. The **public key** (n, e) can be shared with anyone and locks messages; only the matching **private key** d unlocks them."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"Pick two primes p and q, and compute n = p × q.",
+								"Compute φ(n) = (p − 1)(q − 1).",
+								"Choose e with no common factor with φ(n), then find d with e × d ≡ 1 (mod φ(n)).",
+								"Encrypt: c = mᵉ mod n.   Decrypt: m = cᵈ mod n."
+							]
+						},
+						{
+							"t": "math",
+							"text": "p = 61, q = 53:   n = 3233,   φ(n) = 3120,   e = 17,   d = 2753",
+							"note": "m = 65 encrypts to c = 2790, and 2790 decrypts back to 65."
+						},
+						{
+							"t": "visual",
+							"v": "RsaToy",
+							"props": {
+								"p": 61,
+								"q": 53,
+								"m": 65
+							},
+							"caption": "Encrypt 65, then decrypt the ciphertext to get 65 back. Try other small primes and any message smaller than n."
+						},
+						{
+							"t": "note",
+							"text": "Security rests on factoring: anyone who could split n into p and q could compute d. Real keys use n of 2,048 bits or more and add random padding (OAEP) instead of encrypting m directly."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In RSA, which key does someone use to encrypt a message to you?",
+							"choices": [
+								"Your private key",
+								"Your public key",
+								"A shared symmetric key",
+								"Their own private key"
+							],
+							"answer": 1,
+							"why": "Anyone can lock with your public key; only your private key unlocks."
+						},
+						{
+							"q": "With p = 5 and q = 11, what is n?",
+							"choices": [
+								"16",
+								"55",
+								"40",
+								"50"
+							],
+							"answer": 1,
+							"why": "n = 5 × 11 = 55."
+						},
+						{
+							"q": "Why would fast factoring break RSA?",
+							"choices": [
+								"It reveals p and q, from which d can be computed",
+								"It reveals the message length",
+								"It changes e",
+								"It would not; RSA does not depend on it"
+							],
+							"answer": 0,
+							"why": "With p and q you get φ(n), and then d from e."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "signatures-tls",
+			"title": "Signatures, certificates and TLS",
+			"track": "crypto",
+			"summary": "Proving who you are, and how HTTPS puts it all together.",
+			"lessons": [
+				{
+					"id": "signatures-certificates",
+					"title": "Signatures and certificates",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **digital signature** uses a key pair the other way round: sign with your private key, and anyone can check it with your public key. The signer hashes the message and signs the hash; change one bit of the message and the check fails."
+						},
+						{
+							"t": "list",
+							"items": [
+								"**Authenticity**: only the holder of the private key could have signed.",
+								"**Integrity**: any change breaks the signature.",
+								"**Non-repudiation**: the signer cannot easily deny signing."
+							]
+						},
+						{
+							"t": "p",
+							"text": "But how do you know a public key really belongs to example.com? A **certificate** says *this key belongs to this name*, and is signed by a **certificate authority** (CA). Browsers and operating systems ship with a list of CAs they trust."
+						},
+						{
+							"t": "visual",
+							"v": "ArgumentMap",
+							"props": {
+								"premises": [
+									"The certificate says public key K belongs to example.com.",
+									"The certificate is signed by a certificate authority.",
+									"My browser trusts that authority.",
+									"The server proved it holds the private key that matches K."
+								],
+								"conclusion": "I am talking to the real example.com.",
+								"form": "chain of trust",
+								"valid": true
+							},
+							"caption": "Click a premise to doubt it: a rogue CA, a stolen private key or a forged certificate each breaks the conclusion."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which key creates a digital signature?",
+							"choices": [
+								"The signer's private key",
+								"The signer's public key",
+								"The reader's public key",
+								"A shared symmetric key"
+							],
+							"answer": 0,
+							"why": "Only the signer has the private key; everyone can verify with the public one."
+						},
+						{
+							"q": "What does a certificate authority vouch for?",
+							"choices": [
+								"That a site is honest",
+								"That a public key belongs to a given name",
+								"That a message is encrypted",
+								"That a password is strong"
+							],
+							"answer": 1,
+							"why": "A certificate binds a name to a key, nothing more."
+						},
+						{
+							"q": "A signed message is altered in transit. What happens?",
+							"choices": [
+								"The signature check fails",
+								"It still verifies",
+								"It becomes encrypted",
+								"The CA is notified"
+							],
+							"answer": 0,
+							"why": "The altered message has a different hash, so the signature no longer matches."
+						}
+					]
+				},
+				{
+					"id": "tls-https",
+					"title": "TLS and HTTPS end to end",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**HTTPS** is HTTP sent inside **TLS**. TLS combines this whole branch: key exchange to agree a secret, a certificate and signature to prove the server's identity, fast symmetric encryption, and an integrity check on every record."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"**Client hello**: the browser lists the ciphers it supports and sends a Diffie–Hellman key share.",
+								"**Server hello**: the server picks a cipher and sends its own key share. Both now compute the same secret and derive symmetric keys from it.",
+								"The server sends its certificate and signs the handshake with its private key, proving it owns that certificate.",
+								"The browser checks the certificate chain and the signature.",
+								"Both sides send Finished messages. From here, HTTP requests and responses travel encrypted, for example with AES-GCM."
+							]
+						},
+						{
+							"t": "visual",
+							"v": "DiffieHellman",
+							"props": {
+								"p": 23,
+								"g": 5
+							},
+							"caption": "Step 2 in miniature: each key share is a public value like A and B, and both sides reach the same secret. TLS usually does this on an elliptic curve instead of mod p."
+						},
+						{
+							"t": "p",
+							"text": "The Diffie–Hellman keys are fresh for every connection, so someone who records traffic today and steals the server's private key later still cannot decrypt it. This is **forward secrecy**."
+						},
+						{
+							"t": "note",
+							"text": "The padlock means the connection is encrypted and the server holds a valid certificate for that name. It does not mean the site itself is trustworthy."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In TLS, what does the server's certificate and signature prove?",
+							"choices": [
+								"That the page is encrypted",
+								"That the server holds the key certified for the site's name",
+								"That the data is compressed",
+								"Which cipher to use"
+							],
+							"answer": 1,
+							"why": "Identity comes from the certificate plus proof of the matching private key."
+						},
+						{
+							"q": "Which kind of encryption carries the actual web traffic?",
+							"choices": [
+								"RSA on every packet",
+								"Symmetric encryption such as AES-GCM",
+								"No encryption",
+								"Hashing"
+							],
+							"answer": 1,
+							"why": "Public-key steps set up the keys; fast symmetric ciphers carry the data."
+						},
+						{
+							"q": "The browser shows a padlock. What does that guarantee?",
+							"choices": [
+								"The site is honest",
+								"The connection is encrypted to a server with a valid certificate for that name",
+								"The site has no bugs",
+								"Your password is strong"
+							],
+							"answer": 1,
+							"why": "It says nothing about the intentions of whoever runs the site."
+						}
+					]
+				}
+			]
+		}
+	]
+}

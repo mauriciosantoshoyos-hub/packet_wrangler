@@ -1,0 +1,5122 @@
+{
+	"id": "math",
+	"title": "Mathematics",
+	"icon": "∑",
+	"hue": 210,
+	"position": 2,
+	"summary": "From counting to differential equations, one picture at a time.",
+	"tracks": [
+		{
+			"id": "main",
+			"title": "Core path"
+		}
+	],
+	"units": [
+		{
+			"id": "numbers",
+			"title": "Numbers and operations",
+			"track": "main",
+			"stage": "Arithmetic",
+			"summary": "Place value and the four operations.",
+			"lessons": [
+				{
+					"id": "place-value",
+					"title": "Counting and place value",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "We write every number with ten digits, 0 to 9. A digit's **place** sets its worth: each place is worth ten times the place to its right."
+						},
+						{
+							"t": "math",
+							"text": "3,402 = 3×1000 + 4×100 + 0×10 + 2×1"
+						},
+						{
+							"t": "p",
+							"text": "The zero holds the tens place empty, so 3,402 is not 342."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "th",
+										"label": "thousands digit",
+										"min": 0,
+										"max": 9,
+										"step": 1,
+										"value": 3
+									},
+									{
+										"name": "h",
+										"label": "hundreds digit",
+										"min": 0,
+										"max": 9,
+										"step": 1,
+										"value": 4
+									},
+									{
+										"name": "te",
+										"label": "tens digit",
+										"min": 0,
+										"max": 9,
+										"step": 1,
+										"value": 0
+									},
+									{
+										"name": "o",
+										"label": "ones digit",
+										"min": 0,
+										"max": 9,
+										"step": 1,
+										"value": 2
+									}
+								],
+								"outputs": [
+									{
+										"label": "the number",
+										"expr": "th*1000 + h*100 + te*10 + o",
+										"digits": 4,
+										"max": 9999
+									}
+								]
+							},
+							"caption": "Slide each digit and watch the number change. One step of the thousands digit moves it a thousand times more than one step of the ones digit."
+						},
+						{
+							"t": "note",
+							"text": "**Rounding:** look at the digit just right of the place you round to. 5 or more rounds up. 3,462 to the nearest hundred is 3,500."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In 5,073, what is the 7 worth?",
+							"choices": [
+								"7",
+								"70",
+								"700",
+								"7,000"
+							],
+							"answer": 1,
+							"why": "The 7 is in the tens place, so it is worth 7 × 10 = 70."
+						},
+						{
+							"q": "Which number is 4 thousands, 0 hundreds, 6 tens and 1 one?",
+							"choices": [
+								"461",
+								"4,061",
+								"4,601",
+								"40,061"
+							],
+							"answer": 1,
+							"why": "The empty hundreds place needs a 0: 4,061."
+						},
+						{
+							"q": "What is 2,749 rounded to the nearest hundred?",
+							"choices": [
+								"2,700",
+								"2,750",
+								"2,800",
+								"3,000"
+							],
+							"answer": 0,
+							"why": "The tens digit is 4, less than 5, so it rounds down to 2,700."
+						}
+					]
+				},
+				{
+					"id": "four-operations",
+					"title": "The four operations",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Addition** combines amounts; **subtraction** finds the difference. **Multiplication** is repeated addition: 4 × 3 = 3 + 3 + 3 + 3 = 12. **Division** splits into equal groups and undoes multiplication: 12 ÷ 3 = 4."
+						},
+						{
+							"t": "visual",
+							"v": "NumberLine",
+							"props": {
+								"a": 4,
+								"b": 3,
+								"op": "×",
+								"range": [
+									-2,
+									16
+								]
+							},
+							"caption": "Multiplication as equal hops from zero: 4 × 3 lands on 12. Try other numbers."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"sum",
+									"the result of adding"
+								],
+								[
+									"difference",
+									"the result of subtracting"
+								],
+								[
+									"product",
+									"the result of multiplying"
+								],
+								[
+									"quotient",
+									"the result of dividing"
+								],
+								[
+									"remainder",
+									"what is left when a division doesn't come out even: 17 ÷ 5 = 3 remainder 2"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "Addition and multiplication work in any order (3 + 5 = 5 + 3, 3 × 5 = 5 × 3). Subtraction and division do not: 5 − 3 ≠ 3 − 5."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does 6 × 4 mean?",
+							"choices": [
+								"6 + 4",
+								"4 + 4 + 4 + 4 + 4 + 4",
+								"6 − 4",
+								"6 ÷ 4"
+							],
+							"answer": 1,
+							"why": "Six lots of 4 added together make 24."
+						},
+						{
+							"q": "23 ÷ 4 = ?",
+							"choices": [
+								"5 remainder 3",
+								"6 remainder 1",
+								"5 remainder 2",
+								"4 remainder 7"
+							],
+							"answer": 0,
+							"why": "5 × 4 = 20, and 23 − 20 = 3 is left over."
+						},
+						{
+							"q": "Which is true for any numbers a and b?",
+							"choices": [
+								"a − b = b − a",
+								"a ÷ b = b ÷ a",
+								"a × b = b × a",
+								"a − b = a + b"
+							],
+							"answer": 2,
+							"why": "Multiplication can be done in either order; subtraction and division cannot."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "negatives",
+			"title": "Negative numbers",
+			"track": "main",
+			"stage": "Arithmetic",
+			"summary": "Numbers below zero and the sign rules.",
+			"lessons": [
+				{
+					"id": "signed-numbers",
+					"title": "Adding, subtracting and multiplying signs",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Negative numbers sit left of zero: temperatures below freezing, debts, depths below sea level. On a number line, adding a positive moves right; adding a negative moves left."
+						},
+						{
+							"t": "visual",
+							"v": "NumberLine",
+							"props": {
+								"a": 3,
+								"b": -5,
+								"op": "+",
+								"range": [
+									-10,
+									10
+								]
+							},
+							"caption": "Start at 3 and add −5: hop 5 to the left, landing on −2. Change the numbers and the operation."
+						},
+						{
+							"t": "p",
+							"text": "Subtracting a negative is adding the positive: 2 − (−3) = 2 + 3 = 5. Taking away a debt leaves you better off."
+						},
+						{
+							"t": "math",
+							"text": "(+)×(+) = +    (−)×(−) = +    (+)×(−) = −",
+							"note": "The same sign rules hold for division."
+						},
+						{
+							"t": "p",
+							"text": "So −4 × 3 = −12, but −4 × −3 = 12."
+						}
+					],
+					"quiz": [
+						{
+							"q": "−7 + 4 = ?",
+							"choices": [
+								"−11",
+								"−3",
+								"3",
+								"11"
+							],
+							"answer": 1,
+							"why": "Start at −7 and move 4 to the right: −3."
+						},
+						{
+							"q": "5 − (−2) = ?",
+							"choices": [
+								"3",
+								"−3",
+								"7",
+								"−7"
+							],
+							"answer": 2,
+							"why": "Subtracting −2 is adding 2: 5 + 2 = 7."
+						},
+						{
+							"q": "(−6) × (−2) = ?",
+							"choices": [
+								"−12",
+								"12",
+								"−8",
+								"−3"
+							],
+							"answer": 1,
+							"why": "Two negatives multiply to a positive: 12."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "fractions",
+			"title": "Fractions, decimals and percentages",
+			"track": "main",
+			"stage": "Arithmetic",
+			"summary": "Parts of a whole, three ways of writing them.",
+			"lessons": [
+				{
+					"id": "fractions",
+					"title": "What a fraction is",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The fraction a/b means: cut a whole into b equal parts and take a of them. The bottom (**denominator**) sets the size of each part; the top (**numerator**) counts the parts."
+						},
+						{
+							"t": "p",
+							"text": "**Equivalent** fractions name the same amount: 1/2 = 2/4 = 3/6. Multiply or divide top and bottom by the same number. To add fractions, first rewrite them over a common denominator."
+						},
+						{
+							"t": "visual",
+							"v": "FractionBars",
+							"props": {
+								"a": 1,
+								"b": 2,
+								"c": 1,
+								"d": 3,
+								"op": "+"
+							},
+							"caption": "1/2 + 1/3: both become sixths (3/6 + 2/6), then combine to 5/6. Try other fractions."
+						},
+						{
+							"t": "math",
+							"text": "1/2 + 1/3 = 3/6 + 2/6 = 5/6"
+						},
+						{
+							"t": "note",
+							"text": "Never add the bottoms: 1/2 + 1/3 is not 2/5. Parts must be the same size before you count them."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which fraction equals 3/4?",
+							"choices": [
+								"6/8",
+								"3/8",
+								"4/3",
+								"6/4"
+							],
+							"answer": 0,
+							"why": "Multiply top and bottom by 2: 3/4 = 6/8."
+						},
+						{
+							"q": "1/4 + 1/2 = ?",
+							"choices": [
+								"2/6",
+								"3/4",
+								"1/6",
+								"2/4"
+							],
+							"answer": 1,
+							"why": "1/2 = 2/4, so 1/4 + 2/4 = 3/4."
+						},
+						{
+							"q": "Simplify 10/15.",
+							"choices": [
+								"1/5",
+								"2/3",
+								"5/3",
+								"10/5"
+							],
+							"answer": 1,
+							"why": "Divide top and bottom by 5: 2/3."
+						}
+					]
+				},
+				{
+					"id": "fraction-ops",
+					"title": "Multiplying and dividing fractions",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "To multiply fractions, multiply the tops and multiply the bottoms. \"Of\" means times: half of 2/3 is 1/2 × 2/3 = 2/6 = 1/3."
+						},
+						{
+							"t": "math",
+							"text": "a/b × c/d = (a·c)/(b·d)"
+						},
+						{
+							"t": "visual",
+							"v": "FractionBars",
+							"props": {
+								"a": 2,
+								"b": 3,
+								"c": 3,
+								"d": 4,
+								"op": "×"
+							},
+							"caption": "2/3 × 3/4 = 6/12 = 1/2. Switch to ÷ to see how many times one fraction fits into the other."
+						},
+						{
+							"t": "p",
+							"text": "To divide, flip the second fraction and multiply. 2/3 ÷ 1/6 = 2/3 × 6/1 = 12/3 = 4: four sixths fit in two thirds."
+						},
+						{
+							"t": "math",
+							"text": "a/b ÷ c/d = a/b × d/c"
+						}
+					],
+					"quiz": [
+						{
+							"q": "2/5 × 1/2 = ?",
+							"choices": [
+								"1/5",
+								"3/7",
+								"2/7",
+								"4/5"
+							],
+							"answer": 0,
+							"why": "(2×1)/(5×2) = 2/10 = 1/5."
+						},
+						{
+							"q": "3/4 ÷ 1/4 = ?",
+							"choices": [
+								"3/16",
+								"3",
+								"1/3",
+								"4/3"
+							],
+							"answer": 1,
+							"why": "3/4 × 4/1 = 12/4 = 3: three quarters hold three quarters."
+						},
+						{
+							"q": "What is 1/3 of 3/5?",
+							"choices": [
+								"1/5",
+								"4/8",
+								"9/5",
+								"1/15"
+							],
+							"answer": 0,
+							"why": "1/3 × 3/5 = 3/15 = 1/5."
+						}
+					]
+				},
+				{
+					"id": "decimals-percent",
+					"title": "Decimals and percentages",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Decimals carry place value past the point: tenths, hundredths, thousandths. 0.75 = 7/10 + 5/100 = 75/100 = 3/4."
+						},
+						{
+							"t": "p",
+							"text": "**Percent** means per hundred: 75% = 75/100 = 0.75. To take a percentage of an amount, multiply by the decimal: 20% of 60 = 0.2 × 60 = 12."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "p",
+										"label": "percent",
+										"unit": "%",
+										"min": 0,
+										"max": 100,
+										"step": 1,
+										"value": 20
+									},
+									{
+										"name": "amount",
+										"label": "amount",
+										"min": 0,
+										"max": 200,
+										"step": 5,
+										"value": 60
+									}
+								],
+								"outputs": [
+									{
+										"label": "as a decimal",
+										"expr": "p/100",
+										"digits": 3,
+										"max": 1
+									},
+									{
+										"label": "p% of the amount",
+										"expr": "p/100*amount",
+										"digits": 4,
+										"max": 200
+									},
+									{
+										"label": "amount after a p% rise",
+										"expr": "amount*(1 + p/100)",
+										"digits": 4,
+										"max": 400
+									}
+								]
+							},
+							"caption": "Set the percent and the amount; read the share and the raised total."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"fraction → decimal",
+									"divide top by bottom: 3/8 = 0.375"
+								],
+								[
+									"decimal → percent",
+									"multiply by 100: 0.375 = 37.5%"
+								],
+								[
+									"percent → fraction",
+									"put it over 100: 40% = 40/100 = 2/5"
+								]
+							]
+						},
+						{
+							"t": "note",
+							"text": "A 10% rise then a 10% fall does not get you back: 100 → 110 → 99."
+						}
+					],
+					"quiz": [
+						{
+							"q": "0.4 as a fraction in lowest terms is",
+							"choices": [
+								"4/100",
+								"2/5",
+								"1/4",
+								"4/5"
+							],
+							"answer": 1,
+							"why": "0.4 = 4/10 = 2/5."
+						},
+						{
+							"q": "What is 15% of 80?",
+							"choices": [
+								"8",
+								"12",
+								"15",
+								"65"
+							],
+							"answer": 1,
+							"why": "0.15 × 80 = 12."
+						},
+						{
+							"q": "A price of 50 rises by 20%. The new price is",
+							"choices": [
+								"52",
+								"60",
+								"70",
+								"40"
+							],
+							"answer": 1,
+							"why": "20% of 50 is 10, so 50 + 10 = 60."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "powers",
+			"title": "Powers, roots and order of operations",
+			"track": "main",
+			"stage": "Arithmetic",
+			"summary": "Repeated multiplication, its undoing, and which step goes first.",
+			"lessons": [
+				{
+					"id": "exponents-roots",
+					"title": "Exponents and roots",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "An exponent counts repeated multiplication: 2⁵ = 2·2·2·2·2 = 32. A square is exponent 2, a cube exponent 3."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"aᵐ · aⁿ = aᵐ⁺ⁿ",
+									"multiplying adds exponents: 2³ · 2² = 2⁵"
+								],
+								[
+									"aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+									"dividing subtracts them: 5⁶ ÷ 5⁴ = 5²"
+								],
+								[
+									"(aᵐ)ⁿ = aᵐⁿ",
+									"a power of a power multiplies them: (3²)³ = 3⁶"
+								],
+								[
+									"a⁰ = 1",
+									"for any a ≠ 0"
+								],
+								[
+									"a⁻ⁿ = 1/aⁿ",
+									"a negative exponent means divide: 2⁻³ = 1/8"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "A root undoes a power: √49 = 7 because 7² = 49, and ∛8 = 2 because 2³ = 8. The power ½ is the square root: 9 to the power ½ is 3."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									3
+								],
+								"y": [
+									0,
+									3
+								],
+								"fns": [
+									{
+										"expr": "x^n",
+										"label": "y = xⁿ"
+									},
+									{
+										"expr": "x^(1/n)",
+										"label": "y = ⁿ√x"
+									},
+									{
+										"expr": "x",
+										"label": "y = x"
+									}
+								],
+								"params": [
+									{
+										"name": "n",
+										"label": "power n",
+										"min": 1,
+										"max": 5,
+										"step": 1,
+										"value": 2
+									}
+								]
+							},
+							"caption": "Change n: the root curve is always the power curve mirrored in the line y = x, because each undoes the other."
+						}
+					],
+					"quiz": [
+						{
+							"q": "3⁴ = ?",
+							"choices": [
+								"12",
+								"81",
+								"64",
+								"27"
+							],
+							"answer": 1,
+							"why": "3·3·3·3 = 81."
+						},
+						{
+							"q": "2⁻³ = ?",
+							"choices": [
+								"−8",
+								"−6",
+								"1/8",
+								"1/6"
+							],
+							"answer": 2,
+							"why": "A negative exponent means one over: 1/2³ = 1/8."
+						},
+						{
+							"q": "x⁵ · x³ = ?",
+							"choices": [
+								"x¹⁵",
+								"x⁸",
+								"x²",
+								"2x⁸"
+							],
+							"answer": 1,
+							"why": "Multiplying powers of the same base adds the exponents: 5 + 3 = 8."
+						}
+					]
+				},
+				{
+					"id": "order-of-operations",
+					"title": "Order of operations",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "When an expression mixes operations, do them in a fixed order so everyone gets the same answer."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"**Brackets** first.",
+								"**Exponents** and roots.",
+								"**Multiplication and division**, left to right.",
+								"**Addition and subtraction**, left to right."
+							]
+						},
+						{
+							"t": "math",
+							"text": "3 + 4 × 2² = 3 + 4 × 4 = 3 + 16 = 19"
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "a",
+										"label": "a",
+										"min": 0,
+										"max": 10,
+										"step": 1,
+										"value": 3
+									},
+									{
+										"name": "b",
+										"label": "b",
+										"min": 0,
+										"max": 10,
+										"step": 1,
+										"value": 4
+									},
+									{
+										"name": "c",
+										"label": "c",
+										"min": 0,
+										"max": 10,
+										"step": 1,
+										"value": 2
+									}
+								],
+								"outputs": [
+									{
+										"label": "a + b × c",
+										"expr": "a + b*c",
+										"digits": 3,
+										"max": 110
+									},
+									{
+										"label": "(a + b) × c",
+										"expr": "(a + b)*c",
+										"digits": 3,
+										"max": 200
+									}
+								]
+							},
+							"caption": "Same numbers, different brackets: see how much the order changes the result."
+						},
+						{
+							"t": "note",
+							"text": "Multiplication and division share a level, as do addition and subtraction: go left to right. 12 ÷ 3 × 2 = 4 × 2 = 8, not 2. And −3² = −9, because the power comes before the minus; (−3)² = 9."
+						}
+					],
+					"quiz": [
+						{
+							"q": "2 + 3 × 4 = ?",
+							"choices": [
+								"20",
+								"14",
+								"24",
+								"9"
+							],
+							"answer": 1,
+							"why": "Multiply first: 3 × 4 = 12, then 2 + 12 = 14."
+						},
+						{
+							"q": "(8 − 2)² ÷ 4 = ?",
+							"choices": [
+								"9",
+								"1",
+								"16",
+								"4"
+							],
+							"answer": 0,
+							"why": "Brackets give 6, squared is 36, and 36 ÷ 4 = 9."
+						},
+						{
+							"q": "20 − 6 ÷ 2 + 1 = ?",
+							"choices": [
+								"8",
+								"18",
+								"7",
+								"15"
+							],
+							"answer": 1,
+							"why": "Divide first: 6 ÷ 2 = 3; then left to right: 20 − 3 + 1 = 18."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "algebra-basics",
+			"title": "Variables and expressions",
+			"track": "main",
+			"stage": "Algebra",
+			"summary": "Letters that stand for numbers, and how to tidy them.",
+			"lessons": [
+				{
+					"id": "variables",
+					"title": "Variables and expressions",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **variable** is a letter standing for a number that is unknown or can change. 3x means 3 × x, and x² means x × x."
+						},
+						{
+							"t": "p",
+							"text": "**Like terms** have the same letter part and combine: 3x + 5x = 8x. But 3x + 5y cannot be combined. Brackets expand by the distributive law."
+						},
+						{
+							"t": "math",
+							"text": "a(b + c) = ab + ac",
+							"note": "Example: 4(x + 2) = 4x + 8."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "x",
+										"label": "x",
+										"min": -5,
+										"max": 5,
+										"step": 0.5,
+										"value": 2
+									}
+								],
+								"outputs": [
+									{
+										"label": "4(x + 2)",
+										"expr": "4*(x + 2)",
+										"digits": 3,
+										"max": 30
+									},
+									{
+										"label": "4x + 8",
+										"expr": "4*x + 8",
+										"digits": 3,
+										"max": 30
+									},
+									{
+										"label": "4x + 2",
+										"expr": "4*x + 2",
+										"digits": 3,
+										"max": 30
+									}
+								]
+							},
+							"caption": "Slide x: 4(x + 2) and 4x + 8 always agree, so they are the same expression. 4x + 2 does not, so writing 4(x + 2) as 4x + 2 is a mistake."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"coefficient",
+									"the number multiplying a variable: 7 in 7x"
+								],
+								[
+									"term",
+									"one piece of a sum: 7x, −2y, 5"
+								],
+								[
+									"constant",
+									"a term with no variable"
+								],
+								[
+									"substitute",
+									"replace the letter with a value: 2x² − 3 at x = 4 is 2·16 − 3 = 29"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Simplify 5a + 2b − 3a.",
+							"choices": [
+								"4ab",
+								"2a + 2b",
+								"8a + 2b",
+								"2a − 2b"
+							],
+							"answer": 1,
+							"why": "Combine the a terms: 5a − 3a = 2a; the b term stays."
+						},
+						{
+							"q": "Expand 3(2x − 5).",
+							"choices": [
+								"6x − 5",
+								"6x − 15",
+								"5x − 8",
+								"6x + 15"
+							],
+							"answer": 1,
+							"why": "Multiply both terms by 3: 6x − 15."
+						},
+						{
+							"q": "What is x² + 2x when x = −3?",
+							"choices": [
+								"3",
+								"15",
+								"−15",
+								"−3"
+							],
+							"answer": 0,
+							"why": "(−3)² + 2(−3) = 9 − 6 = 3."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "linear-equations",
+			"title": "Linear equations",
+			"track": "main",
+			"stage": "Algebra",
+			"summary": "Finding the unknown by keeping both sides balanced.",
+			"lessons": [
+				{
+					"id": "solving-equations",
+					"title": "Solving linear equations",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "An equation says two expressions are equal. To solve it, find the value that makes it true. Keep it balanced: whatever you do to one side, do to the other."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"3x + 5 = 20",
+								"Subtract 5 from both sides: 3x = 15.",
+								"Divide both sides by 3: x = 5.",
+								"Check: 3·5 + 5 = 20 ✓"
+							]
+						},
+						{
+							"t": "p",
+							"text": "With x on both sides, gather the x terms first: 5x − 4 = 2x + 11 gives 3x = 15, so x = 5."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-10,
+									10
+								],
+								"y": [
+									-10,
+									30
+								],
+								"fns": [
+									{
+										"expr": "a*x + b",
+										"label": "y = a·x + b"
+									},
+									{
+										"expr": "c + 0*x",
+										"label": "y = c"
+									}
+								],
+								"params": [
+									{
+										"name": "a",
+										"label": "a",
+										"min": 0.5,
+										"max": 5,
+										"step": 0.5,
+										"value": 3
+									},
+									{
+										"name": "b",
+										"label": "b",
+										"min": -10,
+										"max": 10,
+										"step": 1,
+										"value": 5
+									},
+									{
+										"name": "c",
+										"label": "c",
+										"min": -10,
+										"max": 25,
+										"step": 1,
+										"value": 20
+									}
+								]
+							},
+							"caption": "The solution of a·x + b = c is the x where the two lines meet. With a = 3, b = 5, c = 20 they meet at x = 5. Change the numbers and watch the solution move."
+						},
+						{
+							"t": "note",
+							"text": "**Inequalities** solve the same way, with one catch: multiplying or dividing by a negative number flips the sign. −2x < 6 gives x > −3."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Solve 4x − 7 = 13.",
+							"choices": [
+								"x = 1.5",
+								"x = 5",
+								"x = 20",
+								"x = 6"
+							],
+							"answer": 1,
+							"why": "Add 7: 4x = 20; divide by 4: x = 5."
+						},
+						{
+							"q": "Solve 2(x + 3) = 14.",
+							"choices": [
+								"x = 4",
+								"x = 5.5",
+								"x = 8",
+								"x = 7"
+							],
+							"answer": 0,
+							"why": "Divide by 2: x + 3 = 7, so x = 4."
+						},
+						{
+							"q": "Solve −3x > 12.",
+							"choices": [
+								"x > −4",
+								"x < −4",
+								"x > 4",
+								"x < 4"
+							],
+							"answer": 1,
+							"why": "Dividing by −3 flips the sign: x < −4."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "lines",
+			"title": "Graphs of lines",
+			"track": "main",
+			"stage": "Algebra",
+			"summary": "Slope, intercept and the equation y = mx + b.",
+			"lessons": [
+				{
+					"id": "coordinates-slope",
+					"title": "Coordinates and slope",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The coordinate plane locates a point by (x, y): x across, y up. A straight line's steepness is its **slope**: rise over run."
+						},
+						{
+							"t": "math",
+							"text": "m = (y₂ − y₁) / (x₂ − x₁)"
+						},
+						{
+							"t": "p",
+							"text": "Through (1, 2) and (4, 8): m = (8 − 2)/(4 − 1) = 6/3 = 2, so the line climbs 2 for every 1 across. A positive slope rises to the right, a negative one falls, zero is flat, and a vertical line has no defined slope."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-5,
+									5
+								],
+								"y": [
+									-5,
+									5
+								],
+								"fns": [
+									{
+										"expr": "m*x",
+										"label": "y = m·x"
+									}
+								],
+								"params": [
+									{
+										"name": "m",
+										"label": "slope m",
+										"min": -4,
+										"max": 4,
+										"step": 0.25,
+										"value": 1
+									}
+								]
+							},
+							"caption": "Drag m: positive tilts up, negative tilts down, 0 is flat, and a bigger size of m is steeper."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is the slope through (2, 1) and (6, 9)?",
+							"choices": [
+								"2",
+								"4",
+								"1/2",
+								"8"
+							],
+							"answer": 0,
+							"why": "(9 − 1)/(6 − 2) = 8/4 = 2."
+						},
+						{
+							"q": "A line falls 3 units for every 2 across. Its slope is",
+							"choices": [
+								"3/2",
+								"−3/2",
+								"−2/3",
+								"2/3"
+							],
+							"answer": 1,
+							"why": "Falling means negative; rise over run is −3/2."
+						},
+						{
+							"q": "What slope does a horizontal line have?",
+							"choices": [
+								"0",
+								"1",
+								"−1",
+								"It has no defined slope"
+							],
+							"answer": 0,
+							"why": "It never rises, so rise over run is 0. It is the vertical line that has no slope."
+						}
+					]
+				},
+				{
+					"id": "slope-intercept",
+					"title": "The equation y = mx + b",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Every non-vertical line can be written **y = mx + b**: m is the slope and b is the **y-intercept**, where the line crosses the y axis (at x = 0)."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-6,
+									6
+								],
+								"y": [
+									-8,
+									8
+								],
+								"fns": [
+									{
+										"expr": "m*x + b",
+										"label": "y = m·x + b"
+									}
+								],
+								"params": [
+									{
+										"name": "m",
+										"label": "slope m",
+										"min": -3,
+										"max": 3,
+										"step": 0.25,
+										"value": 2
+									},
+									{
+										"name": "b",
+										"label": "intercept b",
+										"min": -5,
+										"max": 5,
+										"step": 0.5,
+										"value": -1
+									}
+								]
+							},
+							"caption": "m tilts the line; b slides it up and down. The line always crosses the y axis at b."
+						},
+						{
+							"t": "p",
+							"text": "To find the line through two points, get m first, then put one point in to find b. Through (1, 2) and (4, 8): m = 2, then 2 = 2·1 + b, so b = 0 and the line is y = 2x."
+						},
+						{
+							"t": "note",
+							"text": "Parallel lines have equal slopes. Perpendicular lines have slopes that multiply to −1, such as 2 and −1/2."
+						}
+					],
+					"quiz": [
+						{
+							"q": "For y = −3x + 4, the slope and intercept are",
+							"choices": [
+								"slope 4, intercept −3",
+								"slope −3, intercept 4",
+								"slope 3, intercept 4",
+								"slope −3, intercept −4"
+							],
+							"answer": 1,
+							"why": "In y = mx + b, m = −3 and b = 4."
+						},
+						{
+							"q": "A line has slope 2 and crosses the y axis at 1. What is y at x = 3?",
+							"choices": [
+								"5",
+								"7",
+								"6",
+								"9"
+							],
+							"answer": 1,
+							"why": "y = 2·3 + 1 = 7."
+						},
+						{
+							"q": "Which line is parallel to y = 5x − 2?",
+							"choices": [
+								"y = −5x + 1",
+								"y = 5x + 7",
+								"y = (1/5)x − 2",
+								"y = −(1/5)x"
+							],
+							"answer": 1,
+							"why": "Parallel lines share the slope 5."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "systems",
+			"title": "Systems of equations",
+			"track": "main",
+			"stage": "Algebra",
+			"summary": "Two equations at once: where two lines cross.",
+			"lessons": [
+				{
+					"id": "two-equations",
+					"title": "Solving two equations together",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **system** is a set of equations that must all hold at once. For two lines, the solution is where they cross: one point, none (parallel lines), or infinitely many (the same line twice)."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-6,
+									6
+								],
+								"y": [
+									-8,
+									8
+								],
+								"fns": [
+									{
+										"expr": "m*x + b",
+										"label": "y = m·x + b"
+									},
+									{
+										"expr": "n*x + c",
+										"label": "y = n·x + c"
+									}
+								],
+								"params": [
+									{
+										"name": "m",
+										"label": "slope 1",
+										"min": -3,
+										"max": 3,
+										"step": 0.5,
+										"value": 2
+									},
+									{
+										"name": "b",
+										"label": "intercept 1",
+										"min": -5,
+										"max": 5,
+										"step": 1,
+										"value": -1
+									},
+									{
+										"name": "n",
+										"label": "slope 2",
+										"min": -3,
+										"max": 3,
+										"step": 0.5,
+										"value": -1
+									},
+									{
+										"name": "c",
+										"label": "intercept 2",
+										"min": -5,
+										"max": 5,
+										"step": 1,
+										"value": 5
+									}
+								]
+							},
+							"caption": "y = 2x − 1 and y = −x + 5 cross at (2, 3). Make the two slopes equal to get parallel lines with no solution."
+						},
+						{
+							"t": "p",
+							"text": "**Substitution:** set the two expressions for y equal. 2x − 1 = −x + 5, so 3x = 6 and x = 2; then y = 2·2 − 1 = 3."
+						},
+						{
+							"t": "p",
+							"text": "**Elimination:** add or subtract the equations to cancel a letter. From x + y = 10 and x − y = 4, adding gives 2x = 14, so x = 7 and y = 3."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Solve y = x + 1 and y = 3x − 3.",
+							"choices": [
+								"(2, 3)",
+								"(1, 2)",
+								"(3, 4)",
+								"(−2, −1)"
+							],
+							"answer": 0,
+							"why": "x + 1 = 3x − 3 gives x = 2, and y = 2 + 1 = 3."
+						},
+						{
+							"q": "How many solutions do y = 2x + 1 and y = 2x − 4 have?",
+							"choices": [
+								"one",
+								"none",
+								"two",
+								"infinitely many"
+							],
+							"answer": 1,
+							"why": "Same slope, different intercepts: parallel lines never meet."
+						},
+						{
+							"q": "Solve x + y = 9 and x − y = 1.",
+							"choices": [
+								"x = 5, y = 4",
+								"x = 4, y = 5",
+								"x = 8, y = 1",
+								"x = 10, y = −1"
+							],
+							"answer": 0,
+							"why": "Adding gives 2x = 10, so x = 5 and y = 4."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "polynomials",
+			"title": "Polynomials and factoring",
+			"track": "main",
+			"stage": "Algebra",
+			"summary": "Sums of powers, multiplied out and broken back into factors.",
+			"lessons": [
+				{
+					"id": "polynomials",
+					"title": "Polynomials",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **polynomial** is a sum of terms like 3x², −5x and 7: whole-number powers of x times numbers. Its **degree** is the highest power, so 3x² − 5x + 7 has degree 2."
+						},
+						{
+							"t": "p",
+							"text": "To multiply brackets, multiply every term in one by every term in the other."
+						},
+						{
+							"t": "math",
+							"text": "(x + 2)(x + 3) = x² + 3x + 2x + 6 = x² + 5x + 6"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"(a + b)²",
+									"a² + 2ab + b²"
+								],
+								[
+									"(a − b)²",
+									"a² − 2ab + b²"
+								],
+								[
+									"(a + b)(a − b)",
+									"a² − b² (the difference of squares)"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-4,
+									4
+								],
+								"y": [
+									-10,
+									10
+								],
+								"fns": [
+									{
+										"expr": "a*x^3 + b*x^2 + c*x + d",
+										"label": "y = ax³ + bx² + cx + d"
+									}
+								],
+								"params": [
+									{
+										"name": "a",
+										"label": "a",
+										"min": -1,
+										"max": 1,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "b",
+										"label": "b",
+										"min": -3,
+										"max": 3,
+										"step": 0.5,
+										"value": 1
+									},
+									{
+										"name": "c",
+										"label": "c",
+										"min": -5,
+										"max": 5,
+										"step": 0.5,
+										"value": -3
+									},
+									{
+										"name": "d",
+										"label": "d",
+										"min": -5,
+										"max": 5,
+										"step": 0.5,
+										"value": 0
+									}
+								]
+							},
+							"caption": "A cubic can turn twice. Set a = 0 and it becomes a parabola (one turn); set b = 0 as well for a straight line (no turns)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is the degree of 4x³ − x⁵ + 2?",
+							"choices": [
+								"3",
+								"5",
+								"4",
+								"2"
+							],
+							"answer": 1,
+							"why": "The highest power is x⁵."
+						},
+						{
+							"q": "Expand (x − 4)(x + 1).",
+							"choices": [
+								"x² − 3x − 4",
+								"x² + 3x − 4",
+								"x² − 4",
+								"x² − 5x − 4"
+							],
+							"answer": 0,
+							"why": "x² + x − 4x − 4 = x² − 3x − 4."
+						},
+						{
+							"q": "Expand (x + 5)².",
+							"choices": [
+								"x² + 25",
+								"x² + 10x + 25",
+								"x² + 5x + 25",
+								"2x + 10"
+							],
+							"answer": 1,
+							"why": "(a + b)² = a² + 2ab + b² gives x² + 10x + 25."
+						}
+					]
+				},
+				{
+					"id": "factoring",
+					"title": "Factoring",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Factoring** runs expansion backwards, writing a polynomial as a product. First take out any common factor: 6x² + 9x = 3x(2x + 3)."
+						},
+						{
+							"t": "p",
+							"text": "For x² + bx + c, find two numbers that multiply to c and add to b. For x² + 5x + 6 they are 2 and 3, so x² + 5x + 6 = (x + 2)(x + 3)."
+						},
+						{
+							"t": "p",
+							"text": "Factored form shows the **roots**, where the polynomial equals zero. A product is zero only when a factor is, so (x + 2)(x + 3) = 0 when x = −2 or x = −3."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-6,
+									6
+								],
+								"y": [
+									-10,
+									10
+								],
+								"fns": [
+									{
+										"expr": "(x - p)*(x - q)",
+										"label": "y = (x − p)(x − q)"
+									}
+								],
+								"params": [
+									{
+										"name": "p",
+										"label": "root p",
+										"min": -4,
+										"max": 4,
+										"step": 0.5,
+										"value": -2
+									},
+									{
+										"name": "q",
+										"label": "root q",
+										"min": -4,
+										"max": 4,
+										"step": 0.5,
+										"value": -3
+									}
+								]
+							},
+							"caption": "The parabola crosses the x axis exactly at x = p and x = q. Move them and the crossings follow."
+						},
+						{
+							"t": "note",
+							"text": "Watch for the difference of squares: x² − 9 = (x − 3)(x + 3)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Factor x² − 7x + 12.",
+							"choices": [
+								"(x − 3)(x − 4)",
+								"(x + 3)(x + 4)",
+								"(x − 2)(x − 6)",
+								"(x − 12)(x + 1)"
+							],
+							"answer": 0,
+							"why": "−3 and −4 multiply to 12 and add to −7."
+						},
+						{
+							"q": "What are the roots of (x − 1)(x + 5) = 0?",
+							"choices": [
+								"x = −1 or 5",
+								"x = 1 or −5",
+								"x = 1 or 5",
+								"x = −5 only"
+							],
+							"answer": 1,
+							"why": "Each factor is zero once: x − 1 = 0 or x + 5 = 0."
+						},
+						{
+							"q": "Factor x² − 16.",
+							"choices": [
+								"(x − 4)²",
+								"(x − 4)(x + 4)",
+								"(x − 8)(x + 2)",
+								"x(x − 16)"
+							],
+							"answer": 1,
+							"why": "A difference of squares: x² − 4² = (x − 4)(x + 4)."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "quadratics",
+			"title": "Quadratics",
+			"track": "main",
+			"stage": "Algebra",
+			"summary": "Parabolas and the quadratic formula.",
+			"lessons": [
+				{
+					"id": "parabolas",
+					"title": "Parabolas",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **quadratic** is y = ax² + bx + c. Its graph is a **parabola**, opening up if a > 0 and down if a < 0. Its turning point, the **vertex**, is at x = −b/(2a)."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-6,
+									6
+								],
+								"y": [
+									-10,
+									10
+								],
+								"fns": [
+									{
+										"expr": "a*x^2 + b*x + c",
+										"label": "y = ax² + bx + c"
+									}
+								],
+								"params": [
+									{
+										"name": "a",
+										"label": "a",
+										"min": -3,
+										"max": 3,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "b",
+										"label": "b",
+										"min": -6,
+										"max": 6,
+										"step": 0.5,
+										"value": -2
+									},
+									{
+										"name": "c",
+										"label": "c",
+										"min": -6,
+										"max": 6,
+										"step": 0.5,
+										"value": -3
+									}
+								]
+							},
+							"caption": "Drag a to flip and stretch the parabola, b to slide the vertex sideways, c to lift it up and down."
+						},
+						{
+							"t": "p",
+							"text": "**Vertex form** y = a(x − h)² + k puts the vertex at (h, k). For example x² − 2x − 3 = (x − 1)² − 4, so its vertex is (1, −4)."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"vertex",
+									"the lowest or highest point"
+								],
+								[
+									"axis of symmetry",
+									"the vertical line x = −b/(2a) through the vertex"
+								],
+								[
+									"roots",
+									"where the parabola meets the x axis (y = 0)"
+								],
+								[
+									"y-intercept",
+									"the value c, where x = 0"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Does y = −2x² + 3 open up or down?",
+							"choices": [
+								"Up",
+								"Down",
+								"Neither; it is a line",
+								"Sideways"
+							],
+							"answer": 1,
+							"why": "a = −2 is negative, so it opens down."
+						},
+						{
+							"q": "Where is the vertex of y = x² − 6x + 1 on the x axis?",
+							"choices": [
+								"x = −6",
+								"x = 3",
+								"x = −3",
+								"x = 6"
+							],
+							"answer": 1,
+							"why": "x = −b/(2a) = 6/2 = 3."
+						},
+						{
+							"q": "What is the vertex of y = (x + 2)² − 5?",
+							"choices": [
+								"(2, −5)",
+								"(−2, −5)",
+								"(−2, 5)",
+								"(5, −2)"
+							],
+							"answer": 1,
+							"why": "(x + 2) is (x − (−2)), so h = −2 and k = −5."
+						}
+					]
+				},
+				{
+					"id": "quadratic-formula",
+					"title": "The quadratic formula",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Any equation ax² + bx + c = 0 can be solved with the **quadratic formula**, even when it won't factor."
+						},
+						{
+							"t": "math",
+							"text": "x = (−b ± √(b² − 4ac)) / (2a)"
+						},
+						{
+							"t": "p",
+							"text": "For x² − 2x − 3 = 0: a = 1, b = −2, c = −3, so b² − 4ac = 4 + 12 = 16 and x = (2 ± 4)/2, giving x = 3 or x = −1."
+						},
+						{
+							"t": "p",
+							"text": "The **discriminant** D = b² − 4ac counts the real roots: D > 0 gives two, D = 0 one (the vertex touches the axis), D < 0 none (the parabola misses the axis)."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "a",
+										"label": "a",
+										"min": 0.5,
+										"max": 5,
+										"step": 0.5,
+										"value": 1
+									},
+									{
+										"name": "b",
+										"label": "b",
+										"min": -10,
+										"max": 10,
+										"step": 1,
+										"value": -2
+									},
+									{
+										"name": "c",
+										"label": "c",
+										"min": -10,
+										"max": 10,
+										"step": 1,
+										"value": -3
+									}
+								],
+								"outputs": [
+									{
+										"label": "discriminant D",
+										"expr": "b^2 - 4*a*c",
+										"digits": 3
+									},
+									{
+										"label": "root 1",
+										"expr": "(-b + sqrt(b^2 - 4*a*c))/(2*a)",
+										"digits": 3
+									},
+									{
+										"label": "root 2",
+										"expr": "(-b - sqrt(b^2 - 4*a*c))/(2*a)",
+										"digits": 3
+									}
+								],
+								"note": "A dash means no real root: D is negative."
+							},
+							"caption": "Set a, b and c. Make D negative (try a = 1, b = 2, c = 5) and the roots vanish."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Solve x² − 5x + 6 = 0.",
+							"choices": [
+								"x = 2 or 3",
+								"x = −2 or −3",
+								"x = 1 or 6",
+								"x = −1 or 6"
+							],
+							"answer": 0,
+							"why": "D = 25 − 24 = 1, so x = (5 ± 1)/2 = 3 or 2."
+						},
+						{
+							"q": "What is the discriminant of x² + 2x + 5?",
+							"choices": [
+								"24",
+								"−16",
+								"16",
+								"−24"
+							],
+							"answer": 1,
+							"why": "2² − 4·1·5 = 4 − 20 = −16, so there are no real roots."
+						},
+						{
+							"q": "If b² − 4ac = 0, the parabola",
+							"choices": [
+								"crosses the x axis twice",
+								"touches the x axis once, at its vertex",
+								"never meets the x axis",
+								"is a straight line"
+							],
+							"answer": 1,
+							"why": "The ± part is zero, so both roots are the same point."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "functions",
+			"title": "Functions and transformations",
+			"track": "main",
+			"stage": "Algebra",
+			"summary": "Rules from inputs to outputs, and how graphs move.",
+			"lessons": [
+				{
+					"id": "functions",
+					"title": "What a function is",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **function** is a rule that gives exactly one output for each input. With f(x) = x² + 1, f(3) = 10. The **domain** is the allowed inputs; the **range** is the outputs it can give."
+						},
+						{
+							"t": "p",
+							"text": "On a graph, a function passes the vertical line test: no vertical line meets it twice. A parabola passes; a circle fails."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"composition f(g(x))",
+									"apply g first, then f"
+								],
+								[
+									"inverse f⁻¹",
+									"undoes f: if f(2) = 5, then f⁻¹(5) = 2"
+								]
+							]
+						},
+						{
+							"t": "math",
+							"text": "f(x) = 2x + 1, g(x) = x²  ⇒  f(g(3)) = f(9) = 19,  g(f(3)) = g(7) = 49",
+							"note": "Order matters."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-6,
+									6
+								],
+								"y": [
+									-6,
+									6
+								],
+								"fns": [
+									{
+										"expr": "a*x + 1",
+										"label": "f(x) = a·x + 1"
+									},
+									{
+										"expr": "(x - 1)/a",
+										"label": "f⁻¹(x) = (x − 1)/a"
+									},
+									{
+										"expr": "x",
+										"label": "y = x"
+									}
+								],
+								"params": [
+									{
+										"name": "a",
+										"label": "slope a",
+										"min": 0.5,
+										"max": 3,
+										"step": 0.25,
+										"value": 2
+									}
+								]
+							},
+							"caption": "Change a: the inverse is always the mirror image of f in the line y = x."
+						}
+					],
+					"quiz": [
+						{
+							"q": "If f(x) = 3x − 2, what is f(4)?",
+							"choices": [
+								"10",
+								"12",
+								"14",
+								"2"
+							],
+							"answer": 0,
+							"why": "3·4 − 2 = 10."
+						},
+						{
+							"q": "What is the domain of f(x) = √x over the real numbers?",
+							"choices": [
+								"all real numbers",
+								"x ≥ 0",
+								"x > 1",
+								"x ≤ 0"
+							],
+							"answer": 1,
+							"why": "Negative numbers have no real square root."
+						},
+						{
+							"q": "f(x) = x + 3 and g(x) = 2x. What is f(g(5))?",
+							"choices": [
+								"13",
+								"16",
+								"10",
+								"11"
+							],
+							"answer": 0,
+							"why": "g(5) = 10, then f(10) = 13."
+						}
+					]
+				},
+				{
+					"id": "transformations",
+					"title": "Moving and stretching graphs",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Small changes to a formula move its graph in predictable ways. Starting from y = f(x):"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"f(x) + k",
+									"shifts up by k"
+								],
+								[
+									"f(x − h)",
+									"shifts right by h"
+								],
+								[
+									"a·f(x)",
+									"stretches vertically by a; flips over if a < 0"
+								],
+								[
+									"f(b·x)",
+									"squeezes sideways by a factor b"
+								],
+								[
+									"f(−x)",
+									"mirrors in the y axis"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-6,
+									6
+								],
+								"y": [
+									-8,
+									10
+								],
+								"fns": [
+									{
+										"expr": "x^2",
+										"label": "y = x²"
+									},
+									{
+										"expr": "a*(x - h)^2 + k",
+										"label": "y = a(x − h)² + k"
+									}
+								],
+								"params": [
+									{
+										"name": "a",
+										"label": "stretch a",
+										"min": -3,
+										"max": 3,
+										"step": 0.25,
+										"value": 1
+									},
+									{
+										"name": "h",
+										"label": "right shift h",
+										"min": -5,
+										"max": 5,
+										"step": 0.5,
+										"value": 2
+									},
+									{
+										"name": "k",
+										"label": "up shift k",
+										"min": -5,
+										"max": 5,
+										"step": 0.5,
+										"value": 1
+									}
+								]
+							},
+							"caption": "Compare the copy with y = x²: h moves it right, k moves it up, a stretches it or flips it."
+						},
+						{
+							"t": "note",
+							"text": "Changes inside the brackets act on x and feel backwards: f(x − 3) moves the graph **right** by 3, not left."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Compared with y = x², the graph of y = (x + 4)² is",
+							"choices": [
+								"shifted right 4",
+								"shifted left 4",
+								"shifted up 4",
+								"stretched by 4"
+							],
+							"answer": 1,
+							"why": "x + 4 is x − (−4), so h = −4: a shift left."
+						},
+						{
+							"q": "y = f(x) − 2 moves the graph of f",
+							"choices": [
+								"down 2",
+								"left 2",
+								"right 2",
+								"closer to the axis by half"
+							],
+							"answer": 0,
+							"why": "Subtracting outside f lowers every output by 2."
+						},
+						{
+							"q": "y = −f(x) is the graph of f",
+							"choices": [
+								"mirrored in the y axis",
+								"mirrored in the x axis",
+								"shifted down 1",
+								"unchanged"
+							],
+							"answer": 1,
+							"why": "Every output changes sign, flipping the graph over the x axis."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "exp-log",
+			"title": "Exponentials and logarithms",
+			"track": "main",
+			"stage": "Algebra",
+			"summary": "Growth by a constant factor, and the power that undoes it.",
+			"lessons": [
+				{
+					"id": "exponentials",
+					"title": "Exponential growth and decay",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "An **exponential** multiplies by the same factor each step: y = a·bˣ. With b > 1 it grows; with 0 < b < 1 it decays. Doubling goes 1, 2, 4, 8, 16, ..."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-4,
+									5
+								],
+								"y": [
+									-1,
+									20
+								],
+								"fns": [
+									{
+										"expr": "a*b^x",
+										"label": "y = a·bˣ"
+									},
+									{
+										"expr": "x^2",
+										"label": "y = x²"
+									}
+								],
+								"params": [
+									{
+										"name": "a",
+										"label": "start a",
+										"min": 0.5,
+										"max": 3,
+										"step": 0.5,
+										"value": 1
+									},
+									{
+										"name": "b",
+										"label": "factor b",
+										"min": 0.2,
+										"max": 3,
+										"step": 0.1,
+										"value": 2
+									}
+								]
+							},
+							"caption": "Set b above 1 for growth, below 1 for decay. Every curve passes through (0, a). Against x², the exponential 2ˣ wins once x passes 4."
+						},
+						{
+							"t": "p",
+							"text": "The number **e** ≈ 2.718 is the natural base: eˣ is the function whose slope always equals its own value. Continuous growth at rate r gives y = y₀·eʳᵗ."
+						},
+						{
+							"t": "note",
+							"text": "A deposit of 1,000 at 5% a year grows to 1000 × 1.05¹⁰ ≈ 1,628.89 after 10 years."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Which is exponential decay?",
+							"choices": [
+								"y = 3·(0.5)ˣ",
+								"y = 0.5x",
+								"y = 3·2ˣ",
+								"y = x²"
+							],
+							"answer": 0,
+							"why": "The factor 0.5 is between 0 and 1, so it halves each step."
+						},
+						{
+							"q": "Something doubles every hour. Starting at 5, how much after 4 hours?",
+							"choices": [
+								"20",
+								"40",
+								"80",
+								"13"
+							],
+							"answer": 2,
+							"why": "5 × 2⁴ = 5 × 16 = 80."
+						},
+						{
+							"q": "What is y = a·bˣ at x = 0?",
+							"choices": [
+								"0",
+								"b",
+								"a",
+								"1"
+							],
+							"answer": 2,
+							"why": "b⁰ = 1, so y = a."
+						}
+					]
+				},
+				{
+					"id": "logarithms",
+					"title": "Logarithms",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **logarithm** answers \"what power?\" log₂ 8 = 3 because 2³ = 8, and log₁₀ 1000 = 3. **ln** means log to base e."
+						},
+						{
+							"t": "math",
+							"text": "log₂ 8 = 3  ⇔  2³ = 8"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"log(xy) = log x + log y",
+									"logs turn multiplying into adding"
+								],
+								[
+									"log(x/y) = log x − log y",
+									"and dividing into subtracting"
+								],
+								[
+									"log(xⁿ) = n·log x",
+									"and powers into multiples"
+								],
+								[
+									"log 1 = 0",
+									"in any base, since b⁰ = 1"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-4,
+									6
+								],
+								"y": [
+									-4,
+									6
+								],
+								"fns": [
+									{
+										"expr": "b^x",
+										"label": "y = bˣ"
+									},
+									{
+										"expr": "ln(x)/ln(b)",
+										"label": "y = log of x to base b"
+									},
+									{
+										"expr": "x",
+										"label": "y = x"
+									}
+								],
+								"params": [
+									{
+										"name": "b",
+										"label": "base b",
+										"min": 1.2,
+										"max": 5,
+										"step": 0.1,
+										"value": 2
+									}
+								]
+							},
+							"caption": "Change the base b: the log curve stays the mirror image of bˣ in y = x, and always passes through (1, 0)."
+						},
+						{
+							"t": "p",
+							"text": "Logs solve for exponents: 2ˣ = 20 gives x = ln 20 / ln 2 ≈ 4.32."
+						}
+					],
+					"quiz": [
+						{
+							"q": "log₃ 81 = ?",
+							"choices": [
+								"3",
+								"4",
+								"27",
+								"9"
+							],
+							"answer": 1,
+							"why": "3⁴ = 81."
+						},
+						{
+							"q": "Using base 10, log 5 + log 2 = ?",
+							"choices": [
+								"log 7",
+								"1",
+								"10",
+								"log 3"
+							],
+							"answer": 1,
+							"why": "log 5 + log 2 = log 10 = 1."
+						},
+						{
+							"q": "Solve 10ˣ = 0.01.",
+							"choices": [
+								"−2",
+								"2",
+								"0.2",
+								"−0.01"
+							],
+							"answer": 0,
+							"why": "0.01 = 1/100 = 10⁻²."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "geometry",
+			"title": "Geometry",
+			"track": "main",
+			"stage": "Geometry and trigonometry",
+			"summary": "Angles, triangles, Pythagoras, area and circles.",
+			"lessons": [
+				{
+					"id": "angles-triangles",
+					"title": "Angles and triangles",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Angles measure turn in degrees: a full turn is 360°, a straight line 180°, a right angle 90°. Angles on a straight line add to 180°; angles around a point add to 360°."
+						},
+						{
+							"t": "p",
+							"text": "The angles of any triangle add to **180°**. Where two lines cross, opposite angles are equal. A line across two parallel lines makes equal corresponding angles and equal alternate angles."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "A",
+										"label": "angle A",
+										"unit": "°",
+										"min": 10,
+										"max": 160,
+										"step": 5,
+										"value": 50
+									},
+									{
+										"name": "B",
+										"label": "angle B",
+										"unit": "°",
+										"min": 10,
+										"max": 160,
+										"step": 5,
+										"value": 65
+									}
+								],
+								"outputs": [
+									{
+										"label": "angle C = 180 − A − B",
+										"expr": "180 - A - B",
+										"unit": "°",
+										"digits": 3,
+										"max": 180
+									}
+								],
+								"note": "If C comes out zero or negative, no triangle has those angles."
+							},
+							"caption": "Pick two angles of a triangle; the third is whatever is left of 180°."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"acute",
+									"less than 90°"
+								],
+								[
+									"obtuse",
+									"between 90° and 180°"
+								],
+								[
+									"equilateral",
+									"all three sides equal; every angle is 60°"
+								],
+								[
+									"isosceles",
+									"two equal sides, and the two angles opposite them are equal"
+								],
+								[
+									"similar",
+									"same angles, with sides in the same ratio"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "Two angles of a triangle are 50° and 55°. The third is",
+							"choices": [
+								"65°",
+								"75°",
+								"105°",
+								"235°"
+							],
+							"answer": 1,
+							"why": "180 − 50 − 55 = 75°."
+						},
+						{
+							"q": "Each angle of an equilateral triangle is",
+							"choices": [
+								"45°",
+								"60°",
+								"90°",
+								"120°"
+							],
+							"answer": 1,
+							"why": "Three equal angles share 180°: 60° each."
+						},
+						{
+							"q": "One angle on a straight line is 130°. The other is",
+							"choices": [
+								"50°",
+								"230°",
+								"40°",
+								"130°"
+							],
+							"answer": 0,
+							"why": "Angles on a straight line add to 180°."
+						}
+					]
+				},
+				{
+					"id": "pythagoras",
+					"title": "Pythagoras' theorem",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In a right triangle, the side opposite the right angle is the **hypotenuse** c, the longest side. The squares on the two shorter sides add up to the square on the hypotenuse."
+						},
+						{
+							"t": "math",
+							"text": "a² + b² = c²"
+						},
+						{
+							"t": "p",
+							"text": "Legs 3 and 4 give c² = 9 + 16 = 25, so c = 5. The distance between two points is Pythagoras on the plane: from (x₁, y₁) to (x₂, y₂) it is √((x₂ − x₁)² + (y₂ − y₁)²)."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "a",
+										"label": "leg a",
+										"min": 1,
+										"max": 12,
+										"step": 1,
+										"value": 3
+									},
+									{
+										"name": "b",
+										"label": "leg b",
+										"min": 1,
+										"max": 12,
+										"step": 1,
+										"value": 4
+									}
+								],
+								"outputs": [
+									{
+										"label": "a² + b²",
+										"expr": "a^2 + b^2",
+										"digits": 3,
+										"max": 288
+									},
+									{
+										"label": "hypotenuse c",
+										"expr": "sqrt(a^2 + b^2)",
+										"digits": 4,
+										"max": 17
+									}
+								]
+							},
+							"caption": "Set the two legs and read off the hypotenuse. Try 3 and 4, then 5 and 12."
+						},
+						{
+							"t": "note",
+							"text": "It holds only for right triangles. Whole-number triples worth knowing: 3-4-5, 5-12-13, 8-15-17."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The legs of a right triangle are 6 and 8. The hypotenuse is",
+							"choices": [
+								"10",
+								"14",
+								"48",
+								"100"
+							],
+							"answer": 0,
+							"why": "36 + 64 = 100, and √100 = 10."
+						},
+						{
+							"q": "The hypotenuse is 13 and one leg is 5. The other leg is",
+							"choices": [
+								"8",
+								"12",
+								"18",
+								"√194"
+							],
+							"answer": 1,
+							"why": "13² − 5² = 169 − 25 = 144, and √144 = 12."
+						},
+						{
+							"q": "How far is it from (1, 1) to (4, 5)?",
+							"choices": [
+								"5",
+								"7",
+								"25",
+								"√7"
+							],
+							"answer": 0,
+							"why": "The gaps are 3 and 4, so the distance is √(9 + 16) = 5."
+						}
+					]
+				},
+				{
+					"id": "area-circles",
+					"title": "Area, perimeter and circles",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Perimeter** is the distance around a shape. **Area** is the space inside, in square units."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"rectangle",
+									"area l·w, perimeter 2(l + w)"
+								],
+								[
+									"triangle",
+									"area ½·base·height, with the height at right angles to the base"
+								],
+								[
+									"parallelogram",
+									"area base·height"
+								],
+								[
+									"circle",
+									"circumference 2πr, area πr²"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "**π** ≈ 3.14159 is the ratio of any circle's circumference to its diameter. Doubling the radius doubles the circumference but multiplies the area by four."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "r",
+										"label": "radius r",
+										"min": 0.5,
+										"max": 10,
+										"step": 0.5,
+										"value": 3
+									}
+								],
+								"outputs": [
+									{
+										"label": "circumference 2πr",
+										"expr": "2*pi*r",
+										"digits": 4,
+										"max": 63
+									},
+									{
+										"label": "area πr²",
+										"expr": "pi*r^2",
+										"digits": 4,
+										"max": 315
+									}
+								]
+							},
+							"caption": "Set r to 3, then 6: the circumference doubles, the area goes up four times."
+						},
+						{
+							"t": "note",
+							"text": "An arc of θ degrees is θ/360 of the circumference; a sector of θ degrees is θ/360 of the area."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A triangle has base 10 and height 6. Its area is",
+							"choices": [
+								"60",
+								"30",
+								"16",
+								"15"
+							],
+							"answer": 1,
+							"why": "½ × 10 × 6 = 30."
+						},
+						{
+							"q": "A circle has radius 5. Its area is",
+							"choices": [
+								"10π",
+								"25π",
+								"5π",
+								"100π"
+							],
+							"answer": 1,
+							"why": "πr² = π·5² = 25π."
+						},
+						{
+							"q": "Tripling a circle's radius multiplies its area by",
+							"choices": [
+								"3",
+								"6",
+								"9",
+								"27"
+							],
+							"answer": 2,
+							"why": "Area goes with r², and 3² = 9."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "trigonometry",
+			"title": "Trigonometry",
+			"track": "main",
+			"stage": "Geometry and trigonometry",
+			"summary": "Sine, cosine and tangent, from triangles to waves.",
+			"lessons": [
+				{
+					"id": "right-triangle-trig",
+					"title": "Sine, cosine and tangent",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "In a right triangle, pick one acute angle θ. The ratios of its sides depend only on θ, not on how big the triangle is."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"sin θ",
+									"opposite ÷ hypotenuse"
+								],
+								[
+									"cos θ",
+									"adjacent ÷ hypotenuse"
+								],
+								[
+									"tan θ",
+									"opposite ÷ adjacent (also sin θ ÷ cos θ)"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "A 5 m ladder leans at 60° to the ground. Its top is 5·sin 60° ≈ 4.33 m up, and its foot is 5·cos 60° = 2.5 m out from the wall."
+						},
+						{
+							"t": "visual",
+							"v": "FormulaExplorer",
+							"props": {
+								"inputs": [
+									{
+										"name": "th",
+										"label": "angle θ",
+										"unit": "°",
+										"min": 0,
+										"max": 89,
+										"step": 1,
+										"value": 60
+									},
+									{
+										"name": "h",
+										"label": "hypotenuse",
+										"min": 1,
+										"max": 10,
+										"step": 0.5,
+										"value": 5
+									}
+								],
+								"outputs": [
+									{
+										"label": "opposite = h·sin θ",
+										"expr": "h*sin(th*pi/180)",
+										"digits": 3,
+										"max": 10
+									},
+									{
+										"label": "adjacent = h·cos θ",
+										"expr": "h*cos(th*pi/180)",
+										"digits": 3,
+										"max": 10
+									},
+									{
+										"label": "tan θ",
+										"expr": "tan(th*pi/180)",
+										"digits": 3,
+										"max": 10
+									}
+								]
+							},
+							"caption": "Set the angle and the hypotenuse; read off the other two sides. Notice tan θ passes 1 at 45°."
+						},
+						{
+							"t": "note",
+							"text": "Inverse functions find angles: if tan θ = 1, then θ = tan⁻¹(1) = 45°."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Opposite is 3 and hypotenuse is 5. sin θ = ?",
+							"choices": [
+								"3/5",
+								"4/5",
+								"3/4",
+								"5/3"
+							],
+							"answer": 0,
+							"why": "sin is opposite over hypotenuse."
+						},
+						{
+							"q": "tan 45° = ?",
+							"choices": [
+								"0",
+								"1",
+								"√2",
+								"undefined"
+							],
+							"answer": 1,
+							"why": "At 45° the opposite and adjacent sides are equal."
+						},
+						{
+							"q": "The hypotenuse is 10 and the angle is 30°. The opposite side is",
+							"choices": [
+								"5",
+								"8.66",
+								"10",
+								"20"
+							],
+							"answer": 0,
+							"why": "10·sin 30° = 10 × 0.5 = 5."
+						}
+					]
+				},
+				{
+					"id": "unit-circle",
+					"title": "The unit circle and radians",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "To define sin and cos for any angle, use a circle of radius 1. The point at angle θ, measured anticlockwise from the positive x axis, is **(cos θ, sin θ)**."
+						},
+						{
+							"t": "visual",
+							"v": "UnitCircle",
+							"props": {
+								"angle": 30
+							},
+							"caption": "Drag the point around the circle. Watch cos θ (across) and sin θ (up) change sign in each quarter."
+						},
+						{
+							"t": "p",
+							"text": "**Radians** measure an angle by the arc it cuts on the unit circle. A full turn is 2π radians, so 180° = π and 90° = π/2. Calculus uses radians."
+						},
+						{
+							"t": "math",
+							"text": "sin²θ + cos²θ = 1",
+							"note": "Pythagoras on the unit circle."
+						},
+						{
+							"t": "list",
+							"items": [
+								"0°: (1, 0)",
+								"30°: (√3/2, 1/2)",
+								"45°: (√2/2, √2/2)",
+								"60°: (1/2, √3/2)",
+								"90°: (0, 1)"
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "90° in radians is",
+							"choices": [
+								"π",
+								"π/2",
+								"2π",
+								"π/4"
+							],
+							"answer": 1,
+							"why": "180° is π, so 90° is half of that."
+						},
+						{
+							"q": "cos 180° = ?",
+							"choices": [
+								"1",
+								"0",
+								"−1",
+								"undefined"
+							],
+							"answer": 2,
+							"why": "At 180° the point is (−1, 0)."
+						},
+						{
+							"q": "If sin θ = 0.6 and θ is acute, cos θ = ?",
+							"choices": [
+								"0.4",
+								"0.8",
+								"0.6",
+								"1.6"
+							],
+							"answer": 1,
+							"why": "cos²θ = 1 − 0.36 = 0.64, so cos θ = 0.8."
+						}
+					]
+				},
+				{
+					"id": "sine-waves",
+					"title": "Sine waves",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Keep turning round the unit circle and plot the height against the angle: you get the **sine wave**. It repeats every 2π, so it is **periodic**."
+						},
+						{
+							"t": "visual",
+							"v": "UnitCircle",
+							"props": {
+								"angle": 45,
+								"showWave": true
+							},
+							"caption": "Turn the angle and watch the point's height trace out the sine curve."
+						},
+						{
+							"t": "math",
+							"text": "y = A·sin(B·x) + D",
+							"note": "Amplitude A, period 2π/B, midline y = D."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-7,
+									7
+								],
+								"y": [
+									-8,
+									8
+								],
+								"fns": [
+									{
+										"expr": "sin(x)",
+										"label": "y = sin x"
+									},
+									{
+										"expr": "A*sin(B*x) + D",
+										"label": "y = A sin(Bx) + D"
+									}
+								],
+								"params": [
+									{
+										"name": "A",
+										"label": "amplitude A",
+										"min": 0,
+										"max": 4,
+										"step": 0.5,
+										"value": 2
+									},
+									{
+										"name": "B",
+										"label": "frequency B",
+										"min": 0.5,
+										"max": 4,
+										"step": 0.5,
+										"value": 1
+									},
+									{
+										"name": "D",
+										"label": "midline D",
+										"min": -3,
+										"max": 3,
+										"step": 0.5,
+										"value": 0
+									}
+								]
+							},
+							"caption": "A sets the height, B packs in more waves (period 2π/B), and D lifts the whole wave."
+						},
+						{
+							"t": "note",
+							"text": "cos x is the same wave shifted left by π/2: cos x = sin(x + π/2)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is the amplitude of y = 3 sin(2x)?",
+							"choices": [
+								"2",
+								"3",
+								"6",
+								"π"
+							],
+							"answer": 1,
+							"why": "The number in front of sin is the amplitude."
+						},
+						{
+							"q": "What is the period of y = sin(2x)?",
+							"choices": [
+								"2π",
+								"π",
+								"4π",
+								"π/2"
+							],
+							"answer": 1,
+							"why": "Period = 2π/B = 2π/2 = π."
+						},
+						{
+							"q": "How is cos x related to sin x?",
+							"choices": [
+								"sin shifted left by π/2",
+								"sin moved up by 1",
+								"sin shifted right by π",
+								"they are unrelated"
+							],
+							"answer": 0,
+							"why": "cos x = sin(x + π/2)."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "sequences",
+			"title": "Sequences and series",
+			"track": "main",
+			"stage": "Calculus",
+			"summary": "Lists of numbers and what happens when you add them all up.",
+			"lessons": [
+				{
+					"id": "sequences",
+					"title": "Arithmetic and geometric sequences",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **sequence** is an ordered list of numbers. An **arithmetic** sequence adds the same difference d each time; a **geometric** one multiplies by the same ratio r."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"arithmetic",
+									"aₙ = a₁ + (n − 1)d, e.g. 3, 7, 11, 15, ... (d = 4)"
+								],
+								[
+									"geometric",
+									"aₙ = a₁·rⁿ⁻¹, e.g. 3, 6, 12, 24, ... (r = 2)"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									-10,
+									60
+								],
+								"xLabel": "term number n",
+								"fns": [
+									{
+										"expr": "a + (x - 1)*d",
+										"label": "arithmetic"
+									},
+									{
+										"expr": "a*r^(x - 1)",
+										"label": "geometric"
+									}
+								],
+								"params": [
+									{
+										"name": "a",
+										"label": "first term a",
+										"min": 1,
+										"max": 5,
+										"step": 1,
+										"value": 3
+									},
+									{
+										"name": "d",
+										"label": "difference d",
+										"min": -2,
+										"max": 4,
+										"step": 0.5,
+										"value": 2
+									},
+									{
+										"name": "r",
+										"label": "ratio r",
+										"min": 0.5,
+										"max": 2,
+										"step": 0.1,
+										"value": 1.5
+									}
+								]
+							},
+							"caption": "The terms are the heights at n = 1, 2, 3, ...: arithmetic terms lie on a line, geometric ones on an exponential curve."
+						},
+						{
+							"t": "note",
+							"text": "Adding an arithmetic sequence: number of terms × (first + last) ÷ 2. So 1 + 2 + ... + 100 = 100 × 101 ÷ 2 = 5050."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Next term of 5, 8, 11, 14, ...?",
+							"choices": [
+								"15",
+								"17",
+								"18",
+								"16"
+							],
+							"answer": 1,
+							"why": "The difference is 3: 14 + 3 = 17."
+						},
+						{
+							"q": "The 10th term of 2, 6, 18, ... is",
+							"choices": [
+								"2·3⁹",
+								"2·3¹⁰",
+								"3·2⁹",
+								"20"
+							],
+							"answer": 0,
+							"why": "a₁ = 2, r = 3, so a₁₀ = 2·3⁹."
+						},
+						{
+							"q": "1 + 2 + ... + 20 = ?",
+							"choices": [
+								"200",
+								"210",
+								"220",
+								"400"
+							],
+							"answer": 1,
+							"why": "20 × 21 ÷ 2 = 210."
+						}
+					]
+				},
+				{
+					"id": "series",
+					"title": "Series and convergence",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **series** adds the terms of a sequence. An infinite series can still have a finite sum: 1/2 + 1/4 + 1/8 + ... gets ever closer to 1. We say it **converges** to 1."
+						},
+						{
+							"t": "math",
+							"text": "a + ar + ar² + ... = a / (1 − r)",
+							"note": "Only when −1 < r < 1; otherwise there is no finite sum."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									20
+								],
+								"y": [
+									0,
+									11
+								],
+								"xLabel": "number of terms",
+								"fns": [
+									{
+										"expr": "(1 - r^x)/(1 - r)",
+										"label": "sum of the first terms"
+									},
+									{
+										"expr": "1/(1 - r) + 0*x",
+										"label": "limit 1/(1 − r)"
+									}
+								],
+								"params": [
+									{
+										"name": "r",
+										"label": "ratio r",
+										"min": 0.1,
+										"max": 0.9,
+										"step": 0.05,
+										"value": 0.5
+									}
+								]
+							},
+							"caption": "The rising curve is the running total of 1 + r + r² + ...; it climbs towards the flat line 1/(1 − r). Raise r and it gets there more slowly."
+						},
+						{
+							"t": "p",
+							"text": "Terms shrinking to zero is not enough. The **harmonic series** 1 + 1/2 + 1/3 + 1/4 + ... grows without limit (it **diverges**), though very slowly."
+						}
+					],
+					"quiz": [
+						{
+							"q": "3 + 1 + 1/3 + 1/9 + ... = ?",
+							"choices": [
+								"4",
+								"4.5",
+								"6",
+								"it diverges"
+							],
+							"answer": 1,
+							"why": "a = 3 and r = 1/3, so the sum is 3 / (2/3) = 4.5."
+						},
+						{
+							"q": "Does 1 + 2 + 4 + 8 + ... converge?",
+							"choices": [
+								"Yes, to 16",
+								"Yes, to −1",
+								"No, it grows without limit",
+								"Yes, to 2"
+							],
+							"answer": 2,
+							"why": "The ratio is 2, so the terms grow and the sum has no limit."
+						},
+						{
+							"q": "The harmonic series 1 + 1/2 + 1/3 + ...",
+							"choices": [
+								"converges to 2",
+								"diverges",
+								"converges to e",
+								"converges to 1"
+							],
+							"answer": 1,
+							"why": "Its terms shrink too slowly: the total passes any number eventually."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "limits",
+			"title": "Limits",
+			"track": "main",
+			"stage": "Calculus",
+			"summary": "What a function approaches: the foundation of calculus.",
+			"lessons": [
+				{
+					"id": "limits",
+					"title": "Limits and continuity",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **limit** asks what value f(x) approaches as x gets close to a, whether or not f(a) exists. We write lim x→a f(x) = L."
+						},
+						{
+							"t": "p",
+							"text": "f(x) = (x² − 1)/(x − 1) is undefined at x = 1. But for every other x it equals x + 1, so as x → 1, f(x) → 2."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-3,
+									3
+								],
+								"y": [
+									-2,
+									4
+								],
+								"fns": [
+									{
+										"expr": "(x^2 - 1)/(x - 1)",
+										"label": "y = (x² − 1)/(x − 1)"
+									}
+								],
+								"points": [
+									{
+										"x": 1,
+										"y": 2,
+										"label": "hole at (1, 2)"
+									}
+								]
+							},
+							"caption": "The graph is the line y = x + 1 with one missing point at x = 1. The limit there is still 2."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-10,
+									10
+								],
+								"y": [
+									-0.5,
+									1.2
+								],
+								"fns": [
+									{
+										"expr": "sin(x)/x",
+										"label": "y = sin x / x"
+									}
+								]
+							},
+							"caption": "sin x / x is undefined at 0, yet the curve heads to 1 from both sides: lim x→0 (sin x)/x = 1."
+						},
+						{
+							"t": "p",
+							"text": "f is **continuous** at a when the limit there equals f(a): no hole, jump or blow-up. Limits at infinity describe the long run: 1/x → 0 as x → ∞."
+						}
+					],
+					"quiz": [
+						{
+							"q": "lim x→3 of (x² − 9)/(x − 3) = ?",
+							"choices": [
+								"0",
+								"3",
+								"6",
+								"undefined"
+							],
+							"answer": 2,
+							"why": "It equals x + 3 away from 3, which approaches 6."
+						},
+						{
+							"q": "lim x→∞ of 1/x = ?",
+							"choices": [
+								"1",
+								"0",
+								"∞",
+								"−1"
+							],
+							"answer": 1,
+							"why": "1/x gets as small as you like as x grows."
+						},
+						{
+							"q": "f is continuous at a when",
+							"choices": [
+								"f(a) is defined",
+								"the limit at a exists",
+								"the limit at a exists and equals f(a)",
+								"f has no corners"
+							],
+							"answer": 2,
+							"why": "Both must exist and agree."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "derivatives",
+			"title": "Derivatives",
+			"track": "main",
+			"stage": "Calculus",
+			"summary": "Slopes of curves: the instantaneous rate of change.",
+			"lessons": [
+				{
+					"id": "derivative-meaning",
+					"title": "What a derivative is",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **derivative** f′(x) is the instantaneous rate of change of f: the slope of the tangent line at x. It is the limit of the slopes between x and a nearby point x + h as h shrinks to 0."
+						},
+						{
+							"t": "math",
+							"text": "f′(x) = lim h→0 (f(x + h) − f(x)) / h"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-4,
+									4
+								],
+								"y": [
+									-4,
+									12
+								],
+								"fns": [
+									{
+										"expr": "x^2",
+										"label": "y = x²"
+									}
+								],
+								"params": [
+									{
+										"name": "x0",
+										"label": "point x0",
+										"min": -3,
+										"max": 3,
+										"step": 0.1,
+										"value": 1
+									}
+								],
+								"tangent": {
+									"fn": 0,
+									"at": "x0"
+								}
+							},
+							"caption": "Drag x0 along y = x²: the tangent's slope is always 2·x0."
+						},
+						{
+							"t": "p",
+							"text": "For f(x) = x²: (f(x + h) − f(x))/h = (2xh + h²)/h = 2x + h, which goes to 2x as h → 0. So f′(x) = 2x."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"f′(x), dy/dx",
+									"two ways to write the derivative"
+								],
+								[
+									"f′ > 0",
+									"f is increasing"
+								],
+								[
+									"f′ < 0",
+									"f is decreasing"
+								],
+								[
+									"f′ = 0",
+									"flat: a possible peak or valley"
+								],
+								[
+									"velocity",
+									"the derivative of position with respect to time"
+								]
+							]
+						}
+					],
+					"quiz": [
+						{
+							"q": "What is the slope of y = x² at x = 3?",
+							"choices": [
+								"3",
+								"6",
+								"9",
+								"2"
+							],
+							"answer": 1,
+							"why": "f′(x) = 2x, so f′(3) = 6."
+						},
+						{
+							"q": "If f′(x) < 0 on an interval, f there is",
+							"choices": [
+								"increasing",
+								"decreasing",
+								"constant",
+								"zero"
+							],
+							"answer": 1,
+							"why": "A negative slope means the graph falls."
+						},
+						{
+							"q": "The derivative at a point is",
+							"choices": [
+								"the area under the curve",
+								"the slope of the tangent there",
+								"the value of f there",
+								"the average of f"
+							],
+							"answer": 1,
+							"why": "It measures how steep the curve is at that point."
+						}
+					]
+				},
+				{
+					"id": "derivative-rules",
+					"title": "Rules for derivatives",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "You rarely need the limit itself. A few rules cover almost everything."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"power rule",
+									"d/dx xⁿ = n·xⁿ⁻¹"
+								],
+								[
+									"sums and multiples",
+									"(f + g)′ = f′ + g′ and (c·f)′ = c·f′"
+								],
+								[
+									"product rule",
+									"(fg)′ = f′g + fg′"
+								],
+								[
+									"quotient rule",
+									"(f/g)′ = (f′g − fg′)/g²"
+								],
+								[
+									"eˣ and ln x",
+									"d/dx eˣ = eˣ;  d/dx ln x = 1/x"
+								],
+								[
+									"sin and cos",
+									"d/dx sin x = cos x;  d/dx cos x = −sin x"
+								]
+							]
+						},
+						{
+							"t": "math",
+							"text": "d/dx (3x⁴ − 5x² + 7) = 12x³ − 10x"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-7,
+									7
+								],
+								"y": [
+									-2,
+									2
+								],
+								"fns": [
+									{
+										"expr": "sin(x)",
+										"label": "y = sin x"
+									},
+									{
+										"expr": "cos(x)",
+										"label": "y = cos x"
+									}
+								],
+								"params": [
+									{
+										"name": "x0",
+										"label": "point x0",
+										"min": -6,
+										"max": 6,
+										"step": 0.1,
+										"value": 0
+									}
+								],
+								"tangent": {
+									"fn": 0,
+									"at": "x0"
+								}
+							},
+							"caption": "Drag x0: the slope of the tangent to sin x always equals the height of cos x at the same x."
+						},
+						{
+							"t": "p",
+							"text": "Product rule example: (x²·sin x)′ = 2x·sin x + x²·cos x."
+						}
+					],
+					"quiz": [
+						{
+							"q": "d/dx x⁵ = ?",
+							"choices": [
+								"5x⁴",
+								"x⁴",
+								"5x⁵",
+								"4x⁵"
+							],
+							"answer": 0,
+							"why": "Bring the power down and lower it by one."
+						},
+						{
+							"q": "d/dx (4x³ + 2x) = ?",
+							"choices": [
+								"12x² + 2",
+								"12x²",
+								"4x² + 2",
+								"12x³ + 2"
+							],
+							"answer": 0,
+							"why": "4·3x² + 2 = 12x² + 2."
+						},
+						{
+							"q": "d/dx (x·eˣ) = ?",
+							"choices": [
+								"eˣ",
+								"x·eˣ",
+								"eˣ + x·eˣ",
+								"2x·eˣ"
+							],
+							"answer": 2,
+							"why": "Product rule: 1·eˣ + x·eˣ."
+						}
+					]
+				},
+				{
+					"id": "chain-rule",
+					"title": "The chain rule",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **chain rule** handles a function inside another. For y = f(g(x)), take the outer derivative (at the inside) times the inner derivative."
+						},
+						{
+							"t": "math",
+							"text": "d/dx f(g(x)) = f′(g(x)) · g′(x)"
+						},
+						{
+							"t": "steps",
+							"items": [
+								"y = (3x + 1)⁵",
+								"Outer: u⁵ has derivative 5u⁴.",
+								"Inner: 3x + 1 has derivative 3.",
+								"So y′ = 5(3x + 1)⁴ · 3 = 15(3x + 1)⁴."
+							]
+						},
+						{
+							"t": "p",
+							"text": "Likewise d/dx sin(x²) = cos(x²)·2x, and d/dx eᵏˣ = k·eᵏˣ."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-4,
+									4
+								],
+								"y": [
+									-2,
+									2
+								],
+								"fns": [
+									{
+										"expr": "sin(k*x)",
+										"label": "y = sin(kx)"
+									}
+								],
+								"params": [
+									{
+										"name": "k",
+										"label": "inner factor k",
+										"min": 0.5,
+										"max": 3,
+										"step": 0.5,
+										"value": 2
+									},
+									{
+										"name": "x0",
+										"label": "point x0",
+										"min": -3,
+										"max": 3,
+										"step": 0.1,
+										"value": 0
+									}
+								],
+								"tangent": {
+									"fn": 0,
+									"at": "x0"
+								}
+							},
+							"caption": "At x0 = 0 the slope of sin(kx) is exactly k: the inner derivative from the chain rule. Change k and compare."
+						}
+					],
+					"quiz": [
+						{
+							"q": "d/dx (2x + 1)³ = ?",
+							"choices": [
+								"3(2x + 1)²",
+								"6(2x + 1)²",
+								"6(2x + 1)",
+								"(2x + 1)²"
+							],
+							"answer": 1,
+							"why": "3(2x + 1)² times the inner derivative 2."
+						},
+						{
+							"q": "d/dx e⁵ˣ = ?",
+							"choices": [
+								"e⁵ˣ",
+								"5e⁵ˣ",
+								"5x·e⁴ˣ",
+								"e⁵"
+							],
+							"answer": 1,
+							"why": "The inner 5x has derivative 5."
+						},
+						{
+							"q": "d/dx cos(3x) = ?",
+							"choices": [
+								"−sin(3x)",
+								"−3 sin(3x)",
+								"3 sin(3x)",
+								"−3 cos(3x)"
+							],
+							"answer": 1,
+							"why": "The derivative of cos is −sin, times the inner 3."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "derivative-uses",
+			"title": "Applications of derivatives",
+			"track": "main",
+			"stage": "Calculus",
+			"summary": "Finding the best value, and linked rates of change.",
+			"lessons": [
+				{
+					"id": "optimisation",
+					"title": "Optimisation and related rates",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "At a smooth peak or valley the tangent is flat, so **f′(x) = 0**. To optimise: write the quantity as a function, set its derivative to zero and solve. The second derivative decides: f″ > 0 is a minimum, f″ < 0 a maximum."
+						},
+						{
+							"t": "p",
+							"text": "A rectangle has perimeter 20 and width x, so its length is 10 − x and its area is A(x) = 10x − x². A′(x) = 10 − 2x = 0 gives x = 5: the 5 × 5 square, area 25, is the largest."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									-2,
+									30
+								],
+								"xLabel": "width x",
+								"yLabel": "area",
+								"fns": [
+									{
+										"expr": "10*x - x^2",
+										"label": "A(x) = 10x − x²"
+									}
+								],
+								"params": [
+									{
+										"name": "x0",
+										"label": "width x0",
+										"min": 0,
+										"max": 10,
+										"step": 0.1,
+										"value": 2
+									}
+								],
+								"tangent": {
+									"fn": 0,
+									"at": "x0"
+								}
+							},
+							"caption": "Drag x0: the tangent is flat exactly at x = 5, the top of the curve."
+						},
+						{
+							"t": "p",
+							"text": "**Related rates** link quantities that change together, through the chain rule. A circle has A = πr², so dA/dt = 2πr·dr/dt. If r grows at 2 cm/s, then at r = 5 cm the area grows at 2π·5·2 = 20π ≈ 62.8 cm²/s."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Where is the minimum of f(x) = x² − 6x?",
+							"choices": [
+								"x = 0",
+								"x = 3",
+								"x = 6",
+								"x = −3"
+							],
+							"answer": 1,
+							"why": "f′(x) = 2x − 6 = 0 gives x = 3."
+						},
+						{
+							"q": "If f′(a) = 0 and f″(a) < 0, then at a there is",
+							"choices": [
+								"a minimum",
+								"a maximum",
+								"certainly a bend with no peak",
+								"nothing special"
+							],
+							"answer": 1,
+							"why": "The slope is falling through zero, so the graph peaks."
+						},
+						{
+							"q": "A square's side grows at 3 cm/s. How fast does its area grow when the side is 4 cm?",
+							"choices": [
+								"12 cm²/s",
+								"24 cm²/s",
+								"16 cm²/s",
+								"48 cm²/s"
+							],
+							"answer": 1,
+							"why": "A = s², so dA/dt = 2s·ds/dt = 2·4·3 = 24."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "integrals",
+			"title": "Integrals",
+			"track": "main",
+			"stage": "Calculus",
+			"summary": "Areas under curves, and the theorem that links them to slopes.",
+			"lessons": [
+				{
+					"id": "riemann-sums",
+					"title": "Area and Riemann sums",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **definite integral** ∫ₐᵇ f(x) dx is the signed area between the curve and the x axis from a to b. Area above the axis counts positive; below counts negative."
+						},
+						{
+							"t": "p",
+							"text": "To estimate it, slice [a, b] into n thin rectangles of width Δx = (b − a)/n and add their areas. As n grows, the total approaches the exact integral."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-0.5,
+									2.5
+								],
+								"y": [
+									-0.5,
+									4.5
+								],
+								"fns": [
+									{
+										"expr": "x^2",
+										"label": "y = x²"
+									}
+								],
+								"params": [
+									{
+										"name": "n",
+										"label": "rectangles n",
+										"min": 1,
+										"max": 50,
+										"step": 1,
+										"value": 4
+									}
+								],
+								"area": {
+									"fn": 0,
+									"from": 0,
+									"to": 2,
+									"rects": "n"
+								}
+							},
+							"caption": "Add rectangles with n: their total closes in on the exact area under x² from 0 to 2, which is 8/3 ≈ 2.667."
+						},
+						{
+							"t": "math",
+							"text": "∫₀² x² dx = 8/3"
+						},
+						{
+							"t": "note",
+							"text": "The dx in an integral is the width of an infinitely thin slice: the limit of Δx."
+						}
+					],
+					"quiz": [
+						{
+							"q": "What does ∫ₐᵇ f(x) dx measure?",
+							"choices": [
+								"the slope at a",
+								"the signed area under f from a to b",
+								"the value of f at b",
+								"the average slope of f"
+							],
+							"answer": 1,
+							"why": "It adds up f(x)·dx across the interval."
+						},
+						{
+							"q": "Using more, thinner rectangles generally makes the Riemann sum",
+							"choices": [
+								"less accurate",
+								"closer to the true area",
+								"exactly equal to the area",
+								"negative"
+							],
+							"answer": 1,
+							"why": "The gaps and overlaps shrink as the slices get thinner."
+						},
+						{
+							"q": "∫ sin x dx from 0 to 2π = ?",
+							"choices": [
+								"2",
+								"0",
+								"4",
+								"2π"
+							],
+							"answer": 1,
+							"why": "The area above the axis on [0, π] cancels the equal area below on [π, 2π]."
+						}
+					]
+				},
+				{
+					"id": "fundamental-theorem",
+					"title": "The fundamental theorem",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **fundamental theorem of calculus** links areas and slopes: integration undoes differentiation. To find ∫ₐᵇ f(x) dx, find an **antiderivative** F, a function with F′ = f, and subtract."
+						},
+						{
+							"t": "math",
+							"text": "∫ₐᵇ f(x) dx = F(b) − F(a)"
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"∫ xⁿ dx",
+									"xⁿ⁺¹/(n + 1) + C, for n ≠ −1"
+								],
+								[
+									"∫ 1/x dx",
+									"ln|x| + C"
+								],
+								[
+									"∫ eˣ dx",
+									"eˣ + C"
+								],
+								[
+									"∫ cos x dx",
+									"sin x + C"
+								],
+								[
+									"∫ sin x dx",
+									"−cos x + C"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "Check against the rectangles: ∫₀² x² dx = [x³/3] from 0 to 2 = 8/3 − 0 = 8/3."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-0.5,
+									3.2
+								],
+								"y": [
+									-1,
+									10
+								],
+								"fns": [
+									{
+										"expr": "x^2",
+										"label": "f(x) = x²"
+									},
+									{
+										"expr": "x^3/3",
+										"label": "F(x) = x³/3"
+									}
+								],
+								"params": [
+									{
+										"name": "b",
+										"label": "upper limit b",
+										"min": 0,
+										"max": 3,
+										"step": 0.1,
+										"value": 2
+									}
+								],
+								"area": {
+									"fn": 0,
+									"from": 0,
+									"to": "b"
+								}
+							},
+							"caption": "Slide b: the shaded area under x² always equals the height of F(x) = x³/3 at b."
+						},
+						{
+							"t": "note",
+							"text": "The **+ C**: antiderivatives are fixed only up to a constant, because a constant has derivative zero."
+						}
+					],
+					"quiz": [
+						{
+							"q": "∫₁³ 2x dx = ?",
+							"choices": [
+								"4",
+								"8",
+								"9",
+								"6"
+							],
+							"answer": 1,
+							"why": "An antiderivative is x², and 9 − 1 = 8."
+						},
+						{
+							"q": "An antiderivative of cos x is",
+							"choices": [
+								"−sin x",
+								"sin x",
+								"cos x",
+								"−cos x"
+							],
+							"answer": 1,
+							"why": "d/dx sin x = cos x."
+						},
+						{
+							"q": "∫ x³ dx = ?",
+							"choices": [
+								"3x²",
+								"x⁴/4 + C",
+								"x⁴ + C",
+								"x³/3 + C"
+							],
+							"answer": 1,
+							"why": "Raise the power by one and divide by the new power."
+						}
+					]
+				},
+				{
+					"id": "integral-uses",
+					"title": "Using integrals",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Integrals add up anything made of many small pieces."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"area between curves",
+									"∫ₐᵇ (top − bottom) dx"
+								],
+								[
+									"average value",
+									"of f on [a, b]: (1/(b − a))·∫ₐᵇ f(x) dx"
+								],
+								[
+									"distance",
+									"∫ speed dt"
+								],
+								[
+									"volume of revolution",
+									"spinning y = f(x) about the x axis: ∫ₐᵇ π·f(x)² dx (stacked discs)"
+								]
+							]
+						},
+						{
+							"t": "p",
+							"text": "Area between y = x and y = x² from 0 to 1: ∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-0.2,
+									1.2
+								],
+								"y": [
+									-0.2,
+									1.2
+								],
+								"fns": [
+									{
+										"expr": "x - x^2",
+										"label": "gap x − x²"
+									},
+									{
+										"expr": "x",
+										"label": "y = x"
+									},
+									{
+										"expr": "x^2",
+										"label": "y = x²"
+									}
+								],
+								"area": {
+									"fn": 0,
+									"from": 0,
+									"to": 1
+								}
+							},
+							"caption": "The shaded curve is the gap between y = x and y = x²; its area, 1/6 ≈ 0.167, is the area between them."
+						},
+						{
+							"t": "p",
+							"text": "Volume: spinning y = √x from 0 to 4 about the x axis gives ∫₀⁴ π·x dx = π·16/2 = 8π."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The average value of x² on [0, 3] is",
+							"choices": [
+								"3",
+								"9",
+								"4.5",
+								"1"
+							],
+							"answer": 0,
+							"why": "∫₀³ x² dx = 9, and 9 ÷ 3 = 3."
+						},
+						{
+							"q": "A car's speed is 2t m/s. How far does it go from t = 0 to t = 5 s?",
+							"choices": [
+								"10 m",
+								"25 m",
+								"50 m",
+								"5 m"
+							],
+							"answer": 1,
+							"why": "∫₀⁵ 2t dt = [t²] = 25."
+						},
+						{
+							"q": "What is the area between y = 2 and y = 0 from x = 1 to x = 4?",
+							"choices": [
+								"2",
+								"6",
+								"8",
+								"3"
+							],
+							"answer": 1,
+							"why": "A rectangle 3 wide and 2 tall: ∫₁⁴ 2 dx = 6."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "integration-techniques",
+			"title": "Integration techniques",
+			"track": "main",
+			"stage": "Calculus",
+			"summary": "Substitution and integration by parts.",
+			"lessons": [
+				{
+					"id": "substitution",
+					"title": "Substitution",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Substitution** runs the chain rule backwards. When the integrand holds a function and the derivative of its inside, let u be the inside."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"∫ 2x·cos(x²) dx",
+								"Let u = x², so du = 2x dx.",
+								"It becomes ∫ cos u du = sin u + C.",
+								"Put x back: sin(x²) + C."
+							]
+						},
+						{
+							"t": "p",
+							"text": "Check by differentiating: d/dx sin(x²) = cos(x²)·2x ✓. For a definite integral, change the limits too: ∫₀¹ 2x·e^(x²) dx becomes ∫₀¹ eᵘ du = e − 1."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-0.2,
+									2.6
+								],
+								"y": [
+									-6,
+									6
+								],
+								"fns": [
+									{
+										"expr": "2*x*cos(x^2)",
+										"label": "y = 2x·cos(x²)"
+									},
+									{
+										"expr": "sin(x^2)",
+										"label": "y = sin(x²)"
+									}
+								],
+								"params": [
+									{
+										"name": "b",
+										"label": "upper limit b",
+										"min": 0,
+										"max": 2.5,
+										"step": 0.05,
+										"value": 1
+									}
+								],
+								"area": {
+									"fn": 0,
+									"from": 0,
+									"to": "b"
+								}
+							},
+							"caption": "Slide b: the signed area under 2x·cos(x²) from 0 to b equals sin(b²), the height of the second curve."
+						}
+					],
+					"quiz": [
+						{
+							"q": "For ∫ 3x²(x³ + 1)⁴ dx, the best choice of u is",
+							"choices": [
+								"3x²",
+								"x³ + 1",
+								"(x³ + 1)⁴",
+								"x"
+							],
+							"answer": 1,
+							"why": "Its derivative 3x² is sitting right there."
+						},
+						{
+							"q": "∫ 2x(x² + 1)³ dx = ?",
+							"choices": [
+								"(x² + 1)⁴/4 + C",
+								"(x² + 1)⁴ + C",
+								"2(x² + 1)⁴ + C",
+								"x²(x² + 1)³ + C"
+							],
+							"answer": 0,
+							"why": "With u = x² + 1 it is ∫ u³ du = u⁴/4 + C."
+						},
+						{
+							"q": "∫ cos(5x) dx = ?",
+							"choices": [
+								"5 sin(5x) + C",
+								"sin(5x)/5 + C",
+								"−sin(5x)/5 + C",
+								"sin(5x) + C"
+							],
+							"answer": 1,
+							"why": "With u = 5x, dx = du/5."
+						}
+					]
+				},
+				{
+					"id": "by-parts",
+					"title": "Integration by parts",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Integration by parts** runs the product rule backwards. Use it on a product where one factor gets simpler when you differentiate it."
+						},
+						{
+							"t": "math",
+							"text": "∫ u dv = u·v − ∫ v du"
+						},
+						{
+							"t": "steps",
+							"items": [
+								"∫ x·eˣ dx",
+								"Choose u = x (so du = dx) and dv = eˣ dx (so v = eˣ).",
+								"= x·eˣ − ∫ eˣ dx",
+								"= x·eˣ − eˣ + C = (x − 1)eˣ + C"
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-4,
+									2
+								],
+								"y": [
+									-2,
+									8
+								],
+								"fns": [
+									{
+										"expr": "x*exp(x)",
+										"label": "y = x·eˣ"
+									},
+									{
+										"expr": "(x - 1)*exp(x)",
+										"label": "y = (x − 1)eˣ"
+									}
+								],
+								"params": [
+									{
+										"name": "x0",
+										"label": "point x0",
+										"min": -3.5,
+										"max": 1.5,
+										"step": 0.1,
+										"value": 1
+									}
+								],
+								"tangent": {
+									"fn": 1,
+									"at": "x0"
+								}
+							},
+							"caption": "Drag x0: the slope of (x − 1)eˣ always equals the height of x·eˣ, so it is an antiderivative."
+						},
+						{
+							"t": "note",
+							"text": "Pick u from earlier in this list: logs, inverse trig, powers of x, trig, exponentials. Example: ∫ ln x dx with u = ln x, dv = dx gives x ln x − x + C."
+						}
+					],
+					"quiz": [
+						{
+							"q": "For ∫ x·sin x dx, a good choice of u is",
+							"choices": [
+								"sin x",
+								"x",
+								"x·sin x",
+								"cos x"
+							],
+							"answer": 1,
+							"why": "x becomes 1 when differentiated, leaving an easy integral."
+						},
+						{
+							"q": "∫ x·cos x dx = ?",
+							"choices": [
+								"x sin x + cos x + C",
+								"x sin x − cos x + C",
+								"−x sin x + C",
+								"x² sin x / 2 + C"
+							],
+							"answer": 0,
+							"why": "u = x, v = sin x: x sin x − ∫ sin x dx = x sin x + cos x + C."
+						},
+						{
+							"q": "Integration by parts reverses",
+							"choices": [
+								"the chain rule",
+								"the product rule",
+								"the quotient rule",
+								"the power rule"
+							],
+							"answer": 1,
+							"why": "It comes from integrating (uv)′ = u′v + uv′."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "taylor",
+			"title": "Taylor series",
+			"track": "main",
+			"stage": "Calculus",
+			"summary": "Building functions out of polynomials.",
+			"lessons": [
+				{
+					"id": "taylor-series",
+					"title": "Taylor series",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **Taylor series** rebuilds a smooth function from its derivatives at one point, as an endless polynomial. Around x = 0:"
+						},
+						{
+							"t": "math",
+							"text": "f(x) = f(0) + f′(0)·x + f″(0)·x²/2! + f‴(0)·x³/3! + ..."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"eˣ",
+									"1 + x + x²/2! + x³/3! + ... (every x)"
+								],
+								[
+									"sin x",
+									"x − x³/3! + x⁵/5! − ... (every x)"
+								],
+								[
+									"cos x",
+									"1 − x²/2! + x⁴/4! − ... (every x)"
+								],
+								[
+									"1/(1 − x)",
+									"1 + x + x² + x³ + ... (only for −1 < x < 1)"
+								]
+							]
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-7,
+									7
+								],
+								"y": [
+									-3,
+									3
+								],
+								"fns": [
+									{
+										"expr": "sin(x)",
+										"label": "y = sin x"
+									},
+									{
+										"expr": "x - step(n - 2)*x^3/6 + step(n - 3)*x^5/120 - step(n - 4)*x^7/5040 + step(n - 5)*x^9/362880",
+										"label": "first n terms"
+									}
+								],
+								"params": [
+									{
+										"name": "n",
+										"label": "terms n",
+										"min": 1,
+										"max": 5,
+										"step": 1,
+										"value": 1
+									}
+								]
+							},
+							"caption": "Raise n to add terms of the series for sin x: each one hugs the true curve over a wider stretch."
+						},
+						{
+							"t": "p",
+							"text": "For small x, sin x ≈ x and cos x ≈ 1 − x²/2, approximations physics uses constantly. And e^0.1 ≈ 1 + 0.1 + 0.005 = 1.105 (true value 1.10517)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The first terms of the series for eˣ are",
+							"choices": [
+								"1 + x + x²/2",
+								"x + x²/2",
+								"1 + x + x²",
+								"1 − x + x²/2"
+							],
+							"answer": 0,
+							"why": "Every derivative of eˣ at 0 is 1, so the terms are xⁿ/n!."
+						},
+						{
+							"q": "For small x, cos x ≈",
+							"choices": [
+								"x",
+								"1 − x²/2",
+								"1 + x",
+								"x²/2"
+							],
+							"answer": 1,
+							"why": "Those are the first two terms of its series."
+						},
+						{
+							"q": "In the series around 0, the coefficient of x³ is",
+							"choices": [
+								"f‴(0)",
+								"f‴(0)/3!",
+								"f‴(0)/3",
+								"3·f‴(0)"
+							],
+							"answer": 1,
+							"why": "The term is f‴(0)·x³/3!."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "linear-algebra",
+			"title": "Vectors and matrices",
+			"track": "main",
+			"stage": "Beyond calculus",
+			"summary": "Arrows, and the grids of numbers that move them.",
+			"lessons": [
+				{
+					"id": "vectors",
+					"title": "Vectors",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **vector** has a size and a direction, written by components: v = (3, 4). Its length is |v| = √(3² + 4²) = 5. Add vectors component by component, or tip to tail on a diagram."
+						},
+						{
+							"t": "visual",
+							"v": "VectorAdd",
+							"props": {
+								"a": [
+									4,
+									30
+								],
+								"b": [
+									3,
+									110
+								],
+								"mode": "add"
+							},
+							"caption": "Change the lengths and angles: the resultant runs from the first tail to the last tip."
+						},
+						{
+							"t": "math",
+							"text": "a·b = a₁b₁ + a₂b₂ = |a||b| cos θ",
+							"note": "The dot product; θ is the angle between them."
+						},
+						{
+							"t": "p",
+							"text": "The dot product measures how much two vectors point the same way. For non-zero vectors it is zero exactly when they are perpendicular."
+						},
+						{
+							"t": "visual",
+							"v": "VectorAdd",
+							"props": {
+								"a": [
+									4,
+									20
+								],
+								"b": [
+									3,
+									80
+								],
+								"mode": "dot"
+							},
+							"caption": "Make the angle between them 90° and the dot product drops to zero; past 90° it turns negative."
+						}
+					],
+					"quiz": [
+						{
+							"q": "(2, 5) + (1, −3) = ?",
+							"choices": [
+								"(3, 2)",
+								"(1, 8)",
+								"(3, 8)",
+								"(2, −15)"
+							],
+							"answer": 0,
+							"why": "Add each component: (2 + 1, 5 − 3)."
+						},
+						{
+							"q": "The length of (6, 8) is",
+							"choices": [
+								"14",
+								"10",
+								"48",
+								"√14"
+							],
+							"answer": 1,
+							"why": "√(36 + 64) = √100 = 10."
+						},
+						{
+							"q": "(1, 2)·(4, −2) = ?",
+							"choices": [
+								"0",
+								"8",
+								"6",
+								"−4"
+							],
+							"answer": 0,
+							"why": "1·4 + 2·(−2) = 0, so the vectors are perpendicular."
+						}
+					]
+				},
+				{
+					"id": "matrices",
+					"title": "Matrices as transformations",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A 2×2 **matrix** transforms the whole plane. Its columns say where the basis vectors land: the first column is where (1, 0) goes, the second where (0, 1) goes. Every other point follows along."
+						},
+						{
+							"t": "math",
+							"text": "[[a, b], [c, d]] · (x, y) = (a·x + b·y, c·x + d·y)"
+						},
+						{
+							"t": "visual",
+							"v": "MatrixTransform",
+							"props": {
+								"matrix": [
+									[
+										1,
+										1
+									],
+									[
+										0,
+										1
+									]
+								]
+							},
+							"caption": "This is a shear. Try [[0, −1], [1, 0]] (a quarter turn) and [[2, 0], [0, 2]] (double every length)."
+						},
+						{
+							"t": "p",
+							"text": "The **determinant** ad − bc is the factor that areas are scaled by. Negative means the plane is flipped; zero means it is squashed onto a line, so the matrix has no inverse."
+						},
+						{
+							"t": "p",
+							"text": "An **eigenvector** keeps its direction under the matrix and is only stretched, by its **eigenvalue** λ: A·v = λ·v."
+						},
+						{
+							"t": "visual",
+							"v": "MatrixTransform",
+							"props": {
+								"matrix": [
+									[
+										2,
+										1
+									],
+									[
+										1,
+										2
+									]
+								],
+								"showEigen": true
+							},
+							"caption": "The two marked directions stay on their own lines: (1, 1) is stretched by 3 and (1, −1) by 1."
+						}
+					],
+					"quiz": [
+						{
+							"q": "The determinant of [[3, 1], [2, 4]] is",
+							"choices": [
+								"10",
+								"14",
+								"12",
+								"5"
+							],
+							"answer": 0,
+							"why": "3·4 − 1·2 = 10."
+						},
+						{
+							"q": "A matrix with determinant 0",
+							"choices": [
+								"rotates the plane",
+								"flattens the plane onto a line or a point",
+								"doubles every area",
+								"only flips the plane"
+							],
+							"answer": 1,
+							"why": "Areas are scaled by 0, so the plane collapses."
+						},
+						{
+							"q": "[[2, 0], [0, 3]] · (1, 1) = ?",
+							"choices": [
+								"(2, 3)",
+								"(3, 2)",
+								"(5, 5)",
+								"(2, 0)"
+							],
+							"answer": 0,
+							"why": "(2·1 + 0·1, 0·1 + 3·1) = (2, 3)."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "multivariable",
+			"title": "Multivariable calculus",
+			"track": "main",
+			"stage": "Beyond calculus",
+			"summary": "Functions of several variables: partial derivatives and the gradient.",
+			"lessons": [
+				{
+					"id": "partial-derivatives",
+					"title": "Partial derivatives",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A function of two variables, like f(x, y) = x²y + y³, is a surface over the plane. A **partial derivative** changes one variable and holds the others fixed."
+						},
+						{
+							"t": "math",
+							"text": "∂f/∂x = 2xy      ∂f/∂y = x² + 3y²"
+						},
+						{
+							"t": "p",
+							"text": "Picture a slice: fix y and f becomes an ordinary curve in x. Its slope is ∂f/∂x on that slice."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-3,
+									3
+								],
+								"y": [
+									-20,
+									20
+								],
+								"fns": [
+									{
+										"expr": "x^2*y0 + y0^3",
+										"label": "slice of f at y = y0"
+									}
+								],
+								"params": [
+									{
+										"name": "y0",
+										"label": "slice y0",
+										"min": -1.5,
+										"max": 1.5,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "x0",
+										"label": "point x0",
+										"min": -2.5,
+										"max": 2.5,
+										"step": 0.1,
+										"value": 1
+									}
+								],
+								"tangent": {
+									"fn": 0,
+									"at": "x0"
+								}
+							},
+							"caption": "y0 picks one slice of f(x, y) = x²y + y³. The tangent's slope on the slice is ∂f/∂x = 2·x0·y0."
+						},
+						{
+							"t": "note",
+							"text": "For smooth functions the order of mixed partials doesn't matter: ∂²f/∂x∂y = ∂²f/∂y∂x (here both are 2x)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "f = 3x + 5y². What is ∂f/∂y?",
+							"choices": [
+								"3",
+								"10y",
+								"3 + 10y",
+								"5y"
+							],
+							"answer": 1,
+							"why": "Hold x fixed: 3x is a constant, and 5y² gives 10y."
+						},
+						{
+							"q": "f = x²y. What is ∂f/∂x at (1, 4)?",
+							"choices": [
+								"8",
+								"4",
+								"2",
+								"1"
+							],
+							"answer": 0,
+							"why": "∂f/∂x = 2xy = 2·1·4 = 8."
+						},
+						{
+							"q": "A partial derivative",
+							"choices": [
+								"changes all the variables at once",
+								"changes one variable and holds the others fixed",
+								"is always zero",
+								"is the volume under the surface"
+							],
+							"answer": 1,
+							"why": "That is what makes it partial."
+						}
+					]
+				},
+				{
+					"id": "gradient",
+					"title": "The gradient",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "The **gradient** ∇f gathers the partial derivatives into a vector: ∇f = (∂f/∂x, ∂f/∂y). It points the way of steepest climb, and its length is that steepest slope."
+						},
+						{
+							"t": "math",
+							"text": "f(x, y) = x² + y²  ⇒  ∇f = (2x, 2y)",
+							"note": "At (1, 2), ∇f = (2, 4)."
+						},
+						{
+							"t": "p",
+							"text": "At a peak, pit or saddle the gradient is zero. To find a minimum numerically, take small steps against the gradient. This is **gradient descent**, the engine of machine learning."
+						},
+						{
+							"t": "visual",
+							"v": "GradientDescent",
+							"props": {
+								"expr": "x^4 - 3*x^2 + x",
+								"x": [
+									-2.5,
+									2.5
+								],
+								"y": [
+									-4,
+									6
+								],
+								"start": 2,
+								"rate": 0.05
+							},
+							"caption": "A one-variable slice of the idea: the ball steps against the slope. Try other starts (it can settle in either valley) and a larger rate (it overshoots)."
+						}
+					],
+					"quiz": [
+						{
+							"q": "f = x² + 3y. What is ∇f at (2, 0)?",
+							"choices": [
+								"(4, 3)",
+								"(2, 3)",
+								"(4, 0)",
+								"(4, 6)"
+							],
+							"answer": 0,
+							"why": "∂f/∂x = 2x = 4 and ∂f/∂y = 3."
+						},
+						{
+							"q": "The gradient points",
+							"choices": [
+								"downhill",
+								"along a level curve",
+								"in the direction of steepest increase",
+								"towards the origin"
+							],
+							"answer": 2,
+							"why": "It points the way f climbs fastest."
+						},
+						{
+							"q": "Gradient descent steps",
+							"choices": [
+								"along the gradient",
+								"against the gradient",
+								"at random",
+								"along a level curve"
+							],
+							"answer": 1,
+							"why": "Against the gradient is downhill, towards a minimum."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "differential-equations",
+			"title": "Differential equations",
+			"track": "main",
+			"stage": "Beyond calculus",
+			"summary": "Equations for rates of change: separable, slope fields, growth.",
+			"lessons": [
+				{
+					"id": "separable",
+					"title": "What a differential equation is",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **differential equation** links a function to its derivatives; its solution is a whole function. dy/dx = 2x says \"the slope is 2x\", and its solutions are y = x² + C, one curve for each C. An **initial condition** picks one: y(0) = 3 gives C = 3."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									-4,
+									4
+								],
+								"y": [
+									-6,
+									12
+								],
+								"fns": [
+									{
+										"expr": "x^2 + C",
+										"label": "y = x² + C"
+									}
+								],
+								"params": [
+									{
+										"name": "C",
+										"label": "constant C",
+										"min": -5,
+										"max": 5,
+										"step": 0.5,
+										"value": 0
+									}
+								]
+							},
+							"caption": "Each C gives one solution of dy/dx = 2x. They are copies shifted up and down, with the same slope at each x."
+						},
+						{
+							"t": "p",
+							"text": "**Separable** equations dy/dx = g(x)·h(y) are solved by putting all the y on one side and all the x on the other, then integrating."
+						},
+						{
+							"t": "steps",
+							"items": [
+								"dy/dx = k·y",
+								"Separate: dy/y = k dx.",
+								"Integrate: ln|y| = kx + C.",
+								"Solve: y = A·eᵏˣ, where A = y(0)."
+							]
+						},
+						{
+							"t": "note",
+							"text": "Check by substituting: y = A·eᵏˣ gives y′ = k·A·eᵏˣ = k·y ✓"
+						}
+					],
+					"quiz": [
+						{
+							"q": "What are the solutions of dy/dx = 3?",
+							"choices": [
+								"y = 3",
+								"y = 3x + C",
+								"y = x³ + C",
+								"y = 3x²"
+							],
+							"answer": 1,
+							"why": "Constant slope 3 means a line with slope 3."
+						},
+						{
+							"q": "Solve dy/dx = y with y(0) = 2.",
+							"choices": [
+								"y = 2eˣ",
+								"y = eˣ + 2",
+								"y = e²ˣ",
+								"y = 2x"
+							],
+							"answer": 0,
+							"why": "Here k = 1 and A = y(0) = 2."
+						},
+						{
+							"q": "dy/dx = x·y is",
+							"choices": [
+								"not separable",
+								"separable: dy/y = x dx",
+								"second order",
+								"solved by y = x"
+							],
+							"answer": 1,
+							"why": "The right side is a function of x times a function of y."
+						}
+					]
+				},
+				{
+					"id": "slope-fields",
+					"title": "Slope fields",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "A **slope field** draws a short dash at many points (x, y) with slope f(x, y). Solutions are curves that follow the dashes, so you can see their shape without solving anything."
+						},
+						{
+							"t": "visual",
+							"v": "SlopeField",
+							"props": {
+								"expr": "x - y",
+								"x": [
+									-4,
+									4
+								],
+								"y": [
+									-4,
+									4
+								],
+								"start": [
+									-3,
+									3
+								]
+							},
+							"caption": "Click anywhere to start a solution there. Every solution of dy/dx = x − y settles onto the line y = x − 1."
+						},
+						{
+							"t": "p",
+							"text": "Where f(x, y) = 0 the dashes are flat; here that happens along the line y = x, and solutions crossing it there have a minimum."
+						},
+						{
+							"t": "math",
+							"text": "yₙ₊₁ = yₙ + h·f(xₙ, yₙ)",
+							"note": "Euler's method: follow the dash for a small step h, then look again. This visual uses the more accurate Runge–Kutta method."
+						}
+					],
+					"quiz": [
+						{
+							"q": "In the slope field of dy/dx = y, the dashes along y = 0 are",
+							"choices": [
+								"vertical",
+								"flat",
+								"slope 1",
+								"slope −1"
+							],
+							"answer": 1,
+							"why": "At y = 0 the slope is 0."
+						},
+						{
+							"q": "For dy/dx = x − y, what is the slope at (2, 1)?",
+							"choices": [
+								"1",
+								"3",
+								"−1",
+								"2"
+							],
+							"answer": 0,
+							"why": "2 − 1 = 1."
+						},
+						{
+							"q": "One Euler step of size 0.1 for dy/dx = y, starting at (0, 1), gives",
+							"choices": [
+								"y ≈ 1.1",
+								"y ≈ 1.01",
+								"y ≈ 0.9",
+								"y ≈ 2"
+							],
+							"answer": 0,
+							"why": "1 + 0.1 × 1 = 1.1."
+						}
+					]
+				},
+				{
+					"id": "growth-logistic",
+					"title": "Growth, decay and the logistic curve",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "dy/dt = k·y gives exponential change, y = y₀·eᵏᵗ. k > 0 is growth (populations, interest); k < 0 is decay (radioactivity). The half-life is ln 2 / |k|."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									0,
+									20
+								],
+								"xLabel": "time t",
+								"yLabel": "y",
+								"fns": [
+									{
+										"expr": "y0*exp(k*x)",
+										"label": "y = y₀·eᵏᵗ"
+									}
+								],
+								"params": [
+									{
+										"name": "y0",
+										"label": "start y₀",
+										"min": 0.5,
+										"max": 5,
+										"step": 0.5,
+										"value": 1
+									},
+									{
+										"name": "k",
+										"label": "rate k",
+										"min": -1,
+										"max": 1,
+										"step": 0.05,
+										"value": 0.3
+									}
+								]
+							},
+							"caption": "Positive k grows faster and faster; negative k decays towards zero. The doubling or halving time never changes."
+						},
+						{
+							"t": "p",
+							"text": "Real growth runs out of room. The **logistic** equation adds a carrying capacity K: growth is fast while y is small and stops as y nears K."
+						},
+						{
+							"t": "math",
+							"text": "dy/dt = r·y·(1 − y/K)"
+						},
+						{
+							"t": "visual",
+							"v": "SlopeField",
+							"props": {
+								"expr": "r*y*(1 - y/K)",
+								"x": [
+									0,
+									10
+								],
+								"y": [
+									-0.5,
+									5
+								],
+								"params": [
+									{
+										"name": "r",
+										"label": "growth rate r",
+										"min": 0.2,
+										"max": 2,
+										"step": 0.1,
+										"value": 1
+									},
+									{
+										"name": "K",
+										"label": "capacity K",
+										"min": 1,
+										"max": 4.5,
+										"step": 0.5,
+										"value": 3
+									}
+								],
+								"start": [
+									0,
+									0.2
+								]
+							},
+							"caption": "Click to start populations of different sizes: every positive start heads to K. The flat lines y = 0 and y = K are the equilibria."
+						}
+					],
+					"quiz": [
+						{
+							"q": "A sample has a half-life of 5 years. What fraction is left after 15 years?",
+							"choices": [
+								"1/3",
+								"1/8",
+								"1/6",
+								"1/15"
+							],
+							"answer": 1,
+							"why": "Three half-lives: (1/2)³ = 1/8."
+						},
+						{
+							"q": "In the logistic equation, what is dy/dt when y = K?",
+							"choices": [
+								"r·K",
+								"0",
+								"K",
+								"r"
+							],
+							"answer": 1,
+							"why": "1 − K/K = 0, so growth stops."
+						},
+						{
+							"q": "dy/dt = −0.2y describes",
+							"choices": [
+								"growth",
+								"decay",
+								"oscillation",
+								"a constant"
+							],
+							"answer": 1,
+							"why": "k = −0.2 is negative, so y shrinks exponentially."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "oscillations",
+			"title": "Second-order equations",
+			"track": "main",
+			"stage": "Beyond calculus",
+			"summary": "Springs, swings and damping: y″ and oscillation.",
+			"lessons": [
+				{
+					"id": "second-order",
+					"title": "Oscillation and damping",
+					"blocks": [
+						{
+							"t": "p",
+							"text": "**Second-order** equations involve y″. A mass on a spring obeys m·x″ = −k·x: the spring pulls back in proportion to the stretch."
+						},
+						{
+							"t": "math",
+							"text": "x″ + ω²x = 0,  ω = √(k/m)  ⇒  x(t) = A·cos(ωt) + B·sin(ωt)",
+							"note": "The period is 2π/ω."
+						},
+						{
+							"t": "p",
+							"text": "Check: if x = cos(ωt), then x″ = −ω²·cos(ωt) = −ω²x ✓. Adding friction gives m·x″ + b·x′ + k·x = 0. Light damping makes swings that shrink inside an exponential envelope; heavy damping gives a slow return with no swing."
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"x": [
+									0,
+									20
+								],
+								"y": [
+									-1.2,
+									1.2
+								],
+								"xLabel": "time t",
+								"fns": [
+									{
+										"expr": "exp(-c*x)*cos(w*x)",
+										"label": "damped swing"
+									},
+									{
+										"expr": "exp(-c*x)",
+										"label": "envelope"
+									}
+								],
+								"params": [
+									{
+										"name": "w",
+										"label": "frequency ω",
+										"min": 0.5,
+										"max": 5,
+										"step": 0.5,
+										"value": 2
+									},
+									{
+										"name": "c",
+										"label": "damping c",
+										"min": 0,
+										"max": 1,
+										"step": 0.05,
+										"value": 0.2
+									}
+								]
+							},
+							"caption": "ω sets how fast it swings and c how fast the swings die away inside the envelope."
+						},
+						{
+							"t": "visual",
+							"v": "Oscillator",
+							"props": {
+								"m": 1,
+								"k": 10,
+								"damping": 0.5,
+								"amplitude": 1,
+								"showEnergy": true
+							},
+							"caption": "The same equation in motion: raise the damping and watch the swings and the energy fade."
+						}
+					],
+					"quiz": [
+						{
+							"q": "Solutions of x″ = −9x oscillate with ω =",
+							"choices": [
+								"9",
+								"3",
+								"81",
+								"1/3"
+							],
+							"answer": 1,
+							"why": "ω² = 9, so ω = 3."
+						},
+						{
+							"q": "What is the period of x = cos(2t)?",
+							"choices": [
+								"2π",
+								"π",
+								"4π",
+								"2"
+							],
+							"answer": 1,
+							"why": "2π/ω = 2π/2 = π."
+						},
+						{
+							"q": "Doubling the spring constant k with the same mass makes ω",
+							"choices": [
+								"double",
+								"grow by a factor √2",
+								"halve",
+								"stay the same"
+							],
+							"answer": 1,
+							"why": "ω = √(k/m), so doubling k multiplies ω by √2."
+						}
+					]
+				}
+			]
+		}
+	]
+}
