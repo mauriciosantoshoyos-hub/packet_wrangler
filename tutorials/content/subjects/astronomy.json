@@ -148,8 +148,30 @@
 							"caption": "Slide the distance and watch the kilometres pile up."
 						},
 						{
+							"t": "example",
+							"title": "How long would Voyager 1 take to reach Proxima Centauri, 4.24 light-years away?",
+							"items": [
+								"Distance: 4.24 × 9.46 × 10¹² km ≈ 4.0 × 10¹³ km.",
+								"Voyager 1, our fastest outbound probe, moves at about 17 km/s.",
+								"Time: 4.0 × 10¹³ km ÷ 17 km/s ≈ 2.36 × 10¹² s.",
+								"One year is about 3.16 × 10⁷ s: 2.36 × 10¹² ÷ 3.16 × 10⁷ ≈ 75,000."
+							],
+							"answer": "About 75,000 years. Light does it in 4.24."
+						},
+						{
 							"t": "p",
 							"text": "Looking out is looking back in time. We see the Moon as it was 1.3 seconds ago, the Sun 8.3 minutes ago, and the Andromeda Galaxy as it was 2.5 million years ago."
+						},
+						{
+							"t": "example",
+							"title": "How long does sunlight take to reach Earth?",
+							"items": [
+								"Distance: 1 AU ≈ 149,600,000 km.",
+								"Speed of light: 299,792 km/s.",
+								"Time = distance ÷ speed = 149,600,000 ÷ 299,792 ≈ 499 s.",
+								"499 s ÷ 60 ≈ 8.3 minutes."
+							],
+							"answer": "About 8.3 minutes: you see the Sun as it was 8 minutes ago."
 						},
 						{
 							"t": "note",
@@ -244,6 +266,16 @@
 								"showGrid": true
 							},
 							"caption": "Slide the time to watch the sky turn about the pole. Then change your latitude: the pole star’s altitude always equals your latitude, so at the equator it sits on the horizon."
+						},
+						{
+							"t": "example",
+							"title": "How high does Polaris stand, seen from latitude 40° N?",
+							"items": [
+								"The celestial pole’s altitude equals your latitude: 40°.",
+								"Polaris sits less than 1° from the north celestial pole.",
+								"So Polaris stays put about 40° up while the sky turns around it."
+							],
+							"answer": "About 40° above the northern horizon, all night, all year."
 						},
 						{
 							"t": "p",
@@ -344,6 +376,16 @@
 							"caption": "Below 0° the star has set. At latitude 40°, set the declination above 50°: the star never sets (it is circumpolar)."
 						},
 						{
+							"t": "example",
+							"title": "A star is due south at 9 pm. How far has it turned by midnight?",
+							"items": [
+								"The sky turns 360° in about 24 hours: 360 ÷ 24 = 15° per hour.",
+								"9 pm to midnight is 3 hours.",
+								"3 × 15° = 45°."
+							],
+							"answer": "About 45°, moving westward along its path."
+						},
+						{
 							"t": "p",
 							"text": "Earth also orbits the Sun, so the Sun appears to drift east along the ecliptic by about 1° a day. The stars behind the Sun are hidden in daylight, which is why the night sky changes with the seasons."
 						},
@@ -420,6 +462,27 @@
 								"**Solstices** (about June 21 and December 21): the noon Sun is at its highest or lowest; longest and shortest days.",
 								"**Equinoxes** (about March 20 and September 22): day and night are roughly equal everywhere."
 							]
+						},
+						{
+							"t": "example",
+							"title": "How high is the noon Sun at latitude 40° N on each solstice?",
+							"items": [
+								"At an equinox the noon Sun stands 90° − latitude = 50° up.",
+								"June solstice: the north leans 23.4° toward the Sun: 50° + 23.4° = 73.4°.",
+								"December solstice: it leans 23.4° away: 50° − 23.4° = 26.6°."
+							],
+							"answer": "73.4° in June, 26.6° in December."
+						},
+						{
+							"t": "example",
+							"title": "How much stronger is that June noon sunlight on the ground?",
+							"items": [
+								"A low beam spreads over more ground: the energy per square metre goes as sin(Sun’s height).",
+								"June: sin 73.4° ≈ 0.96.",
+								"December: sin 26.6° ≈ 0.45.",
+								"0.96 ÷ 0.45 ≈ 2.1."
+							],
+							"answer": "About twice as much per square metre in June, and for more hours a day."
 						},
 						{
 							"t": "note",
@@ -499,6 +562,17 @@
 								"Last quarter",
 								"Waning crescent"
 							]
+						},
+						{
+							"t": "example",
+							"title": "When does a first-quarter Moon rise and set?",
+							"items": [
+								"At first quarter the Moon is 90° east of the Sun in the sky.",
+								"The sky turns 15° an hour, so the Moon trails the Sun by 90 ÷ 15 = 6 hours.",
+								"The Sun rises about 6 am, so the Moon rises about noon.",
+								"The Sun sets about 6 pm; the Moon is then highest and sets about midnight."
+							],
+							"answer": "Rises about noon, sets about midnight: an evening Moon."
 						},
 						{
 							"t": "p",
@@ -606,6 +680,17 @@
 								"note": "Above 1, a total eclipse is possible; below 1, it is annular."
 							},
 							"caption": "Move the Moon to its closest (356,000 km) and farthest (407,000 km) and watch the ratio cross 1."
+						},
+						{
+							"t": "example",
+							"title": "During a solar eclipse the Moon is 360,000 km away. Total or annular?",
+							"items": [
+								"How big something looks goes as its width ÷ its distance.",
+								"Moon: 3,475 km ÷ 360,000 km ≈ 0.00965.",
+								"Sun: 1,391,000 km ÷ 149,600,000 km ≈ 0.00930.",
+								"The Moon looks about 4% wider than the Sun, so it can cover it completely."
+							],
+							"answer": "Total."
 						},
 						{
 							"t": "p",
@@ -722,6 +807,17 @@
 						{
 							"t": "p",
 							"text": "Ptolemy’s model put Earth at the centre. Planets sometimes seem to loop backwards against the stars (**retrograde motion**), so each planet rode a small circle, an **epicycle**, carried around a larger one."
+						},
+						{
+							"t": "example",
+							"title": "Eratosthenes, about 240 BC: how big around is Earth?",
+							"items": [
+								"At noon on the June solstice the Sun was straight overhead at Syene, but 7.2° from overhead at Alexandria, about 5,000 stadia (roughly 800 km) away.",
+								"Sunlight arrives in parallel rays, so 7.2° is also the angle between the two cities at Earth’s centre.",
+								"7.2° is 1/50 of a full circle (360 ÷ 7.2 = 50).",
+								"Circumference ≈ 50 × 800 km = 40,000 km."
+							],
+							"answer": "About 40,000 km, close to the true 40,075 km."
 						}
 					],
 					"quiz": [
@@ -790,6 +886,16 @@
 								]
 							},
 							"caption": "Mars normally drifts one way (the curve rises). Around month 0, as Earth overtakes it, the curve dips: retrograde motion. (Circular orbits, for simplicity.)"
+						},
+						{
+							"t": "example",
+							"title": "How often does Mars go retrograde?",
+							"items": [
+								"Earth laps the Sun in 1 year; Mars takes 1.88 years.",
+								"Each year Earth gains 1 − 1 ÷ 1.88 ≈ 0.47 of a lap on Mars.",
+								"To gain one full lap and overtake Mars again: 1 ÷ 0.47 ≈ 2.1 years."
+							],
+							"answer": "About every 2.1 years (780 days), each time Earth passes Mars."
 						},
 						{
 							"t": "visual",
@@ -933,6 +1039,17 @@
 									"half the long axis of the ellipse: the planet’s average distance."
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "How long is a year on Mars, 1.524 AU from the Sun?",
+							"items": [
+								"Kepler’s third law: T² = a³ (T in years, a in AU).",
+								"a³ = 1.524³ ≈ 3.54.",
+								"T = √3.54 ≈ 1.88 years.",
+								"1.88 × 365.25 ≈ 687 days."
+							],
+							"answer": "About 1.88 Earth years, or 687 days."
 						}
 					],
 					"quiz": [
@@ -1035,6 +1152,17 @@
 								"note": "Earth: 1 AU, 1 year, 29.8 km/s."
 							},
 							"caption": "Try Jupiter: set a = 5.2 AU and get about 11.9 years. Then make the star heavier and watch the year shrink."
+						},
+						{
+							"t": "example",
+							"title": "Weigh Jupiter by timing its moon Io.",
+							"items": [
+								"Io orbits 421,700 km out (0.002819 AU) every 1.769 days (0.004843 years).",
+								"Rearrange T² = a³ / M: M = a³ ÷ T², in Suns.",
+								"a³ ≈ 2.240 × 10⁻⁸ and T² ≈ 2.346 × 10⁻⁵.",
+								"M ≈ 2.240 × 10⁻⁸ ÷ 2.346 × 10⁻⁵ ≈ 0.000955 Suns."
+							],
+							"answer": "About 1/1,000 of the Sun’s mass: 318 Earths (the Sun is 333,000 Earths)."
 						}
 					],
 					"quiz": [
@@ -1102,6 +1230,16 @@
 							"t": "math",
 							"text": "c = λ · f   and   E = h · f",
 							"note": "c = 299,792 km/s; h is Planck’s constant"
+						},
+						{
+							"t": "example",
+							"title": "What are the frequency and photon energy of green light at 500 nm?",
+							"items": [
+								"f = c ÷ λ = (3.00 × 10⁸ m/s) ÷ (5.00 × 10⁻⁷ m) = 6.00 × 10¹⁴ Hz.",
+								"E = h · f = (6.63 × 10⁻³⁴ J·s) × (6.00 × 10¹⁴ Hz) ≈ 3.98 × 10⁻¹⁹ J.",
+								"In electron-volts (1 eV = 1.60 × 10⁻¹⁹ J): 3.98 ÷ 1.60 ≈ 2.5 eV."
+							],
+							"answer": "6.0 × 10¹⁴ Hz and about 2.5 eV per photon."
 						},
 						{
 							"t": "p",
@@ -1206,6 +1344,16 @@
 							"caption": "Double the aperture: detail gets twice as fine and light gathered grows four times."
 						},
 						{
+							"t": "example",
+							"title": "How much more light does a 200 mm telescope gather than your eye?",
+							"items": [
+								"A dark-adapted pupil is about 7 mm wide.",
+								"Light gathered goes as width²: (200 ÷ 7)².",
+								"200 ÷ 7 ≈ 28.6, and 28.6² ≈ 816."
+							],
+							"answer": "About 800 times more, so much fainter objects show up."
+						},
+						{
 							"t": "math",
 							"text": "θ ≈ 1.22 · λ / D",
 							"note": "smallest resolvable angle, in radians"
@@ -1289,6 +1437,17 @@
 							"t": "math",
 							"text": "Eₙ = −13.6 eV / n²",
 							"note": "energy levels of hydrogen"
+						},
+						{
+							"t": "example",
+							"title": "What wavelength does hydrogen emit when its electron drops from n = 3 to n = 2?",
+							"items": [
+								"E₃ = −13.6 ÷ 9 ≈ −1.51 eV.",
+								"E₂ = −13.6 ÷ 4 = −3.40 eV.",
+								"The photon carries the difference: 3.40 − 1.51 = 1.89 eV.",
+								"λ = hc ÷ E, with hc ≈ 1,240 nm·eV: 1,240 ÷ 1.89 ≈ 656 nm."
+							],
+							"answer": "About 656 nm: the red H-alpha line."
 						},
 						{
 							"t": "list",
@@ -1393,6 +1552,16 @@
 								"note": "H-alpha rests at 656.3 nm."
 							},
 							"caption": "Make v negative to see a blueshift. Even 3,000 km/s moves H-alpha only about 6.6 nm."
+						},
+						{
+							"t": "example",
+							"title": "A star’s line, normally at 500.0 nm, is seen at 499.9 nm. How is the star moving?",
+							"items": [
+								"Δλ = 499.9 − 500.0 = −0.1 nm: shorter, so a blueshift.",
+								"v = c · Δλ / λ₀ = 299,792 km/s × (−0.1 ÷ 500.0).",
+								"v ≈ −60 km/s."
+							],
+							"answer": "About 60 km/s toward us."
 						},
 						{
 							"t": "p",
@@ -1517,6 +1686,16 @@
 							"caption": "It starts on Mars (about 3.7 m/s²). Halve the radius at the same mass: gravity grows four times."
 						},
 						{
+							"t": "example",
+							"title": "Mars has 0.107 Earth masses and 0.532 Earth radii. What is its surface gravity?",
+							"items": [
+								"Surface gravity goes as mass ÷ radius².",
+								"0.532² ≈ 0.283, and 0.107 ÷ 0.283 ≈ 0.378.",
+								"g ≈ 0.378 × 9.81 m/s² ≈ 3.7 m/s²."
+							],
+							"answer": "About 3.7 m/s²: you would weigh 38% of your Earth weight."
+						},
+						{
 							"t": "note",
 							"text": "Venus is hotter than Mercury though farther from the Sun: its thick CO₂ air traps heat (a runaway greenhouse)."
 						}
@@ -1622,6 +1801,16 @@
 								"note": "Water is 1 g/cm³; Earth is 5.51."
 							},
 							"caption": "Saturn starts at about 0.69 g/cm³, less than water. Try Jupiter: 317.8 Earths and 10.97 radii."
+						},
+						{
+							"t": "example",
+							"title": "Jupiter has 317.8 Earth masses and 10.97 Earth radii. How dense is it?",
+							"items": [
+								"Density goes as mass ÷ radius³, because volume grows as radius³.",
+								"10.97³ ≈ 1,320, and 317.8 ÷ 1,320 ≈ 0.241.",
+								"Earth’s density is 5.51 g/cm³: 0.241 × 5.51 ≈ 1.33 g/cm³."
+							],
+							"answer": "About 1.33 g/cm³: a bit denser than water, a quarter of Earth’s."
 						},
 						{
 							"t": "p",
@@ -1733,6 +1922,16 @@
 								]
 							},
 							"caption": "Find where the curves cross, about 3.5 AU in this simple model: inside, only rock and metal; outside, ice as well."
+						},
+						{
+							"t": "example",
+							"title": "In the simple model T = 280 K ÷ √d (d in AU), where is the frost line?",
+							"items": [
+								"Ice stays solid below about 150 K, so set 280 ÷ √d = 150.",
+								"√d = 280 ÷ 150 ≈ 1.87.",
+								"d = 1.87² ≈ 3.5 AU."
+							],
+							"answer": "About 3.5 AU: between Mars (1.52 AU) and Jupiter (5.2 AU)."
 						},
 						{
 							"t": "note",
@@ -1851,6 +2050,16 @@
 								"note": "Kepler’s third law: T² = a³."
 							},
 							"caption": "Halley’s Comet starts loaded: 0.59 and 35.1 AU give a 75-year orbit. Push the aphelion out and watch the period grow."
+						},
+						{
+							"t": "example",
+							"title": "Halley’s Comet swings from 0.59 AU to 35.1 AU from the Sun. How long is its orbit?",
+							"items": [
+								"Average distance a = (0.59 + 35.1) ÷ 2 ≈ 17.85 AU.",
+								"Kepler’s third law: T² = a³ = 17.85³ ≈ 5,680.",
+								"T = √5,680 ≈ 75.4 years."
+							],
+							"answer": "About 75 years. It last passed in 1986 and returns in 2061."
 						},
 						{
 							"t": "p",
@@ -1977,6 +2186,27 @@
 							"caption": "Each second about 4 million tonnes of matter vanish into sunlight. Slide the fusion rate and watch the power follow."
 						},
 						{
+							"t": "example",
+							"title": "How much energy does fusing 1 kg of hydrogen release?",
+							"items": [
+								"0.7% of the mass vanishes: 0.007 kg.",
+								"E = mc² = 0.007 kg × (3.00 × 10⁸ m/s)² ≈ 6.3 × 10¹⁴ J.",
+								"Burning 1 kg of petrol gives about 4.6 × 10⁷ J.",
+								"6.3 × 10¹⁴ ÷ 4.6 × 10⁷ ≈ 14 million."
+							],
+							"answer": "About 6.3 × 10¹⁴ J: some 14 million times more than burning 1 kg of petrol."
+						},
+						{
+							"t": "example",
+							"title": "The Sun shines at 3.83 × 10²⁶ W. How much mass does it turn into light each second?",
+							"items": [
+								"E = mc², so m = E ÷ c².",
+								"c² = (3.00 × 10⁸ m/s)² = 9.00 × 10¹⁶ m²/s².",
+								"m = 3.83 × 10²⁶ J ÷ 9.00 × 10¹⁶ m²/s² ≈ 4.3 × 10⁹ kg."
+							],
+							"answer": "About 4.3 million tonnes every second."
+						},
+						{
 							"t": "p",
 							"text": "**Sunspots** are cooler, darker patches where magnetic fields block convection; their number rises and falls in an 11-year cycle. Flares and eruptions from the Sun can trigger auroras and disturb satellites."
 						},
@@ -2050,6 +2280,16 @@
 								"distance": 1.3
 							},
 							"caption": "Proxima Centauri, the nearest star, is 1.30 pc away: p ≈ 0.77″. Drag the distance out and watch the shift shrink as 1/d."
+						},
+						{
+							"t": "example",
+							"title": "Sirius has a parallax of 0.379″. How far away is it?",
+							"items": [
+								"d = 1 / p = 1 ÷ 0.379 ≈ 2.64 parsecs.",
+								"One parsec is 3.26 light-years.",
+								"2.64 × 3.26 ≈ 8.6 light-years."
+							],
+							"answer": "About 2.6 pc, or 8.6 light-years."
 						},
 						{
 							"t": "note",
@@ -2161,6 +2401,16 @@
 								]
 							},
 							"caption": "Each curve is scaled to the same peak height so you can compare where it peaks. Slide T up: the peak moves to shorter, bluer wavelengths."
+						},
+						{
+							"t": "example",
+							"title": "At what wavelength does the Sun (5,800 K) glow brightest?",
+							"items": [
+								"Wien’s law: λ(peak) = 2,898 μm·K ÷ T.",
+								"2,898 ÷ 5,800 ≈ 0.50 μm = 500 nm.",
+								"500 nm is blue-green, mid-way through the visible band (400 to 700 nm)."
+							],
+							"answer": "About 500 nm. The Sun glows at all colours around that peak, so it looks white."
 						}
 					],
 					"quiz": [
@@ -2242,6 +2492,20 @@
 							]
 						},
 						{
+							"t": "p",
+							"text": "Why size matters: a star’s luminosity goes as radius² × temperature⁴. So a huge cool star can far outshine a tiny hot one."
+						},
+						{
+							"t": "example",
+							"title": "How bright are a red giant and a white dwarf compared with the Sun?",
+							"items": [
+								"Luminosity ∝ radius² × temperature⁴, with the Sun as 1.",
+								"Red giant, 100 times the Sun’s radius and half its temperature: 100² × ½⁴ = 10,000 ÷ 16 = 625.",
+								"White dwarf, 1/100 the radius and twice the temperature: 0.01² × 2⁴ = 0.0016."
+							],
+							"answer": "The giant shines like 625 Suns; the white dwarf like 0.0016 of one."
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -2273,6 +2537,16 @@
 								"note": "Rough rules for main-sequence stars: L ≈ M^3.5 and lifetime ≈ 10 billion years × M^−2.5."
 							},
 							"caption": "Mass is destiny: try 10 Suns (tens of millions of years) and 0.1 Suns (trillions of years)."
+						},
+						{
+							"t": "example",
+							"title": "How long does a 10-solar-mass star live?",
+							"items": [
+								"Fuel goes as mass: 10 times the Sun’s.",
+								"Burn rate goes as luminosity: about M^3.5 = 10^3.5 ≈ 3,160 times the Sun’s.",
+								"Lifetime ≈ 10 billion years × 10 ÷ 3,160 ≈ 0.032 billion years."
+							],
+							"answer": "About 32 million years, against 10 billion for the Sun."
 						},
 						{
 							"t": "note",
@@ -2353,6 +2627,17 @@
 								"highlight": "infrared"
 							},
 							"caption": "Compare infrared (about 1 to 30 μm here) with visible light at 0.4 to 0.7 μm."
+						},
+						{
+							"t": "example",
+							"title": "At what wavelengths do a 15 K cloud and 300 K dust around a young star glow brightest?",
+							"items": [
+								"Wien’s law: λ(peak) = 2,898 μm·K ÷ T.",
+								"Cold cloud: 2,898 ÷ 15 ≈ 193 μm (far-infrared).",
+								"Warm dust: 2,898 ÷ 300 ≈ 9.7 μm (mid-infrared).",
+								"Visible light is only 0.4 to 0.7 μm."
+							],
+							"answer": "About 193 μm and 9.7 μm: both infrared, invisible to the eye."
 						},
 						{
 							"t": "terms",
@@ -2481,6 +2766,17 @@
 							"caption": "A typical white dwarf: a teaspoon weighs a couple of tonnes. Shrink the radius and watch it soar."
 						},
 						{
+							"t": "example",
+							"title": "How dense is a white dwarf with 0.6 Sun masses in an Earth-sized ball?",
+							"items": [
+								"Mass: 0.6 × 1.99 × 10³⁰ kg ≈ 1.19 × 10³⁰ kg.",
+								"Earth’s volume: 4/3 · π · (6.371 × 10⁶ m)³ ≈ 1.08 × 10²¹ m³.",
+								"Density: 1.19 × 10³⁰ ÷ 1.08 × 10²¹ ≈ 1.1 × 10⁹ kg/m³.",
+								"That is about 1.1 tonnes per cubic centimetre; water is 1 gram."
+							],
+							"answer": "About a million times denser than water."
+						},
+						{
 							"t": "note",
 							"text": "Planetary nebulae have nothing to do with planets: in early telescopes they looked like the round disks of planets."
 						}
@@ -2574,6 +2870,16 @@
 								"note": "A neutron star squeezes more than the Sun’s mass into a ball the size of a city."
 							},
 							"caption": "A teaspoon of neutron star weighs billions of tonnes. Change the radius to see how sensitive that is."
+						},
+						{
+							"t": "example",
+							"title": "Squeeze Earth to neutron-star density, about 4 × 10¹⁷ kg/m³. How big is it?",
+							"items": [
+								"Earth’s mass: 5.97 × 10²⁴ kg.",
+								"Volume = mass ÷ density = 5.97 × 10²⁴ ÷ 4 × 10¹⁷ ≈ 1.5 × 10⁷ m³.",
+								"Radius = ∛(3V ÷ 4π) = ∛(3.6 × 10⁶ m³) ≈ 150 m."
+							],
+							"answer": "A ball about 300 m across holding all of Earth’s mass."
 						},
 						{
 							"t": "terms",
@@ -2687,6 +2993,26 @@
 								"note": "The Milky Way’s central black hole, about 4 million Suns, has a radius of about 12 million km."
 							},
 							"caption": "To become a black hole, the Sun (M = 1) would have to shrink to a 3 km radius."
+						},
+						{
+							"t": "example",
+							"title": "How big is the event horizon of Sagittarius A*, about 4 million Suns?",
+							"items": [
+								"r = 2GM / c² works out to about 2.95 km per solar mass.",
+								"4,000,000 × 2.95 km ≈ 11.8 million km.",
+								"Mercury orbits 58 million km from the Sun."
+							],
+							"answer": "About 12 million km: it would fit well inside Mercury’s orbit."
+						},
+						{
+							"t": "example",
+							"title": "How small would Earth have to be to become a black hole?",
+							"items": [
+								"Earth’s mass is 1/333,000 of the Sun’s ≈ 3.0 × 10⁻⁶ Suns.",
+								"r ≈ 2.95 km × 3.0 × 10⁻⁶ ≈ 8.9 × 10⁻⁶ km.",
+								"That is about 9 mm."
+							],
+							"answer": "A radius of about 9 mm: all of Earth in a marble."
 						},
 						{
 							"t": "terms",
@@ -2827,6 +3153,16 @@
 								"note": "One lap is a “galactic year”: roughly 200 to 250 million years for the Sun."
 							},
 							"caption": "The Sun has made only about 20 laps since it formed. Move closer to the centre and the lap gets shorter."
+						},
+						{
+							"t": "example",
+							"title": "How long is the Sun’s lap around the galaxy, 26,000 light-years out at 230 km/s?",
+							"items": [
+								"Distance around: 2π × 26,000 ≈ 163,000 light-years ≈ 1.55 × 10¹⁸ km.",
+								"Time = 1.55 × 10¹⁸ km ÷ 230 km/s ≈ 6.7 × 10¹⁵ s.",
+								"One million years is about 3.16 × 10¹³ s: 6.7 × 10¹⁵ ÷ 3.16 × 10¹³ ≈ 210."
+							],
+							"answer": "About 210 million years: one galactic year."
 						},
 						{
 							"t": "note",
@@ -3003,6 +3339,17 @@
 							"caption": "At 70, a galaxy 100 Mpc away recedes at 7,000 km/s. Make the line steeper: faster expansion."
 						},
 						{
+							"t": "example",
+							"title": "A galaxy’s H-alpha line (656.3 nm) arrives at 671.6 nm. How far away is it?",
+							"items": [
+								"Shift: 671.6 − 656.3 = 15.3 nm, a redshift.",
+								"Speed: v = c · Δλ / λ₀ = 299,792 × 15.3 ÷ 656.3 ≈ 6,990 km/s.",
+								"Distance: d = v ÷ H₀ = 6,990 ÷ 70 ≈ 100 Mpc.",
+								"1 Mpc ≈ 3.26 million light-years."
+							],
+							"answer": "About 100 Mpc, roughly 330 million light-years."
+						},
+						{
 							"t": "p",
 							"text": "Galaxies are not flying through space away from us. Space itself is stretching, carrying galaxies apart and stretching their light to longer wavelengths. Every galaxy sees the same thing, so there is no centre."
 						},
@@ -3033,6 +3380,16 @@
 								"note": "Run the expansion backward: 1/H₀ ≈ 14 billion years, close to the measured age of 13.8 billion years."
 							},
 							"caption": "A bigger H₀ means a younger universe."
+						},
+						{
+							"t": "example",
+							"title": "Run the expansion backward: what age does H₀ = 70 km/s per Mpc suggest?",
+							"items": [
+								"If speeds never changed, time = d ÷ v = 1 ÷ H₀.",
+								"1 Mpc = 3.086 × 10¹⁹ km, so 1 ÷ H₀ = 3.086 × 10¹⁹ km ÷ 70 km/s ≈ 4.41 × 10¹⁷ s.",
+								"One billion years ≈ 3.156 × 10¹⁶ s: 4.41 × 10¹⁷ ÷ 3.156 × 10¹⁶ ≈ 14."
+							],
+							"answer": "About 14 billion years, close to the measured 13.8 billion."
 						},
 						{
 							"t": "note",
@@ -3138,6 +3495,17 @@
 								]
 							},
 							"caption": "At 2.725 K the glow peaks near 1 mm, in microwaves. Raise T: the peak moves shorter, as it was when the universe was younger and hotter."
+						},
+						{
+							"t": "example",
+							"title": "How much has the cosmic microwave background been stretched?",
+							"items": [
+								"It was set free at about 3,000 K; today it is 2.725 K.",
+								"Stretching wavelengths lowers the temperature by the same factor: 3,000 ÷ 2.725 ≈ 1,100.",
+								"Then it peaked at 2,898 ÷ 3,000 ≈ 0.97 μm, near-infrared just past visible red.",
+								"Now it peaks at 2,898 ÷ 2.725 ≈ 1,060 μm ≈ 1.06 mm: microwaves."
+							],
+							"answer": "About 1,100 times."
 						}
 					],
 					"quiz": [
@@ -3210,6 +3578,16 @@
 								]
 							},
 							"caption": "Typical shapes. Compare the curves far out: the measured speeds stay high, so unseen mass must be pulling."
+						},
+						{
+							"t": "example",
+							"title": "Stars orbit at 220 km/s both 10 kpc and 40 kpc from a galaxy’s centre. How much more mass lies inside 40 kpc?",
+							"items": [
+								"For a circular orbit, the mass inside it is M = v² · r ÷ G.",
+								"Same v, 4 times the r: M is 4 times as large.",
+								"Yet little starlight comes from between 10 and 40 kpc."
+							],
+							"answer": "About 4 times the mass, most of it unseen: dark matter."
 						},
 						{
 							"t": "p",
@@ -3331,6 +3709,16 @@
 							"caption": "A Jupiter-sized planet dims a Sun-like star by about 1%. Shrink it to 1 Earth radius: the dip falls to 0.008%, barely visible."
 						},
 						{
+							"t": "example",
+							"title": "A Sun-like star dims by 0.5% during a transit. How big is the planet?",
+							"items": [
+								"Depth = (planet radius ÷ star radius)², so the ratio is √0.005 ≈ 0.071.",
+								"The Sun’s radius is 109 Earth radii.",
+								"Planet radius ≈ 0.071 × 109 ≈ 7.7 Earth radii."
+							],
+							"answer": "About 7.7 Earth radii: between Neptune (3.9) and Jupiter (11.2)."
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -3438,6 +3826,16 @@
 							"text": "The period gives the orbit’s size (Kepler’s third law), and the wobble’s size gives a lower limit on the planet’s mass. Massive planets close to their stars, **hot Jupiters**, make the biggest wobbles and were found first."
 						},
 						{
+							"t": "example",
+							"title": "51 Pegasi b circles its 1.1-solar-mass star every 4.23 days. How far out is it?",
+							"items": [
+								"Period in years: 4.23 ÷ 365.25 ≈ 0.01158.",
+								"From T² = a³ / M: a³ = M · T² = 1.1 × 0.01158² ≈ 1.48 × 10⁻⁴.",
+								"a = ∛(1.48 × 10⁻⁴) ≈ 0.053 AU."
+							],
+							"answer": "About 0.053 AU: seven times closer to its star than Mercury is to the Sun."
+						},
+						{
 							"t": "p",
 							"text": "Combine both methods: a transit gives the size, the wobble gives the mass, and together they give density, showing whether a planet is rocky or gassy."
 						},
@@ -3531,6 +3929,16 @@
 								"note": "Light falls as 1/d², so the zone scales with √L."
 							},
 							"caption": "Try a red dwarf at 0.001 Suns: its zone is only about 0.03 to 0.04 AU out, far closer than Mercury."
+						},
+						{
+							"t": "example",
+							"title": "Where is the habitable zone of a star 4 times as luminous as the Sun?",
+							"items": [
+								"Light falls as 1/d², so Earth-like warmth sits at d = √L AU (L in Suns).",
+								"√4 = 2: the Earth-like spot is 2 AU out.",
+								"Zone ≈ 0.95 × 2 to 1.37 × 2 AU."
+							],
+							"answer": "About 1.9 to 2.7 AU, beyond where Mars orbits our Sun."
 						},
 						{
 							"t": "terms",
@@ -3689,6 +4097,16 @@
 							"caption": "Swap eyepieces: a shorter one magnifies more but dims the view (smaller exit pupil)."
 						},
 						{
+							"t": "example",
+							"title": "Which eyepieces suit a 200 mm telescope with a 1,200 mm focal length?",
+							"items": [
+								"Magnification = 1,200 ÷ eyepiece: a 25 mm gives 48×, a 10 mm gives 120×.",
+								"Most useful limit: 2 × 200 = 400×.",
+								"Shortest useful eyepiece: 1,200 ÷ 400 = 3 mm."
+							],
+							"answer": "25 mm (48×) for wide views, 10 mm (120×) for the Moon and planets; nothing shorter than about 3 mm."
+						},
+						{
 							"t": "list",
 							"items": [
 								"**Quadrantids:** peak around January 3–4.",
@@ -3738,6 +4156,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "A spacecraft is 10 light-minutes from Earth. You radio a command. How soon can its reply arrive?",
+			"choices": [
+				"10 minutes",
+				"5 minutes",
+				"20 minutes",
+				"At once"
+			],
+			"answer": 2,
+			"why": "The signal takes 10 minutes out and the reply 10 minutes back, both at the speed of light.",
+			"unit": "scale"
+		},
+		{
+			"q": "Australia has summer in December. Why?",
+			"choices": [
+				"The Southern Hemisphere leans toward the Sun then",
+				"Earth is nearest the Sun then",
+				"The Sun gives off more light then",
+				"Australia is closer to the equator than Europe"
+			],
+			"answer": 0,
+			"why": "Tilt sets the seasons; Earth is nearest the Sun in January, yet the north has winter then.",
+			"unit": "seasons"
+		},
+		{
+			"q": "Tonight the Moon is full. About when does it rise?",
+			"choices": [
+				"At noon",
+				"At midnight",
+				"At sunrise",
+				"At sunset"
+			],
+			"answer": 3,
+			"why": "A full Moon sits opposite the Sun, so it rises as the Sun sets and stays up all night.",
+			"unit": "moon"
+		},
+		{
+			"q": "What did Kepler find by fitting Tycho Brahe’s precise data?",
+			"choices": [
+				"Planets ride epicycles around Earth",
+				"Planets orbit on ellipses, not circles",
+				"Earth sits at the centre after all",
+				"Orbits are perfect circles at constant speed"
+			],
+			"answer": 1,
+			"why": "Circles missed Tycho’s Mars positions; an ellipse with the Sun at one focus fit them.",
+			"unit": "history"
+		},
+		{
+			"q": "A planet takes 27 years to orbit the Sun. What is its average distance?",
+			"choices": [
+				"3 AU",
+				"9 AU",
+				"27 AU",
+				"81 AU"
+			],
+			"answer": 1,
+			"why": "T² = a³ gives a³ = 729, so a = 9 AU.",
+			"unit": "gravity"
+		},
+		{
+			"q": "Which sees finer detail: a 10 cm telescope in visible light (550 nm) or a 10 m radio dish at 21 cm?",
+			"choices": [
+				"The 10 m dish, because it is 100 times wider",
+				"Both see the same detail",
+				"Neither can resolve anything",
+				"The 10 cm telescope, by thousands of times"
+			],
+			"answer": 3,
+			"why": "Sharpness goes as λ / D: 550 nm ÷ 10 cm is about 3,800 times smaller than 21 cm ÷ 10 m.",
+			"unit": "light"
+		},
+		{
+			"q": "A thin, hot gas cloud with no star behind it shows…",
+			"choices": [
+				"bright emission lines",
+				"dark absorption lines",
+				"a smooth spectrum with no lines",
+				"no light at all"
+			],
+			"answer": 0,
+			"why": "A hot, thin gas glows only at its own wavelengths.",
+			"unit": "spectra"
+		},
+		{
+			"q": "Every line in a galaxy’s spectrum is shifted 2% to longer wavelengths. How fast is it receding?",
+			"choices": [
+				"About 600 km/s",
+				"About 60,000 km/s",
+				"About 6,000 km/s",
+				"About 2 km/s"
+			],
+			"answer": 2,
+			"why": "v = c · Δλ / λ₀ = 0.02 × 300,000 km/s ≈ 6,000 km/s.",
+			"unit": "spectra"
+		},
+		{
+			"q": "A planet-forming disk around another star has its frost line at 3 AU. Where would gas giants most likely form?",
+			"choices": [
+				"Inside 3 AU, where it is warmer",
+				"Exactly at the star",
+				"Anywhere, since distance does not matter",
+				"Beyond 3 AU, where ice adds building material"
+			],
+			"answer": 3,
+			"why": "Past the frost line ice freezes out, so cores grow big enough to pull in hydrogen and helium.",
+			"unit": "origins"
+		},
+		{
+			"q": "Why does fusion happen in the Sun’s core and not at its surface?",
+			"choices": [
+				"The surface has no hydrogen",
+				"Only the core is hot and dense enough, about 15 million K",
+				"The corona blocks fusion at the surface",
+				"Sunspots soak up the energy"
+			],
+			"answer": 1,
+			"why": "Protons must collide hard and often to fuse; only the core’s heat and pressure allow it.",
+			"unit": "sun"
+		},
+		{
+			"q": "Star X has a parallax of 0.05″ and star Y 0.2″. Which is true?",
+			"choices": [
+				"Y is 4 times farther than X",
+				"X is 0.15 pc farther than Y",
+				"X is 4 times farther than Y",
+				"They are at the same distance"
+			],
+			"answer": 2,
+			"why": "d = 1 / p: X is at 20 pc and Y at 5 pc.",
+			"unit": "measuring-stars"
+		},
+		{
+			"q": "Two stars look equally bright, but one is 10 times farther away. The farther one is…",
+			"choices": [
+				"100 times as luminous",
+				"10 times as luminous",
+				"equally luminous",
+				"1/100 as luminous"
+			],
+			"answer": 0,
+			"why": "Brightness falls as 1/d², so 10 times the distance needs 100 times the power to look the same.",
+			"unit": "measuring-stars"
+		},
+		{
+			"q": "A star sits in the upper right of the HR diagram. It is…",
+			"choices": [
+				"cool but huge: a giant",
+				"hot but tiny: a white dwarf",
+				"hot and huge: a blue main-sequence star",
+				"cool and tiny: a red dwarf"
+			],
+			"answer": 0,
+			"why": "Right means cool; high means luminous; a cool star can only be that bright by being enormous.",
+			"unit": "hr-diagram"
+		},
+		{
+			"q": "Which event leaves behind a neutron star?",
+			"choices": [
+				"A Sun-like star shedding a planetary nebula",
+				"A brown dwarf cooling down",
+				"A supernova of a star above about 8 solar masses",
+				"A protostar starting fusion"
+			],
+			"answer": 2,
+			"why": "Only a massive star’s collapsing iron core gets crushed into neutrons.",
+			"unit": "star-death"
+		},
+		{
+			"q": "How do astronomers usually find a black hole in a pair of stars?",
+			"choices": [
+				"It shows as a black disk against the sky",
+				"A star orbits an unseen heavy companion, and hot gas glows in X-rays",
+				"It pulls in stars from light-years away",
+				"It shines with its own light"
+			],
+			"answer": 1,
+			"why": "Nothing escapes a black hole, so we see its effects: orbits and hot, X-ray-bright gas.",
+			"unit": "black-holes"
+		},
+		{
+			"q": "With H₀ = 70 km/s per Mpc, a galaxy recedes at 3,500 km/s. How far away is it?",
+			"choices": [
+				"About 245,000 Mpc",
+				"About 5 Mpc",
+				"About 500 Mpc",
+				"About 50 Mpc"
+			],
+			"answer": 3,
+			"why": "d = v ÷ H₀ = 3,500 ÷ 70 = 50 Mpc.",
+			"unit": "expanding-universe"
+		},
+		{
+			"q": "Why can’t telescopes see light from before about 380,000 years after the Big Bang?",
+			"choices": [
+				"No light existed before then",
+				"Free electrons kept scattering light, so space was opaque",
+				"That light has not reached us yet",
+				"Dark energy absorbs it"
+			],
+			"answer": 1,
+			"why": "Only once atoms formed could light travel freely; that light is the CMB.",
+			"unit": "cosmology"
+		},
+		{
+			"q": "A transit dims a Sun-like star by 0.25%. About how big is the planet?",
+			"choices": [
+				"About 27 Earth radii",
+				"About 0.25 Earth radii",
+				"About 1 Earth radius",
+				"About 5 Earth radii"
+			],
+			"answer": 3,
+			"why": "√0.0025 = 0.05, and 0.05 × 109 Earth radii ≈ 5.",
+			"unit": "exoplanets"
+		},
+		{
+			"q": "A red dwarf gives off 1/100 of the Sun’s light. Its habitable zone lies near…",
+			"choices": [
+				"0.1 AU",
+				"0.01 AU",
+				"1 AU",
+				"10 AU"
+			],
+			"answer": 0,
+			"why": "The zone scales as √L, and √0.01 = 0.1, so about 0.1 AU instead of 1 AU.",
+			"unit": "life"
+		},
+		{
+			"q": "A telescope with a 900 mm focal length should give 150×. Which eyepiece?",
+			"choices": [
+				"15 mm",
+				"9 mm",
+				"6 mm",
+				"150 mm"
+			],
+			"answer": 2,
+			"why": "Magnification = 900 ÷ eyepiece, so 900 ÷ 150 = 6 mm.",
+			"unit": "observing"
 		}
 	]
 }

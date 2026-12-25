@@ -58,8 +58,29 @@
 							"text": "The type decides the tools: you can average heights, but not eye colours. For categories, count them and use proportions."
 						},
 						{
+							"t": "example",
+							"title": "Classify each column of a class survey: favourite colour, year (1st–4th), siblings, height.",
+							"items": [
+								"Favourite colour: labels with no order → categorical.",
+								"Year (1st, 2nd, 3rd, 4th): categories with an order → ordinal.",
+								"Number of siblings: a count → discrete numerical.",
+								"Height in cm: measured on a scale → continuous numerical."
+							],
+							"answer": "Average the siblings and heights; give shares for colours; for year, counts or a median make sense, a mean less so."
+						},
+						{
 							"t": "p",
 							"text": "The **population** is everyone you want to know about; the **sample** is the part you actually measure. A number describing the population (true average height) is a **parameter**; the same number computed from a sample is a **statistic**, used to estimate it."
+						},
+						{
+							"t": "example",
+							"title": "A poll asks 1,000 of a city's voters; 52% back a new park.",
+							"items": [
+								"Population: all the city's voters. Sample: the 1,000 asked.",
+								"52% is computed from the sample, so it is a statistic.",
+								"The true share among all voters is the parameter; 52% estimates it."
+							],
+							"answer": "52% is a statistic; the unknown share of all voters is the parameter it estimates."
 						},
 						{
 							"t": "visual",
@@ -128,6 +149,16 @@
 							"text": "x̄ = (x₁ + x₂ + … + xₙ) / n = ∑xᵢ / n"
 						},
 						{
+							"t": "example",
+							"title": "Test scores 70, 85, 85, 90, 95, 100: mean, median and mode.",
+							"items": [
+								"Sum = 525, so mean = 525/6 = 87.5.",
+								"Six values: median = average of the 3rd and 4th = (85 + 90)/2 = 87.5.",
+								"85 appears twice, more than any other: mode = 85."
+							],
+							"answer": "Mean 87.5, median 87.5, mode 85."
+						},
+						{
 							"t": "p",
 							"text": "The mean uses every value, so one extreme value (an outlier) can drag it far. The median only cares about order, so it barely moves."
 						},
@@ -162,6 +193,16 @@
 								"note": "Data: 2, 3, 4, 5 and x."
 							},
 							"caption": "Drag x up to 50. The mean chases the outlier; the median stays between 3 and 4."
+						},
+						{
+							"t": "example",
+							"title": "Five salaries: $40k, $45k, $50k, $55k and the boss's $310k. What is typical?",
+							"items": [
+								"Sum = $500k, so mean = $500k/5 = $100k.",
+								"Middle of the sorted list: median = $50k.",
+								"Four of the five earn about half the mean or less."
+							],
+							"answer": "The median, $50k, describes a typical worker; one outlier drags the mean up to $100k."
 						},
 						{
 							"t": "note",
@@ -238,6 +279,16 @@
 						{
 							"t": "p",
 							"text": "Example: 2, 4, 4, 4, 5, 5, 7, 9 has mean 5 and squared deviations summing to 32. Population SD = √(32/8) = 2; sample SD = √(32/7) ≈ 2.14."
+						},
+						{
+							"t": "example",
+							"title": "Two classes both average 70: A scores 68, 70, 72; B scores 50, 70, 90. Compare the spread.",
+							"items": [
+								"A: deviations −2, 0, 2; squares add to 8; s = √(8/2) = 2.",
+								"B: deviations −20, 0, 20; squares add to 800; s = √(800/2) = 20.",
+								"Ranges: 72 − 68 = 4 and 90 − 50 = 40."
+							],
+							"answer": "Same mean, but B's SD is 10 times A's: B's scores are far less consistent."
 						},
 						{
 							"t": "visual",
@@ -348,6 +399,16 @@
 						{
 							"t": "p",
 							"text": "Example: 1, 2, …, 11. Median 6; Q1 = median of 1–5 = 3; Q3 = median of 7–11 = 9; IQR = 6. Outlier fences: 3 − 9 = −6 and 9 + 9 = 18, so nothing is flagged. (Software uses slightly different quartile rules.)"
+						},
+						{
+							"t": "example",
+							"title": "Commute times (minutes): 5, 7, 8, 10, 12, 15, 40. Is 40 an outlier?",
+							"items": [
+								"Median = 10, the 4th of 7 sorted values.",
+								"Q1 = median of 5, 7, 8 = 7; Q3 = median of 12, 15, 40 = 15.",
+								"IQR = 15 − 7 = 8; upper fence = 15 + 1.5 × 8 = 27."
+							],
+							"answer": "Yes: 40 is beyond the fence at 27, so the box plot draws it as a separate point."
 						},
 						{
 							"t": "visual",
@@ -495,6 +556,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Pick a chart for each question about a class.",
+							"items": [
+								"Which phone brands do students own? One categorical variable → bar chart.",
+								"How are exam scores spread? One numerical variable → histogram (or box plot).",
+								"Do more study hours go with higher scores? Two numerical variables → scatter plot.",
+								"How did attendance change month by month? One variable over time → line chart."
+							],
+							"answer": "Name the variable types first; the chart follows."
+						},
+						{
 							"t": "visual",
 							"v": "Sampler",
 							"props": {
@@ -505,6 +577,16 @@
 						{
 							"t": "note",
 							"text": "Honest charts: bar axes start at zero, axes have labels and units, and no 3-D or area tricks exaggerate differences."
+						},
+						{
+							"t": "example",
+							"title": "Support is 50% for plan A and 52% for plan B, drawn as bars on an axis starting at 48%.",
+							"items": [
+								"The real gap is 2 points: B is 52/50 = 1.04 times A.",
+								"Measured from 48%, the bars are 2 and 4 units tall.",
+								"So B's bar looks twice as tall as A's."
+							],
+							"answer": "Start the axis at 0: bars of 50 and 52 show the true, small gap."
 						}
 					],
 					"quiz": [
@@ -591,8 +673,28 @@
 							"caption": "Switch between union and intersection: A ∪ B covers both circles; A ∩ B is the overlap counted twice if you just add."
 						},
 						{
+							"t": "example",
+							"title": "Draw one card from 52. P(red or a face card)?",
+							"items": [
+								"P(red) = 26/52; P(face card: J, Q, K) = 12/52.",
+								"Overlap: 6 red face cards, so P(red and face) = 6/52.",
+								"P(red or face) = (26 + 12 − 6)/52 = 32/52."
+							],
+							"answer": "32/52 = 8/13 ≈ 0.62."
+						},
+						{
 							"t": "p",
 							"text": "Events are **independent** if one happening does not change the other's chance. Then P(A and B) = P(A) · P(B). Two heads in two flips: 0.5 · 0.5 = 0.25."
+						},
+						{
+							"t": "example",
+							"title": "Roll a die 4 times. P(at least one 6)?",
+							"items": [
+								"Use the complement: no 6 at all.",
+								"Each roll avoids 6 with chance 5/6; the rolls are independent, so (5/6)⁴ ≈ 0.482.",
+								"P(at least one 6) = 1 − 0.482 = 0.518."
+							],
+							"answer": "≈ 0.518, just better than even. (Adding 4 × 1/6 ≈ 0.67 is wrong: it double-counts rolls with two or more 6s.)"
 						}
 					],
 					"quiz": [
@@ -663,6 +765,15 @@
 							"note": "Order does not matter: teams, hands of cards. Also written (n choose r)."
 						},
 						{
+							"t": "example",
+							"title": "A club of 10 picks a president, secretary and treasurer; separately, a 3-person committee.",
+							"items": [
+								"Officers, order matters: ₁₀P₃ = 10 × 9 × 8 = 720.",
+								"Committee, order doesn't: ₁₀C₃ = 720/3! = 720/6 = 120."
+							],
+							"answer": "720 slates of officers and 120 committees: each committee can be ordered in 6 ways."
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -697,6 +808,16 @@
 						{
 							"t": "p",
 							"text": "A lottery picking 6 numbers from 49 has ₄₉C₆ = 13,983,816 possible tickets."
+						},
+						{
+							"t": "example",
+							"title": "Deal 5 cards from a shuffled deck. P(all hearts)?",
+							"items": [
+								"All possible hands: ₅₂C₅ = 2,598,960.",
+								"All-heart hands: ₁₃C₅ = 1,287.",
+								"P = 1,287 / 2,598,960."
+							],
+							"answer": "≈ 0.000495, about 1 hand in 2,000."
 						}
 					],
 					"quiz": [
@@ -780,6 +901,17 @@
 						{
 							"t": "p",
 							"text": "A and B are independent exactly when P(A | B) = P(A): knowing B tells you nothing about A."
+						},
+						{
+							"t": "example",
+							"title": "200 students: 120 studied (90 passed) and 80 didn't (40 passed). Are studying and passing independent?",
+							"items": [
+								"P(pass | studied) = 90/120 = 0.75.",
+								"P(pass | didn't study) = 40/80 = 0.50.",
+								"P(pass) = (90 + 40)/200 = 0.65.",
+								"Reversed, P(studied | pass) = 90/130 ≈ 0.69: a different number."
+							],
+							"answer": "P(pass | studied) = 0.75 ≠ P(pass) = 0.65, so they are not independent: knowing who studied changes the odds."
 						}
 					],
 					"quiz": [
@@ -835,6 +967,17 @@
 							"text": "A test: 1% of people have the condition, the test catches 90% of them, and wrongly flags 9% of healthy people. Of 1,000 people, 10 are ill and 9 test positive; 990 are healthy and about 89 test positive. So P(ill | positive) = 9/98 ≈ 9%."
 						},
 						{
+							"t": "example",
+							"title": "The person in the example tests positive twice. Now how likely are they to be ill?",
+							"items": [
+								"Start with 1,000 people: 10 ill, 990 healthy.",
+								"Ill and positive twice: 10 × 0.9 × 0.9 = 8.1.",
+								"Healthy and positive twice: 990 × 0.09 × 0.09 ≈ 8.0.",
+								"P(ill | two positives) = 8.1 / (8.1 + 8.0) ≈ 0.50."
+							],
+							"answer": "About 50%, up from 9% after one positive (assuming the two tests err independently). Each result updates the last."
+						},
+						{
 							"t": "visual",
 							"v": "BayesBox",
 							"props": {
@@ -843,6 +986,16 @@
 								"falsePositive": 0.09
 							},
 							"caption": "Raise the base rate to 10%: the same test now makes a positive result about 53% convincing."
+						},
+						{
+							"t": "example",
+							"title": "20% of emails are spam. \"Prize\" appears in 40% of spam and 2% of other mail. An email says \"prize\": P(spam)?",
+							"items": [
+								"Of 1,000 emails: 200 spam, 800 not.",
+								"Containing \"prize\": 200 × 0.4 = 80 spam and 800 × 0.02 = 16 not.",
+								"P(spam | prize) = 80 / (80 + 16) ≈ 0.83."
+							],
+							"answer": "≈ 83%, up from the 20% base rate: the word is 20 times more common in spam."
 						},
 						{
 							"t": "note",
@@ -911,9 +1064,29 @@
 							"text": "Fair die: E[X] = (1 + 2 + … + 6)/6 = 3.5. No roll shows 3.5; it is the long-run average."
 						},
 						{
+							"t": "example",
+							"title": "500 raffle tickets at $2 each; one $300 prize and two $50 prizes. Expected net gain per ticket?",
+							"items": [
+								"Expected winnings = 300 × 1/500 + 50 × 2/500 = 0.60 + 0.20 = $0.80.",
+								"Subtract the $2 price: 0.80 − 2 = −$1.20."
+							],
+							"answer": "−$1.20: on average each ticket loses $1.20 (the organiser keeps $600 of the $1,000 taken)."
+						},
+						{
 							"t": "math",
 							"text": "Var(X) = E[(X − μ)²],   SD = √Var(X)",
 							"note": "For a fair die, Var = 35/12 ≈ 2.92 and SD ≈ 1.71."
+						},
+						{
+							"t": "example",
+							"title": "X = heads in 2 fair coin flips. Mean, variance and SD?",
+							"items": [
+								"Distribution: P(0) = 1/4, P(1) = 1/2, P(2) = 1/4.",
+								"E[X] = 0 · ¼ + 1 · ½ + 2 · ¼ = 1.",
+								"Var = (0 − 1)² · ¼ + (1 − 1)² · ½ + (2 − 1)² · ¼ = 0.5.",
+								"SD = √0.5 ≈ 0.71."
+							],
+							"answer": "Mean 1 head, SD ≈ 0.71 heads."
 						},
 						{
 							"t": "visual",
@@ -1027,8 +1200,29 @@
 							"text": "μ = n·p,   σ = √(n·p·(1 − p))"
 						},
 						{
+							"t": "example",
+							"title": "2% of bulbs are faulty, independently. In a box of 50: expected number faulty, SD, and P(none)?",
+							"items": [
+								"μ = n·p = 50 × 0.02 = 1.",
+								"σ = √(50 × 0.02 × 0.98) ≈ 0.99.",
+								"P(X = 0) = 0.98⁵⁰ ≈ 0.364."
+							],
+							"answer": "Expect 1 faulty bulb per box, yet about 36% of boxes have none."
+						},
+						{
 							"t": "p",
 							"text": "Example: 10 fair coin flips. P(exactly 5 heads) = ₁₀C₅ / 2¹⁰ = 252/1024 ≈ 0.246."
+						},
+						{
+							"t": "example",
+							"title": "You guess all 10 questions of a 4-choice quiz. P(7 or more right)?",
+							"items": [
+								"Binomial with n = 10, p = 0.25; mean 2.5.",
+								"P(X = 7) = ₁₀C₇ · 0.25⁷ · 0.75³ = 120 × 0.0000610 × 0.422 ≈ 0.0031.",
+								"P(8), P(9) and P(10) add about 0.0004.",
+								"Total ≈ 0.0035."
+							],
+							"answer": "≈ 0.0035, about 1 in 285: a score of 7 or more is strong evidence of more than guessing."
 						},
 						{
 							"t": "visual",
@@ -1168,6 +1362,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Adult heights: μ = 170 cm, σ = 8 cm. What share is taller than 186 cm?",
+							"items": [
+								"186 = 170 + 2 × 8, so it is 2σ above the mean.",
+								"About 95% lie within 2σ, leaving 5% outside.",
+								"By symmetry, half of that is above: 2.5%."
+							],
+							"answer": "About 2.5% (the exact normal area is 2.3%)."
+						},
+						{
 							"t": "note",
 							"text": "Real data are only approximately normal. Check a histogram before trusting the curve, especially in the tails."
 						}
@@ -1223,6 +1427,24 @@
 						{
 							"t": "p",
 							"text": "Example: a test with μ = 500 and σ = 100. A score of 650 has z = 1.5, about the 93rd percentile."
+						},
+						{
+							"t": "example",
+							"title": "Which is better: 82 on a test with μ = 70, σ = 8, or 88 on one with μ = 80, σ = 4?",
+							"items": [
+								"z = (82 − 70)/8 = 1.5.",
+								"z = (88 − 80)/4 = 2.0."
+							],
+							"answer": "The 88: it is 2 SDs above its mean, against 1.5 for the 82."
+						},
+						{
+							"t": "example",
+							"title": "On the test with μ = 500, σ = 100, what score marks the 90th percentile?",
+							"items": [
+								"The z with 90% of the area to its left is about 1.28.",
+								"Turn it back into a score: x = μ + z·σ = 500 + 1.28 × 100."
+							],
+							"answer": "About 628: 90% of test takers score below it."
 						},
 						{
 							"t": "visual",
@@ -1343,6 +1565,17 @@
 							"text": "A bigger biased sample is still biased. Randomness protects against bias; size only reduces random error."
 						},
 						{
+							"t": "example",
+							"title": "To learn how much a town's adults exercise, a researcher surveys 500 gym members: average 5 hours a week.",
+							"items": [
+								"Population: all adults in the town. Sample: gym members only.",
+								"Gym members exercise more than most people: selection bias.",
+								"Surveying 5,000 members gives the same wrong answer, just more precisely.",
+								"Fix: choose adults at random from the whole town."
+							],
+							"answer": "5 hours overstates the town's average; only a random sample of the town fixes it."
+						},
+						{
 							"t": "p",
 							"text": "Different samples give different statistics. The distribution of a statistic over all possible samples is its **sampling distribution**."
 						},
@@ -1404,6 +1637,17 @@
 							"t": "math",
 							"text": "x̄ ≈ Normal(μ, σ/√n)  for large n",
 							"note": "σ/√n is the standard error (SE) of the mean."
+						},
+						{
+							"t": "example",
+							"title": "Crisp bags: μ = 50 g, σ = 4 g. A box holds 64 bags. P(the box's average bag is under 49 g)?",
+							"items": [
+								"SE = σ/√n = 4/√64 = 0.5 g.",
+								"z = (49 − 50)/0.5 = −2.",
+								"By the CLT, P(x̄ < 49) ≈ P(Z < −2) ≈ 0.023.",
+								"One bag alone (if weights are normal): z = (49 − 50)/4 = −0.25, P ≈ 0.40."
+							],
+							"answer": "≈ 2.3% for the box average against about 40% for one bag: averages vary far less than single values."
 						},
 						{
 							"t": "visual",
@@ -1576,6 +1820,15 @@
 							"caption": "Raise n to shrink the interval; raise z* (more confidence) to widen it."
 						},
 						{
+							"t": "example",
+							"title": "How large a sample gives a 95% margin of error of ±1 when σ = 10?",
+							"items": [
+								"Margin = 1.96 · σ/√n = 1, so √n = 1.96 × 10 = 19.6.",
+								"n = 19.6² ≈ 384.2; round up."
+							],
+							"answer": "n = 385. Halving the margin to ±0.5 needs 4 times as many: 1,537."
+						},
+						{
 							"t": "note",
 							"text": "What 95% means: if we repeated the sampling many times, about 95% of the intervals built this way would contain the true μ. Any one interval either contains μ or not; the 95% describes the method."
 						},
@@ -1587,6 +1840,16 @@
 								"n": 25
 							},
 							"caption": "Draw many samples and watch the count: about 95 in every 100 intervals cover the true mean. Each single interval either covers it or misses."
+						},
+						{
+							"t": "example",
+							"title": "A poll: 520 of 1,000 voters say yes. Find a 95% interval for the true share.",
+							"items": [
+								"p̂ = 0.52. For a share, SE = √(p̂(1 − p̂)/n) = √(0.52 × 0.48/1000) ≈ 0.0158.",
+								"Margin = 1.96 × 0.0158 ≈ 0.031.",
+								"Interval: 0.52 ± 0.031 = (0.489, 0.551)."
+							],
+							"answer": "(48.9%, 55.1%). The method captures the true share in 95% of samples; since 50% is inside, the poll can't confirm a majority."
 						},
 						{
 							"t": "p",
@@ -1697,6 +1960,17 @@
 							"text": "Example: H₀: μ = 100, σ = 15, n = 36, x̄ = 105. SE = 2.5, z = 2, two-sided p ≈ 0.046 < 0.05, so reject H₀."
 						},
 						{
+							"t": "example",
+							"title": "A coin lands heads 16 times in 20 flips. Is it fair?",
+							"items": [
+								"H₀: p = 0.5; H₁: p ≠ 0.5; α = 0.05.",
+								"If H₀ is true, P(16 or more heads) = (₂₀C₁₆ + … + ₂₀C₂₀)/2²⁰ = 6,196/1,048,576 ≈ 0.0059.",
+								"Two-sided: 4 or fewer heads is just as extreme, so double it: p ≈ 0.012.",
+								"p < 0.05, so reject H₀."
+							],
+							"answer": "p ≈ 0.012: a fair coin would be this lopsided only about 1 time in 85. Strong evidence of bias, though not proof."
+						},
+						{
 							"t": "note",
 							"text": "A p-value is not the probability that H₀ is true. It measures how surprising the data would be if H₀ were true. And \"not rejected\" is not \"proved true\"."
 						}
@@ -1759,8 +2033,29 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "A smoke alarm as a test, with H₀: no fire.",
+							"items": [
+								"Type I error: it sounds for burnt toast (a false alarm).",
+								"Type II error: it stays silent during a real fire (a miss).",
+								"Power: the chance it sounds when there is a fire.",
+								"A more sensitive alarm (like a larger α) misses fewer fires but gives more false alarms."
+							],
+							"answer": "Cutting one error raises the other, unless the alarm itself gets better, as a larger sample does for a test."
+						},
+						{
 							"t": "p",
 							"text": "Power rises with a bigger true effect, a larger sample (smaller SE) and a larger α. Lowering α cuts false alarms but costs power."
+						},
+						{
+							"t": "example",
+							"title": "A one-sided z-test at α = 0.05 rejects when z > 1.645. The true effect is 2.5 SEs. Power?",
+							"items": [
+								"With the effect real, the statistic is centred at 2.5 with SD 1.",
+								"Power = P(Z > 1.645 − 2.5) = P(Z > −0.855) ≈ 0.80.",
+								"Quadruple n: the SE halves, so the effect is 5 SEs and power = P(Z > −3.355) ≈ 0.9996."
+							],
+							"answer": "Power ≈ 0.80, an 80% chance to detect the effect; with 4 times the data, detection is almost certain."
 						},
 						{
 							"t": "visual",
@@ -1918,6 +2213,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Five students' gains after tutoring: +4, +6, +2, +8, +5 points. Paired t-test of H₀: mean gain = 0.",
+							"items": [
+								"Work on the differences: d̄ = 25/5 = 5.",
+								"Squared deviations 1, 1, 9, 9, 0 add to 20; s = √(20/4) ≈ 2.24.",
+								"SE = 2.24/√5 = 1.0, so t = 5/1.0 = 5 with 4 df.",
+								"Two-sided p ≈ 0.007."
+							],
+							"answer": "p ≈ 0.007: a mean gain this large would be very rare if the true average change were 0. (With no control group, other causes such as practice aren't ruled out.)"
+						},
+						{
 							"t": "note",
 							"text": "Assumptions: independent observations, random sampling, and roughly normal data or a large enough n."
 						}
@@ -2062,6 +2368,27 @@
 								"**Independence:** a two-way table; E = row total × column total / grand total, df = (rows − 1)(columns − 1).",
 								"Every expected count should be at least about 5."
 							]
+						},
+						{
+							"t": "example",
+							"title": "A die rolled 60 times shows faces 1–6 this often: 8, 9, 12, 11, 6, 14. Is it fair?",
+							"items": [
+								"Under H₀ each face expects 60/6 = 10.",
+								"χ² = (2² + 1² + 2² + 1² + 4² + 4²)/10 = 42/10 = 4.2.",
+								"df = 6 − 1 = 5, so p ≈ 0.52."
+							],
+							"answer": "p ≈ 0.52: counts like these are typical for a fair die. No evidence of bias (which is not proof it is fair)."
+						},
+						{
+							"t": "example",
+							"title": "50 adults pick 30 chips, 20 fruit; 50 teens pick 20 chips, 30 fruit. Does choice depend on age group?",
+							"items": [
+								"Totals: 50 chips, 50 fruit, 100 people.",
+								"Each expected count: E = 50 × 50/100 = 25.",
+								"χ² = 4 × (5²/25) = 4, with df = (2 − 1)(2 − 1) = 1.",
+								"p ≈ 0.046."
+							],
+							"answer": "p ≈ 0.046 < 0.05: evidence that snack choice is linked to age group (an association, not proof of cause)."
 						}
 					],
 					"quiz": [
@@ -2127,6 +2454,17 @@
 							"note": "Average product of the paired z-scores (using sample SDs)."
 						},
 						{
+							"t": "example",
+							"title": "Hours studied 1, 2, 3, 4, 5 and quiz scores 2, 4, 5, 4, 5. Find r.",
+							"items": [
+								"Means: x̄ = 3, ȳ = 4.",
+								"Deviations: x: −2, −1, 0, 1, 2; y: −2, 0, 1, 0, 1.",
+								"∑(dx·dy) = 4 + 0 + 0 + 0 + 2 = 6; ∑dx² = 10; ∑dy² = 6.",
+								"r = ∑(dx·dy) / √(∑dx² · ∑dy²) = 6/√60 ≈ 0.77 (the same as the z-score formula)."
+							],
+							"answer": "r ≈ 0.77: a fairly strong positive linear link."
+						},
+						{
 							"t": "visual",
 							"v": "ScatterFit",
 							"props": {
@@ -2190,6 +2528,17 @@
 							"t": "math",
 							"text": "b = r · s_y / s_x,   a = ȳ − b · x̄",
 							"note": "The line always passes through (x̄, ȳ)."
+						},
+						{
+							"t": "example",
+							"title": "Same data (hours 1–5, scores 2, 4, 5, 4, 5). Find the least-squares line.",
+							"items": [
+								"b = r · s_y/s_x = 0.775 × √(6/10) = 0.6.",
+								"a = ȳ − b·x̄ = 4 − 0.6 × 3 = 2.2.",
+								"ŷ = 2.2 + 0.6x. At x = 3, ŷ = 4.0, so that point's residual is 5 − 4.0 = 1.0.",
+								"r² = 0.775² ≈ 0.60."
+							],
+							"answer": "Each extra hour goes with 0.6 more points on average, and hours explain about 60% of the variation in scores."
 						},
 						{
 							"t": "visual",
@@ -2290,6 +2639,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "People who take vitamin D report fewer colds. Does vitamin D prevent colds?",
+							"items": [
+								"It is observational: people chose whether to take it.",
+								"Possible confounder: health-minded people take vitamins *and* sleep, eat and exercise better.",
+								"Experiment: randomly assign 200 volunteers to vitamin D or a look-alike placebo, double-blind.",
+								"Compare the cold rates of the two groups."
+							],
+							"answer": "The observational study can't show cause; the randomised experiment can, for people like the volunteers."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -2371,6 +2731,17 @@
 								"Large stones: A 192/263 = 73%, B 55/80 = 69%",
 								"All patients: A 273/350 = 78%, B 289/350 = 83%"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Why does A lose overall in the kidney-stone study?",
+							"items": [
+								"A gave 263 of its 350 treatments (75%) to large stones; B only 80 of 350 (23%).",
+								"Large stones are harder for both: about 70% success against about 90% for small.",
+								"A overall ≈ 0.25 × 93% + 0.75 × 73% ≈ 78%.",
+								"B overall ≈ 0.77 × 87% + 0.23 × 69% ≈ 83%."
+							],
+							"answer": "A's overall rate is dragged down by its mix of hard cases, not by worse treatment."
 						},
 						{
 							"t": "visual",
@@ -2492,6 +2863,17 @@
 								]
 							},
 							"caption": "Slide the number of tests up: a false alarm becomes nearly certain. Then set α = 0.05/k (0.0025 for 20 tests): the overall chance drops back under 5%."
+						},
+						{
+							"t": "example",
+							"title": "20 jelly-bean colours are each tested for a link to acne at α = 0.05. None has any effect.",
+							"items": [
+								"Expected false positives = 20 × 0.05 = 1.",
+								"P(at least one) = 1 − 0.95²⁰ ≈ 0.64.",
+								"Bonferroni: each test uses 0.05/20 = 0.0025.",
+								"Then P(at least one) = 1 − 0.9975²⁰ ≈ 0.049."
+							],
+							"answer": "Uncorrected, a false \"this colour causes acne\" finding is more likely than not; Bonferroni brings it back under 5%."
 						},
 						{
 							"t": "list",
@@ -2617,6 +2999,16 @@
 							"text": "A density can exceed 1 (here f(1) = 2). It is probability per unit of x, not a probability."
 						},
 						{
+							"t": "example",
+							"title": "Find c so that f(x) = c·x² on [0, 3] is a density; then find P(X ≤ 1).",
+							"items": [
+								"Total area: ∫₀³ c·x² dx = c · 3³/3 = 9c.",
+								"Set 9c = 1, so c = 1/9.",
+								"P(X ≤ 1) = ∫₀¹ x²/9 dx = (1/9)(1/3) = 1/27."
+							],
+							"answer": "c = 1/9 and P(X ≤ 1) = 1/27 ≈ 0.037."
+						},
+						{
 							"t": "see",
 							"subject": "math",
 							"text": "Need a refresher on integrals? See Mathematics."
@@ -2714,6 +3106,16 @@
 						{
 							"t": "p",
 							"text": "The **median** m solves F(m) = 0.5. Here m² = 0.5, so m = √0.5 ≈ 0.707."
+						},
+						{
+							"t": "example",
+							"title": "A wait in minutes has CDF F(x) = 1 − e^(−x/2) for x ≥ 0. Find P(1 < X ≤ 3), the median and the density.",
+							"items": [
+								"P(1 < X ≤ 3) = F(3) − F(1) = e^(−0.5) − e^(−1.5) ≈ 0.607 − 0.223 = 0.383.",
+								"Median: 1 − e^(−m/2) = 0.5 ⇒ m = 2 ln 2 ≈ 1.39.",
+								"Density: f(x) = F′(x) = ½e^(−x/2)."
+							],
+							"answer": "P ≈ 0.38, median ≈ 1.39 minutes, f(x) = ½e^(−x/2)."
 						}
 					],
 					"quiz": [
@@ -2780,6 +3182,26 @@
 						{
 							"t": "p",
 							"text": "With f(x) = 2x on [0, 1]: E[X] = ∫₀¹ 2x² dx = 2/3, E[X²] = ∫₀¹ 2x³ dx = 1/2, so Var(X) = 1/2 − 4/9 = 1/18 ≈ 0.056."
+						},
+						{
+							"t": "example",
+							"title": "X is uniform on [0, 4], so f(x) = 1/4. Find E[X] and Var(X).",
+							"items": [
+								"E[X] = ∫₀⁴ x/4 dx = 16/8 = 2.",
+								"E[X²] = ∫₀⁴ x²/4 dx = 64/12 = 16/3.",
+								"Var = 16/3 − 2² = 4/3 ≈ 1.33; SD ≈ 1.15."
+							],
+							"answer": "Mean 2, variance 4/3. In general, uniform on [a, b] has mean (a + b)/2 and variance (b − a)²/12."
+						},
+						{
+							"t": "example",
+							"title": "A square's side X (metres) has density f(x) = 2x on [0, 1]. Expected area?",
+							"items": [
+								"Area = X², so E[area] = ∫₀¹ x² · 2x dx = 1/2.",
+								"Plugging in the mean side instead: (2/3)² = 4/9 ≈ 0.444.",
+								"The gap 1/2 − 4/9 = 1/18 is exactly Var(X)."
+							],
+							"answer": "E[X²] = 0.5 m², not 0.444: in general E[g(X)] ≠ g(E[X])."
 						},
 						{
 							"t": "visual",
@@ -2875,6 +3297,17 @@
 							"text": "Exponential with rate λ: M(t) = ∫₀^∞ e^(tx) λe^(−λx) dx = λ/(λ − t) for t < λ. Then M′(0) = 1/λ and M″(0) = 2/λ², so Var = 1/λ²."
 						},
 						{
+							"t": "example",
+							"title": "X = 1 with chance p, else 0 (one trial). Use its MGF to find the mean and variance.",
+							"items": [
+								"M(t) = (1 − p)·e⁰ + p·eᵗ = 1 − p + p·eᵗ.",
+								"M′(t) = M″(t) = p·eᵗ, so M′(0) = p and M″(0) = p.",
+								"Var = E[X²] − (E[X])² = p − p² = p(1 − p).",
+								"n independent trials: the MGF is (1 − p + p·eᵗ)ⁿ, the binomial's; its derivative at 0 is np."
+							],
+							"answer": "Mean p and variance p(1 − p) per trial; multiplying MGFs gives the binomial's mean np."
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -2926,6 +3359,16 @@
 								"Two distributions with the same MGF (near 0) are the same distribution.",
 								"Normal(μ, σ): M(t) = e^(μt + σ²t²/2)."
 							]
+						},
+						{
+							"t": "example",
+							"title": "X ~ Normal(1, σ = 2) and Y ~ Normal(3, σ = 1) are independent. What is X + Y?",
+							"items": [
+								"M_X(t) = e^(t + 2t²) and M_Y(t) = e^(3t + t²/2).",
+								"M_X+Y(t) = M_X(t) · M_Y(t) = e^(4t + 2.5t²).",
+								"That is the normal MGF with μ = 4 and σ²/2 = 2.5, so σ² = 5."
+							],
+							"answer": "X + Y ~ Normal(4, σ = √5 ≈ 2.24): means add, variances add, and the sum stays normal."
 						}
 					],
 					"quiz": [
@@ -3033,6 +3476,16 @@
 						{
 							"t": "p",
 							"text": "It is **memoryless**: P(X > s + t | X > s) = P(X > t). Having waited already does not make the event \"due\"."
+						},
+						{
+							"t": "example",
+							"title": "A help desk gets 6 calls an hour at random. P(no call for 15 minutes)? And after 10 quiet minutes?",
+							"items": [
+								"λ = 6 per hour = 0.1 per minute, so the mean wait is 10 minutes.",
+								"P(X > 15) = e^(−0.1 × 15) = e^(−1.5) ≈ 0.22.",
+								"After 10 quiet minutes, memorylessness: P(15 more) is still e^(−1.5) ≈ 0.22."
+							],
+							"answer": "About 22% both times: a quiet spell doesn't make a call \"due\"."
 						}
 					],
 					"quiz": [
@@ -3132,6 +3585,16 @@
 						{
 							"t": "p",
 							"text": "Proof by MGF: each wait has M(t) = λ/(λ − t), so the sum has (λ/(λ − t))ᵏ, which is the Gamma(k, λ) MGF."
+						},
+						{
+							"t": "example",
+							"title": "A counter clicks at random, 2 times per second. The wait until the 3rd click: mean, SD and P(within 1 s)?",
+							"items": [
+								"The wait is Gamma(3, 2): mean 3/2 = 1.5 s.",
+								"Var = 3/2² = 0.75, SD ≈ 0.87 s (a single wait: mean 0.5 s, SD 0.5 s).",
+								"P(X ≤ 1) = ∫₀¹ 4x²e^(−2x) dx = 1 − 5e^(−2) ≈ 0.32 (integrate by parts twice)."
+							],
+							"answer": "Mean 1.5 s, SD ≈ 0.87 s, and about a 32% chance that 3 clicks come within the first second."
 						}
 					],
 					"quiz": [
@@ -3193,6 +3656,17 @@
 							"note": "Proof idea: square the integral, switch to polar coordinates, and ∫₀^2π ∫₀^∞ e^(−r²/2) r dr dθ = 2π."
 						},
 						{
+							"t": "example",
+							"title": "Show that ∫₋∞^∞ e^(−x²/2) dx = √(2π).",
+							"items": [
+								"Call it I. Then I² = ∫∫ e^(−(x² + y²)/2) dx dy over the whole plane.",
+								"Polar coordinates: x² + y² = r² and dx dy = r dr dθ.",
+								"Inner: ∫₀^∞ e^(−r²/2) r dr = [−e^(−r²/2)]₀^∞ = 1.",
+								"Outer: ∫₀^2π 1 dθ = 2π, so I² = 2π and I = √(2π)."
+							],
+							"answer": "I = √(2π) ≈ 2.5066: the area the standard normal divides by."
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -3239,6 +3713,16 @@
 						{
 							"t": "p",
 							"text": "Substituting z = (x − μ)/σ shifts and stretches the curve; the extra 1/σ keeps the area at 1. Integration then confirms the mean is μ and the variance σ²."
+						},
+						{
+							"t": "example",
+							"title": "Find ∫₋∞^∞ e^(−x²/18) dx.",
+							"items": [
+								"Match e^(−x²/(2σ²)): 2σ² = 18, so σ = 3.",
+								"Substitute x = 3z, dx = 3 dz: the integral is 3 ∫ e^(−z²/2) dz.",
+								"That is 3√(2π)."
+							],
+							"answer": "3√(2π) ≈ 7.52: a curve stretched by σ has σ times the area, so the pdf divides by σ√(2π)."
 						},
 						{
 							"t": "math",
@@ -3334,6 +3818,17 @@
 								]
 							},
 							"caption": "Each Xᵢ is +1 or −1 with equal chance, so M(t) = cosh t. Raise n and the MGF of Sₙ closes in on the normal's."
+						},
+						{
+							"t": "example",
+							"title": "Check numerically at t = 1 that cosh(t/√n)ⁿ → e^(t²/2).",
+							"items": [
+								"Target: e^(1/2) ≈ 1.6487.",
+								"n = 1: cosh 1 ≈ 1.5431.",
+								"n = 10: cosh(1/√10)¹⁰ ≈ 1.6354.",
+								"n = 100: ≈ 1.6474; n = 1,000: ≈ 1.6486."
+							],
+							"answer": "The MGF of the scaled ±1 sum closes in on the normal's: the CLT in numbers."
 						}
 					],
 					"quiz": [
@@ -3396,6 +3891,17 @@
 						{
 							"t": "math",
 							"text": "ℓ(p) = h·ln p + k·ln(1 − p),   ℓ′(p) = h/p − k/(1 − p) = 0  ⇒  p̂ = h/(h + k)"
+						},
+						{
+							"t": "example",
+							"title": "12 of 40 people surveyed say yes. Find the MLE of p.",
+							"items": [
+								"ℓ(p) = 12 ln p + 28 ln(1 − p).",
+								"ℓ′(p) = 12/p − 28/(1 − p) = 0 ⇒ 12(1 − p) = 28p ⇒ p̂ = 12/40 = 0.3.",
+								"ℓ″(p) < 0, so it is a maximum.",
+								"Compare: L(0.3)/L(0.5) ≈ 27."
+							],
+							"answer": "p̂ = 0.3, the sample share; the data are about 27 times as likely under p = 0.3 as under p = 0.5."
 						},
 						{
 							"t": "visual",
@@ -3547,8 +4053,28 @@
 							"caption": "Five waits that add up to S. Put the tangent at λ₀ = 5/S and its slope is 0: the MLE is 1/x̄."
 						},
 						{
+							"t": "example",
+							"title": "Bulb lives (hours) 400, 900, 1,100, 1,600, assumed exponential. Estimate λ and P(a bulb passes 2,000 hours).",
+							"items": [
+								"∑x = 4,000 and n = 4, so x̄ = 1,000 hours.",
+								"λ̂ = 1/x̄ = 0.001 per hour.",
+								"Estimated P(X > 2,000) = e^(−0.001 × 2,000) = e^(−2) ≈ 0.14."
+							],
+							"answer": "λ̂ = 0.001 per hour (mean life 1,000 hours); about 14% of bulbs should pass 2,000 hours."
+						},
+						{
 							"t": "p",
 							"text": "Normal data with known σ: ℓ(μ) = −∑(xᵢ − μ)²/(2σ²) + constant, and ℓ′(μ) = 0 gives μ̂ = x̄. The MLE of σ² is ∑(xᵢ − x̄)²/n, which divides by n and so runs slightly low."
+						},
+						{
+							"t": "example",
+							"title": "Normal data 4, 6, 8. Compare the MLE of σ² with the sample variance s².",
+							"items": [
+								"x̄ = 6; squared deviations 4, 0, 4 add to 8.",
+								"MLE: 8/n = 8/3 ≈ 2.67.",
+								"Sample variance: 8/(n − 1) = 8/2 = 4."
+							],
+							"answer": "The MLE (2.67) runs low; with n this small, dividing by n − 1 matters a lot."
 						},
 						{
 							"t": "note",
@@ -3662,6 +4188,17 @@
 							"note": "The first equation alone says the residuals sum to 0."
 						},
 						{
+							"t": "example",
+							"title": "Fit the least-squares line to (1, 2), (2, 3), (3, 5), (4, 6).",
+							"items": [
+								"x̄ = 2.5, ȳ = 4.",
+								"∑(xᵢ − x̄)(yᵢ − ȳ) = 3 + 0.5 + 0.5 + 3 = 7; ∑(xᵢ − x̄)² = 5.",
+								"b = 7/5 = 1.4; a = 4 − 1.4 × 2.5 = 0.5.",
+								"Residuals 0.1, −0.3, 0.3, −0.1 sum to 0, as ∂S/∂a = 0 requires."
+							],
+							"answer": "ŷ = 0.5 + 1.4x, with S = 0.2; no other line has a smaller sum of squared residuals."
+						},
+						{
 							"t": "visual",
 							"v": "ScatterFit",
 							"props": {
@@ -3738,6 +4275,16 @@
 						{
 							"t": "p",
 							"text": "Example: prior Beta(2, 2), a mild belief near 0.5. Data: 7 heads, 3 tails. Posterior Beta(9, 5) with mean 9/14 ≈ 0.64, between the prior mean 0.5 and the data's 0.7."
+						},
+						{
+							"t": "example",
+							"title": "8 of 10 patients improve. Posterior mean under a flat Beta(1, 1) prior versus a sceptical Beta(10, 10)?",
+							"items": [
+								"Flat: Beta(1 + 8, 1 + 2) = Beta(9, 3), mean 9/12 = 0.75.",
+								"Sceptical: Beta(10 + 8, 10 + 2) = Beta(18, 12), mean 18/30 = 0.60.",
+								"The data alone say 8/10 = 0.8."
+							],
+							"answer": "0.75 versus 0.60: with only 10 patients the prior still matters; more data would bring both close to the data."
 						},
 						{
 							"t": "visual",
@@ -3880,6 +4427,16 @@
 							"text": "A 95% **credible interval** contains p with probability 0.95, given the prior and the data. That is the statement people often wrongly make about confidence intervals."
 						},
 						{
+							"t": "example",
+							"title": "Flat prior; 60 heads and 40 tails. Find a 95% credible interval for p.",
+							"items": [
+								"Posterior: Beta(61, 41), mean 61/102 ≈ 0.598.",
+								"Cut 2.5% of the posterior area off each tail (numerically): 0.502 and 0.691.",
+								"Also P(p > 0.5 | data) ≈ 0.98."
+							],
+							"answer": "Given the flat prior and the data, p lies between 0.50 and 0.69 with probability 0.95: a direct statement about p."
+						},
+						{
 							"t": "note",
 							"text": "With a flat prior and plenty of data, credible and confidence intervals are often close in number, but they answer different questions."
 						}
@@ -3921,6 +4478,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "Eight homes on a street sold for $200k–$240k and one for $1.1M. Which pair best summarises a typical price and the spread?",
+			"choices": [
+				"The mean and the range",
+				"The mode and the SD",
+				"The median and the IQR",
+				"The mean and the SD"
+			],
+			"answer": 2,
+			"why": "One extreme home pulls the mean, SD and range up, while the median and IQR depend only on the middle of the sorted data.",
+			"unit": "centre"
+		},
+		{
+			"q": "A survey records each student's year (1st to 4th) and weekly study hours. How should you compare study hours across the years?",
+			"choices": [
+				"Side-by-side box plots, one per year",
+				"A pie chart of the study hours",
+				"A bar chart of how many students are in each year",
+				"One histogram of everyone's hours together"
+			],
+			"answer": 0,
+			"why": "Year is an ordered grouping and hours are numerical, so one box plot per year compares centre and spread side by side.",
+			"unit": "visualising"
+		},
+		{
+			"q": "P(A) = 0.6, P(B) = 0.5 and P(A and B) = 0.3. What is P(A or B), and are A and B independent?",
+			"choices": [
+				"0.8; not independent",
+				"1.1; independent",
+				"0.3; not independent",
+				"0.8; independent"
+			],
+			"answer": 3,
+			"why": "P(A or B) = 0.6 + 0.5 − 0.3 = 0.8, and P(A) · P(B) = 0.3 equals P(A and B), so they are independent.",
+			"unit": "probability-basics"
+		},
+		{
+			"q": "A disease affects 2% of people. A test catches 95% of cases and wrongly flags 5% of healthy people. Someone tests positive. About how likely are they to be ill?",
+			"choices": [
+				"About 5%",
+				"About 28%",
+				"About 95%",
+				"About 50%"
+			],
+			"answer": 1,
+			"why": "Of 1,000 people, 19 of the 20 ill test positive and 49 of the 980 healthy do, so P(ill | positive) = 19/68 ≈ 28%.",
+			"unit": "conditional-bayes"
+		},
+		{
+			"q": "A game costs $1 to play. Roll a die: a 6 pays $4, anything else pays nothing. What is the expected net gain per play?",
+			"choices": [
+				"−$1",
+				"About −$0.33",
+				"$0",
+				"About +$0.67"
+			],
+			"answer": 1,
+			"why": "The expected payout is 4 × 1/6 ≈ $0.67; subtracting the $1 cost leaves about −$0.33 per play.",
+			"unit": "random-variables"
+		},
+		{
+			"q": "You guess all 5 questions on a true/false quiz. What is P(exactly 3 right)?",
+			"choices": [
+				"1/32 ≈ 0.03",
+				"3/5 = 0.6",
+				"1/8 = 0.125",
+				"10/32 ≈ 0.31"
+			],
+			"answer": 3,
+			"why": "There are ₅C₃ = 10 ways to pick which 3 are right, and each way has probability (1/2)⁵ = 1/32.",
+			"unit": "binomial"
+		},
+		{
+			"q": "Scores are roughly normal with μ = 100 and σ = 15. About what share fall between 85 and 130?",
+			"choices": [
+				"About 82%",
+				"About 68%",
+				"About 95%",
+				"About 50%"
+			],
+			"answer": 0,
+			"why": "85 is 1σ below and 130 is 2σ above the mean, so the share is about 34% + 34% + 13.5% ≈ 82%.",
+			"unit": "normal"
+		},
+		{
+			"q": "A skewed population has σ = 12. For random samples of n = 36, which is true of the sample mean x̄?",
+			"choices": [
+				"Its SE is 1/3, and it is roughly normal",
+				"Its SE is 12, the same as one value",
+				"Its SE is 2, and it is roughly normal",
+				"Its SE is 2, but it is as skewed as the population"
+			],
+			"answer": 2,
+			"why": "SE = σ/√n = 12/6 = 2, and the central limit theorem makes x̄ roughly normal at this n even when the population is skewed.",
+			"unit": "sampling"
+		},
+		{
+			"q": "x̄ = 72, σ = 6 and n = 36. What is the 90% confidence interval for μ?",
+			"choices": [
+				"About (70.0, 74.0)",
+				"About (62.1, 81.9)",
+				"About (71.0, 73.0)",
+				"About (70.4, 73.6)"
+			],
+			"answer": 3,
+			"why": "SE = 6/√36 = 1 and z* = 1.645 for 90%, so the interval is 72 ± 1.645.",
+			"unit": "confidence-intervals"
+		},
+		{
+			"q": "A 95% confidence interval for the mean weight change on a diet is (0.4, 3.1) kg. A two-sided test of H₀: change = 0 at α = 0.05 would…",
+			"choices": [
+				"Need a larger sample before saying anything",
+				"Reject H₀, because 0 is outside the interval",
+				"Not reject H₀, because the interval is narrow",
+				"Prove the true change is 1.75 kg"
+			],
+			"answer": 1,
+			"why": "A 95% interval holds the values that the matching two-sided test at α = 0.05 would not reject, and 0 is not among them.",
+			"unit": "hypothesis-testing"
+		},
+		{
+			"q": "n = 9, x̄ = 23 and s = 6. For H₀: μ = 20, what are t and its degrees of freedom?",
+			"choices": [
+				"t = 0.5 with 8 df",
+				"t = 4.5 with 8 df",
+				"t = 1.5 with 8 df",
+				"t = 1.5 with 9 df"
+			],
+			"answer": 2,
+			"why": "SE = s/√n = 6/3 = 2, so t = (23 − 20)/2 = 1.5, with n − 1 = 8 df.",
+			"unit": "t-tests"
+		},
+		{
+			"q": "A 2 × 3 table has row totals 40 and 60 and column totals 30, 30 and 40 (100 in all). What is the expected count in row 1, column 3, and the df?",
+			"choices": [
+				"16, with 2 df",
+				"16, with 6 df",
+				"40, with 2 df",
+				"13.3, with 2 df"
+			],
+			"answer": 0,
+			"why": "E = row total × column total / grand total = 40 × 40/100 = 16, and df = (2 − 1)(3 − 1) = 2.",
+			"unit": "chi-square"
+		},
+		{
+			"q": "From observational data, ŷ = 20 + 3x predicts a test score from hours of study, and r = 0.6. Which statement is right?",
+			"choices": [
+				"+3 points per extra hour on average; the line explains 36% of score variation",
+				"Each extra hour causes +3 points; the line explains 60% of score variation",
+				"+0.6 points per extra hour; the line explains 36% of score variation",
+				"+20 points per extra hour; the line explains 60% of score variation"
+			],
+			"answer": 0,
+			"why": "The slope 3 is the average change in ŷ per hour, r² = 0.6² = 0.36, and observational data alone can't show that studying causes the gain.",
+			"unit": "correlation-regression"
+		},
+		{
+			"q": "Hospital X has a lower overall survival rate than hospital Y, yet higher survival for both mild and severe cases. What is the most likely reason?",
+			"choices": [
+				"The figures must contain an error",
+				"Y's samples are too small to compare",
+				"X treats a much larger share of severe cases",
+				"X's doctors are worse"
+			],
+			"answer": 2,
+			"why": "This is Simpson's paradox: X's mix of hard cases drags its overall rate down even though it does better within each group.",
+			"unit": "pitfalls"
+		},
+		{
+			"q": "(calculus track) X has density f(x) = 3x² on [0, 1]. What is P(X ≤ 0.5)?",
+			"choices": [
+				"0.25",
+				"0.125",
+				"0.75",
+				"0.5"
+			],
+			"answer": 1,
+			"why": "P(X ≤ 0.5) = ∫₀^0.5 3x² dx = 0.5³ = 0.125 (0.75 is the density's height there, not a probability).",
+			"unit": "continuous-rv"
+		},
+		{
+			"q": "(calculus track) With the same density f(x) = 3x² on [0, 1], what are E[X] and Var(X)?",
+			"choices": [
+				"3/4 and 3/5",
+				"1/2 and 1/12",
+				"3/5 and 3/80",
+				"3/4 and 3/80"
+			],
+			"answer": 3,
+			"why": "E[X] = ∫₀¹ 3x³ dx = 3/4 and E[X²] = ∫₀¹ 3x⁴ dx = 3/5, so Var = 3/5 − 9/16 = 3/80.",
+			"unit": "expectation-integrals"
+		},
+		{
+			"q": "(calculus track) X has MGF M(t) = 1/(1 − 2t) for t < 1/2. What are its mean and variance?",
+			"choices": [
+				"Mean 1, variance 2",
+				"Mean 2, variance 4",
+				"Mean 2, variance 8",
+				"Mean 1/2, variance 1/4"
+			],
+			"answer": 1,
+			"why": "M′(0) = 2 and M″(0) = 8, so Var = 8 − 2² = 4; it is the exponential with λ = 1/2.",
+			"unit": "mgf"
+		},
+		{
+			"q": "(calculus track) Emails arrive at random at 4 per hour. What are the mean and SD of the wait until the 2nd email?",
+			"choices": [
+				"30 min and about 21 min",
+				"30 min and 30 min",
+				"15 min and about 21 min",
+				"2 hours and about 1.4 hours"
+			],
+			"answer": 0,
+			"why": "The wait is Gamma(2, 4): mean 2/4 = 0.5 h and variance 2/4² = 0.125 h², so the SD ≈ 0.354 h ≈ 21 min.",
+			"unit": "exponential-gamma"
+		},
+		{
+			"q": "(calculus track) A coin gives 30 heads in 50 flips. What are the MLE of p and the posterior mean under a flat Beta(1, 1) prior?",
+			"choices": [
+				"Both exactly 0.6",
+				"MLE 31/52 ≈ 0.596; posterior mean 0.6",
+				"MLE 0.5; posterior mean 0.6",
+				"MLE 0.6; posterior mean 31/52 ≈ 0.596"
+			],
+			"answer": 3,
+			"why": "The MLE is h/(h + k) = 30/50 = 0.6; the posterior is Beta(31, 21) with mean 31/52, pulled slightly toward the prior's 0.5.",
+			"unit": "mle"
+		},
+		{
+			"q": "(calculus track) Which statement correctly contrasts a 95% credible interval with a 95% confidence interval?",
+			"choices": [
+				"The confidence interval holds p with probability 0.95; the credible interval's 95% describes the method",
+				"A credible interval needs no prior, while a confidence interval does",
+				"The credible interval holds p with probability 0.95 given the prior and data; the confidence level is how often the method captures p",
+				"They are the same thing under different names"
+			],
+			"answer": 2,
+			"why": "A credible interval is a probability statement about p from the posterior; a confidence interval's 95% is the long-run hit rate of the procedure.",
+			"unit": "bayesian-continuous"
 		}
 	]
 }

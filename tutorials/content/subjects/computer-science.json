@@ -47,6 +47,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Follow 7 + 5 through a calculator",
+							"items": [
+								"**Input**: you press 7, +, 5 and =; each key arrives as a number code.",
+								"**Memory**: the program keeps 7 and 5 while it waits for =.",
+								"**Process**: on =, the CPU runs an add instruction: 7 + 5 = 12.",
+								"**Output**: the program sends 12 to the screen."
+							],
+							"answer": "Input 7 + 5 → process 12 → output: the screen shows 12."
+						},
+						{
 							"t": "note",
 							"text": "**Hardware** is the physical machine; **software** is the programs it runs. The same hardware can run any program you load, which is what makes a computer general purpose."
 						},
@@ -183,6 +194,17 @@
 							"note": "Add the place values where the bit is 1."
 						},
 						{
+							"t": "example",
+							"title": "Convert 45 to binary",
+							"items": [
+								"Largest place value ≤ 45 is 32: write 1, leaving 45 − 32 = 13.",
+								"16 > 13: write 0. 8 ≤ 13: write 1, leaving 5.",
+								"4 ≤ 5: write 1, leaving 1. 2 > 1: write 0. 1 ≤ 1: write 1, leaving 0.",
+								"Check: 32 + 8 + 4 + 1 = 45."
+							],
+							"answer": "45 = 101101₂"
+						},
+						{
 							"t": "visual",
 							"v": "BinaryBits",
 							"props": {
@@ -211,6 +233,16 @@
 									"hex for 42: 2 × 16 + 10"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Write 200 in hex",
+							"items": [
+								"200 ÷ 16 = 12 remainder 8.",
+								"12 is the hex digit C, so 200 = 0xC8.",
+								"Check with bits: 200 = 11001000₂; split as 1100 | 1000 = C | 8."
+							],
+							"answer": "200 = 0xC8"
 						},
 						{
 							"t": "note",
@@ -278,6 +310,16 @@
 								"value": 65
 							},
 							"caption": "65 is the code for `A`. Flip on the 32 bit to get 97, the code for `a`."
+						},
+						{
+							"t": "example",
+							"title": "Store the word HI in ASCII",
+							"items": [
+								"`H` is 72 and `I` is 73 (A = 65, so count on 7 and 8 letters).",
+								"72 = 64 + 8 → 01001000.",
+								"73 = 64 + 8 + 1 → 01001001."
+							],
+							"answer": "HI = 01001000 01001001: two bytes."
 						},
 						{
 							"t": "p",
@@ -405,8 +447,29 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Write −20 in 8-bit two's complement",
+							"items": [
+								"20 = 00010100.",
+								"Flip every bit: 11101011.",
+								"Add 1: 11101100.",
+								"Check: −128 + 64 + 32 + 8 + 4 = −20."
+							],
+							"answer": "−20 = 11101100"
+						},
+						{
 							"t": "p",
 							"text": "With two's complement, one adder circuit handles positive and negative numbers alike, which is why nearly every CPU uses it."
+						},
+						{
+							"t": "example",
+							"title": "Compute 5 + (−3) with an ordinary adder",
+							"items": [
+								"5 = 00000101 and −3 = 11111101.",
+								"Add them as plain binary: 1 00000010 (9 bits).",
+								"Drop the carry out of the top bit: 00000010."
+							],
+							"answer": "00000010 = 2, correct with no special circuit."
 						},
 						{
 							"t": "note",
@@ -496,6 +559,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Evaluate (A AND B) OR (NOT C) for A = 1, B = 0, C = 0",
+							"items": [
+								"A AND B = 1 AND 0 = 0.",
+								"NOT C = NOT 0 = 1.",
+								"0 OR 1 = 1."
+							],
+							"answer": "The output is 1."
+						},
+						{
 							"t": "note",
 							"text": "NAND alone can build every other gate, so in principle a whole computer could be made of NAND gates."
 						}
@@ -553,6 +626,17 @@
 						{
 							"t": "p",
 							"text": "A **full adder** also takes a carry in from the column to its right. Chain 8 full adders and you can add two bytes column by column, like long addition."
+						},
+						{
+							"t": "example",
+							"title": "Add 0110 + 0011 (6 + 3) column by column",
+							"items": [
+								"Rightmost column: 0 + 1 = 1, carry 0.",
+								"Next: 1 + 1 = 10₂, write 0, carry 1.",
+								"Next: 1 + 0 + carry 1 = 10₂, write 0, carry 1.",
+								"Leftmost: 0 + 0 + carry 1 = 1, carry 0."
+							],
+							"answer": "0110 + 0011 = 1001 = 9"
 						},
 						{
 							"t": "visual",
@@ -642,6 +726,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Trace three instructions: LOAD 5, ADD 3, STORE to address 10",
+							"items": [
+								"PC = 0: fetch `LOAD 5`, decode, execute: accumulator = 5. PC → 1.",
+								"PC = 1: fetch `ADD 3`: accumulator = 5 + 3 = 8. PC → 2.",
+								"PC = 2: fetch `STORE 10`: memory address 10 now holds 8. PC → 3."
+							],
+							"answer": "Address 10 holds 8; the PC points at 3, the next instruction."
+						},
+						{
 							"t": "visual",
 							"v": "CpuSim",
 							"props": {
@@ -701,6 +795,17 @@
 						{
 							"t": "p",
 							"text": "Normally the PC just moves on to the next instruction. A **jump** sets the PC to another address instead, and a **conditional jump** does so only if a test passes. That is how loops and if-statements work."
+						},
+						{
+							"t": "example",
+							"title": "Count the instructions in a countdown from 3",
+							"items": [
+								"Program: 0 `LOAD 3`, 1 `SUB 1`, 2 `JUMP IF NOT ZERO to 1`, 3 `HALT`.",
+								"Accumulator 3 → 2: not zero, jump back to 1.",
+								"2 → 1: jump back. 1 → 0: zero, so the PC moves on to 3 and halts.",
+								"Count: 1 LOAD + 3 SUB + 3 JUMP tests + 1 HALT."
+							],
+							"answer": "8 instructions run, from a 4-instruction program."
 						},
 						{
 							"t": "visual",
@@ -798,8 +903,28 @@
 							"text": "A **cache** keeps copies of recently used data. It works because programs show **locality**: they reuse the same data soon, and they tend to use nearby data next."
 						},
 						{
+							"t": "example",
+							"title": "Scan 1,000,000 four-byte numbers with 64-byte cache lines",
+							"items": [
+								"One cache line holds 64 ÷ 4 = 16 numbers.",
+								"Reading in order, only the first number of each line misses: 1,000,000 ÷ 16 = 62,500 misses.",
+								"Miss rate = 1 ÷ 16 ≈ 6%; the other 15 reads hit the cache.",
+								"Jumping around a large array at random can miss on nearly every read."
+							],
+							"answer": "In order: about 6% misses. At random: up to nearly every read."
+						},
+						{
 							"t": "math",
 							"text": "average access time = hit time + miss rate × miss penalty"
+						},
+						{
+							"t": "example",
+							"title": "Average access time: hit 1 ns, miss rate 5%, miss penalty 80 ns",
+							"items": [
+								"Miss rate × miss penalty = 0.05 × 80 = 4 ns.",
+								"Add the hit time: 1 + 4 = 5 ns."
+							],
+							"answer": "5 ns on average, though RAM itself takes 80 ns."
 						},
 						{
 							"t": "visual",
@@ -918,6 +1043,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Trace x = 4, then y = x + 2, then x = y × 3",
+							"items": [
+								"`x = 4`: x holds 4.",
+								"`y = x + 2`: read x (4), add 2, store 6 in y.",
+								"`x = y * 3`: read y (6), multiply by 3, store 18 in x. The old 4 is gone."
+							],
+							"answer": "x = 18, y = 6"
+						},
+						{
 							"t": "visual",
 							"v": "BinaryBits",
 							"props": {
@@ -982,6 +1117,17 @@
 								"**while** `n > 0`: `n = n - 1`",
 								"**for** each item in a list: add it to `total`"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Trace a for loop: total = 0; for each n in [3, 5, 2]: total = total + n",
+							"items": [
+								"Start: total = 0.",
+								"n = 3: total = 0 + 3 = 3.",
+								"n = 5: total = 3 + 5 = 8.",
+								"n = 2: total = 8 + 2 = 10. The list is used up, so the loop ends."
+							],
+							"answer": "total = 10, after 3 passes."
 						},
 						{
 							"t": "p",
@@ -1063,6 +1209,17 @@
 							"text": "Each call waits for the one it made. The computer tracks waiting calls on the **call stack**: a call pushes a frame, a return pops it. Last call in, first out."
 						},
 						{
+							"t": "example",
+							"title": "Trace factorial(3) on the call stack",
+							"items": [
+								"Calls push frames: factorial(3) → factorial(2) → factorial(1) → factorial(0).",
+								"Base case: factorial(0) returns 1 and its frame pops.",
+								"factorial(1) = 1 × 1 = 1, then factorial(2) = 2 × 1 = 2.",
+								"factorial(3) = 3 × 2 = 6, and the stack is empty again."
+							],
+							"answer": "6, with at most 4 frames on the stack."
+						},
+						{
 							"t": "visual",
 							"v": "StackQueue",
 							"props": {
@@ -1073,6 +1230,16 @@
 						{
 							"t": "note",
 							"text": "With no base case, or a problem that never gets smaller, the stack grows until the program crashes with a **stack overflow**."
+						},
+						{
+							"t": "example",
+							"title": "Sum a list recursively: sum([4, 7, 1])",
+							"items": [
+								"Rule: sum(list) = first item + sum(rest); base case sum([]) = 0.",
+								"sum([4, 7, 1]) = 4 + sum([7, 1]) = 4 + 7 + sum([1]).",
+								"= 4 + 7 + 1 + sum([]) = 4 + 7 + 1 + 0."
+							],
+							"answer": "12. Each call works on a shorter list, so it must reach the base case."
 						}
 					],
 					"quiz": [
@@ -1197,6 +1364,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Count the steps to compare every pair",
+							"items": [
+								"With n items there are n(n − 1) ÷ 2 pairs.",
+								"n = 10: 45 pairs.",
+								"n = 20: 190 pairs, about 4 times as many.",
+								"n = 1,000: 499,500 pairs."
+							],
+							"answer": "Doubling n roughly quadruples the work: O(n²)."
+						},
+						{
 							"t": "note",
 							"text": "For n = 1,000,000: log₂ n ≈ 20, n log₂ n ≈ 20 million, and n² = 10¹²."
 						}
@@ -1244,6 +1422,16 @@
 						{
 							"t": "p",
 							"text": "**Linear search** checks items one by one: O(n). If the list is **sorted**, **binary search** does far better: look at the middle, discard the half that cannot hold the target, repeat. Each step halves the range, so it takes O(log n) steps."
+						},
+						{
+							"t": "example",
+							"title": "Binary search for 23 in [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]",
+							"items": [
+								"low = 0, high = 9, mid = 4: item 16 < 23, so low = 5.",
+								"low = 5, high = 9, mid = 7: item 56 > 23, so high = 6.",
+								"low = 5, high = 6, mid = 5: item 23. Found."
+							],
+							"answer": "Index 5 after 3 checks; linear search would take 6."
 						},
 						{
 							"t": "visual",
@@ -1324,6 +1512,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Insertion sort [5, 2, 4, 1]",
+							"items": [
+								"Take 2: it is smaller than 5, slide it in front → [2, 5, 4, 1].",
+								"Take 4: slide it before 5 → [2, 4, 5, 1].",
+								"Take 1: slide it past 5, 4 and 2 → [1, 2, 4, 5]."
+							],
+							"answer": "[1, 2, 4, 5]"
+						},
+						{
 							"t": "visual",
 							"v": "SortViz",
 							"props": {
@@ -1380,6 +1578,16 @@
 						{
 							"t": "p",
 							"text": "Faster sorts **divide and conquer**. **Merge sort** splits the list in half, sorts each half recursively, then merges the two sorted halves in one pass. There are about log₂ n levels of splitting with O(n) merge work per level: O(n log n)."
+						},
+						{
+							"t": "example",
+							"title": "Merge the sorted halves [1, 4, 7] and [2, 3, 9]",
+							"items": [
+								"Compare the fronts: 1 vs 2 → take 1. 4 vs 2 → take 2. 4 vs 3 → take 3.",
+								"4 vs 9 → take 4. 7 vs 9 → take 7.",
+								"The left half is empty: copy the rest, 9."
+							],
+							"answer": "[1, 2, 3, 4, 7, 9] in 5 comparisons: one pass."
 						},
 						{
 							"t": "p",
@@ -1461,6 +1669,17 @@
 							"text": "Plain recursion for fib(n) recomputes small values over and over, and the number of calls grows like 1.618ⁿ. With a memo, each fib(k) is computed once: about n steps."
 						},
 						{
+							"t": "example",
+							"title": "Compute fib(6) with a table",
+							"items": [
+								"Start: fib(0) = 0, fib(1) = 1.",
+								"fib(2) = 1, fib(3) = 2, fib(4) = 3.",
+								"fib(5) = 3 + 2 = 5, fib(6) = 5 + 3 = 8.",
+								"Plain recursion makes 25 calls for this; the table needs 5 additions."
+							],
+							"answer": "fib(6) = 8"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -1495,6 +1714,16 @@
 								"Solve them smallest first, or recurse with a memo.",
 								"Read the answer from the table."
 							]
+						},
+						{
+							"t": "example",
+							"title": "How many ways to climb 5 stairs, 1 or 2 at a time?",
+							"items": [
+								"Subproblem: ways(n). The last move was 1 stair or 2, so ways(n) = ways(n − 1) + ways(n − 2).",
+								"Base cases: ways(1) = 1, ways(2) = 2 (1 + 1 or 2).",
+								"Fill the table: ways(3) = 3, ways(4) = 5, ways(5) = 8."
+							],
+							"answer": "8 ways"
 						},
 						{
 							"t": "note",
@@ -1557,6 +1786,15 @@
 						{
 							"t": "p",
 							"text": "An **array** stores items side by side in memory. Item i sits at start + i × item size, so reading any item is O(1). Inserting in the middle means shifting everything after it: O(n)."
+						},
+						{
+							"t": "example",
+							"title": "Find item 7 of an array of 8-byte numbers that starts at address 2000",
+							"items": [
+								"address = start + i × item size.",
+								"= 2000 + 7 × 8 = 2000 + 56."
+							],
+							"answer": "Address 2056, in one step, whatever the index."
 						},
 						{
 							"t": "p",
@@ -1679,6 +1917,17 @@
 							"text": "A **stack** adds and removes at the same end: last in, first out (LIFO), like a pile of plates. Uses: the call stack, undo, matching brackets."
 						},
 						{
+							"t": "example",
+							"title": "Check the brackets ( [ ] ) with a stack",
+							"items": [
+								"Read `(`: push it. Read `[`: push it. Stack: ( [",
+								"Read `]`: it matches the top, `[`, so pop. Stack: (",
+								"Read `)`: it matches `(`, so pop. Stack: empty.",
+								"For ( ] the `]` meets `(` on top: no match."
+							],
+							"answer": "( [ ] ) is balanced; ( ] is not."
+						},
+						{
 							"t": "p",
 							"text": "A **queue** adds at the back and removes from the front: first in, first out (FIFO). Uses: print jobs, network packets waiting to be sent, breadth-first search."
 						},
@@ -1760,6 +2009,17 @@
 							"text": "Two keys can land in the same bucket: a **collision**. Tables keep a short list per bucket or try the next free slot, and grow when they get too full."
 						},
 						{
+							"t": "example",
+							"title": "Insert cat, dog and act into 8 buckets with a toy hash",
+							"items": [
+								"Toy hash: add the ASCII codes of the letters.",
+								"cat: 99 + 97 + 116 = 312, and 312 mod 8 = 0 → bucket 0.",
+								"dog: 100 + 111 + 103 = 314, and 314 mod 8 = 2 → bucket 2.",
+								"act: same letters, also 312 → bucket 0: a collision, so it chains after cat."
+							],
+							"answer": "Bucket 0: cat → act; bucket 2: dog. Real hashes mix letter order, so anagrams rarely collide."
+						},
+						{
 							"t": "visual",
 							"v": "HashTable",
 							"props": {
@@ -1788,6 +2048,16 @@
 									"items ÷ buckets; kept low (often under about 0.75) by growing the table"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "When does an 8-bucket table grow (limit 0.75)?",
+							"items": [
+								"6 items: load factor 6 ÷ 8 = 0.75, still allowed.",
+								"Insert a 7th: 7 ÷ 8 = 0.875, over the limit.",
+								"Double to 16 buckets and rehash every key: 7 ÷ 16 ≈ 0.44."
+							],
+							"answer": "It grows on the 7th insert, back to a load of about 0.44."
 						},
 						{
 							"t": "note",
@@ -1850,6 +2120,16 @@
 						{
 							"t": "p",
 							"text": "In a **binary search tree**, each node has at most two children: everything in its left subtree is smaller, everything in its right subtree is larger. A search goes left or right at each node, like binary search."
+						},
+						{
+							"t": "example",
+							"title": "Search for 60 in the tree built from 50, 30, 70, 20, 40, 60, 80",
+							"items": [
+								"Start at the root, 50: 60 > 50, go right.",
+								"At 70: 60 < 70, go left.",
+								"At 60: found."
+							],
+							"answer": "3 comparisons for 7 nodes; the tree is 3 levels deep."
 						},
 						{
 							"t": "visual",
@@ -1949,6 +2229,16 @@
 							"text": "Insert puts the new item at the end and swaps it upward while it is smaller than its parent. Removing the minimum moves the last item to the root and swaps it downward. Both are O(log n), because the tree stays balanced."
 						},
 						{
+							"t": "example",
+							"title": "Insert 5 into the min-heap [10, 20, 15, 30, 40]",
+							"items": [
+								"Put 5 at the end, index 5. Its parent is at (5 − 1) ÷ 2 = 2, rounded down: 15.",
+								"5 < 15: swap → [10, 20, 5, 30, 40, 15]. Now 5 is at index 2, parent index 0: 10.",
+								"5 < 10: swap → [5, 20, 10, 30, 40, 15]. 5 is at the root: stop."
+							],
+							"answer": "[5, 20, 10, 30, 40, 15], after 2 swaps."
+						},
+						{
 							"t": "visual",
 							"v": "TreeViz",
 							"props": {
@@ -2043,6 +2333,16 @@
 							"text": "**Breadth-first search** (BFS) explores in rings: first all neighbours of the start, then their neighbours. It keeps a queue of nodes to visit and finds a path with the fewest edges."
 						},
 						{
+							"t": "example",
+							"title": "BFS from A on edges A–B, A–C, B–D, C–D, D–E",
+							"items": [
+								"Queue [A]. Visit A; add its neighbours B, C.",
+								"Visit B; add D. Visit C; D is already queued, skip it.",
+								"Visit D; add E. Visit E. The queue is empty."
+							],
+							"answer": "Order A, B, C, D, E; E is 3 edges from A (A–B–D–E)."
+						},
+						{
 							"t": "visual",
 							"v": "GraphSearch",
 							"props": {
@@ -2053,6 +2353,16 @@
 						{
 							"t": "p",
 							"text": "**Depth-first search** (DFS) follows one path as far as it can, then backs up. It uses a stack (or recursion) and suits mazes, finding cycles and ordering tasks."
+						},
+						{
+							"t": "example",
+							"title": "DFS from A on the same graph, neighbours in alphabetical order",
+							"items": [
+								"Visit A, then dive to its first neighbour, B.",
+								"From B (A is done) go to D. From D the first new neighbour is C.",
+								"C has nothing new: back up to D and go to E."
+							],
+							"answer": "Order A, B, D, C, E: deep first, then back up."
 						},
 						{
 							"t": "visual",
@@ -2142,6 +2452,16 @@
 							"text": "The **scheduler** switches the CPU between processes many times a second, so they seem to run at once. **Round-robin** scheduling gives each ready process a short time slice in turn, taking them from a queue."
 						},
 						{
+							"t": "example",
+							"title": "Round-robin with 1 ms slices: A needs 3 ms, B 1 ms, C 2 ms",
+							"items": [
+								"Queue A, B, C. Run A (2 ms left, back of queue), then B (done at 2 ms).",
+								"Run C (1 ms left), then A (1 ms left).",
+								"Run C (done at 5 ms), then A (done at 6 ms)."
+							],
+							"answer": "Order A B C A C A; B finishes first, at 2 ms."
+						},
+						{
 							"t": "visual",
 							"v": "StackQueue",
 							"props": {
@@ -2152,6 +2472,15 @@
 						{
 							"t": "p",
 							"text": "**Virtual memory** gives each process its own private address space. The OS and hardware map those addresses to real RAM in **pages** (often 4 KB), and can move pages out to disk when RAM is full."
+						},
+						{
+							"t": "example",
+							"title": "Which page holds virtual address 10,000 with 4 KB pages?",
+							"items": [
+								"A 4 KB page is 4,096 bytes.",
+								"10,000 ÷ 4,096 = 2 remainder 1,808."
+							],
+							"answer": "Page 2, byte 1,808 within it. The OS maps page 2 to some frame of real RAM."
 						}
 					],
 					"quiz": [
@@ -2239,6 +2568,16 @@
 						{
 							"t": "p",
 							"text": "Two numbers set how long a transfer takes: **latency**, the delay before the first bit arrives, and **bandwidth**, how many bits per second flow after that."
+						},
+						{
+							"t": "example",
+							"title": "How long does a 2 MB photo take at 20 Mbit/s with 30 ms latency?",
+							"items": [
+								"Convert to bits: 2 MB × 8 = 16 Mbit.",
+								"Sending time: 16 ÷ 20 = 0.8 s.",
+								"Add the latency: 0.8 + 0.03 = 0.83 s."
+							],
+							"answer": "About 0.83 s, mostly bandwidth."
 						},
 						{
 							"t": "visual",
@@ -2413,6 +2752,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "What happens for `https://example.com/docs/a.html`?",
+							"items": [
+								"Scheme `https`: use HTTP inside TLS, on port 443.",
+								"Host `example.com`: DNS turns it into an IP address.",
+								"Path `/docs/a.html`: the browser sends `GET /docs/a.html`.",
+								"The server answers `200 OK` with the page, or `404 Not Found`."
+							],
+							"answer": "One URL: a DNS lookup, a TLS connection, then one GET request."
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -2502,8 +2852,28 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Run SELECT name FROM customers WHERE city = 'Paris'",
+							"items": [
+								"Rows: (1, Ana, Paris), (2, Ben, Rome), (3, Chloé, Paris), (4, Dev, Oslo).",
+								"WHERE checks each row: rows 1 and 3 match.",
+								"SELECT keeps only the name column of those rows."
+							],
+							"answer": "Ana, Chloé"
+						},
+						{
 							"t": "p",
 							"text": "Without help, a `WHERE` clause reads every row. An **index**, usually a B-tree (a wide, shallow search tree), finds the matching rows in about log n steps."
+						},
+						{
+							"t": "example",
+							"title": "How many steps does a B-tree index take to find one row among 1,000,000?",
+							"items": [
+								"Each B-tree node holds about 100 keys, so it branches 100 ways.",
+								"1 level reaches 100 rows, 2 levels 10,000, 3 levels 1,000,000.",
+								"A full scan reads every row instead."
+							],
+							"answer": "About 3 node reads, against 1,000,000 rows read by a scan."
 						},
 						{
 							"t": "visual",
@@ -2609,6 +2979,17 @@
 							"caption": "Step through 1011: it ends in Odd and is rejected. Try 1001, then switch machines: one accepts strings ending in ab, another binary numbers divisible by 3."
 						},
 						{
+							"t": "example",
+							"title": "Is 110₂ (6) divisible by 3? Run the remainder machine",
+							"items": [
+								"States are remainders 0, 1, 2. Reading bit b, the state r becomes (2r + b) mod 3.",
+								"Start at 0. Read 1: (0 + 1) mod 3 = 1.",
+								"Read 1: (2 + 1) mod 3 = 0. Read 0: (0 + 0) mod 3 = 0.",
+								"It ends in state 0, the accepting state."
+							],
+							"answer": "Accepted: 6 is divisible by 3, found with only three states and no other memory."
+						},
+						{
 							"t": "p",
 							"text": "A **Turing machine** adds an unlimited tape it can read, write and move along. That is enough: by the **Church–Turing thesis**, anything computable step by step can be computed by a Turing machine, and your laptop can compute the same things, given enough memory."
 						},
@@ -2677,6 +3058,16 @@
 						{
 							"t": "p",
 							"text": "Among solvable problems, **P** is those solvable in polynomial time (like n²), and **NP** is those whose answers can be *checked* in polynomial time, such as a filled-in Sudoku. Whether P = NP, that is whether every quickly checkable problem is also quickly solvable, is the biggest open question in computer science."
+						},
+						{
+							"t": "example",
+							"title": "Checking versus solving: does a subset of {3, 7, 9, 12} add up to 19?",
+							"items": [
+								"Checking a proposed answer, {7, 12}: one addition, 7 + 12 = 19. Yes.",
+								"Solving blindly: try every subset, 2⁴ = 16 of them.",
+								"With 40 numbers there are 2⁴⁰, about 1.1 trillion subsets."
+							],
+							"answer": "Easy to check, hard to search: this problem is in NP."
 						},
 						{
 							"t": "visual",
@@ -2765,6 +3156,17 @@
 						{
 							"t": "p",
 							"text": "There are two broad approaches. **Symbolic AI** writes rules and knowledge by hand. **Machine learning** lets the computer find patterns in examples. Most recent progress comes from machine learning with large neural networks."
+						},
+						{
+							"t": "example",
+							"title": "Two ways to build a spam filter",
+							"items": [
+								"**Symbolic**: write rules, e.g. if the subject contains `FREE MONEY`, mark it spam.",
+								"A spammer writes `FR3E M0NEY` and the rule misses until someone edits it.",
+								"**Machine learning**: give it thousands of emails labelled spam or not.",
+								"It learns which words and patterns predict spam, and retraining on new examples teaches it new tricks."
+							],
+							"answer": "Rules are clear but brittle; learning adapts but needs lots of labelled examples."
 						},
 						{
 							"t": "visual",
@@ -2905,6 +3307,17 @@
 							"note": "g: cost so far.   h: estimated cost from n to the goal."
 						},
 						{
+							"t": "example",
+							"title": "Which node does A* expand next?",
+							"items": [
+								"B: g = 4, h = 6, so f = 10.",
+								"C: g = 7, h = 2, so f = 9.",
+								"D: g = 2, h = 9, so f = 11.",
+								"Expand the smallest f. (Going by cost so far alone would pick D.)"
+							],
+							"answer": "C, with f = 9."
+						},
+						{
 							"t": "visual",
 							"v": "GraphSearch",
 							"props": {
@@ -2915,6 +3328,16 @@
 						{
 							"t": "p",
 							"text": "Games add an opponent. **Minimax** looks ahead in the game tree assuming each side picks its best move; chess programs like Deep Blue combined deep minimax search with pruning and a hand-tuned score for positions."
+						},
+						{
+							"t": "example",
+							"title": "Minimax on a two-move game tree",
+							"items": [
+								"Your move L leads to scores 3 or 5; move R leads to 2 or 9. The opponent picks next.",
+								"The opponent minimises: after L you get 3, after R you get 2.",
+								"You maximise over those: max(3, 2) = 3."
+							],
+							"answer": "Play L for a sure 3; R's 9 never happens against a good opponent."
 						}
 					],
 					"quiz": [
@@ -2991,6 +3414,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Features and label for predicting house prices",
+							"items": [
+								"One example: 120 m², 3 bedrooms, 10 minutes to a station, sold for 300,000.",
+								"Features: 120, 3, 10.",
+								"Label: 300,000.",
+								"Of 1,000 such houses, train on 800 and keep 200 back as the test set."
+							],
+							"answer": "The model learns features → label from 800 houses and is graded on the other 200."
+						},
+						{
 							"t": "p",
 							"text": "The goal is to do well on *new* data. A model that is too flexible can memorise the training examples, noise included, and then predict new points badly. This is **overfitting**."
 						},
@@ -3050,6 +3484,16 @@
 						{
 							"t": "note",
 							"text": "Always measure on data the model never trained on. A big gap between training and test accuracy is the signature of overfitting."
+						},
+						{
+							"t": "example",
+							"title": "Pick a model from its scores",
+							"items": [
+								"Model A: 95% on training data, 93% on test data.",
+								"Model B: 100% on training data, 70% on test data.",
+								"B's 30-point gap means it memorised the training set."
+							],
+							"answer": "Choose A: what counts is the test score."
 						}
 					],
 					"quiz": [
@@ -3105,6 +3549,16 @@
 							"text": "**Linear regression** predicts a number with a straight line, y = w·x + b. Training means choosing the weight w and bias b that make the **loss**, the mean squared error between predictions and true answers, as small as possible."
 						},
 						{
+							"t": "example",
+							"title": "Mean squared error of y = 2x on points (1, 3), (2, 4), (3, 7)",
+							"items": [
+								"Predictions: 2, 4, 6.",
+								"Errors: 3 − 2 = 1, 4 − 4 = 0, 7 − 6 = 1.",
+								"Squares: 1, 0, 1. Mean: 2 ÷ 3."
+							],
+							"answer": "Loss ≈ 0.67"
+						},
+						{
 							"t": "visual",
 							"v": "ScatterFit",
 							"props": {
@@ -3123,6 +3577,16 @@
 							"t": "math",
 							"text": "w ← w − η · ∂L/∂w",
 							"note": "η (eta) is the learning rate: the step size."
+						},
+						{
+							"t": "example",
+							"title": "One step of gradient descent on L(w) = w², from w = 2.5 with η = 0.1",
+							"items": [
+								"Slope: dL/dw = 2w = 5.",
+								"Step: w ← 2.5 − 0.1 × 5 = 2.0.",
+								"Loss falls from 2.5² = 6.25 to 2.0² = 4."
+							],
+							"answer": "w = 2.0. Each step moves 20% of the way to the minimum at 0."
 						},
 						{
 							"t": "visual",
@@ -3216,6 +3680,16 @@
 						{
 							"t": "math",
 							"text": "output = 1 if w₁x₁ + w₂x₂ + b > 0, else 0"
+						},
+						{
+							"t": "example",
+							"title": "Perceptron with w₁ = 2, w₂ = −1, b = −1 on input (1, 0.5)",
+							"items": [
+								"Weighted sum: 2 × 1 + (−1) × 0.5 = 1.5.",
+								"Add the bias: 1.5 − 1 = 0.5.",
+								"0.5 > 0, so the output is 1."
+							],
+							"answer": "Output 1"
 						},
 						{
 							"t": "p",
@@ -3318,6 +3792,17 @@
 							"text": "**Backpropagation** trains every weight with gradient descent. A forward pass computes the output and the loss; a backward pass uses the chain rule to work out, layer by layer from the end, how much each weight contributed to the error."
 						},
 						{
+							"t": "example",
+							"title": "Forward and backward through a two-weight network",
+							"items": [
+								"Input x = 2. Hidden: h = ReLU(1.5 × 2 − 1) = 2.",
+								"Output: y = 0.5 × h + 1 = 2. Target 3, so loss = (2 − 3)² = 1.",
+								"Backward, for the output weight w = 0.5: ∂L/∂w = 2(y − 3) × h = 2 × (−1) × 2 = −4.",
+								"Step with η = 0.1: w ← 0.5 − 0.1 × (−4) = 0.9. Now y = 2.8 and loss = 0.04."
+							],
+							"answer": "The gradient says raise w; one step cuts the loss from 1 to 0.04."
+						},
+						{
 							"t": "p",
 							"text": "**Deep learning** means networks with many layers trained on lots of data, usually on GPUs. **Convolutional networks** (CNNs) for images slide small learned filters across the picture: early layers detect edges, later ones textures, parts and whole objects."
 						},
@@ -3389,6 +3874,16 @@
 						{
 							"t": "math",
 							"text": "p(i) = e^(zᵢ/T) ÷ ∑ⱼ e^(zⱼ/T)"
+						},
+						{
+							"t": "example",
+							"title": "Softmax of scores cat 2, dog 1, car −1",
+							"items": [
+								"At T = 1: e² ≈ 7.39, e¹ ≈ 2.72, e⁻¹ ≈ 0.37; total ≈ 10.48.",
+								"Divide: cat ≈ 0.71, dog ≈ 0.26, car ≈ 0.04.",
+								"At T = 0.5 the scores double to 4, 2, −2: cat ≈ 0.88, dog ≈ 0.12, car ≈ 0.002."
+							],
+							"answer": "Lower temperature makes the top token, cat, even more likely."
 						},
 						{
 							"t": "visual",
@@ -3506,6 +4001,17 @@
 							"text": "Each token is a list of numbers, a **vector**. For attention, each token forms a **query** (what am I looking for?), a **key** (what do I contain?) and a **value** (what do I pass on?). The dot product of one token's query with another's key scores how relevant that token is; softmax turns the scores into weights, and the token takes the weighted mix of the values."
 						},
 						{
+							"t": "example",
+							"title": "One attention step: query (1, 0), two tokens",
+							"items": [
+								"Token 1: key (2, 0), value 10. Token 2: key (0, 1), value 20.",
+								"Scores = query · key: 1×2 + 0×0 = 2, and 1×0 + 0×1 = 0.",
+								"Softmax of 2 and 0: weights ≈ 0.88 and 0.12.",
+								"Mix the values: 0.88 × 10 + 0.12 × 20 ≈ 11.2."
+							],
+							"answer": "Output ≈ 11.2, mostly token 1, whose key matches the query."
+						},
+						{
 							"t": "visual",
 							"v": "VectorAdd",
 							"props": {
@@ -3595,6 +4101,16 @@
 						{
 							"t": "p",
 							"text": "Headline accuracy can mislead. A detector that is right 99% of the time, used on something rare, can still raise mostly false alarms."
+						},
+						{
+							"t": "example",
+							"title": "A 99%-accurate detector for a 1-in-1,000 event, on 100,000 cases",
+							"items": [
+								"Real cases: 100. It catches 99 of them.",
+								"Not real: 99,900. It wrongly flags 1%: 999 false alarms.",
+								"Alarms: 99 + 999 = 1,098, of which 99 are real."
+							],
+							"answer": "Only about 9% of alarms are real."
 						},
 						{
 							"t": "visual",
@@ -3689,8 +4205,28 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Alice sends Bob \"pay Carol 100\": which goal stops which attack?",
+							"items": [
+								"Eve must not read the amount: **confidentiality**, by encryption.",
+								"Eve must not change 100 to 900 unnoticed: **integrity**, by a MAC or hash.",
+								"Bob must know Alice sent it: **authenticity**, by a signature."
+							],
+							"answer": "One message, three goals, three different tools."
+						},
+						{
 							"t": "note",
 							"text": "**Kerckhoffs's principle**: assume the attacker knows your method; only the key should be secret. Good ciphers are public and heavily studied."
+						},
+						{
+							"t": "example",
+							"title": "Why a public method is fine when the key space is huge",
+							"items": [
+								"A 4-digit PIN: 10⁴ = 10,000 keys; try them all in moments.",
+								"A 128-bit key: 2¹²⁸ ≈ 3.4 × 10³⁸ keys.",
+								"Knowing the method does not shrink that number."
+							],
+							"answer": "Security comes from the size and secrecy of the key, not from hiding the method."
 						},
 						{
 							"t": "visual",
@@ -3811,6 +4347,16 @@
 							"text": "The **Caesar cipher** shifts every letter by the same amount. With shift 3, A → D, B → E, …, Z → C, so ATTACK AT DAWN becomes DWWDFN DW GDZQ. There are only 25 useful shifts, so an attacker can just try them all."
 						},
 						{
+							"t": "example",
+							"title": "Encrypt HELLO with a Caesar shift of 3",
+							"items": [
+								"H → K, E → H.",
+								"L → O, L → O.",
+								"O → R."
+							],
+							"answer": "HELLO → KHOOR. Both Ls become O."
+						},
+						{
 							"t": "visual",
 							"v": "Cipher",
 							"props": {
@@ -3827,6 +4373,16 @@
 						{
 							"t": "p",
 							"text": "The **Vigenère cipher** uses a keyword to vary the shift letter by letter. With key KEY the shifts are 10, 4, 24, 10, 4, 24, … (A = 0), so the same letter encrypts differently in different places, and the bars flatten."
+						},
+						{
+							"t": "example",
+							"title": "Encrypt HELLO with Vigenère key KEY (shifts 10, 4, 24)",
+							"items": [
+								"H (7) + 10 = 17 → R. E (4) + 4 = 8 → I.",
+								"L (11) + 24 = 35, mod 26 = 9 → J.",
+								"L (11) + 10 = 21 → V. O (14) + 4 = 18 → S."
+							],
+							"answer": "HELLO → RIJVS. The two Ls now become J and V."
 						},
 						{
 							"t": "visual",
@@ -3917,8 +4473,28 @@
 							"text": "The **one-time pad** XORs the message with a truly random key as long as the message. Shannon proved that the ciphertext then reveals nothing: every message of that length is equally likely."
 						},
 						{
+							"t": "example",
+							"title": "One-time-pad the letter A (01000001) with key byte 10110110",
+							"items": [
+								"Encrypt: 01000001 ⊕ 10110110 = 11110111.",
+								"Decrypt: 11110111 ⊕ 10110110 = 01000001.",
+								"01000001 is 65, which is A."
+							],
+							"answer": "Ciphertext 11110111; the same key brings back A."
+						},
+						{
 							"t": "note",
 							"text": "The catch: the key must be truly random, as long as the message, kept secret and never reused. Reuse it and c₁ ⊕ c₂ = m₁ ⊕ m₂, which leaks a lot. Practical ciphers instead stretch a short key."
+						},
+						{
+							"t": "example",
+							"title": "See the leak when a pad is reused",
+							"items": [
+								"Key 1100. m₁ = 0110 gives c₁ = 1010; m₂ = 0101 gives c₂ = 1001.",
+								"The attacker XORs the two ciphertexts: 1010 ⊕ 1001 = 0011.",
+								"m₁ ⊕ m₂ = 0110 ⊕ 0101 = 0011 too: the key cancelled out."
+							],
+							"answer": "Without the key, the attacker learns m₁ ⊕ m₂."
 						}
 					],
 					"quiz": [
@@ -3974,6 +4550,16 @@
 							"text": "**Modular arithmetic** wraps around like a clock. a mod n is the remainder after dividing a by n: 14 mod 12 = 2, which is why 14:00 is 2 o'clock."
 						},
 						{
+							"t": "example",
+							"title": "What day is 100 days after a Monday?",
+							"items": [
+								"Days repeat every 7, so only 100 mod 7 matters.",
+								"100 = 14 × 7 + 2, so 100 mod 7 = 2.",
+								"Two days after Monday."
+							],
+							"answer": "Wednesday"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -4013,6 +4599,16 @@
 						{
 							"t": "math",
 							"text": "3⁴ mod 7 = 81 mod 7 = 4"
+						},
+						{
+							"t": "example",
+							"title": "Compute 5¹³ mod 7 by squaring",
+							"items": [
+								"Square and reduce: 5² = 25 ≡ 4; 5⁴ ≡ 4² = 16 ≡ 2; 5⁸ ≡ 2² = 4.",
+								"13 = 8 + 4 + 1, so 5¹³ = 5⁸ × 5⁴ × 5¹.",
+								"≡ 4 × 2 × 5 = 40 ≡ 5 (mod 7)."
+							],
+							"answer": "5¹³ mod 7 = 5, with small numbers all the way."
 						},
 						{
 							"t": "visual",
@@ -4144,8 +4740,29 @@
 							"text": "Sites should never store your password. They store a hash of it combined with a random **salt**, so equal passwords get different hashes. At login they hash what you type the same way and compare."
 						},
 						{
+							"t": "example",
+							"title": "Log in against a salted hash",
+							"items": [
+								"At sign-up: salt `x7Q`, store `x7Q` and H(`x7Q` + `tulip42`).",
+								"Login with `tulip42`: compute H(`x7Q` + `tulip42`); it matches, so you are in.",
+								"Login with `tulip43`: the hash is completely different, so it is rejected.",
+								"Another user with `tulip42` gets salt `k2M`, so their stored hash differs."
+							],
+							"answer": "The site checks passwords without ever storing one."
+						},
+						{
 							"t": "note",
 							"text": "Use a deliberately slow password hash (bcrypt, scrypt or Argon2), not plain SHA-256: fast hashes let attackers test billions of guesses per second against a stolen database."
+						},
+						{
+							"t": "example",
+							"title": "Guessing every 8-letter lowercase password",
+							"items": [
+								"Count: 26⁸ ≈ 2.1 × 10¹¹ passwords.",
+								"Fast hash, 10¹⁰ guesses a second: about 21 seconds.",
+								"Slow hash, 10⁴ guesses a second: about 2.1 × 10⁷ s, roughly 240 days."
+							],
+							"answer": "Same password, about a million times longer to crack."
 						}
 					],
 					"quiz": [
@@ -4209,8 +4826,28 @@
 							"text": "A block cipher needs a **mode** for long messages. Encrypting each block on its own (ECB) leaks patterns, because equal blocks give equal ciphertext. Modern systems use modes such as **GCM**, which also detects tampering."
 						},
 						{
+							"t": "example",
+							"title": "Why ECB leaks: encrypt the blocks YES | YES",
+							"items": [
+								"With a toy 3-letter block cipher, ECB encrypts each block alone: YES → Q7F, and YES → Q7F again.",
+								"An eavesdropper sees Q7F Q7F and learns the two blocks are equal.",
+								"A mode like GCM mixes in a counter, so the two blocks come out different."
+							],
+							"answer": "ECB shows repeats; GCM hides them."
+						},
+						{
 							"t": "p",
 							"text": "With no shortcut known, an attacker must try keys, and each extra key bit doubles the work."
+						},
+						{
+							"t": "example",
+							"title": "Each extra bit doubles the work, at 10⁹ guesses a second",
+							"items": [
+								"40-bit key: 2⁴⁰ ≈ 1.1 × 10¹² keys → about 18 minutes to try them all.",
+								"41 bits: twice as many → about 37 minutes.",
+								"56 bits: 2⁵⁶ ≈ 7.2 × 10¹⁶ → about 2.3 years."
+							],
+							"answer": "16 more bits made it about 65,000 times harder."
 						},
 						{
 							"t": "visual",
@@ -4313,6 +4950,17 @@
 							"text": "p = 23, g = 5, a = 6, b = 15:   A = 8,   B = 19,   shared secret = 2"
 						},
 						{
+							"t": "example",
+							"title": "Diffie–Hellman with p = 11, g = 2, a = 4, b = 3",
+							"items": [
+								"Alice sends A = 2⁴ mod 11 = 16 mod 11 = 5.",
+								"Bob sends B = 2³ mod 11 = 8.",
+								"Alice: 8⁴ mod 11 = 4096 mod 11 = 4.",
+								"Bob: 5³ mod 11 = 125 mod 11 = 4."
+							],
+							"answer": "Shared secret 4, which equals 2¹² mod 11; 4 and 3 never crossed the wire."
+						},
+						{
 							"t": "visual",
 							"v": "DiffieHellman",
 							"props": {
@@ -4385,6 +5033,17 @@
 							"note": "m = 65 encrypts to c = 2790, and 2790 decrypts back to 65."
 						},
 						{
+							"t": "example",
+							"title": "Tiny RSA with p = 3, q = 11, message m = 4",
+							"items": [
+								"n = 33 and φ(n) = 2 × 10 = 20.",
+								"Choose e = 3; d = 7, since 3 × 7 = 21 ≡ 1 (mod 20).",
+								"Encrypt: c = 4³ mod 33 = 64 mod 33 = 31.",
+								"Decrypt: 31⁷ mod 33 = 4."
+							],
+							"answer": "Public key (33, 3), private d = 7: 4 → 31 → 4."
+						},
+						{
 							"t": "visual",
 							"v": "RsaToy",
 							"props": {
@@ -4452,6 +5111,16 @@
 							"text": "A **digital signature** uses a key pair the other way round: sign with your private key, and anyone can check it with your public key. The signer hashes the message and signs the hash; change one bit of the message and the check fails."
 						},
 						{
+							"t": "example",
+							"title": "Sign and check with the tiny RSA key n = 33, e = 3, d = 7",
+							"items": [
+								"The message hashes to 5. Sign with the private d: s = 5⁷ mod 33 = 14.",
+								"Anyone checks with the public e: 14³ mod 33 = 5, which equals the hash. Valid.",
+								"If the message is altered so it hashes to 6, the check still gives 5 ≠ 6. Rejected."
+							],
+							"answer": "Signature 14 is valid only for a message that hashes to 5."
+						},
+						{
 							"t": "list",
 							"items": [
 								"**Authenticity**: only the holder of the private key could have signed.",
@@ -4462,6 +5131,17 @@
 						{
 							"t": "p",
 							"text": "But how do you know a public key really belongs to example.com? A **certificate** says *this key belongs to this name*, and is signed by a **certificate authority** (CA). Browsers and operating systems ship with a list of CAs they trust."
+						},
+						{
+							"t": "example",
+							"title": "Check the chain example.com → Intermediate CA → Root CA",
+							"items": [
+								"The site certificate names example.com and is in date.",
+								"Its signature checks with the Intermediate CA's public key.",
+								"The intermediate's certificate checks with the Root CA's public key.",
+								"The Root CA is in the browser's trusted list."
+							],
+							"answer": "Trusted: every link checks out back to a root the browser already holds."
 						},
 						{
 							"t": "visual",
@@ -4589,6 +5269,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "What is 0x3C in decimal?",
+			"choices": [
+				"36",
+				"60",
+				"312",
+				"48"
+			],
+			"answer": 1,
+			"why": "C is 12, so 0x3C = 3 × 16 + 12 = 60.",
+			"unit": "binary"
+		},
+		{
+			"q": "Which 8-bit pattern is −2 in two's complement?",
+			"choices": [
+				"10000010",
+				"11111101",
+				"11111110",
+				"01111110"
+			],
+			"answer": 2,
+			"why": "2 = 00000010; flip every bit to 11111101, then add 1 to get 11111110.",
+			"unit": "representing-data"
+		},
+		{
+			"q": "A half adder gets A = 1 and B = 0. What does it output?",
+			"choices": [
+				"Sum 1, carry 0",
+				"Sum 0, carry 1",
+				"Sum 1, carry 1",
+				"Sum 0, carry 0"
+			],
+			"answer": 0,
+			"why": "Sum = 1 XOR 0 = 1 and carry = 1 AND 0 = 0, just as 1 + 0 = 1 in binary.",
+			"unit": "logic-gates"
+		},
+		{
+			"q": "Hit time 2 ns, miss rate 5%, miss penalty 60 ns. What is the average access time?",
+			"choices": [
+				"3 ns",
+				"62 ns",
+				"32 ns",
+				"5 ns"
+			],
+			"answer": 3,
+			"why": "2 + 0.05 × 60 = 2 + 3 = 5 ns.",
+			"unit": "memory"
+		},
+		{
+			"q": "sum(n) = n + sum(n − 1), with sum(0) = 0. While computing sum(3), how many frames are on the call stack at its deepest?",
+			"choices": [
+				"3",
+				"6",
+				"4",
+				"1"
+			],
+			"answer": 2,
+			"why": "sum(3), sum(2), sum(1) and sum(0) are all on the stack before the base case returns.",
+			"unit": "recursion"
+		},
+		{
+			"q": "A sorted list grows from 1,000 to 2,000 items. How many more steps does binary search need, at most?",
+			"choices": [
+				"About 1",
+				"About 10",
+				"About 1,000",
+				"Twice as many"
+			],
+			"answer": 0,
+			"why": "Doubling n adds just one halving step: log₂ 2,000 ≈ 11 against log₂ 1,000 ≈ 10.",
+			"unit": "big-o"
+		},
+		{
+			"q": "Which sort stays O(n log n) even in its worst case?",
+			"choices": [
+				"Quicksort",
+				"Merge sort",
+				"Insertion sort",
+				"Bubble sort"
+			],
+			"answer": 1,
+			"why": "Merge sort always splits in half; quicksort hits O(n²) with bad pivots, and the simple sorts are O(n²).",
+			"unit": "sorting"
+		},
+		{
+			"q": "How many ways are there to climb 6 stairs taking 1 or 2 at a time?",
+			"choices": [
+				"8",
+				"12",
+				"21",
+				"13"
+			],
+			"answer": 3,
+			"why": "ways(n) = ways(n − 1) + ways(n − 2) gives 1, 2, 3, 5, 8, 13 for 1 to 6 stairs.",
+			"unit": "dynamic-programming"
+		},
+		{
+			"q": "An app looks up users by username millions of times and never needs them in order. Which structure fits best?",
+			"choices": [
+				"A hash table",
+				"A sorted array with binary search",
+				"A linked list",
+				"A stack"
+			],
+			"answer": 0,
+			"why": "A hash table finds a key in O(1) on average; binary search takes O(log n) and a linked list O(n).",
+			"unit": "hash-tables"
+		},
+		{
+			"q": "Which search finds a path with the fewest edges in an unweighted graph, and what holds its frontier?",
+			"choices": [
+				"DFS, with a stack",
+				"BFS, with a stack",
+				"BFS, with a queue",
+				"DFS, with a queue"
+			],
+			"answer": 2,
+			"why": "BFS takes nodes from a queue in order of distance, so it reaches each node by a shortest path first.",
+			"unit": "graphs"
+		},
+		{
+			"q": "Why does an index make `WHERE id = 42` fast on a table of a million rows?",
+			"choices": [
+				"It keeps the whole table in RAM",
+				"It compresses the rows so they read faster",
+				"It runs the query on several CPUs at once",
+				"It is a search tree, so it finds the row in a few steps instead of reading every row"
+			],
+			"answer": 3,
+			"why": "A B-tree index narrows the search level by level, about log n steps, while a full scan reads all n rows.",
+			"unit": "databases"
+		},
+		{
+			"q": "Which task can no program do correctly for every input?",
+			"choices": [
+				"Sort a list of a billion numbers",
+				"Decide whether any given program will halt",
+				"Check a proposed Sudoku solution",
+				"Factor a 2,048-bit number"
+			],
+			"answer": 1,
+			"why": "Halting is undecidable (Turing, 1936); the others can be computed, even if factoring a huge number is very slow.",
+			"unit": "theory-of-computation"
+		},
+		{
+			"q": "A* frontier: X has g = 3, h = 5; Y has g = 6, h = 1; Z has g = 1, h = 9. Which does A* expand next?",
+			"choices": [
+				"X",
+				"Y",
+				"Z",
+				"Whichever was added first"
+			],
+			"answer": 1,
+			"why": "f = g + h gives X 8, Y 7 and Z 10, and A* expands the smallest f.",
+			"unit": "ai-search"
+		},
+		{
+			"q": "L(w) = w², w = 3, learning rate 0.25. Where does one gradient-descent step take w?",
+			"choices": [
+				"2.75",
+				"4.5",
+				"0",
+				"1.5"
+			],
+			"answer": 3,
+			"why": "The slope is 2w = 6, so w ← 3 − 0.25 × 6 = 1.5.",
+			"unit": "regression"
+		},
+		{
+			"q": "Why can't one perceptron compute XOR, and what fixes it?",
+			"choices": [
+				"No straight line separates its 1s from its 0s; add a hidden layer with a nonlinear activation",
+				"It needs more data; train it for longer",
+				"Its weights must be negative; flip their signs",
+				"XOR has three inputs; add a third weight"
+			],
+			"answer": 0,
+			"why": "(0, 1) and (1, 0) sit on opposite corners from (0, 0) and (1, 1), so splitting them needs layers with a bend.",
+			"unit": "neural-networks"
+		},
+		{
+			"q": "Two tokens have logits 3 and 1 at temperature 1. About what probability does softmax give the first?",
+			"choices": [
+				"0.75",
+				"0.5",
+				"0.88",
+				"0.95"
+			],
+			"answer": 2,
+			"why": "e³ ÷ (e³ + e¹) = 1 ÷ (1 + e⁻²) ≈ 0.88; 0.75 would be the plain ratio 3 ÷ 4, which softmax does not use.",
+			"unit": "language-models"
+		},
+		{
+			"q": "A Caesar cipher with shift 3 produced FDW. What was the plaintext?",
+			"choices": [
+				"CAT",
+				"IGZ",
+				"BAT",
+				"DOG"
+			],
+			"answer": 0,
+			"why": "Shift each letter back 3: F → C, D → A, W → T.",
+			"unit": "classical-ciphers"
+		},
+		{
+			"q": "What is 1100 ⊕ 1010?",
+			"choices": [
+				"1110",
+				"1000",
+				"0110",
+				"0101"
+			],
+			"answer": 2,
+			"why": "XOR is 1 where the bits differ, here the middle two places; 1110 is OR and 1000 is AND.",
+			"unit": "xor-one-time-pad"
+		},
+		{
+			"q": "Toy RSA public key: n = 33, e = 3. What is the ciphertext for m = 5?",
+			"choices": [
+				"15",
+				"26",
+				"125",
+				"5"
+			],
+			"answer": 1,
+			"why": "c = 5³ mod 33 = 125 mod 33 = 26, since 125 − 3 × 33 = 26.",
+			"unit": "public-key"
+		},
+		{
+			"q": "In an HTTPS connection, which matching of job and tool is right?",
+			"choices": [
+				"RSA encrypts every packet, DNS proves the identity, a hash agrees the key",
+				"The certificate encrypts the traffic, AES proves the identity, DNS agrees the key",
+				"SHA-256 encrypts the traffic, the padlock proves the site is honest, TCP agrees the key",
+				"Diffie–Hellman agrees the key, the certificate and signature prove the server's identity, AES-GCM encrypts the traffic"
+			],
+			"answer": 3,
+			"why": "TLS uses each tool for its own job: key exchange, then a certificate and signature for identity, then fast symmetric encryption.",
+			"unit": "signatures-tls"
 		}
 	]
 }

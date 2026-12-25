@@ -61,8 +61,30 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Is a candle flame alive? Check it against the list.",
+							"items": [
+								"It takes in fuel and oxygen and releases energy: a bit like metabolism",
+								"It grows and spreads to new wicks: a bit like reproduction",
+								"But it has no cells, keeps no steady inside, and passes on no DNA",
+								"With no heredity, flames cannot evolve"
+							],
+							"answer": "Not alive: living things show all the properties together; a flame shows only a few."
+						},
+						{
 							"t": "p",
 							"text": "Life is organised in levels, each built from the one below: atoms → molecules → organelles → cells → tissues → organs → organ systems → organism → population → community → ecosystem → biosphere."
+						},
+						{
+							"t": "example",
+							"title": "Place each on the ladder: a red blood cell, heart muscle, the heart, all the frogs of one species in a pond.",
+							"items": [
+								"A red blood cell is a single cell: **cell** level",
+								"Heart muscle is many similar cells working together: **tissue**",
+								"The heart is several tissues (muscle, nerve, lining) forming one part: **organ**",
+								"All the frogs of one species in one pond: **population**"
+							],
+							"answer": "cell → tissue → organ → … → population"
 						},
 						{
 							"t": "visual",
@@ -138,6 +160,17 @@
 								"**High specific heat**: it warms and cools slowly, steadying temperatures",
 								"**Ice floats**: solid water is less dense, so lakes freeze from the top"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Why does sweating cool you down?",
+							"items": [
+								"Sweat is water, and its molecules are held together by hydrogen bonds",
+								"To evaporate, a molecule must break free of those bonds, which takes energy",
+								"That energy is taken as heat from your skin",
+								"So every drop that evaporates carries heat away"
+							],
+							"answer": "Evaporation spends heat breaking hydrogen bonds, so your skin cools."
 						},
 						{
 							"t": "p",
@@ -254,6 +287,16 @@
 								"note": "Glucose is 180 g/mol, water 18 g/mol."
 							},
 							"caption": "Slide n up: each new link releases one water, so a chain of n glucoses weighs 180n − 18(n − 1)."
+						},
+						{
+							"t": "example",
+							"title": "Two glucose molecules join to make maltose. What is maltose's molar mass?",
+							"items": [
+								"Each glucose (C₆H₁₂O₆) is 180 g/mol, so two make 360",
+								"Condensation removes one water (H₂O, 18 g/mol) at the new bond",
+								"360 − 18 = 342"
+							],
+							"answer": "342 g/mol, matching maltose's formula C₁₂H₂₂O₁₁."
 						},
 						{
 							"t": "note",
@@ -373,6 +416,16 @@
 								]
 							},
 							"caption": "Double the side: surface grows 4×, volume 8×, so each unit of volume gets half as much surface."
+						},
+						{
+							"t": "example",
+							"title": "Compare a cube-shaped cell 1 µm wide with one 10 µm wide.",
+							"items": [
+								"1 µm cube: surface 6 × 1² = 6 µm², volume 1³ = 1 µm³, so 6 µm² per µm³",
+								"10 µm cube: surface 6 × 10² = 600 µm², volume 10³ = 1,000 µm³, so 0.6 µm² per µm³",
+								"Ten times wider gives one-tenth the surface for each unit of volume"
+							],
+							"answer": "The big cell has 10× less surface per volume to feed and clear its insides."
 						}
 					],
 					"quiz": [
@@ -461,6 +514,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Follow insulin from gene to bloodstream in a pancreas cell.",
+							"items": [
+								"**Nucleus**: the insulin gene is copied into mRNA, which leaves through a nuclear pore",
+								"**Rough ER**: ribosomes on it build the protein chain, which is threaded inside and folded",
+								"**Golgi apparatus**: the protein is modified and packed into vesicles",
+								"**Vesicle**: it fuses with the cell membrane and releases insulin outside the cell"
+							],
+							"answer": "Nucleus → rough ER → Golgi → vesicle → blood."
+						},
+						{
 							"t": "note",
 							"text": "**Endosymbiosis**: mitochondria and chloroplasts descend from bacteria taken in by an ancient cell. Evidence: they have their own circular DNA, their own ribosomes, a double membrane, and they divide like bacteria."
 						}
@@ -538,6 +602,16 @@
 									"pumps move substances uphill, against their gradient, using ATP. The Na⁺/K⁺ pump moves 3 Na⁺ out and 2 K⁺ in per ATP"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "How does each cross a neuron's membrane: O₂ coming in, glucose coming in, Na⁺ pushed out against its gradient?",
+							"items": [
+								"O₂ is small and non-polar: **simple diffusion** straight through the lipids",
+								"Glucose is too big and polar for the bilayer but is moving downhill: **facilitated diffusion** through a carrier",
+								"Na⁺ is moving from low to high concentration: **active transport** by the Na⁺/K⁺ pump, using ATP"
+							],
+							"answer": "Diffusion, facilitated diffusion, active transport."
 						},
 						{
 							"t": "visual",
@@ -659,6 +733,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Follow adrenaline telling a liver cell to release glucose.",
+							"items": [
+								"**Reception**: adrenaline binds its receptor on the cell surface; it never enters the cell",
+								"**Transduction**: the receptor switches on a G protein, which gets an enzyme to make the second messenger cAMP",
+								"cAMP activates a kinase, starting a chain of enzymes that activate one another",
+								"**Response**: the last enzyme breaks glycogen down, and glucose leaves the cell into the blood"
+							],
+							"answer": "Within seconds blood glucose rises: fuel for fight or flight."
+						},
+						{
 							"t": "p",
 							"text": "Relays **amplify** the signal: each activated molecule can activate many of the next."
 						},
@@ -770,6 +855,16 @@
 							"t": "math",
 							"text": "ATP + H₂O → ADP + Pᵢ   ΔG ≈ −30.5 kJ/mol",
 							"note": "Breaking off ATP's last phosphate releases energy that cells couple to work."
+						},
+						{
+							"t": "example",
+							"title": "Glutamate + NH₃ → glutamine needs ΔG = +14.2 kJ/mol. How does a cell make it run?",
+							"items": [
+								"Alone the reaction is endergonic, so it will not go",
+								"The cell couples it to ATP hydrolysis (ΔG ≈ −30.5 kJ/mol) through a shared intermediate",
+								"Add the two: +14.2 − 30.5 = −16.3 kJ/mol"
+							],
+							"answer": "The coupled reaction has ΔG ≈ −16.3 kJ/mol, so it runs."
 						},
 						{
 							"t": "p",
@@ -890,6 +985,16 @@
 							"t": "math",
 							"text": "v = Vmax · [S] ÷ (Km + [S])",
 							"note": "The Michaelis–Menten equation"
+						},
+						{
+							"t": "example",
+							"title": "An enzyme has Vmax = 100 µmol/min and Km = 2 mM. How fast is it at 2, 6 and 18 mM substrate?",
+							"items": [
+								"[S] = 2 mM: v = 100 · 2 ÷ (2 + 2) = 50, half of Vmax, as Km promises",
+								"[S] = 6 mM: v = 100 · 6 ÷ (2 + 6) = 75",
+								"[S] = 18 mM: v = 100 · 18 ÷ (2 + 18) = 90"
+							],
+							"answer": "Nine times the substrate gives under twice the rate (50 → 90): the enzyme is nearly saturated."
 						},
 						{
 							"t": "visual",
@@ -1029,6 +1134,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Follow the six carbons of one glucose until they leave as CO₂.",
+							"items": [
+								"**Glycolysis**: 6-carbon glucose → two 3-carbon pyruvates; no CO₂ yet",
+								"**Pyruvate oxidation**: each pyruvate loses one carbon as CO₂, leaving a 2-carbon acetyl group: 2 CO₂",
+								"**Krebs cycle**: each turn releases 2 CO₂, one turn per acetyl group: 4 CO₂",
+								"Total: 2 + 4 = 6 CO₂"
+							],
+							"answer": "All six carbons leave as CO₂: the CO₂ you breathe out."
+						},
+						{
 							"t": "p",
 							"text": "NADH and FADH₂ are electron carriers: they hold energy taken from glucose until the electron transport chain cashes it in. Per glucose there are 10 NADH and 2 FADH₂."
 						},
@@ -1131,6 +1247,17 @@
 									"pyruvate → ethanol + CO₂ (yeast in bread and brewing)"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "A sprinter's leg muscle runs short of O₂. What keeps it going, and at what cost?",
+							"items": [
+								"With no O₂ to accept electrons, the chain stops and NADH piles up",
+								"Glycolysis needs NAD⁺, so it would soon stall too",
+								"Pyruvate takes the electrons from NADH and becomes lactate, freeing NAD⁺",
+								"Glycolysis keeps running, but yields only 2 ATP per glucose instead of about 30"
+							],
+							"answer": "Lactic acid fermentation: quick ATP at a high cost in glucose."
 						},
 						{
 							"t": "visual",
@@ -1237,6 +1364,27 @@
 								"**Light reactions** (thylakoid membranes): light energises electrons in photosystems II and I. Water is split to replace them, releasing **O₂**. The energy makes **ATP** and **NADPH**",
 								"**Calvin cycle** (stroma): the enzyme **RuBisCO** fixes CO₂ onto a 5-carbon sugar. ATP and NADPH turn the products into the 3-carbon sugar G3P, used to build glucose and more"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Track the atoms: where does each part of the sugar, and the released O₂, come from?",
+							"items": [
+								"**Carbon**: CO₂, fixed by RuBisCO in the Calvin cycle",
+								"**Hydrogen**: water, carried as NADPH from the light reactions",
+								"**Oxygen in the sugar**: CO₂",
+								"**O₂ released**: water, split in the light reactions"
+							],
+							"answer": "Sugar takes its carbon and oxygen from CO₂ and its hydrogen from water; the O₂ comes from water."
+						},
+						{
+							"t": "example",
+							"title": "How much ATP and NADPH does the Calvin cycle spend to make one glucose?",
+							"items": [
+								"Each turn fixes one CO₂; glucose has 6 carbons, so 6 turns",
+								"Each CO₂ fixed costs 3 ATP and 2 NADPH",
+								"6 × 3 = 18 ATP and 6 × 2 = 12 NADPH"
+							],
+							"answer": "18 ATP and 12 NADPH per glucose, all supplied by the light reactions."
 						},
 						{
 							"t": "visual",
@@ -1384,6 +1532,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Count the DNA in one human cell through the cycle.",
+							"items": [
+								"**G1**: 46 chromosomes, each a single DNA molecule",
+								"**After S**: still 46 chromosomes, but each is two sister chromatids: 92 DNA molecules",
+								"**Anaphase**: the sisters separate, so briefly 92 chromosomes, 46 heading to each pole",
+								"**After cytokinesis**: each daughter has 46 single chromosomes, like the parent in G1"
+							],
+							"answer": "Two cells, each with 46 chromosomes identical to the parent's."
+						},
+						{
 							"t": "p",
 							"text": "The result is two **genetically identical** cells. Mitosis grows and repairs the body. **Checkpoints** stop the cycle if DNA is damaged; cancer is cell division that has escaped these controls."
 						}
@@ -1442,6 +1601,16 @@
 								"**Meiosis I**: matching (homologous) chromosomes pair up and swap segments (**crossing over**), then the pairs separate",
 								"**Meiosis II**: sister chromatids separate, as in mitosis"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Count chromosomes as one human cell goes through meiosis.",
+							"items": [
+								"Start (after S phase): 46 chromosomes, each two sister chromatids",
+								"**Meiosis I** separates the homologous pairs: two cells with 23 chromosomes each, still doubled",
+								"**Meiosis II** separates the sisters: four cells, each with 23 single chromosomes"
+							],
+							"answer": "Four haploid cells (n = 23); fertilisation brings the count back to 46."
 						},
 						{
 							"t": "p",
@@ -1542,6 +1711,17 @@
 							"text": "Two strands wind into a **double helix** (Watson and Crick, 1953, using Rosalind Franklin's X-ray images). They run in opposite directions (**antiparallel**) and their bases pair: **A with T** (2 hydrogen bonds), **G with C** (3)."
 						},
 						{
+							"t": "example",
+							"title": "Write the partner of the strand 5′-ATGCCGTTAG-3′ and count the hydrogen bonds.",
+							"items": [
+								"Pair each base, A with T and G with C: 3′-TACGGCAATC-5′",
+								"The strands are antiparallel, so written 5′ → 3′ the partner is 5′-CTAACGGCAT-3′",
+								"5 A–T pairs × 2 bonds = 10; 5 G–C pairs × 3 bonds = 15",
+								"More G–C pairs means more bonds, so GC-rich DNA needs more heat to separate"
+							],
+							"answer": "Partner 5′-CTAACGGCAT-3′, held by 25 hydrogen bonds."
+						},
+						{
 							"t": "p",
 							"text": "Because of pairing, A equals T and G equals C in any double-stranded DNA (**Chargaff's rule**)."
 						},
@@ -1634,6 +1814,17 @@
 						{
 							"t": "p",
 							"text": "DNA is copied **semi-conservatively**: the strands separate and each serves as a template, so each new helix keeps one old strand (shown by Meselson and Stahl, 1958)."
+						},
+						{
+							"t": "example",
+							"title": "Meselson and Stahl grew E. coli on heavy nitrogen (¹⁵N), then moved it to light ¹⁴N. What does semi-conservative copying predict?",
+							"items": [
+								"Start: both strands heavy, so all DNA is heavy",
+								"After one copy: each helix has one heavy old strand and one light new strand: all hybrid",
+								"After two copies: the hybrids split again, giving half hybrid and half light",
+								"They spun the DNA in a density gradient and saw exactly these bands"
+							],
+							"answer": "Generation 1: all hybrid. Generation 2: half hybrid, half light."
 						},
 						{
 							"t": "steps",
@@ -1748,6 +1939,16 @@
 							"text": "The ribosome reads mRNA three bases at a time. Each triplet (**codon**) names one amino acid, brought by a **tRNA** whose anticodon matches. 64 codons: 61 code amino acids, 3 are stops. **AUG** (methionine) starts."
 						},
 						{
+							"t": "example",
+							"title": "Decode the template strand 3′-TACGGTAAAATT-5′.",
+							"items": [
+								"mRNA pairs with the template, using U for T: 5′-AUGCCAUUUUAA-3′",
+								"Split into codons: AUG · CCA · UUU · UAA",
+								"AUG = Met (start), CCA = Pro, UUU = Phe, UAA = stop"
+							],
+							"answer": "Met–Pro–Phe, then stop."
+						},
+						{
 							"t": "visual",
 							"v": "CodonTranslator",
 							"props": {
@@ -1807,6 +2008,17 @@
 						{
 							"t": "p",
 							"text": "Bacteria switch genes in groups called **operons**. The **lac operon** of E. coli makes enzymes to digest lactose. A **repressor** blocks it unless lactose is present; it runs strongly only when lactose is present **and** glucose, the preferred sugar, is scarce (an activator, CAP, then helps)."
+						},
+						{
+							"t": "example",
+							"title": "Predict the lac operon in four conditions.",
+							"items": [
+								"No lactose, glucose present: the repressor sits on the DNA: **off**",
+								"No lactose, no glucose: still repressed, since CAP cannot overcome the repressor: **off**",
+								"Lactose and glucose: repressor released, but CAP is inactive: **low**",
+								"Lactose, no glucose: repressor released and CAP helps: **high**"
+							],
+							"answer": "Only lactose without glucose turns it fully on: the cell digests lactose only when it must."
 						},
 						{
 							"t": "visual",
@@ -1914,12 +2126,33 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "The mRNA codon UAC codes for tyrosine (Tyr). What does each single change do: UAU, UGC, UAA?",
+							"items": [
+								"UAU still codes Tyr: **silent**",
+								"UGC codes cysteine (Cys): **missense**",
+								"UAA is a stop codon: **nonsense**, so the protein ends early"
+							],
+							"answer": "One letter can change nothing, swap one part, or cut the protein short."
+						},
+						{
 							"t": "visual",
 							"v": "CodonTranslator",
 							"props": {
 								"dna": "ATGGTGCATCTGACTCCTGAGGAGAAG"
 							},
 							"caption": "These are the opening codons of human β-globin. In the first GAG (Glu), change the A to T: GTG gives Val, the sickle-cell mutation. Then delete one letter near the start and watch the frameshift scramble everything after it."
+						},
+						{
+							"t": "example",
+							"title": "Why does deleting one base wreck a protein, when deleting three often doesn't?",
+							"items": [
+								"Read a sentence in three-letter words: THE FAT CAT ATE THE RAT",
+								"Delete the F: THE ATC ATA TET HER AT. Every word after the cut is garbled: a **frameshift**",
+								"Delete all of FAT: THE CAT ATE THE RAT. One word lost, the rest intact",
+								"The commonest cystic fibrosis mutation is like this: three bases gone, one amino acid (Phe508) missing"
+							],
+							"answer": "Indels that aren't a multiple of 3 shift the frame; multiples of 3 remove or add whole amino acids."
 						},
 						{
 							"t": "note",
@@ -2018,6 +2251,17 @@
 							"caption": "Two carriers (Aa × Aa) give 1 AA : 2 Aa : 1 aa, so 3 dominant : 1 recessive. Now set one parent to aa: this test cross gives 1 : 1."
 						},
 						{
+							"t": "example",
+							"title": "In peas, tall (T) is dominant to short (t). Two Tt plants give 400 seedlings. What do you expect?",
+							"items": [
+								"Each parent makes T and t sex cells in equal numbers",
+								"The square gives 1 TT : 2 Tt : 1 tt, so of 400: 100 TT, 200 Tt, 100 tt",
+								"TT and Tt both look tall: 300 tall, 100 short (3 : 1)",
+								"Of the 300 tall plants, 200 (two-thirds) carry t"
+							],
+							"answer": "About 300 tall and 100 short; two-thirds of the tall ones are carriers."
+						},
+						{
 							"t": "p",
 							"text": "**Law of independent assortment**: genes on different chromosomes are sorted into sex cells independently."
 						},
@@ -2105,6 +2349,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "A mother carries haemophilia (XᴴXʰ) and the father is unaffected (XᴴY). What can their children inherit?",
+							"items": [
+								"Mother passes Xᴴ or Xʰ; father passes Xᴴ (to daughters) or Y (to sons)",
+								"Daughters: XᴴXᴴ or XᴴXʰ: none affected, half are carriers",
+								"Sons: XᴴY or XʰY: half are affected",
+								"Overall 1 child in 4 is affected, and every affected child is a son"
+							],
+							"answer": "Each son has a 1/2 chance of haemophilia; daughters are unaffected but may carry it."
+						},
+						{
 							"t": "p",
 							"text": "A polygenic trait adds up many small effects, which gives a smooth bell-shaped spread, not neat categories. Environment adds more spread (nutrition affects height)."
 						},
@@ -2177,6 +2432,16 @@
 							"note": "AA : Aa : aa genotype frequencies when nothing is changing the population"
 						},
 						{
+							"t": "example",
+							"title": "A sample of 1,000 people has 360 AA, 480 Aa and 160 aa. Is the gene in Hardy–Weinberg equilibrium?",
+							"items": [
+								"Count alleles: 2,000 in all; A = 2 × 360 + 480 = 1,200, so p = 0.6 and q = 0.4",
+								"Expected: p² = 0.36, 2pq = 0.48, q² = 0.16",
+								"Times 1,000: 360, 480 and 160, the same as counted"
+							],
+							"answer": "Yes: the counts match p² : 2pq : q² exactly."
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -2232,6 +2497,16 @@
 								"A very large population (no **genetic drift**, the chance changes that matter in small populations)",
 								"No gene flow (no migration in or out)"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Ten people found an island colony, and one carries an allele that is 1 in 1,000 on the mainland. What happens to its frequency?",
+							"items": [
+								"10 people carry 20 copies of the gene; one is the rare allele, so q = 1/20 = 0.05",
+								"On the mainland q = 0.001: by chance the founders have 50 times as much",
+								"With random mating, affected births become q² = 0.0025 (1 in 400), against 1 in a million on the mainland"
+							],
+							"answer": "Chance alone (the **founder effect**, a kind of drift) can make a rare disease common."
 						},
 						{
 							"t": "note",
@@ -2306,6 +2581,17 @@
 								"valid": true
 							},
 							"caption": "Click a premise to doubt it. Without inherited variation, for example, there is nothing for selection to act on."
+						},
+						{
+							"t": "example",
+							"title": "Peppered moths near Manchester in the 1800s: follow the argument.",
+							"items": [
+								"**Variation**: moths came pale or dark, and the colour is inherited",
+								"**Change**: soot from factories blackened tree bark",
+								"**Selection**: birds spotted pale moths on dark bark more easily, so dark moths survived to breed more",
+								"**Result**: dark moths, first recorded in 1848, were about 98% of the local population by 1895; after clean-air laws, pale moths came back"
+							],
+							"answer": "The population changed colour because survival depended on it; no single moth changed."
 						},
 						{
 							"t": "p",
@@ -2439,6 +2725,16 @@
 							"text": "DNA differences pile up roughly steadily over time, so the number of differences between two species tracks how long ago they split: a **molecular clock**."
 						},
 						{
+							"t": "example",
+							"title": "In one gene, species A and B differ at 20 sites, and fossils show they split 10 million years ago. Species C and D differ at 50 sites. When did they split?",
+							"items": [
+								"Calibrate the clock: 20 differences ÷ 10 million years = 2 per million years",
+								"Apply it: 50 ÷ 2 = 25",
+								"This assumes the gene changes at the same steady rate in all four lineages"
+							],
+							"answer": "About 25 million years ago."
+						},
+						{
 							"t": "visual",
 							"v": "ScatterFit",
 							"props": {
@@ -2538,6 +2834,27 @@
 									"hybrids die or are sterile"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "How can a plant with 2n = 14 become a new species in one generation?",
+							"items": [
+								"A meiosis error gives sex cells with all 14 chromosomes instead of 7",
+								"Two such cells fuse: the offspring is tetraploid, 4n = 28",
+								"Crossed with the parent species (14 + 7), it gives 3n = 21 offspring whose chromosomes cannot pair evenly, so they are sterile",
+								"The tetraploids breed only with each other (or themselves): reproductively isolated"
+							],
+							"answer": "A new species by **polyploidy**, with no barrier in space: sympatric speciation."
+						},
+						{
+							"t": "example",
+							"title": "Classify each barrier: frogs that breed in different months; snails whose shells coil opposite ways; horse × donkey giving a sterile mule.",
+							"items": [
+								"Different breeding months stop mating: **prezygotic** (timing)",
+								"Opposite coils keep the snails' bodies from lining up to mate: **prezygotic** (mechanical)",
+								"The mule forms but cannot breed: **postzygotic**"
+							],
+							"answer": "Two prezygotic barriers, one postzygotic."
 						},
 						{
 							"t": "p",
@@ -2684,6 +3001,17 @@
 								]
 							},
 							"caption": "Click each event. All of human history fits in the last sliver of the line."
+						},
+						{
+							"t": "example",
+							"title": "Squeeze Earth's 4.54 billion years into one calendar year. When does each event happen?",
+							"items": [
+								"1 day ≈ 12.4 million years; Earth forms at midnight on 1 January",
+								"Microbial fossils: late March. Oxygen builds up: late June",
+								"Cambrian explosion: about 18 November. Non-bird dinosaurs die out: 26 December",
+								"*Homo sapiens*: about 11:25 pm on 31 December. All of recorded history (5,000 years): the last 35 seconds"
+							],
+							"answer": "Large animals fill only about the last seven weeks, and our species the last 35 minutes."
 						}
 					],
 					"quiz": [
@@ -2752,6 +3080,17 @@
 							"text": "Modern classification follows ancestry. A **phylogenetic tree** (cladogram) shows branching from common ancestors; species sharing a more recent ancestor are more closely related."
 						},
 						{
+							"t": "example",
+							"title": "Is a lungfish more closely related to a tuna or to you?",
+							"items": [
+								"Lungfish and tuna: their most recent common ancestor is an early bony fish, over 420 million years ago",
+								"Lungfish and humans: theirs is a later lobe-finned fish whose descendants include lungfish and all four-limbed animals",
+								"The lungfish–human ancestor is the more recent one",
+								"So the lungfish is closer kin to you, though it looks more like the tuna"
+							],
+							"answer": "To you: relatedness follows shared ancestry, not looks."
+						},
+						{
 							"t": "visual",
 							"v": "PhyloTree",
 							"props": {
@@ -2816,6 +3155,16 @@
 						{
 							"t": "p",
 							"text": "They reproduce by **binary fission**: copy the chromosome, split in two. In ideal lab conditions E. coli doubles about every 20 minutes."
+						},
+						{
+							"t": "example",
+							"title": "One E. coli divides every 20 minutes. How many cells after 4 hours?",
+							"items": [
+								"Number of doublings = time ÷ doubling time = 240 ÷ 20 = 12",
+								"Each doubling multiplies by 2: 2¹²",
+								"2¹² = 4,096"
+							],
+							"answer": "4,096 cells, and over 16 million after 8 hours."
 						},
 						{
 							"t": "visual",
@@ -2924,6 +3273,17 @@
 						{
 							"t": "p",
 							"text": "Some viruses hide instead: their DNA joins the host's and is copied quietly for generations (**lysogenic** or latent infection). **Retroviruses** such as HIV copy their RNA into DNA using **reverse transcriptase**."
+						},
+						{
+							"t": "example",
+							"title": "Follow HIV through one cell it infects.",
+							"items": [
+								"**Attach**: it binds the CD4 receptor (and a co-receptor) on a helper T cell",
+								"**Enter**: its RNA and enzymes are released inside",
+								"**Reverse transcriptase** copies the RNA into DNA, and the enzyme integrase splices that DNA into the cell's genome",
+								"The cell reads the viral genes, makes new viruses, and they bud out"
+							],
+							"answer": "HIV uses up helper T cells, which is why untreated infection cripples the immune system."
 						},
 						{
 							"t": "visual",
@@ -3042,6 +3402,17 @@
 							"text": "Water climbs by the **cohesion–tension** mechanism: evaporation from leaves pulls on the water column in the xylem, and cohesion between water molecules carries the pull all the way down to the roots. The plant spends no energy on it."
 						},
 						{
+							"t": "example",
+							"title": "Follow one water molecule from the soil to the air.",
+							"items": [
+								"Enters a **root hair** by osmosis: the root holds more solute than the soil water",
+								"Crosses the root into the **xylem**",
+								"Rises up the xylem, pulled from above and held in an unbroken chain by **cohesion**",
+								"Evaporates inside the leaf and escapes as vapour through a **stoma**"
+							],
+							"answer": "Soil → root hair → xylem → leaf → stoma → air, powered by evaporation."
+						},
+						{
 							"t": "note",
 							"text": "Closing stomata saves water but also stops CO₂ getting in: plants trade off water loss against photosynthesis."
 						}
@@ -3122,6 +3493,16 @@
 								"**Double fertilisation**: one sperm fertilises the egg (the embryo, 2n); a second joins two other nuclei to form the **endosperm** (3n), the seed's food store",
 								"The ovule becomes a seed and the ovary a fruit"
 							]
+						},
+						{
+							"t": "example",
+							"title": "A flowering plant has 2n = 20. How many chromosomes are in its seed's embryo and endosperm?",
+							"items": [
+								"Egg and sperm are haploid: n = 10 each",
+								"Embryo = egg + sperm: 10 + 10 = 20 (2n)",
+								"Endosperm = two nuclei from the ovule + one sperm: 10 + 10 + 10 = 30 (3n)"
+							],
+							"answer": "Embryo 20, endosperm 30."
 						},
 						{
 							"t": "visual",
@@ -3245,6 +3626,27 @@
 						{
 							"t": "p",
 							"text": "At a **synapse**, the arriving signal releases **neurotransmitters** (such as acetylcholine or glutamate) that cross a tiny gap and bind receptors on the next cell. A fatty **myelin** sheath makes signals jump between gaps, speeding them up to about 100 m/s."
+						},
+						{
+							"t": "example",
+							"title": "You touch a hot pan. Trace the reflex that pulls your hand away.",
+							"items": [
+								"Heat receptors in the skin fire action potentials along a **sensory neuron**",
+								"In the spinal cord the signal crosses synapses to a **relay neuron**, then a **motor neuron**",
+								"The motor neuron releases acetylcholine onto the arm muscle, which contracts",
+								"The hand moves before the signal reaching the brain is felt as pain"
+							],
+							"answer": "Receptor → sensory neuron → spinal cord → motor neuron → muscle: no decision by the brain needed."
+						},
+						{
+							"t": "example",
+							"title": "How long does a signal take to travel 1 m from the spinal cord to the foot?",
+							"items": [
+								"Myelinated axon at about 100 m/s: 1 ÷ 100 = 0.01 s, or 10 ms",
+								"Unmyelinated axon at about 1 m/s: 1 ÷ 1 = 1 s",
+								"Myelin makes the trip about 100 times faster"
+							],
+							"answer": "About 10 ms with myelin, about 1 s without."
 						}
 					],
 					"quiz": [
@@ -3299,6 +3701,17 @@
 						{
 							"t": "p",
 							"text": "The human heart has four chambers and pumps two loops: the right side sends blood to the **lungs**, the left side to the **body**. **Arteries** carry blood away from the heart, **veins** bring it back, and thin **capillaries** exchange substances with tissues."
+						},
+						{
+							"t": "example",
+							"title": "Trace one red blood cell from your toe back to your toe.",
+							"items": [
+								"Toe capillaries → veins → vena cava → **right atrium** → **right ventricle**",
+								"Pulmonary artery → lung capillaries, where it picks up O₂ and drops CO₂",
+								"Pulmonary vein → **left atrium** → **left ventricle**",
+								"Aorta → arteries → back to the toe capillaries"
+							],
+							"answer": "It passes through the heart twice per lap, once on each side."
 						},
 						{
 							"t": "visual",
@@ -3428,6 +3841,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Follow the starch in a bite of bread until it reaches your blood.",
+							"items": [
+								"**Mouth**: salivary amylase starts cutting starch into maltose",
+								"**Stomach**: acid stops the amylase; little starch is digested here",
+								"**Small intestine**: pancreatic amylase finishes the job, and enzymes on the gut wall split maltose into glucose",
+								"Glucose is absorbed through the villi into the blood, which takes it first to the liver"
+							],
+							"answer": "Starch → maltose → glucose → blood → liver."
+						},
+						{
 							"t": "p",
 							"text": "Each enzyme works best at the pH where it acts."
 						},
@@ -3534,6 +3958,17 @@
 							"text": "Adaptive immunity uses **lymphocytes**. **B cells** make **antibodies**, proteins that bind a specific **antigen** and mark it for destruction. **Helper T cells** coordinate the response; **killer T cells** destroy infected cells. After an infection, long-lived **memory cells** remain."
 						},
 						{
+							"t": "example",
+							"title": "Follow your first encounter with a new cold virus.",
+							"items": [
+								"Innate defences act first: phagocytes eat some virus and display its antigens on their surface",
+								"Helper T cells recognise the antigen and activate matching B cells and killer T cells",
+								"B cells multiply and release antibodies that tag the virus; killer T cells destroy infected cells",
+								"Within a week or two the infection clears, and memory cells remain"
+							],
+							"answer": "If the same virus returns, memory cells respond fast, often before you feel ill."
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -3630,6 +4065,17 @@
 						{
 							"t": "p",
 							"text": "Most hormones work by **negative feedback**: a change triggers a response that reverses it. After a meal, blood glucose rises; the pancreas releases **insulin**, which makes cells take up glucose and the liver store it as glycogen. When glucose falls, **glucagon** releases it again."
+						},
+						{
+							"t": "example",
+							"title": "You skip lunch and your blood glucose starts to fall. Trace the feedback.",
+							"items": [
+								"Cells in the pancreas sense the drop and release **glucagon**",
+								"Glucagon signals the liver to break glycogen into glucose",
+								"The liver releases glucose, and blood levels rise back toward normal",
+								"As glucose recovers, glucagon release falls: the response switches itself off"
+							],
+							"answer": "Negative feedback: the drop triggered a response that reversed it."
 						},
 						{
 							"t": "visual",
@@ -3733,6 +4179,16 @@
 							"t": "math",
 							"text": "exponential: dN/dt = r·N      logistic: dN/dt = r·N·(1 − N/K)",
 							"note": "N is population size, r the growth rate per individual."
+						},
+						{
+							"t": "example",
+							"title": "Logistic growth with r = 0.5 per year and K = 1,000. How fast does the population grow at N = 100, 500 and 900?",
+							"items": [
+								"N = 100: 0.5 × 100 × (1 − 0.1) = 45 per year",
+								"N = 500: 0.5 × 500 × (1 − 0.5) = 125 per year",
+								"N = 900: 0.5 × 900 × (1 − 0.9) = 45 per year"
+							],
+							"answer": "Fastest at K/2 = 500: slow when few are breeding, slow again near the limit."
 						},
 						{
 							"t": "visual",
@@ -3859,6 +4315,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Classify each: a tick on a deer; a cleaner fish picking parasites off a grouper; barnacles riding on a whale.",
+							"items": [
+								"Tick gains a meal, deer loses blood: **parasitism** (+/−)",
+								"Cleaner fish is fed, grouper is cleaned: **mutualism** (+/+)",
+								"Barnacles get a ride to food, whale is barely affected: **commensalism** (+/0)"
+							],
+							"answer": "Ask who gains and who loses: the signs name the interaction."
+						},
+						{
 							"t": "p",
 							"text": "Predator and prey numbers often cycle: more prey feeds more predators, which then eat the prey down, so predators starve and prey recover. Records of Canada lynx and snowshoe hare pelts show roughly 10-year cycles."
 						},
@@ -3962,6 +4428,16 @@
 							"text": "Each feeding level is a **trophic level**. Only about 10% of the energy at one level, on average, ends up in the next (the range is roughly 5–20%); the rest is used for life processes and lost as heat."
 						},
 						{
+							"t": "example",
+							"title": "Grass in a field captures 20,000 kJ. How much reaches a hawk in the chain grass → mouse → snake → hawk?",
+							"items": [
+								"Mice get about 10%: 2,000 kJ",
+								"Snakes get 10% of that: 200 kJ",
+								"Hawks get 10% of that: 20 kJ"
+							],
+							"answer": "About 20 kJ, one-thousandth of what the grass captured."
+						},
+						{
 							"t": "visual",
 							"v": "EnergyPyramid",
 							"props": {
@@ -4045,6 +4521,17 @@
 								"**Ammonification**: decomposers return nitrogen as ammonium",
 								"**Denitrification**: other bacteria return N₂ to the air"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Follow one nitrogen atom from the air into your muscles and back.",
+							"items": [
+								"Rhizobium bacteria in a bean plant's root nodules fix N₂ into ammonia",
+								"The bean builds the nitrogen into amino acids and proteins",
+								"You eat the beans, digest the protein and build muscle protein from its amino acids",
+								"You excrete spare nitrogen as urea; decomposers turn it to ammonium, and denitrifying bacteria can finally return it to the air as N₂"
+							],
+							"answer": "Air → bacteria → plant → you → soil → air."
 						},
 						{
 							"t": "visual",
@@ -4131,6 +4618,16 @@
 								"**Extend** at about 72 °C: Taq builds new strands",
 								"Repeat: each cycle roughly doubles the DNA"
 							]
+						},
+						{
+							"t": "example",
+							"title": "A crime-scene swab holds 10 copies of a DNA stretch. How many after 20 PCR cycles?",
+							"items": [
+								"Each cycle doubles the copies, so multiply by 2²⁰",
+								"2²⁰ = 1,048,576, about a million",
+								"10 × 1,048,576 ≈ 10.5 million"
+							],
+							"answer": "About 10 million copies: plenty to analyse."
 						},
 						{
 							"t": "visual",
@@ -4231,6 +4728,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Cas9 cuts early in a gene. Sloppy repair deletes 4 bases in one cell and 3 in another. What happens to the protein?",
+							"items": [
+								"4 is not a multiple of 3, so the reading frame shifts after the cut",
+								"The shifted codons usually hit a stop soon: a short, useless protein, so the gene is knocked out",
+								"3 bases is one whole codon: one amino acid is lost, the frame is kept, and the protein may still work",
+								"So researchers sequence each edit to see which one they got"
+							],
+							"answer": "The 4-base deletion knocks the gene out; the 3-base one may not."
+						},
+						{
 							"t": "visual",
 							"v": "CodonTranslator",
 							"props": {
@@ -4319,6 +4827,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "A protein is boiled and stops working, though its amino-acid sequence is unchanged. What was lost?",
+			"choices": [
+				"Its peptide bonds",
+				"Its folded shape",
+				"Its nucleotides",
+				"Its glucose units"
+			],
+			"answer": 1,
+			"why": "Heat breaks the weak bonds that hold the fold, so the shape that does the job is lost while the sequence stays.",
+			"unit": "chemistry-of-life"
+		},
+		{
+			"q": "A muscle cell uses a great deal of energy. Which organelle would you expect it to have in large numbers?",
+			"choices": [
+				"Chloroplasts",
+				"Lysosomes",
+				"Mitochondria",
+				"Golgi apparatus"
+			],
+			"answer": 2,
+			"why": "Mitochondria make most of a cell's ATP by respiration, so energy-hungry cells are packed with them.",
+			"unit": "cells"
+		},
+		{
+			"q": "A slice of potato left in very salty water goes limp. Why?",
+			"choices": [
+				"Salt was pumped into its cells by active transport",
+				"Its cell walls dissolved",
+				"Its cells took in water and burst",
+				"Water left its cells by osmosis"
+			],
+			"answer": 3,
+			"why": "The salty water is hypertonic, so water moves out toward the higher solute concentration and the cells lose their firmness.",
+			"unit": "membranes"
+		},
+		{
+			"q": "Adding more substrate stops speeding up an enzyme reaction. Why?",
+			"choices": [
+				"Every active site is already occupied",
+				"The enzyme has been used up",
+				"The activation energy has risen",
+				"The reaction has become endergonic"
+			],
+			"answer": 0,
+			"why": "At saturation every enzyme molecule is busy, so the rate sits at Vmax; enzymes are not used up.",
+			"unit": "energy-and-enzymes"
+		},
+		{
+			"q": "A poison stops the electron transport chain. Which process can still make ATP in that cell?",
+			"choices": [
+				"The Krebs cycle",
+				"Glycolysis, with fermentation recycling NAD⁺",
+				"ATP synthase",
+				"Pyruvate oxidation"
+			],
+			"answer": 1,
+			"why": "With the chain stopped there is no H⁺ gradient and NADH is not recycled in the mitochondrion, so only glycolysis, kept going by fermentation, still makes ATP.",
+			"unit": "respiration"
+		},
+		{
+			"q": "How are photosynthesis and respiration linked?",
+			"choices": [
+				"Photosynthesis uses the O₂ that respiration releases",
+				"Respiration makes the glucose that photosynthesis breaks down",
+				"Photosynthesis releases O₂ from water, and respiration uses O₂ as its final electron acceptor",
+				"Both happen only in plant cells"
+			],
+			"answer": 2,
+			"why": "Each uses the other's products: photosynthesis makes sugar and O₂, respiration uses them and returns CO₂ and water.",
+			"unit": "photosynthesis"
+		},
+		{
+			"q": "A cell with 2n = 8 completes meiosis. How many chromosomes does each new cell have?",
+			"choices": [
+				"2",
+				"4",
+				"8",
+				"16"
+			],
+			"answer": 1,
+			"why": "Meiosis halves the number, from diploid 2n = 8 to haploid n = 4.",
+			"unit": "cell-division"
+		},
+		{
+			"q": "One DNA strand reads 5′-GATTC-3′. What is its partner strand, written 5′ to 3′?",
+			"choices": [
+				"5′-CTAAG-3′",
+				"5′-CUAAG-3′",
+				"5′-GATTC-3′",
+				"5′-GAATC-3′"
+			],
+			"answer": 3,
+			"why": "The pairs give 3′-CTAAG-5′, and because the strands are antiparallel this reads 5′-GAATC-3′.",
+			"unit": "dna"
+		},
+		{
+			"q": "An mRNA's coding region is 1,200 bases long, including its stop codon. How many amino acids are in the protein?",
+			"choices": [
+				"399",
+				"400",
+				"1,200",
+				"3,600"
+			],
+			"answer": 0,
+			"why": "1,200 ÷ 3 = 400 codons, and the last one is a stop that adds no amino acid.",
+			"unit": "gene-expression"
+		},
+		{
+			"q": "A base change turns the codon UGG (Trp) into UGA. What will the protein most likely be?",
+			"choices": [
+				"Unchanged",
+				"Different at one amino acid",
+				"Cut short at that point",
+				"Longer than normal"
+			],
+			"answer": 2,
+			"why": "UGA is a stop codon, so this is a nonsense mutation that ends the protein early.",
+			"unit": "mutations"
+		},
+		{
+			"q": "A plant AaBb (genes on different chromosomes) is crossed with aabb. What fraction of the offspring show both dominant traits?",
+			"choices": [
+				"1/16",
+				"1/4",
+				"9/16",
+				"1/2"
+			],
+			"answer": 1,
+			"why": "Each gene gives a 1/2 chance of the dominant trait, and independent assortment lets you multiply: 1/2 × 1/2 = 1/4.",
+			"unit": "mendelian-genetics"
+		},
+		{
+			"q": "4% of a population show a recessive trait. If the gene is in Hardy–Weinberg equilibrium, what fraction are carriers?",
+			"choices": [
+				"0.04",
+				"0.2",
+				"0.32",
+				"0.64"
+			],
+			"answer": 2,
+			"why": "q² = 0.04 gives q = 0.2 and p = 0.8, so carriers are 2pq = 2 × 0.8 × 0.2 = 0.32.",
+			"unit": "population-genetics"
+		},
+		{
+			"q": "A farmer sprays the same insecticide every year, and each year it kills fewer insects. What is the best explanation?",
+			"choices": [
+				"Each insect learns to avoid the spray",
+				"The spray causes resistance mutations in the insects",
+				"The insecticide loses strength each year",
+				"Insects that were already resistant survive and breed, so resistance spreads"
+			],
+			"answer": 3,
+			"why": "Selection acts on variation already present: resistant survivors leave more offspring, so the population evolves.",
+			"unit": "natural-selection"
+		},
+		{
+			"q": "A new mountain range splits a population, and after many generations the two halves can no longer interbreed. This is…",
+			"choices": [
+				"Allopatric speciation",
+				"Sympatric speciation",
+				"Polyploidy",
+				"Gene flow"
+			],
+			"answer": 0,
+			"why": "Speciation after a physical barrier separates populations is allopatric.",
+			"unit": "speciation"
+		},
+		{
+			"q": "Why does penicillin harm bacteria but not human cells?",
+			"choices": [
+				"It attacks the peptidoglycan cell wall, which human cells lack",
+				"It destroys all DNA it meets",
+				"Human cells pump it out using ATP",
+				"It works only on viruses"
+			],
+			"answer": 0,
+			"why": "Antibiotics target parts that bacteria have and our cells lack, such as the peptidoglycan wall.",
+			"unit": "microbes"
+		},
+		{
+			"q": "A local anaesthetic blocks voltage-gated Na⁺ channels in a nerve. What happens?",
+			"choices": [
+				"Action potentials fire more often",
+				"The resting potential rises to +40 mV",
+				"Neurotransmitter crosses the synapse faster",
+				"Action potentials cannot start, so the signal is blocked"
+			],
+			"answer": 3,
+			"why": "The rising phase of an action potential needs Na⁺ rushing in, so blocking those channels stops the signal, and the pain message never arrives.",
+			"unit": "nervous-system"
+		},
+		{
+			"q": "A second dose of a vaccine gives a faster, larger antibody response than the first. Why?",
+			"choices": [
+				"Memory cells made after the first dose respond at once",
+				"The second dose contains ready-made antibodies",
+				"The first dose made the antigen stronger",
+				"The first dose switched off innate defences"
+			],
+			"answer": 0,
+			"why": "The first dose left memory B and T cells, which recognise the antigen immediately and multiply fast.",
+			"unit": "immunity-hormones"
+		},
+		{
+			"q": "A population grows logistically with a carrying capacity K = 800. At about what size does it add individuals fastest?",
+			"choices": [
+				"100",
+				"400",
+				"800",
+				"1,600"
+			],
+			"answer": 1,
+			"why": "In the logistic model growth r·N·(1 − N/K) is greatest at N = K/2 = 400.",
+			"unit": "populations-communities"
+		},
+		{
+			"q": "Why can a field feed more people with grain eaten directly than with beef from cattle fed that grain?",
+			"choices": [
+				"Beef takes longer to digest",
+				"Cattle add energy to the food chain",
+				"Eating plants skips a step at which about 90% of the energy is lost",
+				"Grain plants capture more sunlight than grass"
+			],
+			"answer": 2,
+			"why": "Only about 10% of energy passes from one trophic level to the next, so eating one level lower makes far more energy available.",
+			"unit": "ecosystems"
+		},
+		{
+			"q": "CRISPR cuts a gene, and the repair deletes 2 bases. What happens to the protein made after the cut?",
+			"choices": [
+				"It is unchanged",
+				"It loses just one amino acid",
+				"It becomes twice as long",
+				"The reading frame shifts and it is scrambled"
+			],
+			"answer": 3,
+			"why": "Two is not a multiple of three, so every codon after the cut is misread: a frameshift, which is how CRISPR knocks genes out.",
+			"unit": "biotechnology"
 		}
 	]
 }

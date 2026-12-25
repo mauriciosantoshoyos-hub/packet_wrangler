@@ -69,6 +69,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Classify table salt, salt water and sand in water.",
+							"items": [
+								"Table salt, NaCl: sodium and chlorine bonded in a fixed 1:1 ratio, so a compound.",
+								"Salt water: salt and water not bonded, and it looks the same throughout, so a homogeneous mixture.",
+								"Sand in water: you can see the grains, so a heterogeneous mixture."
+							],
+							"answer": "Compound; homogeneous mixture; heterogeneous mixture"
+						},
+						{
 							"t": "p",
 							"text": "A **physical change** alters form but not identity (ice melting). A **chemical change** makes new substances (iron rusting, wood burning)."
 						},
@@ -177,6 +187,16 @@
 								"× and ÷: keep the fewest **sig figs** of any input.",
 								"+ and −: keep the fewest **decimal places** of any input."
 							]
+						},
+						{
+							"t": "example",
+							"title": "A 25.0 cm³ block of aluminium has a mass of 67.5 g. What is its density?",
+							"items": [
+								"Density = mass ÷ volume.",
+								"67.5 g ÷ 25.0 cm³ = 2.7 g/cm³ on the calculator.",
+								"Both inputs have 3 sig figs, so the answer keeps 3: write 2.70."
+							],
+							"answer": "2.70 g/cm³"
 						}
 					],
 					"quiz": [
@@ -251,6 +271,16 @@
 						{
 							"t": "p",
 							"text": "The atomic mass on the periodic table is the **abundance-weighted average** of the isotopes' masses."
+						},
+						{
+							"t": "example",
+							"title": "Boron is 19.9% B-10 (10.013 u) and 80.1% B-11 (11.009 u). What is its atomic mass?",
+							"items": [
+								"Weight each mass by its fraction: 0.199 × 10.013 = 1.993 u.",
+								"0.801 × 11.009 = 8.818 u.",
+								"Add them: 1.993 + 8.818 = 10.811 u, closer to 11 because B-11 is more common."
+							],
+							"answer": "10.81 u, the value on the periodic table"
 						},
 						{
 							"t": "visual",
@@ -356,6 +386,17 @@
 							"text": "O (8 e⁻): 1s² 2s² 2p⁴     Na (11 e⁻): 1s² 2s² 2p⁶ 3s¹ = [Ne] 3s¹"
 						},
 						{
+							"t": "example",
+							"title": "Write the electron configuration of sulfur (16 electrons).",
+							"items": [
+								"Fill in aufbau order: 1s² 2s² 2p⁶ uses 10 electrons.",
+								"3s² brings the total to 12.",
+								"The last 4 go into 3p: 3p⁴.",
+								"Valence electrons (n = 3): 2 + 4 = 6, like oxygen above it."
+							],
+							"answer": "1s² 2s² 2p⁶ 3s² 3p⁴ = [Ne] 3s² 3p⁴"
+						},
+						{
 							"t": "note",
 							"text": "The electrons in the outermost shell, the **valence electrons**, decide how an element bonds."
 						}
@@ -424,6 +465,16 @@
 						{
 							"t": "p",
 							"text": "Across a period, protons are added while electrons go into the same shell, so they are held tighter: atoms **shrink** and **ionization energy rises**. Down a group, new shells are added: atoms grow and ionization energy falls."
+						},
+						{
+							"t": "example",
+							"title": "Which is larger, magnesium or sulfur? Which holds its electrons harder?",
+							"items": [
+								"Both are in period 3, so their outer electrons are in the same shell (n = 3).",
+								"S has 16 protons, Mg only 12, so S pulls that shell in tighter.",
+								"Tighter grip means S is the smaller atom and needs more energy to lose an electron."
+							],
+							"answer": "Mg is larger; S has the higher ionization energy (1000 vs 738 kJ/mol)"
 						},
 						{
 							"t": "visual",
@@ -539,6 +590,16 @@
 						{
 							"t": "note",
 							"text": "**Electronegativity**, an atom's pull on shared electrons, rises across a period and up a group. Fluorine is highest, at 3.98."
+						},
+						{
+							"t": "example",
+							"title": "Rank sodium, potassium and chlorine by electronegativity.",
+							"items": [
+								"K is below Na in group 1, and electronegativity falls down a group: K < Na.",
+								"Cl is at the far right of Na's period, and electronegativity rises across: Na < Cl.",
+								"Values: K 0.82, Na 0.93, Cl 3.16."
+							],
+							"answer": "K < Na < Cl"
 						}
 					],
 					"quiz": [
@@ -597,6 +658,16 @@
 						{
 							"t": "p",
 							"text": "The electronegativity difference ΔEN sorts bonds roughly: below about 0.4 nonpolar covalent, 0.4 to 1.7 polar covalent, above about 1.7 mostly ionic. Textbooks draw the cut-offs slightly differently; it is a smooth scale."
+						},
+						{
+							"t": "example",
+							"title": "Classify the bonds in table salt NaCl, hydrogen chloride HCl and chlorine gas Cl₂.",
+							"items": [
+								"Na–Cl: ΔEN = 3.16 − 0.93 = 2.23, above 1.7, so ionic.",
+								"H–Cl: ΔEN = 3.16 − 2.20 = 0.96, between 0.4 and 1.7, so polar covalent.",
+								"Cl–Cl: ΔEN = 0, so nonpolar covalent."
+							],
+							"answer": "Ionic; polar covalent; nonpolar covalent"
 						},
 						{
 							"t": "visual",
@@ -744,6 +815,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Use the Lewis structure of water to find its shape.",
+							"items": [
+								"Valence electrons: 1 + 1 + 6 = 8.",
+								"O goes in the centre; two O–H bonds use 4 electrons.",
+								"The other 4 sit on O as two lone pairs: 4 electron groups in all.",
+								"4 groups point to a tetrahedron, but only 2 are atoms, so the molecule is bent."
+							],
+							"answer": "Bent, about 104.5°, and polar"
+						},
+						{
 							"t": "visual",
 							"v": "MoleculeViewer",
 							"props": {
@@ -817,6 +899,16 @@
 						{
 							"t": "math",
 							"text": "n = m ÷ M        N = n × N_A"
+						},
+						{
+							"t": "example",
+							"title": "How many moles and molecules are in a 325 mg aspirin tablet (C₉H₈O₄)?",
+							"items": [
+								"M = 9(12.01) + 8(1.008) + 4(16.00) = 180.15 g/mol.",
+								"n = m ÷ M = 0.325 g ÷ 180.15 g/mol = 1.804 × 10⁻³ mol.",
+								"N = n × N_A = 1.804 × 10⁻³ × 6.022 × 10²³ = 1.09 × 10²¹ molecules."
+							],
+							"answer": "1.80 × 10⁻³ mol, about 1.09 × 10²¹ molecules"
 						},
 						{
 							"t": "visual",
@@ -910,6 +1002,17 @@
 								"Moles of A → moles of B (× mole ratio from the equation).",
 								"Moles of B → grams of B (× molar mass)."
 							]
+						},
+						{
+							"t": "example",
+							"title": "Baking soda and vinegar: how much CO₂ do 8.40 g of NaHCO₃ give?",
+							"items": [
+								"NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂ (vinegar in excess).",
+								"Moles of NaHCO₃: 8.40 g ÷ 84.01 g/mol = 0.100 mol.",
+								"The ratio is 1 : 1, so 0.100 mol of CO₂ forms.",
+								"Mass of CO₂: 0.100 mol × 44.01 g/mol = 4.40 g."
+							],
+							"answer": "4.40 g of CO₂"
 						},
 						{
 							"t": "p",
@@ -1089,6 +1192,17 @@
 							"caption": "Set the four coefficients so every difference reads 0. Then try doubling them all: still balanced, but not in lowest terms."
 						},
 						{
+							"t": "example",
+							"title": "Balance propane burning in a gas grill: C₃H₈ + O₂ → CO₂ + H₂O.",
+							"items": [
+								"Carbon: 3 C on the left, so 3CO₂.",
+								"Hydrogen: 8 H on the left, so 4H₂O.",
+								"Oxygen on the right: 3 × 2 + 4 = 10 O, so 5O₂.",
+								"Check: C 3 = 3, H 8 = 8, O 10 = 10."
+							],
+							"answer": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O"
+						},
+						{
 							"t": "note",
 							"text": "Changing a subscript changes the substance: H₂O₂ is hydrogen peroxide, not water."
 						}
@@ -1140,6 +1254,16 @@
 						{
 							"t": "math",
 							"text": "M = n ÷ V        C₁V₁ = C₂V₂"
+						},
+						{
+							"t": "example",
+							"title": "5.85 g of table salt is dissolved to make 250 mL of solution. What is its molarity?",
+							"items": [
+								"Moles: 5.85 g ÷ 58.44 g/mol = 0.100 mol NaCl.",
+								"Volume in litres: 250 mL = 0.250 L.",
+								"M = n ÷ V = 0.100 mol ÷ 0.250 L."
+							],
+							"answer": "0.400 M"
 						},
 						{
 							"t": "visual",
@@ -1277,6 +1401,16 @@
 							"note": "R = 0.08206 L·atm/(mol·K) = 8.314 J/(mol·K)"
 						},
 						{
+							"t": "example",
+							"title": "A party balloon holds 0.500 mol of helium at 25 °C and 1.00 atm. What is its volume?",
+							"items": [
+								"Temperature in kelvin: 25 + 273.15 = 298.15 K.",
+								"Rearrange PV = nRT: V = nRT ÷ P.",
+								"V = 0.500 × 0.08206 × 298.15 ÷ 1.00 = 12.2 L."
+							],
+							"answer": "12.2 L"
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -1323,6 +1457,17 @@
 						{
 							"t": "note",
 							"text": "Always use kelvin: 0 °C = 273.15 K."
+						},
+						{
+							"t": "example",
+							"title": "A car tyre is at 2.20 atm on a 15 °C morning and warms to 45 °C. New pressure (volume fixed)?",
+							"items": [
+								"With n and V fixed, PV = nRT gives P ∝ T, so P₂ = P₁ × T₂ ÷ T₁.",
+								"Kelvin: T₁ = 288.15 K, T₂ = 318.15 K.",
+								"P₂ = 2.20 atm × 318.15 ÷ 288.15 = 2.43 atm.",
+								"Using °C would wrongly give 2.20 × 45 ÷ 15 = 6.6 atm."
+							],
+							"answer": "2.43 atm"
 						}
 					],
 					"quiz": [
@@ -1430,6 +1575,17 @@
 						{
 							"t": "p",
 							"text": "**Calorimetry** runs a reaction in water and measures the temperature change; the heat the water gains is the heat the reaction gave out."
+						},
+						{
+							"t": "example",
+							"title": "Mixing 50.0 mL of 1.00 M HCl with 50.0 mL of 1.00 M NaOH (100.0 g of solution) warms it by 6.8 °C. Find ΔH per mole of water.",
+							"items": [
+								"Heat the water gained: q = 100.0 × 4.184 × 6.8 = 2845 J.",
+								"Moles of water made: 0.0500 L × 1.00 M = 0.0500 mol.",
+								"Per mole: 2845 J ÷ 0.0500 mol = 56,900 J/mol.",
+								"The solution got warmer, so the reaction released heat: ΔH is negative."
+							],
+							"answer": "ΔH ≈ −57 kJ/mol"
 						}
 					],
 					"quiz": [
@@ -1487,6 +1643,16 @@
 						{
 							"t": "math",
 							"text": "ΔH°rxn = Σ ΔH°f(products) − Σ ΔH°f(reactants)"
+						},
+						{
+							"t": "example",
+							"title": "ΔH for burning ethanol: C₂H₅OH(l) + 3O₂ → 2CO₂ + 3H₂O(l). ΔH°f: ethanol −277.7, CO₂ −393.5, H₂O(l) −285.8 kJ/mol.",
+							"items": [
+								"Products: 2(−393.5) + 3(−285.8) = −787.0 − 857.4 = −1644.4 kJ.",
+								"Reactants: −277.7 kJ (O₂ is an element, so 0).",
+								"ΔH° = −1644.4 − (−277.7) = −1366.7 kJ."
+							],
+							"answer": "−1367 kJ per mole of ethanol"
 						},
 						{
 							"t": "visual",
@@ -1682,6 +1848,16 @@
 							"text": "Hydrogen bonds make a big difference: water (18 g/mol) boils at 100 °C, while methane (16 g/mol) boils at −162 °C."
 						},
 						{
+							"t": "example",
+							"title": "Rank by boiling point: methane CH₄, propane C₃H₈, ethanol C₂H₅OH.",
+							"items": [
+								"Methane and propane are nonpolar: only dispersion forces.",
+								"Propane is bigger (44 vs 16 g/mol), so stronger dispersion: propane > methane.",
+								"Ethanol (46 g/mol) is about propane's size but has an O–H, so it also hydrogen bonds."
+							],
+							"answer": "Methane (−162 °C) < propane (−42 °C) < ethanol (78 °C)"
+						},
+						{
 							"t": "note",
 							"text": "**Like dissolves like**: polar solvents dissolve polar and ionic substances; nonpolar solvents dissolve nonpolar ones."
 						}
@@ -1778,6 +1954,16 @@
 							"caption": "Drag the point across the lines to change phase. Water’s solid–liquid line tilts left, so enough pressure can melt ice. For CO₂ the triple point is above 1 atm, so at normal pressure dry ice sublimes."
 						},
 						{
+							"t": "example",
+							"title": "Why does dry ice (solid CO₂) never melt on a table?",
+							"items": [
+								"CO₂'s triple point is at 5.11 atm (5.18 bar) and −56.6 °C.",
+								"Liquid CO₂ can exist only above that pressure.",
+								"At 1 atm the path from solid goes straight to gas, at −78.5 °C."
+							],
+							"answer": "At 1 atm it sublimes: solid → gas with no liquid"
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -1851,6 +2037,16 @@
 						{
 							"t": "p",
 							"text": "A **rate** is how fast a concentration changes. A **rate law** links rate to concentrations: rate = k[A]ᵐ[B]ⁿ. The orders m and n come from experiment, not from the balanced equation."
+						},
+						{
+							"t": "example",
+							"title": "Doubling [A] from 0.10 M to 0.20 M raises the rate from 2.0 × 10⁻³ to 8.0 × 10⁻³ M/s. Find the order and k.",
+							"items": [
+								"Rate ratio: 8.0 ÷ 2.0 = 4 when [A] doubles.",
+								"2ᵐ = 4, so m = 2: second order, rate = k[A]².",
+								"k = rate ÷ [A]² = 2.0 × 10⁻³ ÷ (0.10)² = 0.20."
+							],
+							"answer": "Second order; k = 0.20 M⁻¹·s⁻¹"
 						},
 						{
 							"t": "p",
@@ -2005,6 +2201,17 @@
 							"note": "the Arrhenius equation"
 						},
 						{
+							"t": "example",
+							"title": "A reaction in the body has Ea = 75 kJ/mol. How much faster is it at 37 °C than at 25 °C?",
+							"items": [
+								"Divide the Arrhenius equation at two temperatures: k₂/k₁ = e^((Ea/R)(1/T₁ − 1/T₂)); A cancels.",
+								"T₁ = 298.15 K, T₂ = 310.15 K: 1/T₁ − 1/T₂ = 1.298 × 10⁻⁴ K⁻¹.",
+								"Ea/R = 75,000 ÷ 8.314 = 9021 K; times 1.298 × 10⁻⁴ gives 1.171.",
+								"e^1.171 = 3.22."
+							],
+							"answer": "About 3.2 times faster"
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -2151,6 +2358,16 @@
 							"text": "A large K (≫ 1) favours products; a small K favours reactants. The **reaction quotient** Q uses current concentrations: if Q < K the reaction runs forward, if Q > K it runs back. Pure solids and liquids are left out."
 						},
 						{
+							"t": "example",
+							"title": "H₂ + I₂ ⇌ 2HI has K = 50.5 at 448 °C. A flask holds 0.10 M H₂, 0.10 M I₂ and 0.50 M HI. Which way does it go?",
+							"items": [
+								"Q = [HI]² ÷ ([H₂][I₂]) = 0.50² ÷ (0.10 × 0.10).",
+								"Q = 0.25 ÷ 0.010 = 25.",
+								"Q (25) < K (50.5): too little product so far."
+							],
+							"answer": "It runs forward, making more HI"
+						},
+						{
 							"t": "list",
 							"items": [
 								"**Le Chatelier**: disturb an equilibrium and it shifts to partly undo the change.",
@@ -2211,6 +2428,17 @@
 						{
 							"t": "p",
 							"text": "If s mol/L of AgCl dissolves, [Ag⁺] = [Cl⁻] = s, so s = √Ksp ≈ 1.3 × 10⁻⁵ M. For a salt like CaF₂, which gives two anions, Ksp = s(2s)² = 4s³."
+						},
+						{
+							"t": "example",
+							"title": "How much CaF₂ (Ksp = 3.9 × 10⁻¹¹) dissolves in a litre of pure water?",
+							"items": [
+								"CaF₂ ⇌ Ca²⁺ + 2F⁻: [Ca²⁺] = s, [F⁻] = 2s.",
+								"Ksp = s(2s)² = 4s³ = 3.9 × 10⁻¹¹, so s³ = 9.75 × 10⁻¹².",
+								"s = ∛(9.75 × 10⁻¹²) = 2.14 × 10⁻⁴ M.",
+								"In grams: 2.14 × 10⁻⁴ mol/L × 78.08 g/mol = 0.017 g/L."
+							],
+							"answer": "About 2.1 × 10⁻⁴ M, or 0.017 g per litre"
 						},
 						{
 							"t": "visual",
@@ -2340,6 +2568,17 @@
 						{
 							"t": "p",
 							"text": "**Strong acids** (HCl, HNO₃) ionize completely. **Weak acids** such as acetic acid ionize only partly; their strength is Ka, or **pKa** = −log₁₀ Ka. A smaller pKa means a stronger acid; acetic acid's pKa is 4.76."
+						},
+						{
+							"t": "example",
+							"title": "What is the pH of 0.10 M acetic acid, about the strength of vinegar? (pKa 4.76)",
+							"items": [
+								"Ka = 10^(−4.76) = 1.74 × 10⁻⁵.",
+								"CH₃COOH ⇌ H⁺ + CH₃COO⁻: Ka = x² ÷ (0.10 − x) ≈ x² ÷ 0.10, since x is small.",
+								"x² = 1.74 × 10⁻⁶, so x = [H⁺] = 1.32 × 10⁻³ M (only 1.3% ionized).",
+								"pH = −log₁₀(1.32 × 10⁻³) = 2.88."
+							],
+							"answer": "pH 2.88, versus 1.00 for 0.10 M HCl"
 						}
 					],
 					"quiz": [
@@ -2390,6 +2629,16 @@
 							"t": "math",
 							"text": "pH = pKa + log₁₀([A⁻] ÷ [HA])",
 							"note": "the Henderson–Hasselbalch equation"
+						},
+						{
+							"t": "example",
+							"title": "A buffer holds 0.10 M acetic acid and 0.20 M sodium acetate (pKa 4.76). What is its pH?",
+							"items": [
+								"Ratio [A⁻] ÷ [HA] = 0.20 ÷ 0.10 = 2.",
+								"log₁₀ 2 = 0.30.",
+								"pH = 4.76 + 0.30."
+							],
+							"answer": "pH 5.06"
 						},
 						{
 							"t": "p",
@@ -2538,6 +2787,16 @@
 								"When a reaction makes more moles of gas.",
 								"When temperature rises."
 							]
+						},
+						{
+							"t": "example",
+							"title": "Predict the sign of ΔS when limestone is heated: CaCO₃(s) → CaO(s) + CO₂(g).",
+							"items": [
+								"Reactants: one solid, no gas.",
+								"Products: one solid plus one mole of gas.",
+								"Making gas from a solid opens up vastly more arrangements."
+							],
+							"answer": "ΔS > 0 (measured: +161 J/(mol·K))"
 						}
 					],
 					"quiz": [
@@ -2651,6 +2910,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Lime kilns: CaCO₃ → CaO + CO₂ has ΔH = +178 kJ and ΔS = +161 J/K. Does it go at 25 °C? Above what temperature?",
+							"items": [
+								"At 298 K: ΔG = 178 − 298 × 0.161 = +130 kJ > 0, so no.",
+								"Both ΔH and ΔS are positive, so it turns spontaneous when hot.",
+								"ΔG = 0 at T = ΔH ÷ ΔS = 178 ÷ 0.161 = 1106 K."
+							],
+							"answer": "Not at 25 °C; spontaneous above about 1106 K (830 °C)"
+						},
+						{
 							"t": "math",
 							"text": "ΔG° = −RT · ln K"
 						},
@@ -2719,6 +2988,16 @@
 						{
 							"t": "p",
 							"text": "Each half-reaction has a **standard reduction potential** E°, measured against hydrogen (0 V). The cell voltage is E°cell = E°cathode − E°anode; for zinc and copper, 0.34 − (−0.76) = 1.10 V."
+						},
+						{
+							"t": "example",
+							"title": "Car battery: what voltage does one lead–acid cell give, and why are there six?",
+							"items": [
+								"Cathode: PbO₂ → PbSO₄, E° = +1.69 V. Anode: Pb → PbSO₄, E° = −0.36 V.",
+								"E°cell = E°cathode − E°anode = 1.69 − (−0.36) = 2.05 V.",
+								"Cells in series add their voltages: 6 × 2.05 V = 12.3 V."
+							],
+							"answer": "About 2.05 V per cell; six make a 12 V battery"
 						},
 						{
 							"t": "visual",
@@ -2823,6 +3102,16 @@
 							"t": "math",
 							"text": "E = E° − (0.0592 V ÷ n) · log₁₀ Q",
 							"note": "at 25 °C"
+						},
+						{
+							"t": "example",
+							"title": "A zinc–copper cell (E° = 1.10 V) has [Zn²⁺] = 1.0 M and [Cu²⁺] = 0.010 M. What is E at 25 °C?",
+							"items": [
+								"Zn + Cu²⁺ → Zn²⁺ + Cu, n = 2.",
+								"Q = [Zn²⁺] ÷ [Cu²⁺] = 1.0 ÷ 0.010 = 100, so log₁₀ Q = 2.",
+								"E = 1.10 − (0.0592 ÷ 2) × 2 = 1.10 − 0.059."
+							],
+							"answer": "E ≈ 1.04 V"
 						},
 						{
 							"t": "visual",
@@ -2950,12 +3239,32 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Carbon-14 undergoes beta-minus decay. What does it become?",
+							"items": [
+								"β⁻: a neutron turns into a proton, so Z goes from 6 to 7.",
+								"An electron has almost no mass, so A stays 14.",
+								"Z = 7 is nitrogen."
+							],
+							"answer": "¹⁴C → ¹⁴N + e⁻"
+						},
+						{
 							"t": "p",
 							"text": "Decay is first order: in each **half-life**, half the remaining nuclei decay. Carbon-14 has t½ = 5730 years and dates things that were once alive."
 						},
 						{
 							"t": "math",
 							"text": "N = N₀ · (½)^(t ÷ t½)"
+						},
+						{
+							"t": "example",
+							"title": "A wooden tool has 40.0% of the carbon-14 of living wood. How old is it?",
+							"items": [
+								"N ÷ N₀ = 0.400 = (½)^(t ÷ 5730).",
+								"Take logs: t ÷ 5730 = ln 0.400 ÷ ln 0.5 = 1.322 half-lives.",
+								"t = 1.322 × 5730 = 7575 years."
+							],
+							"answer": "About 7,600 years old"
 						},
 						{
 							"t": "visual",
@@ -3091,6 +3400,17 @@
 							"text": "Names count the longest chain: meth- 1, eth- 2, prop- 3, but- 4, pent- 5, hex- 6, hept- 7, oct- 8 carbons. The ending names the family: -ane, -ene, -yne."
 						},
 						{
+							"t": "example",
+							"title": "Name and write the formulas of the four-carbon alkane, alkene and alkyne.",
+							"items": [
+								"Four carbons: but-.",
+								"Alkane CₙH₂ₙ₊₂: butane, C₄H₁₀.",
+								"One C=C removes 2 H: butene, C₄H₈.",
+								"One C≡C removes 4 H: butyne, C₄H₆."
+							],
+							"answer": "Butane C₄H₁₀, butene C₄H₈, butyne C₄H₆"
+						},
+						{
 							"t": "note",
 							"text": "**Skeletal formulas** draw only the bonds: every corner and line end is a carbon, carrying enough hydrogens to make four bonds."
 						}
@@ -3175,6 +3495,16 @@
 									"the link in proteins"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Find the functional groups in aspirin, CH₃COO–C₆H₄–COOH.",
+							"items": [
+								"C₆H₄: a benzene ring, so it is aromatic.",
+								"–COOH on the ring: a carboxylic acid (why aspirin is an acid).",
+								"CH₃COO– joined to the ring through O: an ester."
+							],
+							"answer": "Aromatic ring, carboxylic acid and ester"
 						},
 						{
 							"t": "p",
@@ -3305,6 +3635,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Is lactic acid, CH₃–CH(OH)–COOH (sour milk), chiral?",
+							"items": [
+								"Look at the middle carbon: it carries H, OH, CH₃ and COOH.",
+								"All four groups differ, so it is a stereocentre.",
+								"One stereocentre makes the molecule chiral: it has two enantiomers."
+							],
+							"answer": "Yes: (R)- and (S)-lactic acid"
+						},
+						{
 							"t": "visual",
 							"v": "MoleculeViewer",
 							"props": {
@@ -3316,6 +3656,16 @@
 						{
 							"t": "p",
 							"text": "Each stereocentre is labelled **R** or **S**: rank the four groups by atomic number, point the lowest away from you, then trace 1 → 2 → 3. Clockwise is R, counterclockwise is S."
+						},
+						{
+							"t": "example",
+							"title": "Rank the four groups on lactic acid's stereocentre for R/S.",
+							"items": [
+								"Compare the atoms bonded to the stereocentre: O (in OH) beats C, which beats H.",
+								"Two groups tie on C: COOH and CH₃. Look one atom further.",
+								"COOH's carbon carries (O, O, O); CH₃'s carries (H, H, H): COOH wins."
+							],
+							"answer": "OH > COOH > CH₃ > H"
 						},
 						{
 							"t": "note",
@@ -3484,6 +3834,17 @@
 						{
 							"t": "note",
 							"text": "Two arrows: one from an O lone pair to the carbon, one from the C–Br bond onto Br. Arrows never start at a positive charge."
+						},
+						{
+							"t": "example",
+							"title": "In CN⁻ + CH₃CH₂–Br → CH₃CH₂–CN + Br⁻, name each role.",
+							"items": [
+								"CN⁻ has a lone pair on carbon to give: the nucleophile.",
+								"The carbon bonded to Br is partly positive: the electrophile.",
+								"Br⁻ leaves with the C–Br pair, and it is a weak base: the leaving group.",
+								"Arrows: CN⁻ lone pair → carbon; C–Br bond → Br."
+							],
+							"answer": "Nucleophile CN⁻, electrophile the C of C–Br, leaving group Br⁻"
 						}
 					],
 					"quiz": [
@@ -3592,6 +3953,16 @@
 								"Tertiary carbon → SN1 / E1 with weak nucleophiles; E2 with a strong base.",
 								"Secondary carbon → depends on the nucleophile, base and solvent."
 							]
+						},
+						{
+							"t": "example",
+							"title": "Predict the main mechanism and product for two haloalkanes.",
+							"items": [
+								"CH₃CH₂Br + OH⁻: primary carbon, open to backside attack → SN2, giving ethanol.",
+								"(CH₃)₃CBr + the strong bulky base tert-butoxide: tertiary, no room to attack carbon → E2.",
+								"E2 removes H and Br from neighbouring carbons, giving (CH₃)₂C=CH₂."
+							],
+							"answer": "SN2 → ethanol; E2 → 2-methylpropene"
 						}
 					],
 					"quiz": [
@@ -3688,6 +4059,16 @@
 									"many alkene units join into a chain, as in polyethylene"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Propene + water with an acid catalyst. What alcohol forms?",
+							"items": [
+								"H⁺ adds to the end CH₂, leaving the more stable secondary carbocation on the middle carbon.",
+								"A water molecule bonds to that carbocation.",
+								"It loses H⁺ to give an –OH on the middle carbon (Markovnikov)."
+							],
+							"answer": "Propan-2-ol (isopropyl alcohol, rubbing alcohol)"
 						}
 					],
 					"quiz": [
@@ -3746,6 +4127,16 @@
 						{
 							"t": "p",
 							"text": "**Hückel's rule**: a flat ring with a continuous loop of p orbitals is **aromatic**, and extra stable, when it holds 4n + 2 π electrons (2, 6, 10, …)."
+						},
+						{
+							"t": "example",
+							"title": "Apply Hückel's rule to benzene, cyclobutadiene and the cyclopentadienyl anion C₅H₅⁻.",
+							"items": [
+								"Benzene: 6 π electrons = 4(1) + 2 → aromatic.",
+								"Cyclobutadiene: 4 π electrons, not 4n + 2 → not aromatic (it is unstable).",
+								"C₅H₅⁻: four π electrons from two C=C plus the lone pair = 6 → aromatic."
+							],
+							"answer": "Benzene and C₅H₅⁻ are aromatic; cyclobutadiene is not"
 						},
 						{
 							"t": "math",
@@ -3832,9 +4223,29 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Wine left open turns to vinegar. What happens to the ethanol?",
+							"items": [
+								"Ethanol, CH₃CH₂OH, is a primary alcohol.",
+								"Oxidation first gives the aldehyde ethanal, CH₃CHO.",
+								"Further oxidation gives the carboxylic acid, CH₃COOH."
+							],
+							"answer": "Ethanol → ethanal → acetic acid (vinegar)"
+						},
+						{
 							"t": "math",
 							"text": "CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O",
 							"note": "Fischer esterification (acid catalyst): acetic acid + ethanol → ethyl acetate"
+						},
+						{
+							"t": "example",
+							"title": "Make banana flavour: acetic acid + 3-methylbutan-1-ol (acid catalyst).",
+							"items": [
+								"The acid's C=O carbon is attacked by the alcohol's O.",
+								"The acid's –OH and the alcohol's H leave as water.",
+								"The acetyl group, CH₃CO–, now sits on the alcohol's O."
+							],
+							"answer": "CH₃COOCH₂CH₂CH(CH₃)₂, isoamyl acetate, which smells of bananas"
 						},
 						{
 							"t": "p",
@@ -3972,8 +4383,29 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "An unknown C₃H₆O: strong IR peak at 1715 cm⁻¹, no O–H band, and one ¹H NMR singlet (6 H). What is it?",
+							"items": [
+								"1715 cm⁻¹ with no O–H: a C=O, so an aldehyde or ketone.",
+								"One NMR signal: all six H are alike, so two identical CH₃ groups.",
+								"An aldehyde would add a CHO signal near 9.7 ppm; there is none.",
+								"Check: M = 3(12.01) + 6(1.008) + 16.00 = 58.08, so the molecular ion is at 58."
+							],
+							"answer": "Acetone, CH₃COCH₃"
+						},
+						{
 							"t": "note",
 							"text": "Ethanol, CH₃CH₂OH, shows three ¹H NMR signals: CH₃ as a triplet (3 H), CH₂ as a quartet (2 H), and OH usually as a singlet (1 H)."
+						},
+						{
+							"t": "example",
+							"title": "A mass spectrum shows peaks at m/z 64 and 66 in a 3 : 1 ratio. What is the compound?",
+							"items": [
+								"M and M+2 in 3 : 1 means one Cl atom (³⁵Cl and ³⁷Cl).",
+								"Take off ³⁵Cl: 64 − 35 = 29.",
+								"29 = C₂H₅ (2 × 12 + 5 × 1)."
+							],
+							"answer": "Chloroethane, CH₃CH₂Cl"
 						}
 					],
 					"quiz": [
@@ -4032,6 +4464,16 @@
 						{
 							"t": "math",
 							"text": "ψₙ(x) = √(2/L) · sin(nπx/L)        Eₙ = n²h² ÷ (8mL²),  n = 1, 2, 3, …"
+						},
+						{
+							"t": "example",
+							"title": "An electron in a 1.0 nm box jumps from n = 1 to n = 2. What wavelength does it absorb?",
+							"items": [
+								"E₁ = h² ÷ (8mL²) = (6.626 × 10⁻³⁴)² ÷ (8 × 9.109 × 10⁻³¹ × (1.0 × 10⁻⁹)²) = 6.02 × 10⁻²⁰ J.",
+								"ΔE = E₂ − E₁ = (4 − 1)E₁ = 1.81 × 10⁻¹⁹ J.",
+								"λ = hc ÷ ΔE = (6.626 × 10⁻³⁴ × 3.00 × 10⁸) ÷ 1.81 × 10⁻¹⁹ = 1.10 × 10⁻⁶ m."
+							],
+							"answer": "About 1100 nm, in the infrared"
 						},
 						{
 							"t": "visual",
@@ -4174,6 +4616,15 @@
 							"caption": "2 → 1 emits 10.2 eV, a 122 nm ultraviolet photon (Lyman series). Drops that end on n = 2 give the visible Balmer lines."
 						},
 						{
+							"t": "example",
+							"title": "What colour is hydrogen's n = 4 → 2 line?",
+							"items": [
+								"ΔE = 13.6 eV × (1/2² − 1/4²) = 13.6 × 0.1875 = 2.55 eV.",
+								"λ = 1240 eV·nm ÷ 2.55 eV = 486 nm."
+							],
+							"answer": "486 nm, blue-green"
+						},
+						{
 							"t": "p",
 							"text": "Each solution is an **orbital**, labelled by quantum numbers: n (size and energy), l (shape: 0 = s, 1 = p, 2 = d, 3 = f; from 0 to n − 1), mₗ (orientation, −l to +l) and spin mₛ (±½)."
 						},
@@ -4270,6 +4721,16 @@
 							"t": "math",
 							"text": "N₁ ÷ N₀ = e^(−ΔE / k_B T)",
 							"note": "k_B = 1.381 × 10⁻²³ J/K; per mole, RT ≈ 2.48 kJ/mol at 298 K"
+						},
+						{
+							"t": "example",
+							"title": "What share of molecules has energy above Ea = 50 kJ/mol at 25 °C, and at 35 °C?",
+							"items": [
+								"RT at 298.15 K = 8.314 × 298.15 = 2479 J/mol.",
+								"e^(−50,000 ÷ 2479) = e^(−20.17) = 1.7 × 10⁻⁹.",
+								"At 308.15 K: e^(−50,000 ÷ 2562) = e^(−19.52) = 3.3 × 10⁻⁹."
+							],
+							"answer": "About 2 in a billion, nearly doubling with 10 °C more"
 						},
 						{
 							"t": "visual",
@@ -4375,6 +4836,16 @@
 							"text": "Amino acids join by **peptide bonds** (amides), giving off water. At pH 7 the free ends are charged: –NH₃⁺ and –COO⁻."
 						},
 						{
+							"t": "example",
+							"title": "Glycine (75.07 g/mol) and alanine (89.10 g/mol) join into the dipeptide Gly-Ala. What is its molar mass?",
+							"items": [
+								"A peptide bond forms by condensation: one H₂O leaves.",
+								"Add the two: 75.07 + 89.10 = 164.17 g/mol.",
+								"Take off water: 164.17 − 18.02 = 146.15 g/mol."
+							],
+							"answer": "146.15 g/mol (C₅H₁₀N₂O₃)"
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -4457,6 +4928,16 @@
 							"t": "math",
 							"text": "v = Vmax · [S] ÷ (Km + [S])",
 							"note": "the Michaelis–Menten equation"
+						},
+						{
+							"t": "example",
+							"title": "An enzyme has Km = 2.0 mM and Vmax = 100 μmol/min. What is the rate at [S] = 6.0 mM?",
+							"items": [
+								"v = Vmax · [S] ÷ (Km + [S]).",
+								"v = 100 × 6.0 ÷ (2.0 + 6.0) = 600 ÷ 8.0.",
+								"v = 75 μmol/min."
+							],
+							"answer": "75 μmol/min: three times Km gives 75% of Vmax"
 						},
 						{
 							"t": "visual",
@@ -4604,6 +5085,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Digesting table sugar: hydrolyse sucrose, C₁₂H₂₂O₁₁.",
+							"items": [
+								"Sucrose is a glucose and a fructose joined by a glycosidic bond.",
+								"Hydrolysis adds one water: C₁₂H₂₂O₁₁ + H₂O.",
+								"Check atoms: C₁₂H₂₄O₁₂ = two C₆H₁₂O₆."
+							],
+							"answer": "C₁₂H₂₂O₁₁ + H₂O → glucose + fructose (both C₆H₁₂O₆)"
+						},
+						{
 							"t": "p",
 							"text": "Saturated fatty acids have no C=C, so they pack tightly and are solid at room temperature (butter). The cis double bonds of unsaturated chains put kinks in them, so they pack poorly and stay liquid (olive oil)."
 						},
@@ -4712,6 +5203,16 @@
 							"note": "about 30 to 32 ATP per glucose"
 						},
 						{
+							"t": "example",
+							"title": "About how much of glucose's free energy ends up stored in ATP?",
+							"items": [
+								"Energy released: about 2870 kJ per mole of glucose.",
+								"Stored: 32 ATP × 30.5 kJ/mol = 976 kJ.",
+								"976 ÷ 2870 = 0.34."
+							],
+							"answer": "About 34% (using standard ΔG°′ values); the rest leaves as heat"
+						},
+						{
 							"t": "p",
 							"text": "Cells drive uphill reactions by **coupling** them to ATP hydrolysis, so the total ΔG is negative."
 						},
@@ -4809,6 +5310,15 @@
 							"text": "Every measurement has error. **Accuracy** is closeness to the true value; **precision** is how closely repeats agree. **Systematic** errors push every result the same way (a miscalibrated balance) and hurt accuracy; **random** errors scatter results and hurt precision."
 						},
 						{
+							"t": "example",
+							"title": "A balance gives 2.65 g/cm³ for aluminium, whose true density is 2.70 g/cm³. What is the percent error?",
+							"items": [
+								"Error = measured − true = 2.65 − 2.70 = −0.05 g/cm³.",
+								"Percent error = −0.05 ÷ 2.70 × 100%."
+							],
+							"answer": "−1.9%: the result reads low, which hints at a systematic error"
+						},
+						{
 							"t": "math",
 							"text": "mean x̄ = Σxᵢ ÷ n        s = √(Σ(xᵢ − x̄)² ÷ (n − 1))"
 						},
@@ -4824,6 +5334,17 @@
 						{
 							"t": "p",
 							"text": "Report a result as the mean with a **confidence interval**, x̄ ± t·s/√n, where t comes from Student's t table for your confidence level and number of repeats."
+						},
+						{
+							"t": "example",
+							"title": "Three titrations give 24.10, 24.16 and 24.13 mL. Report the mean with a 95% confidence interval.",
+							"items": [
+								"Mean x̄ = (24.10 + 24.16 + 24.13) ÷ 3 = 24.13 mL.",
+								"Deviations −0.03, +0.03, 0: s = √(0.0018 ÷ 2) = 0.030 mL.",
+								"For 3 repeats (2 degrees of freedom), t at 95% = 4.30.",
+								"Half-width = 4.30 × 0.030 ÷ √3 = 0.074 mL."
+							],
+							"answer": "24.13 ± 0.07 mL"
 						},
 						{
 							"t": "note",
@@ -4893,6 +5414,16 @@
 							"t": "math",
 							"text": "A = ε · b · c",
 							"note": "ε: molar absorptivity (L/(mol·cm)); b: path length (cm); c: concentration (mol/L)"
+						},
+						{
+							"t": "example",
+							"title": "A sample in a 1.00 cm cell has A = 0.42; ε = 1.20 × 10⁴ L/(mol·cm). Find c and the light transmitted.",
+							"items": [
+								"c = A ÷ (ε·b) = 0.42 ÷ (1.20 × 10⁴ × 1.00).",
+								"c = 3.5 × 10⁻⁵ mol/L.",
+								"T = 10^(−A) = 10^(−0.42) = 0.38."
+							],
+							"answer": "c = 3.5 × 10⁻⁵ M; 38% of the light gets through"
 						},
 						{
 							"t": "visual",
@@ -5075,6 +5606,16 @@
 							"note": "w = base width of each peak (about 4σ); Rs ≥ 1.5 means baseline separation"
 						},
 						{
+							"t": "example",
+							"title": "Two peaks come out at 4.20 and 4.80 min, with base widths 0.30 and 0.36 min. Are they resolved?",
+							"items": [
+								"Rs = 2(t₂ − t₁) ÷ (w₁ + w₂).",
+								"Rs = 2 × 0.60 ÷ 0.66 = 1.82.",
+								"1.82 ≥ 1.5."
+							],
+							"answer": "Rs = 1.82: baseline separation"
+						},
+						{
 							"t": "note",
 							"text": "Peak area is proportional to amount, so with standards a chromatogram measures concentrations, not just identities."
 						}
@@ -5168,6 +5709,16 @@
 									"Fe²⁺ held in a porphyrin ring; carries O₂ in haemoglobin"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "In [Fe(CN)₆]⁴⁻, find iron's oxidation state, d-electron count and coordination number.",
+							"items": [
+								"Each CN⁻ is −1: x + 6(−1) = −4, so x = +2.",
+								"Fe is in group 8; Fe²⁺ keeps 8 − 2 = 6 d electrons: d⁶.",
+								"Six ligands each bond through one C atom: coordination number 6, octahedral."
+							],
+							"answer": "Fe²⁺, d⁶, coordination number 6"
 						},
 						{
 							"t": "visual",
@@ -5307,6 +5858,16 @@
 									"large Δₒ: electrons pair up in t₂g first"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Fe²⁺ (d⁶): how many unpaired electrons with weak-field H₂O, and with strong-field CN⁻?",
+							"items": [
+								"Weak field, small Δₒ (high spin): one electron in each of the 5 orbitals, then the sixth pairs in t₂g: t₂g⁴ e_g².",
+								"That leaves 4 unpaired electrons.",
+								"Strong field, large Δₒ (low spin): all six pair up in t₂g first: t₂g⁶, none unpaired."
+							],
+							"answer": "[Fe(H₂O)₆]²⁺: 4 unpaired; [Fe(CN)₆]⁴⁻: 0 (diamagnetic)"
 						}
 					],
 					"quiz": [
@@ -5431,8 +5992,29 @@
 							"caption": "Copper: face-centred cubic (Z = 4), M = 63.55, a = 361.5 pm gives 8.94 g/cm³, close to the measured 8.96. Try Z = 2 for a body-centred metal."
 						},
 						{
+							"t": "example",
+							"title": "Sodium is body-centred cubic with a = 429 pm. What is its density? (M = 22.99 g/mol)",
+							"items": [
+								"Atoms per cell: 8 × ⅛ + 1 = 2.",
+								"Mass of the cell: 2 × 22.99 ÷ 6.022 × 10²³ = 7.64 × 10⁻²³ g.",
+								"Volume: (429 × 10⁻¹⁰ cm)³ = 7.90 × 10⁻²³ cm³.",
+								"Density = 7.64 ÷ 7.90 = 0.967 g/cm³."
+							],
+							"answer": "0.967 g/cm³, less dense than water"
+						},
+						{
 							"t": "p",
 							"text": "**Ionic solids** pack ions: in NaCl, Cl⁻ forms a face-centred cubic lattice with Na⁺ in the holes, so each ion has six neighbours of opposite charge. **Metals** are held by a sea of delocalized electrons, which is why they conduct and bend instead of shattering."
+						},
+						{
+							"t": "example",
+							"title": "Count the ions in one NaCl unit cell.",
+							"items": [
+								"Cl⁻ forms a face-centred cubic lattice: 8 × ⅛ + 6 × ½ = 4 Cl⁻.",
+								"Na⁺ sits on the 12 edge centres (each shared by 4 cells) and at the body centre: 12 × ¼ + 1 = 4 Na⁺.",
+								"Ratio 4 : 4 = 1 : 1, matching the formula."
+							],
+							"answer": "4 Na⁺ and 4 Cl⁻: four NaCl units per cell"
 						}
 					],
 					"quiz": [
@@ -5472,6 +6054,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "An ion has 26 protons, 30 neutrons and 23 electrons. What is it?",
+			"choices": [
+				"Iron-56 with a 3− charge",
+				"Iron-56 with a 3+ charge",
+				"Iron-30 with a 3+ charge",
+				"Zinc-56 with a 3+ charge"
+			],
+			"answer": 1,
+			"why": "Z = 26 is iron, A = 26 + 30 = 56, and 3 fewer electrons than protons gives 3+.",
+			"unit": "atoms"
+		},
+		{
+			"q": "Using the electronegativity trend, which bond is the most polar?",
+			"choices": [
+				"H–C",
+				"H–N",
+				"H–O",
+				"H–F"
+			],
+			"answer": 3,
+			"why": "F, at the top right of the table, is the most electronegative atom, so H–F has the largest ΔEN.",
+			"unit": "bonding"
+		},
+		{
+			"q": "CH₄ + 2O₂ → CO₂ + 2H₂O. How much CO₂ comes from burning 16.0 g of methane?",
+			"choices": [
+				"43.9 g",
+				"22.0 g",
+				"87.8 g",
+				"16.0 g"
+			],
+			"answer": 0,
+			"why": "16.0 g ÷ 16.04 g/mol = 0.998 mol CH₄, which gives 0.998 mol CO₂ × 44.01 g/mol = 43.9 g.",
+			"unit": "moles"
+		},
+		{
+			"q": "A sealed, rigid bottle of gas at 1.00 atm and 27 °C is heated to 127 °C. Its pressure becomes…",
+			"choices": [
+				"4.70 atm",
+				"0.750 atm",
+				"1.33 atm",
+				"1.00 atm"
+			],
+			"answer": 2,
+			"why": "P ∝ T in kelvin: 1.00 × 400.15 ÷ 300.15 = 1.33 atm.",
+			"unit": "gases"
+		},
+		{
+			"q": "How much heat warms 200 g of water from 20 °C to 70 °C?",
+			"choices": [
+				"58.6 kJ",
+				"0.837 kJ",
+				"41.8 kJ",
+				"4.18 kJ"
+			],
+			"answer": 2,
+			"why": "q = 200 × 4.184 × 50 = 41,840 J; ΔT is 50 °C, not 70.",
+			"unit": "thermochem"
+		},
+		{
+			"q": "H₂S (34 g/mol) boils at −60 °C, yet lighter H₂O (18 g/mol) boils at 100 °C. Why?",
+			"choices": [
+				"Water molecules hydrogen bond to each other",
+				"Water has stronger dispersion forces",
+				"H₂S is ionic",
+				"Water's O–H bonds are weaker"
+			],
+			"answer": 0,
+			"why": "H on O, with lone pairs on O, makes hydrogen bonds; S is not electronegative enough.",
+			"unit": "imf-phases"
+		},
+		{
+			"q": "A drug is cleared by first-order kinetics with a 6-hour half-life. What fraction remains after 24 hours?",
+			"choices": [
+				"1/16",
+				"1/8",
+				"1/24",
+				"1/4"
+			],
+			"answer": 3,
+			"why": "24 h is four half-lives: (½)⁴ = 1/16.",
+			"unit": "kinetics"
+		},
+		{
+			"q": "For CaCO₃(s) ⇌ CaO(s) + CO₂(g), the equilibrium constant is…",
+			"choices": [
+				"[CaO][CO₂] ÷ [CaCO₃]",
+				"[CO₂]",
+				"[CaCO₃] ÷ ([CaO][CO₂])",
+				"always 1"
+			],
+			"answer": 1,
+			"why": "Pure solids are left out, so only the gas remains.",
+			"unit": "equilibrium"
+		},
+		{
+			"q": "A buffer holds 0.30 M acetic acid and 0.10 M sodium acetate (pKa 4.76). Its pH is…",
+			"choices": [
+				"4.28",
+				"5.24",
+				"4.76",
+				"3.76"
+			],
+			"answer": 0,
+			"why": "pH = 4.76 + log₁₀(0.10 ÷ 0.30) = 4.76 − 0.48 = 4.28; more acid than base puts the pH below pKa.",
+			"unit": "acids-bases"
+		},
+		{
+			"q": "ΔH = −50 kJ/mol and ΔS = −100 J/(mol·K). The reaction is spontaneous…",
+			"choices": [
+				"above 500 K",
+				"below 0.5 K",
+				"below 500 K",
+				"at every temperature"
+			],
+			"answer": 2,
+			"why": "ΔG = ΔH − TΔS is negative while TΔS stays smaller than ΔH in size: T < 50,000 ÷ 100 = 500 K.",
+			"unit": "thermodynamics"
+		},
+		{
+			"q": "A galvanic cell has E°cell = +0.46 V. Which is true?",
+			"choices": [
+				"ΔG° > 0 and K < 1",
+				"ΔG° < 0 and K > 1",
+				"ΔG° < 0 and K < 1",
+				"ΔG° = 0 and K = 1"
+			],
+			"answer": 1,
+			"why": "A positive E° means a spontaneous reaction: ΔG° = −nFE° is negative, so K = e^(−ΔG°/RT) exceeds 1.",
+			"unit": "electrochem"
+		},
+		{
+			"q": "Iodine-131 has a half-life of 8.0 days. How much of a 100 mg sample is left after 24 days?",
+			"choices": [
+				"33.3 mg",
+				"25 mg",
+				"0 mg",
+				"12.5 mg"
+			],
+			"answer": 3,
+			"why": "24 days is three half-lives: 100 → 50 → 25 → 12.5 mg.",
+			"unit": "nuclear"
+		},
+		{
+			"q": "Which isomer of C₄H₉Cl is chiral?",
+			"choices": [
+				"1-chlorobutane",
+				"2-chloro-2-methylpropane",
+				"1-chloro-2-methylpropane",
+				"2-chlorobutane"
+			],
+			"answer": 3,
+			"why": "Only in 2-chlorobutane does one carbon carry four different groups: H, Cl, CH₃ and CH₂CH₃.",
+			"unit": "stereochem"
+		},
+		{
+			"q": "For CH₃Br + OH⁻ → CH₃OH + Br⁻, doubling [OH⁻] doubles the rate. The mechanism is…",
+			"choices": [
+				"SN1",
+				"SN2",
+				"E1",
+				"radical addition"
+			],
+			"answer": 1,
+			"why": "A rate that depends on the nucleophile means it is in the one slow step: rate = k[CH₃Br][OH⁻], the SN2 rate law.",
+			"unit": "mechanisms"
+		},
+		{
+			"q": "HCl adds to 2-methylpropene, (CH₃)₂C=CH₂. The main product is…",
+			"choices": [
+				"1-chloro-2-methylpropane",
+				"2-methylpropane",
+				"2-chloro-2-methylpropane",
+				"1-chlorobutane"
+			],
+			"answer": 2,
+			"why": "H adds to the CH₂ end, giving the tertiary carbocation, where Cl⁻ then bonds.",
+			"unit": "alkenes-aromatics"
+		},
+		{
+			"q": "Oxidizing propan-2-ol gives a product with a strong IR peak near 1715 cm⁻¹ and no O–H band. What is it?",
+			"choices": [
+				"Acetone",
+				"Propanal",
+				"Propanoic acid",
+				"Propene"
+			],
+			"answer": 0,
+			"why": "A secondary alcohol oxidizes to a ketone; the C=O peak with no O–H rules out the acid and the alcohol.",
+			"unit": "carbonyls"
+		},
+		{
+			"q": "Which hydrogen jump gives the most energetic photon?",
+			"choices": [
+				"n = 3 → 2",
+				"n = 4 → 2",
+				"n = 2 → 1",
+				"n = 4 → 3"
+			],
+			"answer": 2,
+			"why": "Eₙ = −13.6/n² eV: 2 → 1 releases 10.2 eV, against 1.89, 2.55 and 0.66 eV.",
+			"unit": "quantum-chemistry"
+		},
+		{
+			"q": "An enzyme has Km = 5 mM. At [S] = 15 mM its rate is what share of Vmax?",
+			"choices": [
+				"75%",
+				"33%",
+				"50%",
+				"100%"
+			],
+			"answer": 0,
+			"why": "v ÷ Vmax = [S] ÷ (Km + [S]) = 15 ÷ 20 = 0.75.",
+			"unit": "proteins-enzymes"
+		},
+		{
+			"q": "A 2.0 × 10⁻⁵ M standard gives A = 0.40; an unknown in the same cell gives A = 0.60. Its concentration is…",
+			"choices": [
+				"1.3 × 10⁻⁵ M",
+				"1.2 × 10⁻⁵ M",
+				"6.0 × 10⁻⁵ M",
+				"3.0 × 10⁻⁵ M"
+			],
+			"answer": 3,
+			"why": "A ∝ c, so c = 2.0 × 10⁻⁵ × 0.60 ÷ 0.40 = 3.0 × 10⁻⁵ M.",
+			"unit": "instrumental-analysis"
+		},
+		{
+			"q": "In [Co(NH₃)₆]³⁺, cobalt (group 9) has which oxidation state and d count?",
+			"choices": [
+				"+3, d⁹",
+				"+3, d⁶",
+				"+6, d³",
+				"0, d⁹"
+			],
+			"answer": 1,
+			"why": "NH₃ is neutral, so Co is +3; 9 − 3 = 6 d electrons.",
+			"unit": "coordination"
 		}
 	]
 }

@@ -88,6 +88,17 @@
 							"caption": "Move more charge in less time and the current rises."
 						},
 						{
+							"t": "example",
+							"title": "A charger delivers 1.5 A for 2 hours. How much charge flows?",
+							"items": [
+								"Convert the time to seconds: 2 h = 2 × 3600 = 7200 s.",
+								"Rearrange I = Q ÷ t to Q = I × t.",
+								"Q = 1.5 A × 7200 s = 10,800 C.",
+								"In electrons: 10,800 × 6.24 × 10¹⁸ ≈ 6.7 × 10²²."
+							],
+							"answer": "10,800 C, about 6.7 × 10²² electrons"
+						},
+						{
 							"t": "note",
 							"text": "**Conventional current** is drawn flowing from + to −. Electrons actually drift the other way. Diagrams and formulas all use conventional current."
 						}
@@ -135,6 +146,16 @@
 						{
 							"t": "p",
 							"text": "**Voltage** is the push behind current: the energy each coulomb gains or gives up between two points. One volt (V) is one joule per coulomb, so a 9 V battery gives every coulomb 9 J to spend."
+						},
+						{
+							"t": "example",
+							"title": "A 9 V battery supplies 20 mA for one minute. How much energy does it give?",
+							"items": [
+								"Charge first: Q = I × t = 0.02 A × 60 s = 1.2 C.",
+								"Each coulomb gets 9 J, because 9 V means 9 J per coulomb.",
+								"Energy = Q × V = 1.2 C × 9 V = 10.8 J."
+							],
+							"answer": "10.8 J"
 						},
 						{
 							"t": "terms",
@@ -302,6 +323,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "What current flows when 9 V sits across a 4.7 kΩ resistor?",
+							"items": [
+								"Convert the prefix: 4.7 kΩ = 4,700 Ω.",
+								"I = V ÷ R = 9 ÷ 4,700 = 0.00191 A.",
+								"Times 1,000 for milliamps: 1.91 mA."
+							],
+							"answer": "about 1.9 mA"
+						},
+						{
 							"t": "note",
 							"text": "Not everything obeys Ohm's law. A lamp's resistance rises as it heats, and diodes are strongly non-linear. The law is exact for resistors and a model for the rest."
 						}
@@ -403,6 +434,17 @@
 							"text": "Every part has a **power rating**. Above it, the part overheats. Choose a resistor rated about twice the power you expect."
 						},
 						{
+							"t": "example",
+							"title": "A 100 Ω resistor carries 50 mA. How much heat, and what rating should it have?",
+							"items": [
+								"Use the current form: P = I² × R.",
+								"P = 0.05² × 100 = 0.0025 × 100 = 0.25 W.",
+								"Allow twice that: 0.5 W.",
+								"A 0.25 W resistor would run right at its limit and get hot."
+							],
+							"answer": "0.25 W of heat, so use a 0.5 W resistor"
+						},
+						{
 							"t": "p",
 							"text": "Energy is power × time. Batteries are rated in **mAh**: a 2000 mAh cell supplies 200 mA for about 10 hours. Power bills count **kilowatt-hours**: 1 kW for 1 hour is 3.6 MJ."
 						}
@@ -478,6 +520,17 @@
 						{
 							"t": "p",
 							"text": "The supply voltage is shared in proportion to resistance. Break any part and the whole loop stops."
+						},
+						{
+							"t": "example",
+							"title": "220 Ω and 470 Ω in series on 9 V. Find the current and each drop.",
+							"items": [
+								"Total resistance: 220 + 470 = 690 Ω.",
+								"Current: I = 9 ÷ 690 = 13.0 mA, the same in both.",
+								"Drops, V = I × R: 9 × 220 ÷ 690 = 2.87 V and 9 × 470 ÷ 690 = 6.13 V.",
+								"Check: 2.87 + 6.13 = 9.00 V, the whole supply."
+							],
+							"answer": "13.0 mA; 2.87 V across 220 Ω and 6.13 V across 470 Ω"
 						}
 					],
 					"quiz": [
@@ -539,6 +592,17 @@
 								"r2": 1000
 							},
 							"caption": "Two 1 kΩ resistors in parallel make 500 Ω. Raise R2 and watch its branch current shrink while R1's stays put."
+						},
+						{
+							"t": "example",
+							"title": "Two lamps, 6 Ω and 12 Ω, in parallel on 12 V. What does the supply give?",
+							"items": [
+								"Each lamp gets the full 12 V.",
+								"Branch currents: 12 ÷ 6 = 2 A and 12 ÷ 12 = 1 A.",
+								"They add: 2 + 1 = 3 A from the supply.",
+								"Check with product over sum: (6 × 12) ÷ (6 + 12) = 4 Ω, and 12 ÷ 4 = 3 A."
+							],
+							"answer": "3 A (the pair acts like 4 Ω, below the smaller lamp)"
 						},
 						{
 							"t": "note",
@@ -641,6 +705,27 @@
 								"Write KVL round each loop, using V = I × R for each resistor.",
 								"Solve. A negative answer means the current flows the other way."
 							]
+						},
+						{
+							"t": "example",
+							"title": "9 V feeds R1 = 1 kΩ, then two 2 kΩ resistors in parallel. Find every current.",
+							"items": [
+								"The parallel pair: 2 kΩ ∥ 2 kΩ = 1 kΩ, so the total is 2 kΩ.",
+								"Battery current: 9 V ÷ 2 kΩ = 4.5 mA, all of it through R1.",
+								"KVL: R1 drops 4.5 mA × 1 kΩ = 4.5 V, leaving 9 − 4.5 = 4.5 V across the pair.",
+								"Each branch: 4.5 V ÷ 2 kΩ = 2.25 mA. KCL check: 2.25 + 2.25 = 4.5 mA."
+							],
+							"answer": "4.5 mA through R1 and 2.25 mA in each branch"
+						},
+						{
+							"t": "example",
+							"title": "A 9 V and a 3 V battery oppose each other in one loop with 1 kΩ and 2 kΩ. What current flows?",
+							"items": [
+								"KVL round the loop: 9 − 3 − I × 1 kΩ − I × 2 kΩ = 0.",
+								"So 6 V = I × 3 kΩ.",
+								"I = 6 ÷ 3,000 = 2 mA, positive, so it flows the way the 9 V battery pushes."
+							],
+							"answer": "2 mA, driven by the 9 V battery"
 						}
 					],
 					"quiz": [
@@ -715,6 +800,16 @@
 						{
 							"t": "p",
 							"text": "A **potentiometer** is a divider with a sliding middle, like a volume knob. Swap one resistor for a light- or heat-sensitive one and the output tracks light or temperature, ready for a microcontroller to read."
+						},
+						{
+							"t": "example",
+							"title": "A 10 kΩ thermistor (its resistance falls as it warms) sits below a 10 kΩ resistor on 3.3 V. What does the output do?",
+							"items": [
+								"At 25 °C the thermistor is 10 kΩ: Vout = 3.3 × 10 ÷ (10 + 10) = 1.65 V.",
+								"Warmer, it falls to 5 kΩ: Vout = 3.3 × 5 ÷ (10 + 5) = 1.10 V.",
+								"So the output voltage tracks temperature, ready for an ADC."
+							],
+							"answer": "1.65 V at 25 °C, falling to 1.10 V as it warms"
 						}
 					],
 					"quiz": [
@@ -784,6 +879,17 @@
 							"t": "math",
 							"text": "V_th = 3 V,  R_th = 10 k ∥ 5 k ≈ 3.33 kΩ",
 							"note": "with a 5 kΩ load: 3 × 5 ÷ (3.33 + 5) = 1.8 V, the same answer"
+						},
+						{
+							"t": "example",
+							"title": "A 4.7 kΩ / 4.7 kΩ divider on 10 V feeds a 47 kΩ load. What is the output?",
+							"items": [
+								"Thévenin voltage: the unloaded output, 10 × 4.7 ÷ 9.4 = 5 V.",
+								"Thévenin resistance: 4.7 k ∥ 4.7 k = 2.35 kΩ.",
+								"The load and R_th form a new divider: 5 × 47 ÷ (47 + 2.35) = 4.76 V.",
+								"The load is 20 times R_th, so the sag is under 5%."
+							],
+							"answer": "about 4.76 V instead of 5 V"
 						},
 						{
 							"t": "note",
@@ -896,6 +1002,17 @@
 							"text": "Labels give each part a name and value: **R1 4k7** is resistor 1, 4.7 kΩ. The letter stands in for the decimal point, so 2R2 is 2.2 Ω. Supplies often appear as labels such as **+5V** or **VCC** instead of drawn wires."
 						},
 						{
+							"t": "example",
+							"title": "Read the labels 47R, 2R2, 4k7 and 1M5.",
+							"items": [
+								"R means ohms: 47R = 47 Ω.",
+								"The letter marks the decimal point: 2R2 = 2.2 Ω.",
+								"k is thousands: 4k7 = 4.7 kΩ = 4,700 Ω.",
+								"M is millions: 1M5 = 1.5 MΩ."
+							],
+							"answer": "47 Ω, 2.2 Ω, 4.7 kΩ and 1.5 MΩ"
+						},
+						{
 							"t": "note",
 							"text": "Read from the supply and ground first, then follow the signal from input (usually left) to output (right)."
 						}
@@ -1005,6 +1122,17 @@
 								"tolerance": 5
 							},
 							"caption": "Brown, black, red is 1, 0 and two zeros: 1 kΩ. Now pick yellow, violet, orange (4, 7, 3): 47 kΩ. Or type a value such as 4700 to see its bands."
+						},
+						{
+							"t": "example",
+							"title": "Read the bands yellow, violet, red, gold.",
+							"items": [
+								"Digits: yellow = 4, violet = 7, giving 47.",
+								"Multiplier: red = two zeros, so 4,700 Ω = 4.7 kΩ.",
+								"Tolerance: gold = ±5%, which is ±235 Ω.",
+								"So the real value lies between 4,465 and 4,935 Ω."
+							],
+							"answer": "4.7 kΩ ±5% (4.465 to 4.935 kΩ)"
 						},
 						{
 							"t": "p",
@@ -1127,6 +1255,28 @@
 								]
 							},
 							"caption": "Change the supply or the LED colour (red ≈ 2 V, blue ≈ 3 V) and read off the resistor you need."
+						},
+						{
+							"t": "example",
+							"title": "A red LED (2 V, 10 mA) on a 3.3 V microcontroller pin. Which resistor?",
+							"items": [
+								"Voltage left for the resistor: 3.3 − 2 = 1.3 V.",
+								"R = 1.3 ÷ 0.010 = 130 Ω.",
+								"Nearest E12 values are 120 and 150 Ω; take the larger, 150 Ω, for less current.",
+								"Check: 1.3 ÷ 150 = 8.7 mA, well within a pin's limit."
+							],
+							"answer": "150 Ω (about 8.7 mA)"
+						},
+						{
+							"t": "example",
+							"title": "An LED (2 V, 20 mA) on a 12 V car supply. Which resistor and rating?",
+							"items": [
+								"R = (12 − 2) ÷ 0.020 = 500 Ω; the next E12 value up is 560 Ω.",
+								"Current: 10 ÷ 560 = 17.9 mA.",
+								"Resistor power: 10 V × 0.0179 A = 0.18 W.",
+								"Twice that is 0.36 W, more than a 0.25 W part, so use 0.5 W."
+							],
+							"answer": "560 Ω, rated 0.5 W"
 						},
 						{
 							"t": "terms",
@@ -1361,6 +1511,16 @@
 							"caption": "1000 μF at 12 V holds 12 mC and 0.072 J. Double the voltage: charge doubles, energy goes up four times."
 						},
 						{
+							"t": "example",
+							"title": "A camera flash charges 100 μF to 300 V. How much charge and energy does it hold?",
+							"items": [
+								"Charge: Q = C × V = 0.0001 F × 300 V = 0.03 C (30 mC).",
+								"Energy: ½ × C × V² = 0.5 × 0.0001 × 90,000 = 4.5 J.",
+								"At 300 V, that is enough for a painful, dangerous shock, even with the camera switched off."
+							],
+							"answer": "30 mC and 4.5 J"
+						},
+						{
 							"t": "p",
 							"text": "Once charged, a capacitor blocks steady DC, but changing voltages pass through it. That makes it useful for smoothing supplies, blocking DC between stages and timing."
 						},
@@ -1485,6 +1645,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "A button debounce uses 10 kΩ and 1 μF on 3.3 V. How fast does it charge?",
+							"items": [
+								"τ = R × C = 10,000 Ω × 0.000001 F = 0.01 s = 10 ms.",
+								"After 1 τ (10 ms): 63% of 3.3 V = 2.09 V.",
+								"After 3 τ (30 ms): 95% = 3.13 V.",
+								"Contact bounce lasts a few ms, so a 10 ms time constant smooths it out."
+							],
+							"answer": "τ = 10 ms; about 95% charged after 30 ms"
+						},
+						{
 							"t": "p",
 							"text": "Discharging is the mirror image: after one τ, 37% is left. RC timing sets blink rates, debounces buttons and smooths signals."
 						}
@@ -1593,12 +1764,33 @@
 							"caption": "100 mH and 20 Ω give τ = 5 ms. Raise L to slow the rise; raise R to speed it up."
 						},
 						{
+							"t": "example",
+							"title": "A 12 V relay coil has 100 mH and 120 Ω. How fast does its current build?",
+							"items": [
+								"Final current: V ÷ R = 12 ÷ 120 = 100 mA.",
+								"τ = L ÷ R = 0.1 ÷ 120 = 0.83 ms.",
+								"Full after about 5 τ ≈ 4.2 ms.",
+								"Switch it off and that 100 mA must keep flowing for a moment: the flyback diode carries it."
+							],
+							"answer": "100 mA, reached in about 4 ms (τ ≈ 0.83 ms)"
+						},
+						{
 							"t": "note",
 							"text": "Cut an inductor's current suddenly and it answers with a large voltage spike that can destroy the transistor driving it. A **flyback diode** across a relay or motor coil gives the current a safe path."
 						},
 						{
 							"t": "p",
 							"text": "Two coils on one core make a **transformer**. With AC, the voltage scales by the turns ratio: V_s ÷ V_p = N_s ÷ N_p."
+						},
+						{
+							"t": "example",
+							"title": "A transformer has 2,000 primary turns on 230 V AC. How many secondary turns give 12 V?",
+							"items": [
+								"Turns ratio = voltage ratio: N_s ÷ N_p = V_s ÷ V_p.",
+								"N_s = 2,000 × 12 ÷ 230.",
+								"N_s = 104.3, so about 104 turns."
+							],
+							"answer": "about 104 turns"
 						}
 					],
 					"quiz": [
@@ -1730,6 +1922,26 @@
 							"note": "meters and mains ratings quote RMS"
 						},
 						{
+							"t": "example",
+							"title": "A transformer gives 12 V RMS at 50 Hz. Find the peak, peak-to-peak and period.",
+							"items": [
+								"Peak: V_p = V_rms × √2 = 12 × 1.414 = 16.97 V.",
+								"Peak-to-peak: 2 × 16.97 = 33.9 V.",
+								"Period: T = 1 ÷ 50 = 0.02 s = 20 ms."
+							],
+							"answer": "17.0 V peak, 33.9 V peak-to-peak, 20 ms per cycle"
+						},
+						{
+							"t": "example",
+							"title": "A 10 V peak sine wave drives a 100 Ω resistor. How much power?",
+							"items": [
+								"Use RMS, not peak: 10 ÷ √2 = 7.07 V RMS.",
+								"P = V_rms² ÷ R = 7.07² ÷ 100 = 50 ÷ 100 = 0.5 W.",
+								"Using the peak would wrongly give 1 W, twice the real heat."
+							],
+							"answer": "0.5 W"
+						},
+						{
 							"t": "note",
 							"text": "The 0.707 ratio holds only for sine waves. Square and triangle waves have different ratios."
 						}
@@ -1840,6 +2052,16 @@
 								]
 							},
 							"caption": "At 1 kHz, 100 nF is about 1.6 kΩ and 10 mH about 63 Ω. Raise f: X_C falls while X_L rises."
+						},
+						{
+							"t": "example",
+							"title": "What is the reactance of a 1 μF capacitor at 50 Hz, and at 5 kHz?",
+							"items": [
+								"X_C = 1 ÷ (2πfC).",
+								"At 50 Hz: 1 ÷ (2π × 50 × 0.000001) = 3,183 Ω.",
+								"At 5 kHz, 100 times the frequency: 1/100 of that, 31.8 Ω."
+							],
+							"answer": "about 3.2 kΩ at 50 Hz and 32 Ω at 5 kHz"
 						},
 						{
 							"t": "p",
@@ -1988,6 +2210,17 @@
 							"caption": "1 kΩ with 100 nF at 1 kHz: |Z| ≈ 1.88 kΩ and the current leads by 58°. Sweep f to see where resistance or reactance takes over."
 						},
 						{
+							"t": "example",
+							"title": "470 Ω in series with 100 mH, driven by 5 V RMS at 1 kHz. Find |Z|, the current and the phase.",
+							"items": [
+								"X_L = 2πfL = 2π × 1,000 × 0.1 = 628 Ω.",
+								"|Z| = √(470² + 628²) = 785 Ω.",
+								"I = V ÷ |Z| = 5 ÷ 785 = 6.4 mA RMS.",
+								"θ = atan(628 ÷ 470) = 53°; in an inductor the current lags."
+							],
+							"answer": "|Z| ≈ 785 Ω, 6.4 mA RMS, current lagging by 53°"
+						},
+						{
 							"t": "p",
 							"text": "Engineers write impedance as a **complex number**, Z = R + jX, where j = √−1. Then series impedances simply add, and V = I × Z works for AC just as Ohm's law does for DC."
 						},
@@ -2111,6 +2344,17 @@
 							"caption": "Find −3 dB: it sits at f_c (1 kΩ, 100 nF: x ≈ 3.2, about 1.6 kHz). Above it the curve falls 20 dB per decade."
 						},
 						{
+							"t": "example",
+							"title": "Design an RC low-pass with R = 10 kΩ to keep voice (up to 3.4 kHz) and cut hiss above.",
+							"items": [
+								"Rearrange f_c = 1 ÷ (2πRC) to C = 1 ÷ (2πR f_c).",
+								"C = 1 ÷ (2π × 10,000 × 3,400) = 4.68 nF.",
+								"Nearest E12: 4.7 nF, giving f_c = 3.39 kHz.",
+								"At 34 kHz, ten times f_c, the output is about a tenth (−20 dB)."
+							],
+							"answer": "C = 4.7 nF (f_c ≈ 3.39 kHz)"
+						},
+						{
 							"t": "note",
 							"text": "One RC stage rolls off at 20 dB per decade, a tenth of the voltage for each tenfold rise in frequency. Steeper cutoffs need more stages or an active filter."
 						}
@@ -2212,6 +2456,16 @@
 						{
 							"t": "p",
 							"text": "High-pass filters block DC. A **coupling capacitor** between amplifier stages passes the audio but stops one stage's DC from upsetting the next."
+						},
+						{
+							"t": "example",
+							"title": "A high-pass of 1 kΩ and 100 nF gets 50 Hz mains hum plus a 10 kHz tone. What comes out?",
+							"items": [
+								"Cutoff: f_c = 1 ÷ (2π × 1,000 × 0.0000001) = 1.59 kHz.",
+								"Far below f_c the output is about f ÷ f_c: 50 ÷ 1,592 = 0.031, about −30 dB.",
+								"10 kHz is over six times f_c, so it passes almost whole: 98.8%, −0.1 dB."
+							],
+							"answer": "the hum drops to about 3% (−30 dB); the tone keeps about 99%"
 						},
 						{
 							"t": "note",
@@ -2424,6 +2678,17 @@
 							"caption": "Keep L = 240 μH and sweep C from about 37 to 365 pF: that tunes the whole AM broadcast band, about 530 to 1700 kHz."
 						},
 						{
+							"t": "example",
+							"title": "Tune a 0.1 μH coil to an FM station at 100.1 MHz. What capacitor?",
+							"items": [
+								"Rearrange f₀ = 1 ÷ (2π√(LC)) to C = 1 ÷ ((2πf₀)² × L).",
+								"2πf₀ = 2π × 100.1 × 10⁶ = 6.29 × 10⁸ per second.",
+								"Square it and times L: (6.29 × 10⁸)² × 0.1 × 10⁻⁶ = 3.96 × 10¹⁰.",
+								"C = 1 ÷ 3.96 × 10¹⁰ = 25 pF."
+							],
+							"answer": "about 25 pF, a small trimmer capacitor"
+						},
+						{
 							"t": "p",
 							"text": "**Q** (quality factor) is the sharpness: Q = f₀ ÷ bandwidth. Resistance lowers Q and widens the peak. At resonance a series LC has its lowest impedance; a parallel tank has its highest."
 						},
@@ -2459,6 +2724,16 @@
 								]
 							},
 							"caption": "Raise Q and the peak narrows: at Q = 50 the band is only 2% of f₀ wide."
+						},
+						{
+							"t": "example",
+							"title": "A 1 MHz tank should pass one 10 kHz wide AM channel. What Q does it need?",
+							"items": [
+								"Q = f₀ ÷ bandwidth.",
+								"Q = 1,000 kHz ÷ 10 kHz = 100.",
+								"Lower Q, say 50, gives a 20 kHz band, wide enough to let a neighbour in."
+							],
+							"answer": "Q ≈ 100"
 						}
 					],
 					"quiz": [
@@ -2569,6 +2844,17 @@
 						{
 							"t": "note",
 							"text": "Current rises exponentially with voltage, so never connect a diode or LED straight across a supply. Always limit the current, usually with a resistor."
+						},
+						{
+							"t": "example",
+							"title": "Three red LEDs (2 V each) in series on 9 V at 15 mA. Which resistor?",
+							"items": [
+								"In series their drops add: 3 × 2 = 6 V.",
+								"The resistor gets the rest: 9 − 6 = 3 V.",
+								"R = 3 ÷ 0.015 = 200 Ω; the next E12 value up is 220 Ω.",
+								"Check: 3 ÷ 220 = 13.6 mA through all three."
+							],
+							"answer": "220 Ω (about 13.6 mA)"
 						}
 					],
 					"quiz": [
@@ -2679,6 +2965,17 @@
 								"load": 1000
 							},
 							"caption": "Watch the capacitor fill the gaps between pulses. Shrink C or the load resistance (more current) and the ripple grows, as ripple ≈ I ÷ (f_r × C). Switch to half-wave: half as many pulses, about twice the ripple."
+						},
+						{
+							"t": "example",
+							"title": "Smooth a 12 V peak, full-wave 60 Hz supply feeding 0.5 A to a 7805. Which capacitor for 1 V ripple?",
+							"items": [
+								"Full-wave ripple frequency: 2 × 60 = 120 Hz.",
+								"C = I ÷ (f_r × ripple) = 0.5 ÷ (120 × 1) = 4,170 μF; round up to 4,700 μF.",
+								"Ripple with 4,700 μF: 0.5 ÷ (120 × 0.0047) = 0.89 V.",
+								"The peak after the bridge is 12 − 1.4 = 10.6 V, so the dips stay near 9.7 V, above the 7 V a 7805 needs."
+							],
+							"answer": "4,700 μF (about 0.89 V of ripple)"
 						},
 						{
 							"t": "note",
@@ -2828,6 +3125,17 @@
 							"caption": "3.3 V through 1 kΩ gives 2.6 mA of base current, enough for 260 mA, but the 100 Ω load allows only 118 mA, so the transistor is fully on (**saturated**). Raise the base resistor until it no longer is."
 						},
 						{
+							"t": "example",
+							"title": "A 3.3 V pin switches a 200 mA load through a BJT with β = 100. Which base resistor?",
+							"items": [
+								"Minimum base current: 200 mA ÷ 100 = 2 mA.",
+								"Aim for about 5 mA (2.5 times that) so it saturates even if β is low.",
+								"R_b = (3.3 − 0.7) ÷ 0.005 = 520 Ω; take the E12 value 470 Ω.",
+								"Check: 2.6 ÷ 470 = 5.5 mA, inside the pin's limit."
+							],
+							"answer": "470 Ω (about 5.5 mA of base current)"
+						},
+						{
 							"t": "p",
 							"text": "For bigger loads, a MOSFET is the usual choice. Pick a **logic-level** type that turns fully on at your controller's 3.3 V or 5 V. Fully on, it acts like a tiny resistor, often milliohms, so it stays cool."
 						},
@@ -2934,6 +3242,17 @@
 							"caption": "Gain 10 turns 0.3 V into 3 V, upside down. Raise the gain or input until the peaks flatten against the supply: that is **clipping**."
 						},
 						{
+							"t": "example",
+							"title": "A common-emitter stage has R_C = 10 kΩ and R_E = 1 kΩ. What does a 50 mV peak input give?",
+							"items": [
+								"Gain ≈ −R_C ÷ R_E = −10 ÷ 1 = −10.",
+								"Output: 10 × 50 mV = 0.5 V peak.",
+								"The minus sign means it is upside down: input up, output down.",
+								"In decibels, a gain of 10 is 20 log₁₀(10) = 20 dB."
+							],
+							"answer": "0.5 V peak, inverted (20 dB of gain)"
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -3036,6 +3355,17 @@
 							"caption": "10 kΩ in and 100 kΩ feedback give a gain of −10. Change the resistors and the output follows their ratio, flipped in sign."
 						},
 						{
+							"t": "example",
+							"title": "Raise a microphone's 20 mV peak to about 1 V peak with an inverting amp and R_in = 10 kΩ.",
+							"items": [
+								"Gain needed: 1 V ÷ 0.02 V = 50.",
+								"R_f = 50 × R_in = 50 × 10 kΩ = 500 kΩ.",
+								"Nearest E12 below: 470 kΩ, a gain of −47.",
+								"Output: 47 × 20 mV = 0.94 V peak, inverted."
+							],
+							"answer": "R_f = 470 kΩ (0.94 V peak out)"
+						},
+						{
 							"t": "note",
 							"text": "With no feedback, an op amp is a **comparator**: its output slams to one supply rail or the other, depending on which input is higher. The output can never go beyond its supply rails."
 						}
@@ -3101,6 +3431,17 @@
 						{
 							"t": "p",
 							"text": "Connect the output straight to − and the gain is exactly 1: a **voltage follower**, or **buffer**. It copies the voltage while supplying the current itself, so it can hold up a divider's output under load."
+						},
+						{
+							"t": "example",
+							"title": "The 10 kΩ / 5 kΩ divider (3 V from 9 V) must drive a 1 kΩ load. Why buffer it?",
+							"items": [
+								"Without a buffer: 5 kΩ ∥ 1 kΩ = 833 Ω.",
+								"Vout = 9 × 833 ÷ (10,000 + 833) = 0.69 V, far below 3 V.",
+								"With a follower: its + input draws no current, so the divider stays at 3 V.",
+								"The op amp supplies the load's 3 mA (3 V ÷ 1 kΩ) from its own supply."
+							],
+							"answer": "unbuffered 0.69 V; buffered 3 V"
 						},
 						{
 							"t": "note",
@@ -3214,8 +3555,28 @@
 							"caption": "At gain 10 the passband sits at +20 dB, above the passive filter, with the same cutoff and slope. Set the gain to 1 and the curves meet."
 						},
 						{
+							"t": "example",
+							"title": "Make an audio low-pass with gain −10 and a 20 kHz cutoff, using R_in = 10 kΩ.",
+							"items": [
+								"Gain sets R_f: 10 × 10 kΩ = 100 kΩ.",
+								"C = 1 ÷ (2π × R_f × f_c) = 1 ÷ (2π × 100,000 × 20,000) = 79.6 pF.",
+								"Nearest E12: 82 pF, giving f_c = 19.4 kHz."
+							],
+							"answer": "R_f = 100 kΩ, C = 82 pF (f_c ≈ 19.4 kHz)"
+						},
+						{
 							"t": "p",
 							"text": "Each extra pole adds 20 dB per decade, so two stages give 40. The popular **Sallen–Key** circuit makes a two-pole filter around a single op amp."
+						},
+						{
+							"t": "example",
+							"title": "Two identical single-pole 1 kHz low-pass stages are cascaded. What is the gain at 1 kHz and 10 kHz?",
+							"items": [
+								"Each stage is −3 dB at 1 kHz, and the dB of cascaded stages add.",
+								"At 1 kHz: −3 + −3 = −6 dB, so the cutoff of the pair is now lower.",
+								"At 10 kHz each stage is about −20 dB: together about −40 dB."
+							],
+							"answer": "−6 dB at 1 kHz and about −40 dB at 10 kHz"
 						}
 					],
 					"quiz": [
@@ -3337,6 +3698,17 @@
 							"caption": "10 kΩ and 10 nF give about 1.6 kHz, an audio tone. Ten times the capacitance gives a tenth the frequency."
 						},
 						{
+							"t": "example",
+							"title": "Build a 1 kHz Wien bridge oscillator with C = 10 nF. Which R?",
+							"items": [
+								"Rearrange f = 1 ÷ (2πRC) to R = 1 ÷ (2πfC).",
+								"R = 1 ÷ (2π × 1,000 × 0.00000001) = 15.9 kΩ.",
+								"Nearest E12: 15 kΩ, giving 1.06 kHz.",
+								"Set the amplifier gain to just over 3 so it starts."
+							],
+							"answer": "15.9 kΩ; 15 kΩ gives about 1.06 kHz"
+						},
+						{
 							"t": "note",
 							"text": "Too much loop gain and the wave clips into a squarish shape; too little and it dies away. Good oscillators gently regulate their own gain."
 						}
@@ -3440,6 +3812,17 @@
 								]
 							},
 							"caption": "1 kΩ, 10 kΩ and 10 μF blink about 7 times a second. Drop C to 0.01 μF for a tone near 7 kHz."
+						},
+						{
+							"t": "example",
+							"title": "Blink an LED at about 1 Hz with a 555, C = 10 μF and R₁ = 10 kΩ. Find R₂.",
+							"items": [
+								"Rearrange: R₁ + 2R₂ = 1.44 ÷ (f × C) = 1.44 ÷ (1 × 0.00001) = 144 kΩ.",
+								"2R₂ = 144 − 10 = 134 kΩ, so R₂ = 67 kΩ; take 68 kΩ.",
+								"Check: 1.44 ÷ (146 kΩ × 10 μF) = 0.99 Hz.",
+								"Duty: (10 + 68) ÷ (10 + 136) = 53%."
+							],
+							"answer": "R₂ = 68 kΩ: about 0.99 Hz, 53% duty"
 						},
 						{
 							"t": "note",
@@ -3546,6 +3929,16 @@
 							"text": "An AM signal fills a band twice the highest audio frequency, with sidebands at f_c ± f_m. Broadcast AM sits around 530–1700 kHz, with 10 kHz channels in the Americas and 9 kHz in most other regions."
 						},
 						{
+							"t": "example",
+							"title": "A 1000 kHz AM station sends audio up to 5 kHz. Where does its signal sit?",
+							"items": [
+								"Sidebands at f_c ± f_m: 1000 − 5 = 995 kHz and 1000 + 5 = 1005 kHz.",
+								"So the signal spans 995 to 1005 kHz.",
+								"Bandwidth: 2 × 5 kHz = 10 kHz, one Americas channel."
+							],
+							"answer": "995 to 1005 kHz (10 kHz wide)"
+						},
+						{
 							"t": "note",
 							"text": "AM is easy to receive, but noise such as lightning also changes amplitude, so it comes through as static."
 						}
@@ -3635,6 +4028,16 @@
 							"t": "math",
 							"text": "bandwidth ≈ 2 × (Δf + f_m)",
 							"note": "Carson's rule. Broadcast FM: Δf = 75 kHz and f_m = 15 kHz give about 180 kHz, inside its 200 kHz channels"
+						},
+						{
+							"t": "example",
+							"title": "Broadcast FM: 75 kHz deviation, audio up to 15 kHz. How wide is the signal?",
+							"items": [
+								"Carson's rule: bandwidth ≈ 2 × (Δf + f_m).",
+								"2 × (75 + 15) = 180 kHz.",
+								"In the Americas FM channels are 200 kHz apart, so it fits with a little room."
+							],
+							"answer": "about 180 kHz"
 						},
 						{
 							"t": "p",
@@ -3747,6 +4150,17 @@
 						{
 							"t": "p",
 							"text": "A classic set tunes a 240 μH coil with a variable capacitor of up to 365 pF, which covers the AM broadcast band."
+						},
+						{
+							"t": "example",
+							"title": "With the 240 μH coil, what capacitance tunes a station at 1000 kHz?",
+							"items": [
+								"C = 1 ÷ ((2πf₀)² × L).",
+								"(2π × 1,000,000)² × 0.00024 = 9.47 × 10⁹.",
+								"C = 1 ÷ 9.47 × 10⁹ = 106 pF.",
+								"That is well inside the 365 pF capacitor's range."
+							],
+							"answer": "about 106 pF"
 						},
 						{
 							"t": "note",
@@ -3898,6 +4312,16 @@
 								"note": "Standard IFs: 455 kHz for AM broadcast, 10.7 MHz for FM broadcast."
 							},
 							"caption": "Tune to 1000 kHz: the LO runs at 1455 kHz. A station at 1910 kHz would also mix down to 455 kHz. That **image** must be rejected by the front-end tuning."
+						},
+						{
+							"t": "example",
+							"title": "An FM receiver with a 10.7 MHz IF tunes 98.1 MHz, LO above. Find the LO and the image.",
+							"items": [
+								"LO = station + IF = 98.1 + 10.7 = 108.8 MHz.",
+								"Image = station + 2 × IF = 98.1 + 21.4 = 119.5 MHz.",
+								"119.5 MHz is outside the 88–108 MHz band, so the front end rejects it easily."
+							],
+							"answer": "LO 108.8 MHz; image 119.5 MHz"
 						}
 					],
 					"quiz": [
@@ -3976,6 +4400,26 @@
 								"showField": true
 							},
 							"caption": "At 146 MHz λ ≈ 2.05 m: a half-wave dipole is about 1.03 m, and a quarter-wave whip half that, about 51 cm. Real antennas are cut a few percent shorter."
+						},
+						{
+							"t": "example",
+							"title": "How long is a half-wave dipole for 7.1 MHz?",
+							"items": [
+								"λ ≈ 300 ÷ 7.1 = 42.3 m.",
+								"Half-wave: 42.3 ÷ 2 = 21.1 m.",
+								"Cut a few percent shorter, about 5%: roughly 20 m end to end, then trim."
+							],
+							"answer": "about 21 m in theory, cut to about 20 m"
+						},
+						{
+							"t": "example",
+							"title": "How long is a quarter-wave whip for a 462 MHz handheld radio?",
+							"items": [
+								"λ ≈ 300 ÷ 462 = 0.649 m.",
+								"Quarter-wave: 0.649 ÷ 4 = 0.162 m.",
+								"Higher frequency, shorter antenna: UHF whips are tiny."
+							],
+							"answer": "about 16 cm"
 						},
 						{
 							"t": "note",
@@ -4058,6 +4502,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "A button pulls an input to ground, with a 10 kΩ pull-up to 3.3 V. What does the pin read?",
+							"items": [
+								"Button open: no current flows, so no drop across the pull-up; the pin sits at 3.3 V and reads 1.",
+								"Button pressed: the pin is tied to 0 V and reads 0.",
+								"Current while pressed: 3.3 ÷ 10,000 = 0.33 mA, small enough to ignore."
+							],
+							"answer": "open reads 1, pressed reads 0; 0.33 mA while pressed"
+						},
+						{
 							"t": "p",
 							"text": "Transistors used as switches make **logic gates**. A CMOS NAND gate is two MOSFETs in series pulling the output low and two in parallel pulling it high. Every other gate can be built from NANDs."
 						},
@@ -4072,6 +4526,16 @@
 						{
 							"t": "note",
 							"text": "When a 5 V part drives a 3.3 V part, use a level shifter or a resistor divider on the 5 V signal."
+						},
+						{
+							"t": "example",
+							"title": "Drop a 5 V signal for a 3.3 V input with a divider of E12 values.",
+							"items": [
+								"Needed ratio: 3.3 ÷ 5 = 0.66, so R₂ should be about twice R₁.",
+								"Try R₁ = 1.8 kΩ on top and R₂ = 3.3 kΩ to ground.",
+								"Vout = 5 × 3.3 ÷ (1.8 + 3.3) = 3.24 V, a safe high for the 3.3 V input."
+							],
+							"answer": "1.8 kΩ over 3.3 kΩ gives 3.24 V"
 						},
 						{
 							"t": "see",
@@ -4180,6 +4644,16 @@
 								]
 							},
 							"caption": "At 25% duty a 5 V pin averages 1.25 V. Slide the duty cycle and watch the pulses widen and the average rise."
+						},
+						{
+							"t": "example",
+							"title": "A 12 V fan runs through a MOSFET from a 25 kHz PWM pin at 60% duty. What does it see?",
+							"items": [
+								"Period: 1 ÷ 25,000 = 40 μs.",
+								"On time: 60% × 40 μs = 24 μs each period.",
+								"Average voltage: 0.6 × 12 V = 7.2 V, so the fan runs slower."
+							],
+							"answer": "7.2 V average (24 μs on in every 40 μs)"
 						}
 					],
 					"quiz": [
@@ -4280,6 +4754,17 @@
 							"text": "Pair the ADC with a voltage divider to read a pot, a light sensor or a thermistor. Keep the input between 0 V and the reference."
 						},
 						{
+							"t": "example",
+							"title": "The thermistor divider gives 1.10 V into a 10-bit ADC with a 3.3 V reference. What is the reading?",
+							"items": [
+								"Fraction of the reference: 1.10 ÷ 3.3 = 0.333.",
+								"Times 1024 steps: 0.333 × 1024 = 341.3.",
+								"The ADC counts whole steps, dropping the fraction: 341.",
+								"Going back: 341 × 3.3 ÷ 1024 = 1.099 V."
+							],
+							"answer": "341"
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -4338,6 +4823,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "A 3.3 V chip's high output (3.3 V) drives a 5 V TTL input. The input reads…",
+			"choices": [
+				"0, since 3.3 V is below 5 V",
+				"undefined, between the thresholds",
+				"1, since 3.3 V is above the 2.0 V threshold",
+				"1, but the 3.3 V output is damaged"
+			],
+			"answer": 2,
+			"why": "TTL inputs read anything above 2.0 V as 1; the danger is the other way round, 5 V into a 3.3 V input.",
+			"unit": "digital"
+		},
+		{
+			"q": "A 47 Ω resistor carries 100 mA. What is the smallest sensible power rating?",
+			"choices": [
+				"0.125 W",
+				"0.25 W",
+				"0.5 W",
+				"1 W"
+			],
+			"answer": 3,
+			"why": "P = I² × R = 0.01 × 47 = 0.47 W, and with the twice-the-power margin you need about 1 W.",
+			"unit": "ohms-law"
+		},
+		{
+			"q": "Two 1 kΩ resistors in parallel, in series with 500 Ω, across 10 V. The battery current is…",
+			"choices": [
+				"4 mA",
+				"10 mA",
+				"5 mA",
+				"20 mA"
+			],
+			"answer": 1,
+			"why": "The pair is 500 Ω, plus 500 Ω makes 1 kΩ, and 10 V ÷ 1 kΩ = 10 mA.",
+			"unit": "series-parallel"
+		},
+		{
+			"q": "Three wires meet. 12 mA flows in on one and 5 mA flows out on another. The third carries…",
+			"choices": [
+				"7 mA out",
+				"17 mA out",
+				"7 mA in",
+				"17 mA in"
+			],
+			"answer": 0,
+			"why": "KCL: 12 in must equal 5 + x out, so x = 7 mA out.",
+			"unit": "kirchhoff"
+		},
+		{
+			"q": "R₁ = 20 kΩ over R₂ = 10 kΩ on 6 V. Seen from its output, the divider acts like…",
+			"choices": [
+				"2 V behind 30 kΩ",
+				"2 V behind 6.67 kΩ",
+				"4 V behind 6.67 kΩ",
+				"3 V behind 15 kΩ"
+			],
+			"answer": 1,
+			"why": "V_th = 6 × 10 ÷ 30 = 2 V and R_th = 20 k ∥ 10 k = 6.67 kΩ.",
+			"unit": "dividers"
+		},
+		{
+			"q": "A resistor is banded brown, black, orange. Its value is…",
+			"choices": [
+				"1 kΩ",
+				"103 Ω",
+				"100 kΩ",
+				"10 kΩ"
+			],
+			"answer": 3,
+			"why": "1 and 0, then orange for three zeros: 10,000 Ω.",
+			"unit": "schematics"
+		},
+		{
+			"q": "For your first circuits, the safest power source is…",
+			"choices": [
+				"a battery pack or a low-voltage plug-in adapter",
+				"a wall socket protected by a fuse",
+				"a mains transformer you wire up yourself",
+				"a large charged capacitor"
+			],
+			"answer": 0,
+			"why": "Mains can kill, and a fuse protects wiring, not people, so stay at low voltage.",
+			"unit": "bench"
+		},
+		{
+			"q": "A 47 kΩ resistor charges a 100 μF capacitor. About how long until it counts as full?",
+			"choices": [
+				"about 4.7 s",
+				"about 0.47 s",
+				"about 24 s",
+				"about 2.4 s"
+			],
+			"answer": 2,
+			"why": "τ = 47,000 × 0.0001 = 4.7 s, and full takes about 5 τ ≈ 23.5 s.",
+			"unit": "capacitors"
+		},
+		{
+			"q": "A transformer with a 20 : 1 turns ratio (primary : secondary) runs on 240 V AC. The secondary gives…",
+			"choices": [
+				"4,800 V",
+				"12 V",
+				"24 V",
+				"0.6 V"
+			],
+			"answer": 1,
+			"why": "Voltage scales with turns: 240 × 1 ÷ 20 = 12 V.",
+			"unit": "inductors"
+		},
+		{
+			"q": "At what frequency does a 1 μF capacitor have 1 kΩ of reactance?",
+			"choices": [
+				"about 159 Hz",
+				"about 1 kHz",
+				"about 1.59 kHz",
+				"about 6.28 kHz"
+			],
+			"answer": 0,
+			"why": "f = 1 ÷ (2π × X_C × C) = 1 ÷ (2π × 1,000 × 0.000001) ≈ 159 Hz.",
+			"unit": "reactance"
+		},
+		{
+			"q": "An RC low-pass has a 1.6 kHz cutoff. A 160 kHz signal comes out reduced by about…",
+			"choices": [
+				"−40 dB, a hundredth",
+				"−3 dB",
+				"−20 dB, a tenth",
+				"−6 dB, a half"
+			],
+			"answer": 0,
+			"why": "160 kHz is two decades above f_c, and one RC stage falls 20 dB per decade.",
+			"unit": "filters"
+		},
+		{
+			"q": "An LC tank resonates at 2 MHz. You double L. The new f₀ is about…",
+			"choices": [
+				"1 MHz",
+				"2.83 MHz",
+				"1.41 MHz",
+				"4 MHz"
+			],
+			"answer": 2,
+			"why": "f₀ ∝ 1 ÷ √L, so doubling L divides f₀ by √2: 2 ÷ 1.414 ≈ 1.41 MHz.",
+			"unit": "resonance"
+		},
+		{
+			"q": "A 9 V RMS transformer feeds a bridge rectifier and a large smoothing capacitor. The DC is about…",
+			"choices": [
+				"9 V",
+				"7.6 V",
+				"12.7 V",
+				"11.3 V"
+			],
+			"answer": 3,
+			"why": "The capacitor charges to the peak, 9 × √2 = 12.7 V, minus two diode drops of 0.7 V.",
+			"unit": "diodes"
+		},
+		{
+			"q": "A BJT switch gets too little base current for its load. What happens?",
+			"choices": [
+				"it turns fully on anyway",
+				"the load gets more current than intended",
+				"it is not fully on, so it drops several volts and heats up",
+				"its base–emitter drop rises to several volts"
+			],
+			"answer": 2,
+			"why": "Collector current is capped near β × I_b, so the transistor is not saturated and the extra voltage across it becomes heat.",
+			"unit": "transistors"
+		},
+		{
+			"q": "A non-inverting amp has R_f = 33 kΩ and R_g = 3.3 kΩ. A 0.1 V input gives…",
+			"choices": [
+				"1.0 V",
+				"−1.0 V",
+				"3.3 V",
+				"1.1 V"
+			],
+			"answer": 3,
+			"why": "Gain = 1 + 33 ÷ 3.3 = 11, and 11 × 0.1 V = 1.1 V, not inverted.",
+			"unit": "opamps"
+		},
+		{
+			"q": "Why are op-amp filter stages easy to stack?",
+			"choices": [
+				"op amps remove the need for capacitors",
+				"each stage's output can drive the next without being loaded down",
+				"each stage adds 20 dB of gain",
+				"op amps make the cutoff independent of R and C"
+			],
+			"answer": 1,
+			"why": "The op amp supplies the current itself, so one stage barely affects the one feeding it.",
+			"unit": "active-filters"
+		},
+		{
+			"q": "A 555 astable runs at 1 kHz. You double both resistors and keep C. The new frequency is…",
+			"choices": [
+				"2 kHz",
+				"500 Hz",
+				"707 Hz",
+				"250 Hz"
+			],
+			"answer": 1,
+			"why": "f ≈ 1.44 ÷ ((R₁ + 2R₂) × C), so doubling both resistors halves f.",
+			"unit": "oscillators"
+		},
+		{
+			"q": "A superhet with a 455 kHz IF tunes 1200 kHz, LO above. Which frequency is its image?",
+			"choices": [
+				"745 kHz",
+				"1655 kHz",
+				"910 kHz",
+				"2110 kHz"
+			],
+			"answer": 3,
+			"why": "The LO is 1655 kHz, and 1655 + 455 = 2110 kHz also mixes down to the IF.",
+			"unit": "receivers"
+		},
+		{
+			"q": "A half-wave dipole for 28 MHz is about how long, before trimming?",
+			"choices": [
+				"5.4 m",
+				"10.7 m",
+				"2.7 m",
+				"8.0 m"
+			],
+			"answer": 0,
+			"why": "λ ≈ 300 ÷ 28 = 10.7 m, and half of that is about 5.4 m.",
+			"unit": "transmitters"
+		},
+		{
+			"q": "A 12-bit ADC (readings 0 to 4095) with a 3.3 V reference reads 2048. The input is about…",
+			"choices": [
+				"2.05 V",
+				"0.82 V",
+				"1.65 V",
+				"3.30 V"
+			],
+			"answer": 2,
+			"why": "2048 is half of 4096 steps, so the input is half of 3.3 V.",
+			"unit": "microcontrollers"
 		}
 	]
 }

@@ -77,6 +77,16 @@
 							"text": "**Dimensional analysis**: both sides of an equation must have the same units. For distance = speed × time, the units are m = (m/s)·s. A mismatch means the equation is wrong."
 						},
 						{
+							"t": "example",
+							"title": "Check that t = √(2h/g) gives a time",
+							"items": [
+								"h is a height, in m; g is an acceleration, in m/s².",
+								"2h/g has units m ÷ (m/s²) = s².",
+								"√(s²) = s."
+							],
+							"answer": "The units come out in seconds, so the formula can be right (units can’t check the pure number 2)."
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -114,6 +124,16 @@
 						{
 							"t": "note",
 							"text": "Convert everything to SI units (m, kg, s) before you plug numbers into a formula. Most mistakes in physics problems are unit mistakes."
+						},
+						{
+							"t": "example",
+							"title": "Convert a highway speed of 108 km/h to m/s",
+							"items": [
+								"108 km = 108,000 m.",
+								"1 h = 3,600 s.",
+								"108,000 m ÷ 3,600 s = 30 m/s."
+							],
+							"answer": "30 m/s (shortcut: divide km/h by 3.6)"
 						}
 					],
 					"quiz": [
@@ -175,8 +195,28 @@
 							"note": "θ is measured from the +x axis"
 						},
 						{
+							"t": "example",
+							"title": "Split a 10 N pull at 30° above the horizontal into components",
+							"items": [
+								"Fx = 10 cos 30° = 10 × 0.866 = 8.66 N.",
+								"Fy = 10 sin 30° = 10 × 0.5 = 5.00 N.",
+								"Check: √(8.66² + 5.00²) = 10.0 N."
+							],
+							"answer": "8.66 N along the ground, 5.00 N upward"
+						},
+						{
 							"t": "p",
 							"text": "To add vectors, add their components, or draw them tip to tail: the sum (the **resultant**) runs from the first tail to the last tip."
+						},
+						{
+							"t": "example",
+							"title": "Walk 3 km east, then 4 km north: where are you?",
+							"items": [
+								"Components: x = 3 km, y = 4 km.",
+								"Size: √(3² + 4²) = √25 = 5 km.",
+								"Direction: tan θ = 4/3, so θ = 53.1° north of east."
+							],
+							"answer": "5 km from the start, 53.1° north of east (you walked 7 km)"
 						},
 						{
 							"t": "visual",
@@ -272,6 +312,16 @@
 							"t": "math",
 							"text": "v = dx/dt,   a = dv/dt = d²x/dt²",
 							"note": "Average velocity is Δx/Δt; the derivative is its limit as Δt → 0."
+						},
+						{
+							"t": "example",
+							"title": "x(t) = 2t² + 3t (metres). Find v and a at t = 2 s",
+							"items": [
+								"v = dx/dt = 4t + 3.",
+								"At t = 2 s: v = 4 × 2 + 3 = 11 m/s.",
+								"a = dv/dt = 4 m/s², the same at every time."
+							],
+							"answer": "v = 11 m/s, a = 4 m/s²"
 						},
 						{
 							"t": "see",
@@ -375,6 +425,16 @@
 						{
 							"t": "math",
 							"text": "v = v₀ + at,   x = x₀ + v₀t + ½at²,   v² = v₀² + 2aΔx"
+						},
+						{
+							"t": "example",
+							"title": "A car at 25 m/s brakes at a steady 5 m/s². How far until it stops?",
+							"items": [
+								"Known: v₀ = 25 m/s, v = 0, a = −5 m/s².",
+								"Use v² = v₀² + 2aΔx: 0 = 625 − 10Δx.",
+								"Δx = 625 ÷ 10 = 62.5 m; time = 25 ÷ 5 = 5 s."
+							],
+							"answer": "62.5 m, taking 5 s"
 						},
 						{
 							"t": "visual",
@@ -520,6 +580,17 @@
 							"note": "Range on level ground; largest at θ = 45°"
 						},
 						{
+							"t": "example",
+							"title": "A ball is kicked at 20 m/s, 30° above level ground",
+							"items": [
+								"vx = 20 cos 30° = 17.3 m/s; vy = 20 sin 30° = 10 m/s.",
+								"Time in the air: 2vy/g = 20 ÷ 9.81 = 2.04 s.",
+								"Range: 17.3 × 2.04 = 35.3 m (same as v₀² sin 60° / g).",
+								"Highest point: vy²/(2g) = 100 ÷ 19.62 = 5.1 m."
+							],
+							"answer": "Lands 35.3 m away after 2.04 s, peaking at 5.1 m"
+						},
+						{
 							"t": "visual",
 							"v": "Projectile",
 							"props": {
@@ -647,6 +718,16 @@
 							"text": "Something real must supply that inward force: string tension, friction on a car's tyres, or gravity for a satellite. If it vanishes, the object flies off in a straight line along the tangent."
 						},
 						{
+							"t": "example",
+							"title": "A 1,200 kg car takes a 50 m radius bend at 20 m/s",
+							"items": [
+								"Centripetal acceleration: a = v²/r = 400 ÷ 50 = 8.0 m/s².",
+								"Inward force needed: F = m·a = 1,200 × 8.0 = 9,600 N.",
+								"On a flat road only friction from the tyres can supply it."
+							],
+							"answer": "9,600 N toward the centre of the bend"
+						},
+						{
 							"t": "note",
 							"text": "In an inertial frame there is no outward “centrifugal force”. The outward push you feel in a turning car is your body trying to keep going straight."
 						}
@@ -716,6 +797,15 @@
 							"t": "math",
 							"text": "F_net = m·a",
 							"note": "Unit: newton, 1 N = 1 kg·m/s²"
+						},
+						{
+							"t": "example",
+							"title": "A 1,500 kg car brakes from 20 m/s to rest in 4.0 s",
+							"items": [
+								"a = Δv/Δt = (0 − 20) ÷ 4.0 = −5.0 m/s².",
+								"F = m·a = 1,500 × (−5.0) = −7,500 N."
+							],
+							"answer": "A braking force of 7,500 N, pointing backward"
 						},
 						{
 							"t": "visual",
@@ -831,6 +921,16 @@
 								"Add the force components on each axis.",
 								"Set the sum equal to m·a on each axis and solve."
 							]
+						},
+						{
+							"t": "example",
+							"title": "You push a 20 kg box with 100 N; friction pushes back with 40 N",
+							"items": [
+								"Vertical: weight and normal force cancel (no up–down motion).",
+								"Horizontal: net force = 100 − 40 = 60 N forward.",
+								"a = F_net / m = 60 ÷ 20."
+							],
+							"answer": "a = 3.0 m/s² forward"
 						},
 						{
 							"t": "visual",
@@ -959,9 +1059,29 @@
 							"text": "On a slope at angle θ, split the weight along and across the slope: mg sin θ pulls it down the slope, mg cos θ presses it into the surface, so N = mg cos θ."
 						},
 						{
+							"t": "example",
+							"title": "Will a box with μ_s = 0.5 stay put on a 20° ramp?",
+							"items": [
+								"Pull down the slope: mg sin θ. Most friction can give: μ_s·mg cos θ.",
+								"It stays if mg sin θ ≤ μ_s·mg cos θ, that is tan θ ≤ μ_s.",
+								"tan 20° = 0.36, which is less than 0.5."
+							],
+							"answer": "It stays put; it would start to slide above about 27°"
+						},
+						{
 							"t": "math",
 							"text": "a = g(sin θ − μ_k cos θ)",
 							"note": "Sliding down; it starts to slide once tan θ > μ_s"
+						},
+						{
+							"t": "example",
+							"title": "A 2 kg block slides down a 30° slope with μ_k = 0.3",
+							"items": [
+								"sin 30° = 0.500; cos 30° = 0.866.",
+								"a = 9.81 × (0.500 − 0.3 × 0.866) = 9.81 × 0.240.",
+								"The 2 kg never enters: mass cancels."
+							],
+							"answer": "a ≈ 2.36 m/s² down the slope"
 						},
 						{
 							"t": "visual",
@@ -1091,6 +1211,16 @@
 							"text": "W_net = ΔKE,   KE = ½·m·v²"
 						},
 						{
+							"t": "example",
+							"title": "How much work speeds a 1,000 kg car from 10 to 20 m/s?",
+							"items": [
+								"KE before: ½ × 1,000 × 10² = 50,000 J.",
+								"KE after: ½ × 1,000 × 20² = 200,000 J.",
+								"W_net = ΔKE = 200,000 − 50,000."
+							],
+							"answer": "150 kJ: doubling the speed takes three times the starting energy"
+						},
+						{
 							"t": "see",
 							"subject": "math",
 							"text": "Integrals as areas are taught in the mathematics subject."
@@ -1143,6 +1273,15 @@
 						{
 							"t": "math",
 							"text": "KE + PE = constant,   so falling from height h:  v = √(2gh)"
+						},
+						{
+							"t": "example",
+							"title": "A roller coaster rolls from rest down a 20 m drop (no friction)",
+							"items": [
+								"PE lost = KE gained: mgh = ½mv², so the mass cancels.",
+								"v = √(2gh) = √(2 × 9.81 × 20) = √392.4."
+							],
+							"answer": "v ≈ 19.8 m/s (about 71 km/h)"
 						},
 						{
 							"t": "visual",
@@ -1304,6 +1443,16 @@
 						{
 							"t": "p",
 							"text": "So the same change in momentum can come from a big force for a short time or a small force for a long time. Airbags, crumple zones and bending your knees on landing all stretch out the time to cut the force."
+						},
+						{
+							"t": "example",
+							"title": "Catching a 0.145 kg baseball moving at 40 m/s",
+							"items": [
+								"Momentum to remove: Δp = 0.145 × 40 = 5.8 kg·m/s.",
+								"Stiff hand, stopped in 0.010 s: F = Δp/Δt = 580 N.",
+								"Hand moving back, stopped in 0.10 s: F = 58 N."
+							],
+							"answer": "Same impulse, but giving with the catch cuts the force tenfold"
 						}
 					],
 					"quiz": [
@@ -1370,6 +1519,16 @@
 									"the objects stick together; the most kinetic energy is lost"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "A 1,000 kg car at 20 m/s hits a stopped 1,500 kg car and they lock together",
+							"items": [
+								"Momentum before: 1,000 × 20 = 20,000 kg·m/s.",
+								"After: 2,500 kg × v′ = 20,000, so v′ = 8.0 m/s.",
+								"KE before: ½ × 1,000 × 20² = 200 kJ; after: ½ × 2,500 × 8² = 80 kJ."
+							],
+							"answer": "They move at 8.0 m/s; 120 kJ (60 %) of the KE goes into crumpling metal, heat and sound"
 						},
 						{
 							"t": "visual",
@@ -1497,6 +1656,15 @@
 							"note": "Points farther from the axis move faster"
 						},
 						{
+							"t": "example",
+							"title": "A bike wheel of radius 0.35 m turns 4 times per second",
+							"items": [
+								"ω = 4 rev/s × 2π rad/rev = 25.1 rad/s.",
+								"Rim speed: v = ωr = 25.1 × 0.35."
+							],
+							"answer": "v ≈ 8.8 m/s, which is also the bike’s speed if the tyre doesn’t slip"
+						},
+						{
 							"t": "visual",
 							"v": "UnitCircle",
 							"props": {
@@ -1601,6 +1769,15 @@
 							"t": "math",
 							"text": "τ = rF sin φ,   τ = I·α,   I = Σ m·r²",
 							"note": "Solid disc: I = ½MR². Hoop: I = MR²."
+						},
+						{
+							"t": "example",
+							"title": "Pushing on a 0.25 m wrench with 80 N",
+							"items": [
+								"At right angles: τ = rF = 0.25 × 80 = 20 N·m.",
+								"At 30° to the handle: τ = rF sin 30° = 20 × 0.5 = 10 N·m."
+							],
+							"answer": "20 N·m when you push square on; half that at 30°"
 						},
 						{
 							"t": "p",
@@ -1725,6 +1902,16 @@
 							"text": "At Earth's surface this gives g = GM/R² ≈ 9.81 m/s². Farther out, g falls as 1/r²."
 						},
 						{
+							"t": "example",
+							"title": "How strong is gravity at the space station, 400 km up?",
+							"items": [
+								"Distance from Earth’s centre: 6,371 + 400 = 6,771 km.",
+								"g falls as 1/r²: (6,371 ÷ 6,771)² = 0.885.",
+								"g = 9.81 × 0.885."
+							],
+							"answer": "g ≈ 8.7 m/s², still about 89 % of surface gravity"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -1836,6 +2023,16 @@
 							"text": "Circular orbit:  v = √(GM/r),   T = 2π√(r³/GM)"
 						},
 						{
+							"t": "example",
+							"title": "Speed and period of the space station at 400 km altitude",
+							"items": [
+								"r = 6,371 km + 400 km = 6.771 × 10⁶ m; GM = 3.986 × 10¹⁴ m³/s².",
+								"v = √(GM/r) = √(3.986 × 10¹⁴ ÷ 6.771 × 10⁶) = 7,670 m/s.",
+								"T = 2πr/v = 2π × 6.771 × 10⁶ ÷ 7,670 ≈ 5,550 s."
+							],
+							"answer": "About 7.7 km/s, one lap every 92 minutes"
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -1934,6 +2131,16 @@
 							"note": "A is the amplitude, φ the starting phase, T the period"
 						},
 						{
+							"t": "example",
+							"title": "A 0.50 kg mass hangs on a spring with k = 200 N/m",
+							"items": [
+								"ω = √(k/m) = √(200 ÷ 0.50) = √400 = 20 rad/s.",
+								"T = 2π/ω = 2π ÷ 20 = 0.314 s.",
+								"f = 1/T = 3.18 Hz."
+							],
+							"answer": "It bobs about 3.2 times per second"
+						},
+						{
 							"t": "visual",
 							"v": "Oscillator",
 							"props": {
@@ -2008,6 +2215,16 @@
 								"g": 9.81
 							},
 							"caption": "A 1 m pendulum takes about 2 s per full swing; quadruple the length to double the period. Then widen the swing: the real period creeps above 2π√(L/g), by about 2% at 30° and 7% at 60°."
+						},
+						{
+							"t": "example",
+							"title": "How long must a pendulum be to take 2.0 s per full swing?",
+							"items": [
+								"Small swings: T = 2π√(L/g).",
+								"Solve for L: L = g·(T/2π)² = 9.81 × (2.0 ÷ 2π)².",
+								"L = 9.81 × 0.1013."
+							],
+							"answer": "L ≈ 0.99 m: a 1 m pendulum ticks once per second each way"
 						},
 						{
 							"t": "p",
@@ -2216,6 +2433,15 @@
 							"t": "math",
 							"text": "fₙ = n·v / (2L),   n = 1, 2, 3, …",
 							"note": "Standing waves on a string of length L fixed at both ends: the harmonics of a guitar string"
+						},
+						{
+							"t": "example",
+							"title": "A guitar string 0.65 m long carries waves at 143 m/s",
+							"items": [
+								"Fundamental (n = 1): f₁ = v/(2L) = 143 ÷ 1.30 = 110 Hz.",
+								"Harmonics are whole multiples: 220 Hz, 330 Hz, …"
+							],
+							"answer": "110 Hz, the note A₂"
 						}
 					],
 					"quiz": [
@@ -2275,6 +2501,15 @@
 							"t": "math",
 							"text": "f′ = f · (v + v_o) / (v − v_s)",
 							"note": "v is the speed of sound; v_o is the observer's speed toward the source; v_s is the source's speed toward the observer"
+						},
+						{
+							"t": "example",
+							"title": "A 700 Hz siren moves at 30 m/s; sound travels at 343 m/s",
+							"items": [
+								"Coming toward you: f′ = 700 × 343 ÷ (343 − 30) = 767 Hz.",
+								"Going away (v_s = −30): f′ = 700 × 343 ÷ 373 = 644 Hz."
+							],
+							"answer": "You hear 767 Hz, then 644 Hz as it passes"
 						},
 						{
 							"t": "visual",
@@ -2384,6 +2619,16 @@
 							"note": "P₀ ≈ 101.3 kPa at sea level; in water, about +1 atmosphere per 10 m"
 						},
 						{
+							"t": "example",
+							"title": "Pressure on a diver 10 m under water",
+							"items": [
+								"Water adds ρgh = 1,000 × 9.81 × 10 = 98,100 Pa = 98.1 kPa.",
+								"Plus the air above: 101.3 kPa.",
+								"Total: 101.3 + 98.1 = 199.4 kPa."
+							],
+							"answer": "About 199 kPa, roughly twice sea-level pressure"
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -2420,6 +2665,16 @@
 						{
 							"t": "p",
 							"text": "**Archimedes' principle**: a submerged object is pushed up by a force equal to the weight of the fluid it displaces, F_b = ρ_fluid·V·g. It floats if its average density is less than the fluid's."
+						},
+						{
+							"t": "example",
+							"title": "A 2.0 L block of wood (density 600 kg/m³) floats in water",
+							"items": [
+								"Weight: 600 × 0.0020 m³ × 9.81 = 11.8 N.",
+								"Floating, buoyancy equals weight: 1,000 × V_sub × 9.81 = 11.8 N.",
+								"V_sub = 0.0012 m³ = 1.2 L."
+							],
+							"answer": "60 % of the block sits under water: the density ratio 600/1,000"
 						},
 						{
 							"t": "p",
@@ -2488,6 +2743,15 @@
 							"t": "math",
 							"text": "PV = nRT = Nk_BT",
 							"note": "R = 8.314 J/(mol·K), k_B = 1.381 × 10⁻²³ J/K; T must be in kelvin"
+						},
+						{
+							"t": "example",
+							"title": "A car tyre at 300 kPa (absolute) warms from 10 °C to 40 °C",
+							"items": [
+								"Use kelvin: 283.15 K and 313.15 K.",
+								"Fixed V and n, so P ∝ T: P₂ = 300 × 313.15 ÷ 283.15."
+							],
+							"answer": "P₂ ≈ 332 kPa, about 11 % higher"
 						},
 						{
 							"t": "visual",
@@ -2596,6 +2860,15 @@
 							"t": "math",
 							"text": "Q = m·c·ΔT,   Q = m·L",
 							"note": "Water: c ≈ 4,186 J/(kg·K); melting ice L ≈ 334 kJ/kg; boiling L ≈ 2,260 kJ/kg"
+						},
+						{
+							"t": "example",
+							"title": "Boiling water for tea: 1.0 kg from 20 °C to 100 °C with a 2.0 kW kettle",
+							"items": [
+								"Q = mcΔT = 1.0 × 4,186 × 80 = 334,880 J ≈ 335 kJ.",
+								"Time = energy ÷ power = 334,880 ÷ 2,000 = 167 s."
+							],
+							"answer": "About 335 kJ, under 3 minutes (ignoring heat lost)"
 						},
 						{
 							"t": "terms",
@@ -2727,6 +3000,16 @@
 							"note": "Entropy change when heat Q flows reversibly at temperature T (kelvin)"
 						},
 						{
+							"t": "example",
+							"title": "1,000 J of heat flows from a 400 K stove to a 300 K room",
+							"items": [
+								"Stove loses entropy: −1,000 ÷ 400 = −2.50 J/K.",
+								"Room gains: +1,000 ÷ 300 = +3.33 J/K.",
+								"Total: −2.50 + 3.33 = +0.83 J/K."
+							],
+							"answer": "Total entropy rises by 0.83 J/K, so this flow happens on its own"
+						},
+						{
 							"t": "p",
 							"text": "A **heat engine** takes heat Q_h from a hot source, turns part into work W and dumps the rest Q_c into a cold sink. The second law forbids turning all the heat into work. The best possible engine is the ideal **Carnot** engine."
 						},
@@ -2842,6 +3125,15 @@
 							"note": "k = 1/(4πε₀) = 8.99 × 10⁹ N·m²/C². Coulomb measured it in 1785."
 						},
 						{
+							"t": "example",
+							"title": "Two +1.0 μC charges sit 10 cm apart",
+							"items": [
+								"F = kq₁q₂/r² = 8.99 × 10⁹ × (1.0 × 10⁻⁶)² ÷ 0.10².",
+								"F = 8.99 × 10⁻³ ÷ 0.010."
+							],
+							"answer": "F ≈ 0.90 N, pushing them apart"
+						},
+						{
 							"t": "visual",
 							"v": "ElectricField",
 							"props": {
@@ -2904,6 +3196,16 @@
 							"t": "math",
 							"text": "E = F / q,   E = kQ / r²",
 							"note": "Unit: N/C, the same as V/m"
+						},
+						{
+							"t": "example",
+							"title": "Field 10 cm from a +1.0 nC charge, and its push on an electron there",
+							"items": [
+								"E = kQ/r² = 8.99 × 10⁹ × 1.0 × 10⁻⁹ ÷ 0.10² = 899 N/C, pointing away.",
+								"F = qE = 1.602 × 10⁻¹⁹ × 899 = 1.44 × 10⁻¹⁶ N.",
+								"The electron is negative, so it is pulled toward the charge."
+							],
+							"answer": "E ≈ 900 N/C outward; F ≈ 1.4 × 10⁻¹⁶ N inward"
 						},
 						{
 							"t": "p",
@@ -3040,6 +3342,16 @@
 							"text": "Equipotential surfaces are perpendicular to field lines. In a uniform field, V = E·d. An **electronvolt** (eV) is the energy an electron gains crossing 1 V: 1.602 × 10⁻¹⁹ J."
 						},
 						{
+							"t": "example",
+							"title": "An electron is accelerated from rest through 1,000 V",
+							"items": [
+								"Energy gained: qΔV = 1,000 eV = 1,000 × 1.602 × 10⁻¹⁹ J = 1.60 × 10⁻¹⁶ J.",
+								"½mv² = 1.60 × 10⁻¹⁶ J with m = 9.109 × 10⁻³¹ kg.",
+								"v = √(2 × 1.60 × 10⁻¹⁶ ÷ 9.109 × 10⁻³¹)."
+							],
+							"answer": "v ≈ 1.9 × 10⁷ m/s, about 6 % of light speed"
+						},
+						{
 							"t": "math",
 							"text": "C = Q/V,   parallel plates: C = ε₀A/d,   stored energy U = ½CV²",
 							"note": "A capacitor stores charge on two separated plates; unit: farad (F)"
@@ -3104,6 +3416,16 @@
 								"r2": 200
 							},
 							"caption": "In series the same current passes through both resistors and the voltage splits in proportion to resistance."
+						},
+						{
+							"t": "example",
+							"title": "A 9 V battery drives a 100 Ω and a 200 Ω resistor in series",
+							"items": [
+								"Total: R = 100 + 200 = 300 Ω.",
+								"Current: I = V/R = 9 ÷ 300 = 0.030 A = 30 mA, the same through both.",
+								"Voltages: 0.030 × 100 = 3 V and 0.030 × 200 = 6 V; 3 + 6 = 9 V."
+							],
+							"answer": "30 mA; the 9 V splits 3 V and 6 V"
 						},
 						{
 							"t": "terms",
@@ -3246,6 +3568,15 @@
 							"note": "Long straight wire; μ₀ ≈ 1.257 × 10⁻⁶ T·m/A (about 4π × 10⁻⁷)"
 						},
 						{
+							"t": "example",
+							"title": "Field 5.0 cm from a long wire carrying 10 A",
+							"items": [
+								"B = μ₀I/(2πr) = 4π × 10⁻⁷ × 10 ÷ (2π × 0.050).",
+								"B = 2 × 10⁻⁷ × 10 ÷ 0.050 = 4.0 × 10⁻⁵ T."
+							],
+							"answer": "40 μT, about the strength of Earth’s field, enough to turn a compass"
+						},
+						{
 							"t": "visual",
 							"v": "MagneticField",
 							"props": {
@@ -3303,6 +3634,15 @@
 							"t": "math",
 							"text": "Φ = B·A·cos θ,   ε = −N·dΦ/dt",
 							"note": "Faraday's law; ε is the induced voltage (emf), N the number of turns, Φ in webers (Wb)"
+						},
+						{
+							"t": "example",
+							"title": "A 100-turn coil of area 0.010 m² sits in a field that rises from 0 to 0.50 T in 0.10 s",
+							"items": [
+								"Flux change per turn: ΔΦ = ΔB·A = 0.50 × 0.010 = 0.0050 Wb.",
+								"ε = N·ΔΦ/Δt = 100 × 0.0050 ÷ 0.10."
+							],
+							"answer": "An average emf of 5.0 V while the field changes, and none once it stops"
 						},
 						{
 							"t": "p",
@@ -3450,6 +3790,15 @@
 							"text": "c = 1 / √(μ₀ε₀) ≈ 2.998 × 10⁸ m/s"
 						},
 						{
+							"t": "example",
+							"title": "How long does sunlight take to reach Earth, 1.496 × 10¹¹ m away?",
+							"items": [
+								"t = d/c = 1.496 × 10¹¹ ÷ 2.998 × 10⁸.",
+								"t = 499 s."
+							],
+							"answer": "About 8.3 minutes"
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -3554,6 +3903,15 @@
 							"text": "**Antennas in principle.** A straight wire about half a wavelength long (a **half-wave dipole**) resonates: current sloshes end to end like a standing wave, radiating most strongly broadside and not at all straight off its ends. A quarter-wave rod above a ground plane does the same job. Real antennas are cut slightly shorter than these ideal lengths."
 						},
 						{
+							"t": "example",
+							"title": "Ideal half-wave dipole for a 100 MHz FM station",
+							"items": [
+								"λ = c/f = 2.998 × 10⁸ ÷ 1.00 × 10⁸ = 3.00 m.",
+								"Half a wavelength: 1.50 m, so each arm is about 0.75 m."
+							],
+							"answer": "About 1.5 m end to end, cut a few percent shorter in practice"
+						},
+						{
 							"t": "p",
 							"text": "Receiving is the reverse: the passing wave's electric field pushes the antenna's electrons, making a tiny current at the same frequency. An antenna works best lined up with the wave's electric field (its **polarization**). A tuned LC circuit then picks out one frequency."
 						},
@@ -3635,6 +3993,16 @@
 							"note": "Snell's law"
 						},
 						{
+							"t": "example",
+							"title": "A ray goes from air into water at 45° to the normal",
+							"items": [
+								"n₁ sin θ₁ = n₂ sin θ₂: 1.00 × sin 45° = 1.33 × sin θ₂.",
+								"sin θ₂ = 0.707 ÷ 1.33 = 0.532.",
+								"θ₂ = 32.1°."
+							],
+							"answer": "It bends toward the normal, to 32°"
+						},
+						{
 							"t": "visual",
 							"v": "RayOptics",
 							"props": {
@@ -3708,6 +4076,15 @@
 							"t": "math",
 							"text": "d sin θ = mλ  (bright, m = 0, ±1, ±2, …),   fringe spacing Δy ≈ λL/d",
 							"note": "d is the slit spacing, L the distance to the screen"
+						},
+						{
+							"t": "example",
+							"title": "A 532 nm green laser hits slits 0.25 mm apart; the screen is 2.0 m away",
+							"items": [
+								"Δy ≈ λL/d = 532 × 10⁻⁹ × 2.0 ÷ 0.25 × 10⁻³.",
+								"Δy = 1.064 × 10⁻⁶ ÷ 2.5 × 10⁻⁴ = 4.3 × 10⁻³ m."
+							],
+							"answer": "Bright fringes about 4.3 mm apart"
 						},
 						{
 							"t": "visual",
@@ -3840,6 +4217,16 @@
 						{
 							"t": "note",
 							"text": "Muons made high in the atmosphere live only about 2.2 μs at rest, long enough to cover about 660 m even at nearly light speed. Yet many reach the ground, because seen from Earth their clocks run slow."
+						},
+						{
+							"t": "example",
+							"title": "Muons at 0.995c: how far do they get in one lifetime?",
+							"items": [
+								"γ = 1/√(1 − 0.995²) = 10.0.",
+								"From Earth, the 2.2 μs lifetime stretches to 22 μs.",
+								"Distance: 0.995 × 2.998 × 10⁸ m/s × 22 × 10⁻⁶ s ≈ 6,560 m."
+							],
+							"answer": "About 6.6 km instead of 660 m, so many reach the ground"
 						}
 					],
 					"quiz": [
@@ -3932,6 +4319,16 @@
 						{
 							"t": "p",
 							"text": "In nuclear reactions the products weigh slightly less than what went in; the missing mass comes out as energy, E = Δm·c²."
+						},
+						{
+							"t": "example",
+							"title": "Fusion: deuterium + tritium → helium-4 + neutron",
+							"items": [
+								"Mass in: 2.014102 u + 3.016049 u = 5.030151 u.",
+								"Mass out: 4.002603 u + 1.008665 u = 5.011268 u.",
+								"Δm = 0.018883 u; 1 u of mass = 931.5 MeV of energy."
+							],
+							"answer": "17.6 MeV released per reaction"
 						},
 						{
 							"t": "note",
@@ -4038,6 +4435,16 @@
 							"note": "φ is the metal's work function, the energy needed to free an electron"
 						},
 						{
+							"t": "example",
+							"title": "Light shines on a metal with work function φ = 2.3 eV",
+							"items": [
+								"Handy constant: hc = 1,240 eV·nm, so E = 1,240/λ(nm) eV.",
+								"Violet 400 nm: E = 3.10 eV; KE_max = 3.10 − 2.3 = 0.80 eV.",
+								"Red 700 nm: E = 1.77 eV, below 2.3 eV, so no electrons at all."
+							],
+							"answer": "Violet frees electrons with up to 0.80 eV; red frees none, however bright"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -4122,6 +4529,16 @@
 						{
 							"t": "math",
 							"text": "λ = h / p"
+						},
+						{
+							"t": "example",
+							"title": "Wavelength of an electron accelerated through 100 V",
+							"items": [
+								"KE = 100 eV = 1.602 × 10⁻¹⁷ J.",
+								"p = √(2m·KE) = √(2 × 9.109 × 10⁻³¹ × 1.602 × 10⁻¹⁷) = 5.40 × 10⁻²⁴ kg·m/s.",
+								"λ = h/p = 6.626 × 10⁻³⁴ ÷ 5.40 × 10⁻²⁴ = 1.23 × 10⁻¹⁰ m."
+							],
+							"answer": "0.12 nm, about the spacing of atoms in a crystal, so crystals diffract it"
 						},
 						{
 							"t": "visual",
@@ -4241,6 +4658,15 @@
 							"text": "P(a ≤ x ≤ b) = ∫ₐᵇ |ψ|² dx,   with ∫ |ψ|² dx = 1 over all x"
 						},
 						{
+							"t": "example",
+							"title": "A particle is equally likely anywhere in a 2.0 nm region (and never outside)",
+							"items": [
+								"Uniform |ψ|² = C over the region; normalising: C × 2.0 nm = 1, so C = 0.50 per nm.",
+								"Chance in the first 0.5 nm: ∫|ψ|² dx = 0.50 × 0.5."
+							],
+							"answer": "Probability 0.25, a one-in-four chance"
+						},
+						{
 							"t": "math",
 							"text": "iħ ∂ψ/∂t = −(ħ²/2m) ∂²ψ/∂x² + V(x)ψ",
 							"note": "The Schrödinger equation (1926); ħ = h/2π = 1.055 × 10⁻³⁴ J·s"
@@ -4347,6 +4773,16 @@
 						{
 							"t": "math",
 							"text": "ψₙ(x) = √(2/L)·sin(nπx/L),   Eₙ = n²h² / (8mL²),   n = 1, 2, 3, …"
+						},
+						{
+							"t": "example",
+							"title": "An electron is trapped in a box 1.0 nm wide",
+							"items": [
+								"E₁ = h²/(8mL²) = (6.626 × 10⁻³⁴)² ÷ (8 × 9.109 × 10⁻³¹ × (10⁻⁹)²) = 6.0 × 10⁻²⁰ J = 0.376 eV.",
+								"E₂ = 2² × E₁ = 1.50 eV.",
+								"Dropping 2 → 1 emits ΔE = 1.13 eV: λ = 1,240 ÷ 1.13 = 1,100 nm."
+							],
+							"answer": "E₁ ≈ 0.38 eV; the 2 → 1 photon is near-infrared, about 1.1 μm"
 						},
 						{
 							"t": "visual",
@@ -4491,6 +4927,16 @@
 							"note": "d is the barrier width; V₀ − E is how far the barrier rises above the particle's energy"
 						},
 						{
+							"t": "example",
+							"title": "An electron meets a barrier 1.0 eV above its energy",
+							"items": [
+								"κ = √(2 × 9.109 × 10⁻³¹ × 1.602 × 10⁻¹⁹) ÷ 1.055 × 10⁻³⁴ = 5.1 × 10⁹ per m.",
+								"Barrier 0.5 nm thick: 2κd = 5.12, so T ≈ e^(−5.12) = 0.006.",
+								"Barrier 1.0 nm thick: 2κd = 10.25, so T ≈ e^(−10.25) = 3.6 × 10⁻⁵."
+							],
+							"answer": "About 0.6 % gets through 0.5 nm; doubling the width cuts it about 170-fold"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -4594,6 +5040,16 @@
 							"text": "The **Pauli exclusion principle**: no two identical fermions can be in the same quantum state. So each orbital holds at most two electrons, with opposite spins, and electrons fill shells outward. This builds the periodic table and keeps matter from collapsing."
 						},
 						{
+							"t": "example",
+							"title": "Fill sodium’s 11 electrons into shells",
+							"items": [
+								"Shell n holds at most 2n² electrons (orbitals × 2 spins): 2, then 8.",
+								"2 + 8 = 10 electrons fill the first two shells.",
+								"The 11th must go into shell 3, alone."
+							],
+							"answer": "2, 8, 1: one lone outer electron, which is why sodium reacts like lithium (2, 1)"
+						},
+						{
 							"t": "visual",
 							"v": "AtomShells",
 							"props": {
@@ -4662,6 +5118,16 @@
 						{
 							"t": "math",
 							"text": "Eₙ = −13.6 eV / n²,   hf = E_upper − E_lower"
+						},
+						{
+							"t": "example",
+							"title": "Hydrogen’s electron drops from n = 4 to n = 2",
+							"items": [
+								"E₄ = −13.6/16 = −0.85 eV; E₂ = −13.6/4 = −3.40 eV.",
+								"Photon energy: −0.85 − (−3.40) = 2.55 eV.",
+								"λ = 1,240 eV·nm ÷ 2.55 eV = 486 nm."
+							],
+							"answer": "A 486 nm blue-green photon, one of hydrogen’s visible lines"
 						},
 						{
 							"t": "visual",
@@ -4782,6 +5248,15 @@
 						{
 							"t": "note",
 							"text": "Carbon-14 has a half-life of about 5,730 years, so it can date once-living material up to roughly 50,000 years old."
+						},
+						{
+							"t": "example",
+							"title": "A bone has 25 % of the carbon-14 it had when alive",
+							"items": [
+								"25 % = ½ × ½: two half-lives have passed.",
+								"Age = 2 × 5,730 years."
+							],
+							"answer": "About 11,460 years old"
 						}
 					],
 					"quiz": [
@@ -4821,6 +5296,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "Which equation cannot be right, judging by its units? (x distance, v speed, a acceleration, t time)",
+			"choices": [
+				"x = v·t",
+				"v = a·t",
+				"x = a·t",
+				"x = ½·a·t²"
+			],
+			"answer": 2,
+			"why": "a·t has units (m/s²)·s = m/s, a speed, not a distance.",
+			"unit": "measurement"
+		},
+		{
+			"q": "A car at 30 m/s brakes at a steady 6 m/s². How far does it go before stopping?",
+			"choices": [
+				"75 m",
+				"150 m",
+				"5 m",
+				"180 m"
+			],
+			"answer": 0,
+			"why": "v² = v₀² + 2aΔx gives Δx = 30² ÷ (2 × 6) = 75 m.",
+			"unit": "motion-1d"
+		},
+		{
+			"q": "A stone is thrown horizontally at 10 m/s off a 20 m cliff. About how long until it lands?",
+			"choices": [
+				"About 0.5 s",
+				"About 4.1 s",
+				"About 1.4 s",
+				"About 2.0 s"
+			],
+			"answer": 3,
+			"why": "Vertical motion ignores the sideways speed: t = √(2 × 20 ÷ 9.81) ≈ 2.0 s.",
+			"unit": "motion-2d"
+		},
+		{
+			"q": "You push a 50 kg crate with 200 N across a floor with μ_k = 0.2. Its acceleration is about:",
+			"choices": [
+				"4.0 m/s²",
+				"2.0 m/s²",
+				"1.0 m/s²",
+				"0, friction stops it"
+			],
+			"answer": 1,
+			"why": "Friction is 0.2 × 50 × 9.81 ≈ 98 N, so a = (200 − 98) ÷ 50 ≈ 2.0 m/s².",
+			"unit": "friction-inclines"
+		},
+		{
+			"q": "Earth’s gravity pulls you down. By Newton’s third law, its partner force is:",
+			"choices": [
+				"The floor pushing you up",
+				"Your gravity pulling Earth up",
+				"Your weight",
+				"Air pressure pushing you up"
+			],
+			"answer": 1,
+			"why": "Third-law pairs are the same kind of force acting on the two different bodies, here you and Earth.",
+			"unit": "newtons-laws"
+		},
+		{
+			"q": "A 2.0 kg ball is dropped from 5.0 m. Its momentum just before landing is about:",
+			"choices": [
+				"98 kg·m/s",
+				"10 kg·m/s",
+				"196 kg·m/s",
+				"20 kg·m/s"
+			],
+			"answer": 3,
+			"why": "Energy gives v = √(2 × 9.81 × 5.0) ≈ 9.9 m/s, so p = 2.0 × 9.9 ≈ 20 kg·m/s (98 J is the kinetic energy).",
+			"unit": "work-energy"
+		},
+		{
+			"q": "A 0.50 kg ball hits a wall at 4.0 m/s and bounces straight back at 4.0 m/s. The impulse from the wall is:",
+			"choices": [
+				"4.0 kg·m/s",
+				"0, the speed is unchanged",
+				"2.0 kg·m/s",
+				"8.0 kg·m/s"
+			],
+			"answer": 0,
+			"why": "Momentum goes from +2.0 to −2.0 kg·m/s, a change of 4.0 kg·m/s.",
+			"unit": "momentum"
+		},
+		{
+			"q": "A 12 N·m torque acts on a wheel with I = 3.0 kg·m². Its angular acceleration is:",
+			"choices": [
+				"36 rad/s²",
+				"0.25 rad/s²",
+				"4.0 rad/s²",
+				"9.0 rad/s²"
+			],
+			"answer": 2,
+			"why": "α = τ/I = 12 ÷ 3.0 = 4.0 rad/s².",
+			"unit": "rotation"
+		},
+		{
+			"q": "A satellite moves from a circular orbit of radius r to one of radius 4r. Its orbital speed:",
+			"choices": [
+				"Doubles",
+				"Drops to a quarter",
+				"Stays the same",
+				"Halves"
+			],
+			"answer": 3,
+			"why": "v = √(GM/r), so 4 times r gives 1/√4 = ½ the speed.",
+			"unit": "gravitation"
+		},
+		{
+			"q": "A mass on a spring bobs with a period of 1.0 s. On a spring 4 times stiffer, the period is:",
+			"choices": [
+				"4.0 s",
+				"0.5 s",
+				"2.0 s",
+				"0.25 s"
+			],
+			"answer": 1,
+			"why": "T = 2π√(m/k), so 4 times k gives 1/√4 = ½ the period.",
+			"unit": "oscillations"
+		},
+		{
+			"q": "A 686 Hz tone travels through air at 343 m/s. Its wavelength is:",
+			"choices": [
+				"2.0 m",
+				"686 m",
+				"0.50 m",
+				"0.25 m"
+			],
+			"answer": 2,
+			"why": "λ = v/f = 343 ÷ 686 = 0.50 m.",
+			"unit": "waves"
+		},
+		{
+			"q": "A gas at 27 °C is heated at constant pressure to 327 °C. Its volume:",
+			"choices": [
+				"Doubles",
+				"Grows about 12 times",
+				"Stays the same",
+				"Grows by about 10 %"
+			],
+			"answer": 0,
+			"why": "In kelvin the temperature goes from 300 K to 600 K, and V ∝ T at fixed P.",
+			"unit": "thermodynamics"
+		},
+		{
+			"q": "An engine takes in 1,000 J of heat and does 300 J of work each cycle. How much heat goes to the cold sink?",
+			"choices": [
+				"700 J",
+				"0 J",
+				"300 J",
+				"1,300 J"
+			],
+			"answer": 0,
+			"why": "Energy is conserved: Q_c = Q_h − W = 1,000 − 300 = 700 J.",
+			"unit": "thermodynamics"
+		},
+		{
+			"q": "A 6 Ω and a 3 Ω resistor are connected in parallel across 12 V. The total current is:",
+			"choices": [
+				"1.3 A",
+				"2.0 A",
+				"6.0 A",
+				"18 A"
+			],
+			"answer": 2,
+			"why": "In parallel 1/R = 1/6 + 1/3 = 1/2, so R = 2 Ω and I = 12 ÷ 2 = 6.0 A.",
+			"unit": "potential-circuits"
+		},
+		{
+			"q": "A generator’s coil is spun twice as fast. Its peak emf:",
+			"choices": [
+				"Halves",
+				"Doubles",
+				"Stays the same",
+				"Quadruples"
+			],
+			"answer": 1,
+			"why": "ε = NBAω sin ωt, so the peak NBAω is proportional to ω.",
+			"unit": "magnetism"
+		},
+		{
+			"q": "Light enters glass with n = 1.5. Its speed in the glass is about:",
+			"choices": [
+				"4.5 × 10⁸ m/s",
+				"3.0 × 10⁸ m/s",
+				"1.5 × 10⁸ m/s",
+				"2.0 × 10⁸ m/s"
+			],
+			"answer": 3,
+			"why": "v = c/n = 3.0 × 10⁸ ÷ 1.5 = 2.0 × 10⁸ m/s.",
+			"unit": "optics"
+		},
+		{
+			"q": "An AM radio station broadcasts at 1.0 MHz. Its wavelength is:",
+			"choices": [
+				"3.0 m",
+				"300 m",
+				"30 m",
+				"3,000 m"
+			],
+			"answer": 1,
+			"why": "λ = c/f = 3.0 × 10⁸ ÷ 1.0 × 10⁶ = 300 m.",
+			"unit": "em-waves"
+		},
+		{
+			"q": "A particle moves at 0.60c. Its Lorentz factor γ is:",
+			"choices": [
+				"1.67",
+				"0.80",
+				"1.60",
+				"1.25"
+			],
+			"answer": 3,
+			"why": "γ = 1/√(1 − 0.36) = 1/0.80 = 1.25.",
+			"unit": "relativity"
+		},
+		{
+			"q": "Light of wavelength 620 nm shines on a metal with work function 2.3 eV. What happens?",
+			"choices": [
+				"Electrons come out with up to 2.0 eV",
+				"Electrons come out with up to 0.3 eV",
+				"No electrons come out, however bright the light",
+				"Electrons come out only if the light is bright"
+			],
+			"answer": 2,
+			"why": "Each photon has 1,240 ÷ 620 = 2.0 eV, less than 2.3 eV, so none can free an electron.",
+			"unit": "quantum-revolution"
+		},
+		{
+			"q": "A 16 g sample has a half-life of 3 days. How much is left after 12 days?",
+			"choices": [
+				"1 g",
+				"4 g",
+				"2 g",
+				"0 g"
+			],
+			"answer": 0,
+			"why": "12 days is 4 half-lives: 16 × (½)⁴ = 1 g.",
+			"unit": "atoms-nuclei"
 		}
 	]
 }

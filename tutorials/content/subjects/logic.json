@@ -32,6 +32,17 @@
 							"text": "Logic works with **statements** (also called propositions): sentences that are either true or false. \"Paris is in France\" is a statement. \"Close the door!\" and \"Is it raining?\" are not, because they are neither true nor false."
 						},
 						{
+							"t": "example",
+							"title": "Which of these are statements?",
+							"items": [
+								"\"Mount Everest is the tallest mountain above sea level.\" It can be true or false: a statement (true).",
+								"\"7 is an even number.\" It can be true or false: a statement (false).",
+								"\"Shut the window.\" A command, neither true nor false: not a statement.",
+								"\"Did the bus leave?\" A question: not a statement."
+							],
+							"answer": "Two statements. A false sentence is still a statement; commands and questions are not."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -147,6 +158,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Find the parts: \"Since the shop shuts at 6 and it is now 6:30, we can't buy bread there tonight.\"",
+							"items": [
+								"\"Since\" flags the premises: the shop shuts at 6; it is now 6:30.",
+								"What we are asked to accept: we can't buy bread there tonight. That is the conclusion.",
+								"Hidden premise: the shop does not open again later tonight.",
+								"Laid out: shop shuts at 6 / it is 6:30 / it does not reopen ⇒ no bread there tonight."
+							],
+							"answer": "Two stated premises, one hidden premise, one conclusion."
+						},
+						{
 							"t": "note",
 							"text": "Arguments often hide a premise. \"She is a lawyer, so she went to law school\" assumes \"All lawyers went to law school\", which may not be true everywhere."
 						}
@@ -211,6 +233,16 @@
 									"The grass is wet; rain would explain it best; so it probably rained."
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Deduction, induction or abduction?",
+							"items": [
+								"\"The last 50 buses on this route were late, so tomorrow's will be late.\" From past cases to a likely claim: induction.",
+								"\"Every prime above 2 is odd; 13 is a prime above 2; so 13 is odd.\" Certain if the premises are true: deduction.",
+								"\"The cake is gone and the dog has crumbs on its nose, so the dog ate it.\" The best explanation of the clues: abduction."
+							],
+							"answer": "Induction, deduction, abduction."
 						},
 						{
 							"t": "visual",
@@ -303,6 +335,16 @@
 						{
 							"t": "note",
 							"text": "Test validity with a **counterexample**: keep the same form, swap in new words, and try to make the premises true and the conclusion false. If you can, the form is invalid."
+						},
+						{
+							"t": "example",
+							"title": "Test by counterexample: \"All cats are mammals; Rex is a mammal; so Rex is a cat.\"",
+							"items": [
+								"Write the form: All C are M; x is M; so x is C.",
+								"Swap in new words: All pianos are instruments; this violin is an instrument; so this violin is a piano.",
+								"Both premises are true and the conclusion is false."
+							],
+							"answer": "Invalid: one counterexample to the form is enough."
 						}
 					],
 					"quiz": [
@@ -373,6 +415,16 @@
 									"strong + all premises true"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Judge it: \"All birds can fly; a penguin is a bird; so a penguin can fly.\"",
+							"items": [
+								"Valid? Yes: if both premises were true, the conclusion would have to be true.",
+								"All premises true? No: penguins (and ostriches) are birds that cannot fly.",
+								"So the argument is valid but not sound, and its conclusion is in fact false."
+							],
+							"answer": "Valid, not sound."
 						},
 						{
 							"t": "visual",
@@ -463,6 +515,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Spot the flaw in an ad: \"An Olympic champion drinks VitaBoost every day, so it's the best vitamin drink for you.\"",
+							"items": [
+								"Conclusion: VitaBoost is the best vitamin drink for you.",
+								"Reason given: a famous athlete drinks it (and is likely paid to say so).",
+								"Winning races is not expertise in nutrition, and one person's habit says nothing about your needs."
+							],
+							"answer": "Misused appeal to authority: the reason does not bear on the conclusion."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -549,6 +611,16 @@
 									"\"after this, so because of this\": \"I wore my lucky socks and we won, so the socks helped.\""
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Spot the flaw: \"Either we close the library or the town goes bankrupt.\"",
+							"items": [
+								"Count the options offered: two.",
+								"Look for others: cut its hours, raise funds, save money elsewhere.",
+								"The two options are not the only ones, so ruling one out proves nothing."
+							],
+							"answer": "False dilemma."
 						},
 						{
 							"t": "visual",
@@ -663,6 +735,16 @@
 							"caption": "This shows \"All swans are white\": the swans-outside-white region is empty. Click regions to draw \"No swans are white\" instead (shade the overlap)."
 						},
 						{
+							"t": "example",
+							"title": "Classify and draw: \"Some fruits are not sweet.\"",
+							"items": [
+								"\"Some\" makes it particular; \"not\" makes it negative.",
+								"Particular negative is O: Some S are not P, with S = fruits and P = sweet things.",
+								"Draw it: an X in the part of Fruits outside Sweet things. Shade nothing."
+							],
+							"answer": "An O statement: one X in fruits-but-not-sweet."
+						},
+						{
 							"t": "note",
 							"text": "\"Some\" in logic means *at least one*. \"Some swans are white\" is true even if all of them are."
 						}
@@ -731,6 +813,16 @@
 									"if the universal is true, the particular is true"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "\"Some students are lazy\" (I) is false. What about A, E and O?",
+							"items": [
+								"I and E are contradictories, so E, \"No students are lazy\", is true.",
+								"A and E are contraries and cannot both be true, so A, \"All students are lazy\", is false.",
+								"By subalternation from E, O, \"Some students are not lazy\", is true (given there are students)."
+							],
+							"answer": "E true, A false, O true."
 						},
 						{
 							"t": "visual",
@@ -856,6 +948,17 @@
 						{
 							"t": "note",
 							"text": "Medieval students memorised valid forms by names whose vowels give the mood: **Barbara** (AAA), **Celarent** (EAE), **Darii** (AII), **Ferio** (EIO)."
+						},
+						{
+							"t": "example",
+							"title": "Name the parts: \"No reptiles are mammals; all snakes are reptiles; so no snakes are mammals.\"",
+							"items": [
+								"Conclusion \"No snakes are mammals\": minor term = snakes, major term = mammals.",
+								"Middle term = reptiles: in both premises, not in the conclusion.",
+								"Mood: E, A, E, so EAE.",
+								"The middle term is the subject of the first premise and the predicate of the second: first figure."
+							],
+							"answer": "EAE in the first figure: Celarent, a valid form."
 						}
 					],
 					"quiz": [
@@ -942,6 +1045,17 @@
 						{
 							"t": "note",
 							"text": "The second example commits the **undistributed middle**: the middle term (mammals) never covers its whole class, so it cannot link dogs to cats."
+						},
+						{
+							"t": "example",
+							"title": "Test: \"All artists are dreamers; some artists are chefs; so some chefs are dreamers.\"",
+							"items": [
+								"Draw three circles: Chefs, Dreamers, Artists.",
+								"Shading first: \"All artists are dreamers\" shades every part of Artists outside Dreamers.",
+								"Then the X: \"Some artists are chefs\" needs an X in Artists ∩ Chefs; only the part inside Dreamers is open, so it goes there.",
+								"Look: that X sits inside Chefs ∩ Dreamers, so \"Some chefs are dreamers\" is already drawn."
+							],
+							"answer": "Valid (AII in the third figure: Datisi)."
 						}
 					],
 					"quiz": [
@@ -1023,6 +1137,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Evaluate ¬p ∨ (q ∧ r) when p is T, q is T and r is F.",
+							"items": [
+								"¬p = ¬T = F.",
+								"q ∧ r = T ∧ F = F.",
+								"¬p ∨ (q ∧ r) = F ∨ F = F."
+							],
+							"answer": "False."
+						},
+						{
 							"t": "visual",
 							"v": "TruthTable",
 							"props": {
@@ -1093,6 +1217,16 @@
 								"Combine outward until you reach the main connective.",
 								"The main connective's column is the value of the whole formula."
 							]
+						},
+						{
+							"t": "example",
+							"title": "Build the truth table for p → q.",
+							"items": [
+								"Two letters, so 2² = 4 rows: TT, TF, FT, FF.",
+								"Rule: p → q is false only when p is T and q is F.",
+								"Row by row: TT → T, TF → F, FT → T, FF → T."
+							],
+							"answer": "Column T, F, T, T: false only in the row p = T, q = F."
 						},
 						{
 							"t": "visual",
@@ -1188,6 +1322,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Classify (p ∧ q) → p.",
+							"items": [
+								"Row TT: p ∧ q = T, so T → T = T.",
+								"Row TF: p ∧ q = F, so F → T = T.",
+								"Rows FT and FF: p ∧ q = F, so F → F = T."
+							],
+							"answer": "True in every row: a tautology."
+						},
+						{
 							"t": "note",
 							"text": "Link to validity: an argument with premises A, B and conclusion C is valid exactly when (A ∧ B) → C is a tautology."
 						}
@@ -1245,6 +1389,16 @@
 							"t": "math",
 							"text": "¬(p ∨ q) ⇔ ¬p ∧ ¬q",
 							"note": "De Morgan: \"neither\" is \"not this and not that\""
+						},
+						{
+							"t": "example",
+							"title": "Rewrite \"It's not true that the train is late or full\" with De Morgan.",
+							"items": [
+								"Let l = the train is late, f = the train is full: ¬(l ∨ f).",
+								"De Morgan: ¬(l ∨ f) ⇔ ¬l ∧ ¬f.",
+								"Back to English: the train is not late and not full."
+							],
+							"answer": "The train is neither late nor full."
 						},
 						{
 							"t": "visual",
@@ -1359,6 +1513,17 @@
 									"¬q → p, which is equivalent to p ∨ q"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Translate \"You can enter only if you have a ticket\" and \"You can enter if you have a ticket\".",
+							"items": [
+								"Let e = you can enter, t = you have a ticket.",
+								"\"e only if t\" is e → t: a ticket is necessary.",
+								"\"e if t\" is t → e: a ticket is sufficient.",
+								"Check: a ticket holder who is turned away (t T, e F) breaks t → e but not e → t."
+							],
+							"answer": "Only if: e → t. If: t → e."
 						}
 					],
 					"quiz": [
@@ -1425,6 +1590,16 @@
 									"¬q → ¬p: If the street is not wet, it did not rain."
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "\"If a number is divisible by 4, it is even.\" Form the converse, inverse and contrapositive.",
+							"items": [
+								"Converse: if a number is even, it is divisible by 4. False: 6.",
+								"Inverse: if a number is not divisible by 4, it is not even. False: 6 again.",
+								"Contrapositive: if a number is not even, it is not divisible by 4. True, like the original."
+							],
+							"answer": "Only the contrapositive says the same thing as the original."
 						},
 						{
 							"t": "visual",
@@ -1530,6 +1705,16 @@
 								"valid": true
 							},
 							"caption": "If rain would wet the ground and the ground is dry, there is no rain. Check the form in a truth table: `((p -> q) & !q) -> !p` is a tautology."
+						},
+						{
+							"t": "example",
+							"title": "Name the rule: \"If the parcel was posted Monday, it arrived by Friday. It did not arrive by Friday. So it was not posted Monday.\"",
+							"items": [
+								"Let p = posted Monday, q = arrived by Friday.",
+								"Premises: p → q and ¬q. Conclusion: ¬p.",
+								"That is exactly the form p → q, ¬q ⊢ ¬p."
+							],
+							"answer": "Modus tollens: valid."
 						}
 					],
 					"quiz": [
@@ -1668,6 +1853,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Valid? \"If the dog barked, there was a stranger. The dog did not bark. So there was no stranger.\"",
+							"items": [
+								"Let p = the dog barked, q = there was a stranger.",
+								"Form: p → q, ¬p ⊢ ¬q. That is denying the antecedent.",
+								"Counterexample row: p F, q T (a stranger came while the dog slept). Premises true, conclusion false."
+							],
+							"answer": "Invalid: denying the antecedent."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -1778,6 +1973,17 @@
 							"caption": "The truth table agrees with the proof: a tautology. Proofs and tables are two routes to the same answer."
 						},
 						{
+							"t": "example",
+							"title": "Prove p from ¬p → q and ¬q, in four lines.",
+							"items": [
+								"¬p → q   (premise)",
+								"¬q   (premise)",
+								"¬¬p   (modus tollens, 1, 2)",
+								"p   (double negation, 3)"
+							],
+							"answer": "p. Modus tollens denies the antecedent ¬p, and ¬¬p is just p."
+						},
+						{
 							"t": "note",
 							"text": "Work backwards: ask what you need on the line before the conclusion, then what you need for that."
 						}
@@ -1836,6 +2042,17 @@
 								"| r   (modus ponens, 2, 4)",
 								"p → r   (conditional proof, 3–5)"
 							]
+						},
+						{
+							"t": "example",
+							"title": "From p → q, prove (q → r) → (p → r) by conditional proof.",
+							"items": [
+								"p → q   (premise)",
+								"| q → r   (assumption for conditional proof)",
+								"| p → r   (hypothetical syllogism, 1, 2)",
+								"(q → r) → (p → r)   (conditional proof, 2–3)"
+							],
+							"answer": "(q → r) → (p → r), with no assumption left open."
 						},
 						{
 							"t": "p",
@@ -1948,6 +2165,16 @@
 							"note": "existential statements use ∧"
 						},
 						{
+							"t": "example",
+							"title": "Translate \"Every student who studied passed.\"",
+							"items": [
+								"Let Sx: x is a student, Tx: x studied, Px: x passed.",
+								"\"Every\" gives ∀ with →: anything that meets the condition passed.",
+								"The condition is being a student who studied: Sx ∧ Tx."
+							],
+							"answer": "∀x((Sx ∧ Tx) → Px)"
+						},
+						{
 							"t": "visual",
 							"v": "QuantifierWorld",
 							"props": {
@@ -2033,6 +2260,17 @@
 								"\"Not all dogs bark\" ⇔ ∃x(Dx ∧ ¬Bx): some dog does not bark",
 								"\"No dogs bark\" ⇔ ∀x(Dx → ¬Bx) ⇔ ¬∃x(Dx ∧ Bx)"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Translate \"Not every student passed\", then simplify.",
+							"items": [
+								"Sx: x is a student, Px: x passed. \"Every student passed\" is ∀x(Sx → Px).",
+								"Negate it: ¬∀x(Sx → Px).",
+								"Flip the quantifier and push ¬ in: ∃x ¬(Sx → Px).",
+								"Since S → P ⇔ ¬S ∨ P, De Morgan gives ¬(S → P) ⇔ S ∧ ¬P: ∃x(Sx ∧ ¬Px)."
+							],
+							"answer": "∃x(Sx ∧ ¬Px): some student did not pass. Negate that and you are back to ∀x(Sx → Px)."
 						}
 					],
 					"quiz": [
@@ -2101,6 +2339,16 @@
 						{
 							"t": "p",
 							"text": "The second implies the first, but not the other way round. Over whole numbers, ∀x∃y (y > x) is true (every number has a bigger one), but ∃y∀x (y > x) is false (no number is bigger than all)."
+						},
+						{
+							"t": "example",
+							"title": "Over the integers: is ∀x∃y (x + y = 0) true? Is ∃y∀x (x + y = 0)?",
+							"items": [
+								"∀x∃y: for each x choose y = −x. Then x + y = 0. True.",
+								"∃y∀x: one y must work for every x. But x = 0 needs y = 0, and x = 1 needs y = −1.",
+								"No single y works for all x. False."
+							],
+							"answer": "∀x∃y is true, ∃y∀x is false: the order matters."
 						},
 						{
 							"t": "visual",
@@ -2202,6 +2450,16 @@
 									"∀x∀y((Fx ∧ Fy) → x = y)"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Write \"Mars has exactly two moons\" (Mx: x is a moon of Mars).",
+							"items": [
+								"At least two: ∃x∃y(Mx ∧ My ∧ x ≠ y).",
+								"No others: every moon of Mars is one of those two, ∀z(Mz → (z = x ∨ z = y)).",
+								"Put both inside the same quantifiers."
+							],
+							"answer": "∃x∃y(Mx ∧ My ∧ x ≠ y ∧ ∀z(Mz → (z = x ∨ z = y)))"
 						},
 						{
 							"t": "p",
@@ -2310,6 +2568,27 @@
 							"note": "De Morgan's law for sets, from ¬(p ∨ q) ⇔ ¬p ∧ ¬q"
 						},
 						{
+							"t": "example",
+							"title": "Universe {1, 2, 3, 4, 5, 6}, A = {1, 2, 3, 4}, B = {3, 4, 5}. Check De Morgan.",
+							"items": [
+								"A ∪ B = {1, 2, 3, 4, 5}, so (A ∪ B)ᶜ = {6}.",
+								"Aᶜ = {5, 6} and Bᶜ = {1, 2, 6}.",
+								"Aᶜ ∩ Bᶜ = {6}."
+							],
+							"answer": "Both sides are {6}: (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ."
+						},
+						{
+							"t": "example",
+							"title": "Prove A ∩ B ⊆ A.",
+							"items": [
+								"Take any x with x ∈ A ∩ B.",
+								"By definition, x ∈ A ∧ x ∈ B.",
+								"From \"p and q\" you may conclude p, so x ∈ A.",
+								"x was arbitrary, so ∀x(x ∈ A ∩ B → x ∈ A)."
+							],
+							"answer": "A ∩ B ⊆ A."
+						},
+						{
 							"t": "see",
 							"subject": "math",
 							"text": "Sets, functions and more in Mathematics."
@@ -2391,6 +2670,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Prove: if 3n + 2 is odd, then n is odd.",
+							"items": [
+								"Contrapositive: if n is even, then 3n + 2 is even.",
+								"Assume n = 2k. Then 3n + 2 = 6k + 2 = 2(3k + 1).",
+								"That is twice a whole number, so it is even."
+							],
+							"answer": "The contrapositive holds, so the claim holds."
+						},
+						{
 							"t": "visual",
 							"v": "TruthTable",
 							"props": {
@@ -2466,6 +2755,17 @@
 							"t": "math",
 							"text": "1 + 2 + … + n = n(n + 1)/2",
 							"note": "Base: 1 = 1·2/2. Step: n(n+1)/2 + (n+1) = (n+1)(n+2)/2"
+						},
+						{
+							"t": "example",
+							"title": "Prove 1 + 2 + … + n = n(n + 1)/2 for every n ≥ 1, by induction.",
+							"items": [
+								"Base case n = 1: the left side is 1 and the right side is 1·2/2 = 1.",
+								"Inductive step: assume 1 + 2 + … + n = n(n + 1)/2.",
+								"Add n + 1 to both sides: the sum up to n + 1 is n(n + 1)/2 + (n + 1).",
+								"Factor out n + 1: (n + 1)(n/2 + 1) = (n + 1)(n + 2)/2, the formula for n + 1."
+							],
+							"answer": "Base case and step both hold, so the formula is true for every n ≥ 1."
 						},
 						{
 							"t": "visual",
@@ -2563,8 +2863,28 @@
 							"note": "\"possibly p\" = \"not necessarily not p\""
 						},
 						{
+							"t": "example",
+							"title": "What does \"It is not possible that p\" say?",
+							"items": [
+								"Write it: ¬◇p.",
+								"Replace ◇p with ¬□¬p: ¬¬□¬p.",
+								"Double negation: □¬p."
+							],
+							"answer": "¬◇p ⇔ □¬p: \"impossible\" means \"necessarily false\"."
+						},
+						{
 							"t": "p",
 							"text": "The standard reading uses **possible worlds**: ways things could have been. □p is true when p is true in every possible world (that the actual world can \"see\"); ◇p is true when p is true in at least one. \"2 + 2 = 4\" is necessary; \"Paris is the capital of France\" is true but not necessary."
+						},
+						{
+							"t": "example",
+							"title": "Worlds w1, w2, w3 all see each other. p is true in w1 and w2, false in w3. At w1, find □p, ◇p and ◇¬p.",
+							"items": [
+								"□p needs p in every world w1 sees; it fails in w3, so □p is false.",
+								"◇p needs p in at least one; w1 has it, so ◇p is true.",
+								"◇¬p needs ¬p in at least one; w3 has it, so ◇¬p is true."
+							],
+							"answer": "□p false, ◇p true, ◇¬p true: p is true here but not necessary."
 						},
 						{
 							"t": "terms",
@@ -2671,6 +2991,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "P(rain) = 0.3 and P(wind) = 0.4, independent. Find P(rain and wind) and P(rain or wind).",
+							"items": [
+								"And (independent): 0.3 × 0.4 = 0.12.",
+								"Or: 0.3 + 0.4 − 0.12 = 0.58.",
+								"Check with \"not\": P(neither) = 0.7 × 0.6 = 0.42, and 1 − 0.42 = 0.58."
+							],
+							"answer": "0.12 and 0.58."
+						},
+						{
 							"t": "p",
 							"text": "**Bayes's rule** says how much evidence should shift a belief. A positive test for a rare condition can still leave it unlikely, because false positives from the many healthy people outnumber true ones."
 						},
@@ -2683,6 +3013,17 @@
 								"falsePositive": 0.09
 							},
 							"caption": "With 1% prevalence, most positives are false. Raise the prevalence and watch P(condition | positive) climb."
+						},
+						{
+							"t": "example",
+							"title": "1% have a condition. The test catches 90% of cases and wrongly flags 9% of healthy people. You test positive: how likely is it?",
+							"items": [
+								"Picture 10,000 people: 100 have it, 9,900 do not.",
+								"True positives: 90% of 100 = 90.",
+								"False positives: 9% of 9,900 = 891.",
+								"P(condition | positive) = 90 / (90 + 891) = 90/981 ≈ 9%."
+							],
+							"answer": "About 9%: most positives are false alarms."
 						},
 						{
 							"t": "see",
@@ -2748,6 +3089,16 @@
 							"text": "**The liar**: \"This sentence is false.\" If it is true, it is false; if it is false, it is true. Written as L ↔ ¬L, it has no consistent truth value."
 						},
 						{
+							"t": "example",
+							"title": "Can \"This sentence is false\" (L) be true? Can it be false?",
+							"items": [
+								"Suppose L is true. Then what it says holds, so L is false. Contradiction.",
+								"Suppose L is false. Then what it says (\"L is false\") holds, so L is true. Contradiction.",
+								"Both options fail."
+							],
+							"answer": "L has no consistent truth value."
+						},
+						{
 							"t": "visual",
 							"v": "TruthTable",
 							"props": {
@@ -2777,6 +3128,16 @@
 						{
 							"t": "math",
 							"text": "R = {x : x ∉ x}  ⇒  R ∈ R ⇔ R ∉ R"
+						},
+						{
+							"t": "example",
+							"title": "A barber shaves all and only those who do not shave themselves. Does the barber shave the barber?",
+							"items": [
+								"If yes, the barber shaves themselves, and the barber shaves no such person. So no.",
+								"If no, the barber does not shave themselves, and the barber shaves every such person. So yes.",
+								"Either answer forces its opposite, just like R ∈ R ⇔ R ∉ R."
+							],
+							"answer": "No such barber can exist: the description is contradictory."
 						}
 					],
 					"quiz": [
@@ -2861,6 +3222,17 @@
 								"editable": true
 							},
 							"caption": "Peirce's law: a tautology that is hard to see at a glance. The table decides it mechanically. Type any formula; the table always finishes."
+						},
+						{
+							"t": "example",
+							"title": "Decide Peirce's law ((p → q) → p) → p by truth table.",
+							"items": [
+								"Row TT: p → q = T; T → T = T; T → T = T.",
+								"Row TF: p → q = F; F → T = T; T → T = T.",
+								"Row FT: p → q = T; T → F = F; F → F = T.",
+								"Row FF: p → q = T; T → F = F; F → F = T."
+							],
+							"answer": "T in all four rows: a tautology, so by completeness it can also be proved."
 						},
 						{
 							"t": "note",
@@ -3039,9 +3411,30 @@
 							"caption": "Click the inputs. NAND is false only when both inputs are 1. Switch to HALF_ADDER: XOR gives the sum bit and AND the carry."
 						},
 						{
+							"t": "example",
+							"title": "Half adder: add the bits 1 + 1.",
+							"items": [
+								"Sum bit = p XOR q = 1 XOR 1 = 0.",
+								"Carry bit = p AND q = 1 AND 1 = 1.",
+								"Read carry then sum: binary 10."
+							],
+							"answer": "10 in binary, which is 2."
+						},
+						{
 							"t": "math",
 							"text": "¬p = p NAND p",
 							"note": "one way NAND builds NOT"
+						},
+						{
+							"t": "example",
+							"title": "Build AND from NAND alone.",
+							"items": [
+								"p NAND q = ¬(p ∧ q), so p ∧ q = ¬(p NAND q).",
+								"NOT x is x NAND x; take x = p NAND q.",
+								"So p ∧ q = (p NAND q) NAND (p NAND q).",
+								"Check p = 1, q = 1: p NAND q = 0, and 0 NAND 0 = 1."
+							],
+							"answer": "p ∧ q = (p NAND q) NAND (p NAND q)."
 						},
 						{
 							"t": "see",
@@ -3180,6 +3573,16 @@
 						{
 							"t": "note",
 							"text": "Aristotle's syllogistic and Stoic propositional logic were rivals in ancient times; modern logic contains both as small parts."
+						},
+						{
+							"t": "example",
+							"title": "Write Aristotle's Barbara in modern predicate logic.",
+							"items": [
+								"Barbara: All M are P; all S are M; so all S are P.",
+								"\"All A are B\" becomes ∀x(Ax → Bx).",
+								"So: ∀x(Mx → Px), ∀x(Sx → Mx) ⊢ ∀x(Sx → Px)."
+							],
+							"answer": "Aristotle's syllogism fits inside modern logic as one valid argument."
 						}
 					],
 					"quiz": [
@@ -3219,6 +3622,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "Which sentence is a statement, even though it is false?",
+			"choices": [
+				"Is the Moon made of rock?",
+				"The Moon is made of cheese.",
+				"Look at the Moon!",
+				"If only the Moon were closer."
+			],
+			"answer": 1,
+			"why": "It makes a claim that is true or false; being false does not stop it being a statement.",
+			"unit": "what-is-logic"
+		},
+		{
+			"q": "In \"Prices will rise, because the factory has closed and supply is down\", what is the conclusion?",
+			"choices": [
+				"The factory has closed.",
+				"Supply is down.",
+				"Prices will rise.",
+				"There is none: it is an explanation."
+			],
+			"answer": 2,
+			"why": "\"Because\" introduces the premises, so the claim they support, that prices will rise, is the conclusion.",
+			"unit": "arguments"
+		},
+		{
+			"q": "Which combination is impossible for a valid argument?",
+			"choices": [
+				"All premises false, conclusion false",
+				"Some premise false, conclusion true",
+				"All premises true, conclusion true",
+				"All premises true, conclusion false"
+			],
+			"answer": 3,
+			"why": "Validity means true premises cannot lead to a false conclusion; every other combination can occur.",
+			"unit": "validity-soundness"
+		},
+		{
+			"q": "\"Since the new mayor took office, crime has fallen 10%. The mayor's policies are clearly working.\" What is the main risk here?",
+			"choices": [
+				"Post hoc: coming after is not proof of being caused by",
+				"Straw man: the policies are misdescribed",
+				"Equivocation: \"crime\" shifts meaning",
+				"Ad hominem: it attacks the mayor"
+			],
+			"answer": 0,
+			"why": "Crime may have fallen for other reasons; the timing alone does not show the policies caused it.",
+			"unit": "fallacies"
+		},
+		{
+			"q": "On the traditional square, \"Some coins in this jar are not silver\" is false. What follows?",
+			"choices": [
+				"All coins in this jar are silver.",
+				"No coins in this jar are silver.",
+				"Nothing follows about the others.",
+				"\"Some coins in this jar are silver\" is false."
+			],
+			"answer": 0,
+			"why": "O and A are contradictories, so when the O statement is false the A statement is true.",
+			"unit": "categorical-statements"
+		},
+		{
+			"q": "\"All poets are dreamers; some dreamers are sailors; so some poets are sailors.\" Test it with a Venn diagram. Verdict?",
+			"choices": [
+				"Valid: it is the form Darii",
+				"Invalid: the X can sit outside Poets, so the conclusion is not forced",
+				"Valid: every term appears exactly twice",
+				"Invalid: a syllogism cannot have a particular premise"
+			],
+			"answer": 1,
+			"why": "The X for \"some dreamers are sailors\" sits on the Poets line, so no poet-sailor is guaranteed (undistributed middle).",
+			"unit": "syllogisms"
+		},
+		{
+			"q": "With p true and q false, which formula is true?",
+			"choices": [
+				"p ∧ q",
+				"p → q",
+				"q → p",
+				"p ↔ q"
+			],
+			"answer": 2,
+			"why": "q → p is F → T, which is true; the other three are false on this row.",
+			"unit": "connectives"
+		},
+		{
+			"q": "Which formula is equivalent to ¬(p ∧ ¬q)?",
+			"choices": [
+				"¬p ∧ q",
+				"¬p ∨ ¬q",
+				"q → p",
+				"p → q"
+			],
+			"answer": 3,
+			"why": "De Morgan gives ¬p ∨ ¬¬q, that is ¬p ∨ q, which is p → q.",
+			"unit": "tautologies-equivalence"
+		},
+		{
+			"q": "Which gate outputs 1 exactly when its two inputs differ?",
+			"choices": [
+				"AND",
+				"OR",
+				"NAND",
+				"XOR"
+			],
+			"answer": 3,
+			"why": "XOR is exclusive or: 1 for inputs 0,1 or 1,0 and 0 when they match.",
+			"unit": "logic-computing"
+		},
+		{
+			"q": "\"The match goes ahead only if it is not raining.\" Which says the same thing?",
+			"choices": [
+				"If it is raining, the match does not go ahead.",
+				"If it is not raining, the match goes ahead.",
+				"If the match does not go ahead, it is raining.",
+				"The match goes ahead exactly when it is dry."
+			],
+			"answer": 0,
+			"why": "The sentence is M → ¬R, and its contrapositive R → ¬M is equivalent; the others are the converse, the inverse and a biconditional.",
+			"unit": "conditionals"
+		},
+		{
+			"q": "\"If the server is down, the site fails. If the site fails, we lose sales. We did not lose sales.\" What follows?",
+			"choices": [
+				"The server is down.",
+				"The server is not down.",
+				"The site failed.",
+				"Nothing follows."
+			],
+			"answer": 1,
+			"why": "Chain the conditionals (server down → lose sales), then apply modus tollens with \"no lost sales\".",
+			"unit": "rules-of-inference"
+		},
+		{
+			"q": "Proof: 1. p → q (premise), 2. ¬q (premise), 3. p ∨ r (premise), 4. ¬p (modus tollens, 1, 2), 5. r. What justifies line 5?",
+			"choices": [
+				"Modus ponens, 1, 4",
+				"Modus tollens, 1, 2",
+				"Disjunctive syllogism, 3, 4",
+				"Hypothetical syllogism, 1, 3"
+			],
+			"answer": 2,
+			"why": "Line 3 gives two options and line 4 rules out p, leaving r.",
+			"unit": "natural-deduction"
+		},
+		{
+			"q": "What is the negation of \"Some apps are free\"?",
+			"choices": [
+				"Some apps are not free.",
+				"All apps are free.",
+				"Some free things are not apps.",
+				"No apps are free."
+			],
+			"answer": 3,
+			"why": "¬∃x(Ax ∧ Fx) ⇔ ∀x(Ax → ¬Fx): nothing is a free app.",
+			"unit": "quantifiers"
+		},
+		{
+			"q": "Over the integers, which statement is true?",
+			"choices": [
+				"∃y∀x (x · y = 0)",
+				"∀x∃y (x · y = 1)",
+				"∃y∀x (x + y = 0)",
+				"∃y∀x (y > x)"
+			],
+			"answer": 0,
+			"why": "y = 0 works for every x; the others fail (x = 2 has no integer y with 2y = 1, and no single y fits every x).",
+			"unit": "multiple-quantifiers"
+		},
+		{
+			"q": "Universe {1, 2, 3, 4, 5, 6}, A = {1, 2, 3}, B = {2, 3, 4}. What is (A ∪ B)ᶜ?",
+			"choices": [
+				"{1, 4, 5, 6}",
+				"{5, 6}",
+				"{2, 3}",
+				"{4, 5, 6}"
+			],
+			"answer": 1,
+			"why": "A ∪ B = {1, 2, 3, 4}, so its complement is {5, 6}, which also equals Aᶜ ∩ Bᶜ by De Morgan.",
+			"unit": "sets-and-logic"
+		},
+		{
+			"q": "To prove \"if n² is odd, then n is odd\" by contrapositive, you prove:",
+			"choices": [
+				"If n is odd, then n² is odd.",
+				"If n² is even, then n is even.",
+				"If n is even, then n² is even.",
+				"n² is odd for some odd n."
+			],
+			"answer": 2,
+			"why": "The contrapositive of P → Q is ¬Q → ¬P: not odd (even) n gives not odd (even) n².",
+			"unit": "proof-techniques"
+		},
+		{
+			"q": "Which is equivalent to \"It is not necessary that p\" (¬□p)?",
+			"choices": [
+				"□¬p",
+				"¬◇p",
+				"◇p",
+				"◇¬p"
+			],
+			"answer": 3,
+			"why": "Not true in every world means false in at least one: possibly not p.",
+			"unit": "modal-logic"
+		},
+		{
+			"q": "2% of people have a condition. A test catches every case but also flags 10% of healthy people. Of those who test positive, about how many have it?",
+			"choices": [
+				"About 1 in 6",
+				"About 9 in 10",
+				"About 1 in 50",
+				"All of them, since it catches every case"
+			],
+			"answer": 0,
+			"why": "Per 1,000 people: 20 true positives and 98 false ones, so 20 of 118, about 17%.",
+			"unit": "inductive-logic"
+		},
+		{
+			"q": "Russell's paradox showed that which assumption leads to contradiction?",
+			"choices": [
+				"Every set has a size.",
+				"Every property defines a set.",
+				"Sets can contain numbers.",
+				"There is an empty set."
+			],
+			"answer": 1,
+			"why": "The property \"is not a member of itself\" would define R, with R ∈ R ⇔ R ∉ R.",
+			"unit": "paradoxes"
+		},
+		{
+			"q": "First-order logic is complete but undecidable. Together, that means:",
+			"choices": [
+				"Some valid formulas have no proof.",
+				"A truth table can decide every formula.",
+				"Every valid formula has a proof, but no method always tells in finite time whether a formula is valid.",
+				"Its rules can prove formulas that are not valid."
+			],
+			"answer": 2,
+			"why": "Completeness guarantees proofs exist; undecidability means no mechanical test always finishes with the answer.",
+			"unit": "metalogic"
 		}
 	]
 }

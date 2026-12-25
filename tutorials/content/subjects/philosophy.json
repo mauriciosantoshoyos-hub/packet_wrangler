@@ -53,8 +53,30 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Which branch? Sorting four questions",
+							"items": [
+								"“Does God exist?” — metaphysics (and philosophy of religion).",
+								"“How do I know I'm not dreaming?” — epistemology.",
+								"“Is it wrong to lie to spare a friend's feelings?” — ethics.",
+								"“Does this conclusion follow from those premises?” — logic."
+							],
+							"answer": "The branch is set by the kind of question asked, not by the topic."
+						},
+						{
 							"t": "p",
 							"text": "Philosophy's main tool is the *argument*: premises (reasons) that support a conclusion. An argument is **valid** if the conclusion must be true whenever the premises are true. It is **sound** if it is valid and its premises really are true."
+						},
+						{
+							"t": "example",
+							"title": "“All birds can fly; penguins are birds; so penguins can fly.”",
+							"items": [
+								"Form: all B are F; all P are B; so all P are F.",
+								"That form is valid: if both premises were true, the conclusion would have to be.",
+								"But premise 1 is false: penguins and ostriches cannot fly.",
+								"So the argument is valid but not sound."
+							],
+							"answer": "Validity is about form; soundness also needs true premises."
 						},
 						{
 							"t": "visual",
@@ -156,6 +178,17 @@
 									"everything flows; the world is an ever-living fire ordered by a *logos*, a rational law"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Anaximenes explains fire, rain and stone with one stuff",
+							"items": [
+								"Start with one stuff: air.",
+								"Thinned out, air becomes fire.",
+								"Thickened, it becomes wind, then cloud, water, earth and finally stone.",
+								"So differences of kind are differences of density in one stuff."
+							],
+							"answer": "One principle plus one process explains many things: the pattern of early science."
 						},
 						{
 							"t": "visual",
@@ -265,6 +298,17 @@
 						{
 							"t": "p",
 							"text": "Parmenides argued from reason alone: what is not cannot even be thought. Without “nothing”, nothing can come to be or pass away, so change and plurality are illusions of the senses."
+						},
+						{
+							"t": "example",
+							"title": "Parmenides on a growing oak",
+							"items": [
+								"An oak seems to come to be where there was none.",
+								"To come to be is to pass from what is not to what is.",
+								"But what is not cannot be thought or spoken of, so nothing can come from it.",
+								"So coming to be is impossible, and the change we see is an illusion."
+							],
+							"answer": "When reason and the senses clash, Parmenides sides with reason."
 						},
 						{
 							"t": "p",
@@ -386,8 +430,30 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Socrates questions a definition of courage (Plato, *Laches*)",
+							"items": [
+								"The general Laches proposes: courage is endurance of the soul.",
+								"Socrates: is courage always fine and good? Laches agrees it is.",
+								"But foolish endurance, holding on in a harmful cause, is bad and shameful.",
+								"So courage cannot simply be endurance; even “wise endurance” soon runs into trouble."
+							],
+							"answer": "A test case breaks the definition; neither side yet knows what courage is, so inquiry goes on."
+						},
+						{
 							"t": "p",
 							"text": "In Plato's *Euthyphro*, Socrates asks: is something pious because the gods love it, or do they love it because it is pious? The question still shapes debates about God and morality."
+						},
+						{
+							"t": "example",
+							"title": "Euthyphro: “The pious is what all the gods love”",
+							"items": [
+								"Socrates: do the gods love it because it is pious, or is it pious because they love it?",
+								"Euthyphro agrees: they love it because it is pious.",
+								"Then being god-loved is something that happens to the pious, not what makes it pious.",
+								"So the definition names a feature of piety, not what piety is."
+							],
+							"answer": "A good definition must say what makes a thing what it is."
 						},
 						{
 							"t": "visual",
@@ -490,6 +556,17 @@
 						{
 							"t": "note",
 							"text": "The sun stands for the Form of the Good, which, like the sun, makes things both knowable and real."
+						},
+						{
+							"t": "example",
+							"title": "The cave applied today: a view built from short clips",
+							"items": [
+								"Shadows: someone forms views on a war only from a stream of clips and slogans.",
+								"The fire: they learn the clips were chosen and edited by others.",
+								"Outside: they study the history, sources and arguments for themselves.",
+								"Going back: they tell their friends, who find it tiresome and resist."
+							],
+							"answer": "For Plato, education is turning the whole soul from images toward what is real, and it is uncomfortable."
 						}
 					],
 					"quiz": [
@@ -552,6 +629,17 @@
 									"desire for food, drink and gain; must be governed"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Finding the three parts (*Republic* IV)",
+							"items": [
+								"A man is thirsty, yet refuses to drink because he knows the water will harm him.",
+								"One thing cannot want and refuse the same thing at once, so two parts are at work: appetite and reason.",
+								"Leontius longs to look at corpses, is angry with himself, then looks anyway, cursing his eyes.",
+								"His anger fights his appetite: a third part, spirit."
+							],
+							"answer": "Inner conflict shows the soul has parts; justice is getting them in order."
 						},
 						{
 							"t": "p",
@@ -726,6 +814,17 @@
 									"its end or purpose: to honour a god"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "The four causes of a house",
+							"items": [
+								"Material: bricks, timber and stone.",
+								"Formal: the plan that makes those materials a house rather than a heap.",
+								"Efficient: the builder, using the art of building.",
+								"Final: to shelter people and their belongings."
+							],
+							"answer": "To understand a thing fully, answer all four “because” questions."
 						}
 					],
 					"quiz": [
@@ -775,6 +874,17 @@
 						{
 							"t": "p",
 							"text": "A moral virtue is a settled habit of choosing the *mean* between two vices, guided by practical wisdom (*phronesis*). Courage lies between cowardice and rashness. The mean depends on the situation; it is not a fixed midpoint."
+						},
+						{
+							"t": "example",
+							"title": "Finding the mean in giving money",
+							"items": [
+								"Too little: a rich person refuses to help a friend in real need. That is stinginess.",
+								"Too much: they give away their savings to impress strangers. That is wastefulness.",
+								"The mean, generosity: the right amount, to the right people, at the right time, for the right reason.",
+								"For someone poor, the right amount is smaller: the mean is relative to us."
+							],
+							"answer": "Virtue is not mediocrity but hitting the right target, which practical wisdom finds."
 						},
 						{
 							"t": "visual",
@@ -906,6 +1016,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Epictetus's dichotomy at a job interview",
+							"items": [
+								"Not up to you: who else applies, the interviewer's mood, the final decision.",
+								"Up to you: your preparation, your honesty, how you judge the outcome.",
+								"Put your effort and concern into the second list.",
+								"If you are turned down, that is a loss of an “indifferent”, not a harm to you."
+							],
+							"answer": "Peace comes from caring most about what is truly in your power: your own judgments and choices."
+						},
+						{
 							"t": "visual",
 							"v": "Timeline",
 							"props": {
@@ -1031,6 +1152,17 @@
 							"text": "Skeptics sought the same calm by another road: suspend judgment (*epoche*). Pyrrho of Elis began the tradition, Plato's Academy later turned skeptical, and Sextus Empiricus preserved the arguments."
 						},
 						{
+							"t": "example",
+							"title": "The skeptic and the tower",
+							"items": [
+								"From far off, a tower looks round; up close, it looks square.",
+								"Each appearance has equal force; nothing settles which shows the tower's real shape.",
+								"So the skeptic suspends judgment about its real shape, while still saying how it appears.",
+								"Calm follows suspension, Sextus says, as a shadow follows a body."
+							],
+							"answer": "Skeptics live by appearances without claiming to know how things really are."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -1105,6 +1237,17 @@
 						{
 							"t": "p",
 							"text": "Philo of Alexandria (c. 20 BC–c. AD 50), a Jewish scholar, read the books of Moses with the tools of Plato and the Stoics. Alongside the literal sense he read Scripture allegorically, and he described God's *Logos* as the divine reason and image through which God made and governs the world."
+						},
+						{
+							"t": "example",
+							"title": "Philo reads God's call to Abraham (Genesis 12:1)",
+							"items": [
+								"Literal sense: God tells Abraham to leave his land, his kin and his father's house.",
+								"Philo keeps that history, then reads further: the land is the body.",
+								"The kin are the senses, and the father's house is speech.",
+								"So the text also calls the soul to rise beyond body, senses and words toward God."
+							],
+							"answer": "Allegory adds a philosophical meaning without denying the literal one."
 						},
 						{
 							"t": "terms",
@@ -1259,6 +1402,17 @@
 								"conclusion": "The first principle is perfectly simple: the One."
 							},
 							"caption": "Doubt a premise and watch the conclusion lose support. Christian thinkers will apply simplicity to God."
+						},
+						{
+							"t": "example",
+							"title": "Plotinus: to be is to be one",
+							"items": [
+								"An army, a choir or a house exists only while it holds together as one.",
+								"Break its unity and it is gone: a scattered heap of bricks is not a house.",
+								"So each thing is real to the degree that it is one.",
+								"Follow unity upward and you reach a source that is unity itself: the One."
+							],
+							"answer": "For Plotinus the first principle must be perfect oneness, the source of every thing's being."
 						},
 						{
 							"t": "p",
@@ -1444,6 +1598,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Justin's “seeds of the Logos” applied to Socrates",
+							"items": [
+								"Socrates used reason to expose false stories about the gods and urged people to seek the truth.",
+								"Justin: he could do this because he shared in the Logos, the reason in every mind.",
+								"For that, Justin notes, he was charged, as Christians were, with impiety and new gods.",
+								"But he grasped the Logos only in part; in Christ the whole Logos appeared."
+							],
+							"answer": "Pagan wisdom is real but partial truth from the one Logos, so Christians may claim it as their own."
+						},
+						{
 							"t": "visual",
 							"v": "ConceptMap",
 							"props": {
@@ -1582,6 +1747,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Is the body worth saving? Irenaeus against the Gnostics",
+							"items": [
+								"Gnostic view: the body is a prison made by a lesser maker; only the spirit is saved.",
+								"Irenaeus: the one God made the body with his own “hands”, the Word and the Spirit.",
+								"The Word took real flesh, and the Eucharist uses bread and wine, things of this world.",
+								"So matter can carry God's life, and the body itself will rise."
+							],
+							"answer": "If creation is good, salvation heals the whole person instead of escaping the body."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -1663,6 +1839,17 @@
 						{
 							"t": "p",
 							"text": "For Clement, faith is the starting point of knowledge. Every demonstration rests on first principles that cannot themselves be demonstrated; they are grasped by assent. Knowledge then builds on that faith."
+						},
+						{
+							"t": "example",
+							"title": "Clement's point, shown in geometry",
+							"items": [
+								"A geometry student accepts starting points, such as that a straight line can join any two points.",
+								"These are not proved; they are assented to at the start.",
+								"From them, theorems are proved: real, demonstrated knowledge.",
+								"Clement: faith works like those starting points, and understanding builds on it."
+							],
+							"answer": "All knowledge rests on accepted first principles, so faith is the foundation of knowledge, not its enemy."
 						},
 						{
 							"t": "visual",
@@ -1775,6 +1962,17 @@
 									"what is three: three persons, distinct but not divided"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Tertullian answers Praxeas",
+							"items": [
+								"Praxeas: Father and Son are one person, so the Father himself suffered on the cross.",
+								"Tertullian: one *substantia*, but three *personae*, distinct yet not divided.",
+								"His images: root, tree and fruit; spring, river and stream; sun, ray and point of light.",
+								"In each, the three are distinct, yet none is cut off from its source."
+							],
+							"answer": "Tertullian's Latin gave the West its working vocabulary: one substance, three persons."
 						}
 					],
 					"quiz": [
@@ -1854,6 +2052,16 @@
 									"Scripture has a body (literal sense), a soul (moral sense) and a spirit (spiritual sense), like a human being"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Origen's three senses, with texts he uses himself",
+							"items": [
+								"Body: many passages simply mean what they say, and help the simple reader.",
+								"Soul: “Do not muzzle the ox that treads the grain” teaches, as Paul reads it, that gospel workers should be supported.",
+								"Spirit: Israel's crossing of the sea is, as Paul says, a figure pointing to Christ and baptism (1 Corinthians 10)."
+							],
+							"answer": "Origen reads Scripture in layers, as a person has body, soul and spirit, taking his lead from Paul."
 						},
 						{
 							"t": "visual",
@@ -1960,6 +2168,17 @@
 							"text": "Why are people born into such unequal lives? Origen's answer: God first made rational minds, equal and free, contemplating him. Through negligence they cooled in love and fell to different ranks — angels, humans, demons — and the material world became a school for their return."
 						},
 						{
+							"t": "example",
+							"title": "Origen on Jacob and Esau (Romans 9:11–13)",
+							"items": [
+								"Puzzle: God chose Jacob over Esau before they were born or had done anything.",
+								"If that choice had no cause, God would seem unjust.",
+								"Origen: it rests on the souls' merits from a life before this body.",
+								"So God stays just, and each soul's freedom explains its place."
+							],
+							"answer": "Pre-existence was Origen's way to keep both God's justice and human freedom; the Church later rejected it."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -2051,6 +2270,17 @@
 							"text": "Athanasius (c. 296–373) replied: God is unchanging, so if he is ever Father he is always Father, and the Son is eternal. Begetting is not making: a creature is made from nothing by God's will, while the Son is from the Father's own being, as radiance is from light."
 						},
 						{
+							"t": "example",
+							"title": "Begetting versus making",
+							"items": [
+								"A carpenter makes a chair: it is a different kind of thing, and exists because the carpenter chose.",
+								"A parent begets a child: the child has the same nature as the parent.",
+								"Arius: the Son was made, so he is a different kind of being, a creature.",
+								"Athanasius: the Son is begotten, so he shares the Father's being; and since God is unchanging, the begetting has no start."
+							],
+							"answer": "Nicaea's “begotten, not made”: the Son is the same kind of being as the Father, not his product."
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -2074,6 +2304,16 @@
 						{
 							"t": "p",
 							"text": "Athanasius also argued from salvation: only God can unite us to God, so a creature could not save. In *On the Incarnation* he writes that the Word “became human that we might become divine.”"
+						},
+						{
+							"t": "example",
+							"title": "Athanasius's argument from salvation",
+							"items": [
+								"Salvation means sharing in God's own life.",
+								"A creature can only pass on what it has received; it cannot join us to God.",
+								"So if the Son saves us, the Son must be truly God, not a creature."
+							],
+							"answer": "For Athanasius the doctrine of the Son decides whether salvation is possible at all."
 						}
 					],
 					"quiz": [
@@ -2151,6 +2391,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Three men, one humanity: why not three gods? (Gregory of Nyssa, *To Ablabius*)",
+							"items": [
+								"Peter, James and John share one human nature, yet we count them as three men.",
+								"Ablabius asks: then are Father, Son and Spirit three gods?",
+								"Gregory: three men can each act on their own, separately.",
+								"But every divine act comes from the Father, through the Son, and is completed in the Spirit: one action."
+							],
+							"answer": "The analogy shows one shared nature; the single, undivided action shows one God, not three."
+						},
+						{
 							"t": "p",
 							"text": "Eunomius argued that being *unbegotten* is God's very essence, which we can know exactly; so the begotten Son must differ in essence."
 						},
@@ -2214,6 +2465,17 @@
 						{
 							"t": "p",
 							"text": "If God is infinite, knowing God can never be finished. In the *Life of Moses*, Gregory reads Moses's ascent as endless: truly to see God is never to be satisfied in the desire to see him."
+						},
+						{
+							"t": "example",
+							"title": "Gregory reads Moses's ascent (*Life of Moses*)",
+							"items": [
+								"At the burning bush, Moses sees God in light.",
+								"On Sinai he enters the cloud, then the darkness where God is.",
+								"He asks to see God's glory and is shown only God's back.",
+								"Each stage leaves him wanting more: seeing God means following God without end."
+							],
+							"answer": "The deeper the knowledge of God, the more it becomes darkness and desire, not a finished grasp."
 						},
 						{
 							"t": "visual",
@@ -2377,6 +2639,17 @@
 							"text": "Against the skeptics, Augustine found a certainty no doubt can touch. In *City of God* XI.26 he writes: *si fallor, sum* — “if I am mistaken, I exist.”"
 						},
 						{
+							"t": "example",
+							"title": "Augustine's certainty against three doubts",
+							"items": [
+								"Suppose I am dreaming: still, I who dream exist.",
+								"Suppose I am deceived: whoever is deceived must exist.",
+								"Suppose I doubt: then I live, I remember why I doubt, and I know that I do not know.",
+								"So some knowledge survives the skeptic's attack."
+							],
+							"answer": "The Academics were wrong that nothing can be known: the mind is sure of itself."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -2432,6 +2705,17 @@
 						{
 							"t": "p",
 							"text": "Augustine did not set faith against reason. Following Isaiah 7:9 (in the old Latin, “unless you believe, you will not understand”), he urged: believe so that you may understand. Faith starts the search; understanding is its reward."
+						},
+						{
+							"t": "example",
+							"title": "Believe to understand: a pupil and a teacher",
+							"items": [
+								"A pupil cannot yet check the teacher's proofs, so begins by trusting the teacher.",
+								"Trust keeps the pupil studying long enough to follow the proofs.",
+								"In the end the pupil sees for themselves what they first believed.",
+								"Augustine: faith in God works the same way, with understanding as the goal."
+							],
+							"answer": "Faith is the road to understanding, not a substitute for it."
 						},
 						{
 							"t": "note",
@@ -2511,6 +2795,17 @@
 						{
 							"t": "p",
 							"text": "The Manichees said evil is a substance, an eternal power of darkness. Augustine, helped by Plotinus, came to hold that everything that exists is good insofar as it exists. Evil is a *privation*, a lack of a good that should be there, as disease is a lack of health."
+						},
+						{
+							"t": "example",
+							"title": "Privation applied to blindness and to a lie",
+							"items": [
+								"Blindness is not a thing in the eye; it is sight missing where sight should be.",
+								"A stone is not blind: a lack is evil only where the good belongs.",
+								"A lie uses good things, speech and intelligence, but lacks the truth that speech is for.",
+								"Take away all good and nothing would be left even to be bad."
+							],
+							"answer": "Evil is real as damage, but it is always a lack in something good, never a thing of its own."
 						},
 						{
 							"t": "visual",
@@ -2615,6 +2910,17 @@
 									"time as a “stretching out” of the mind"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Augustine recites a psalm (*Confessions* XI.28)",
+							"items": [
+								"Before he begins a psalm he knows, his expectation stretches over the whole of it.",
+								"As he recites, each verse passes from expectation into memory.",
+								"His attention is the present point through which the future passes into the past.",
+								"When he finishes, the whole psalm is in memory."
+							],
+							"answer": "Time is measured in the mind, as a stretching of memory, attention and expectation."
 						},
 						{
 							"t": "p",
@@ -2771,6 +3077,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Saying “God is good” three ways",
+							"items": [
+								"Affirm: God is good, since God causes all goodness.",
+								"Deny: God is not good in the way any creature is good.",
+								"Go beyond: God is “super-good”, beyond both our yes and our no."
+							],
+							"answer": "Each step corrects the last, leading the mind from concepts toward a silent union with God."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -2854,6 +3170,17 @@
 						{
 							"t": "p",
 							"text": "God is eternal: “the complete and perfect possession, all at once, of unending life.” God does not *fore*see; God sees all times as present, and just as your seeing someone walk does not make them walk, God's knowing does not force the choice."
+						},
+						{
+							"t": "example",
+							"title": "Boethius's answer, with his own example (*Consolation* V)",
+							"items": [
+								"You see, at the same moment, a man walking and the sun rising.",
+								"While you see them, both are happening; yet he walks by choice, the sun rises by necessity.",
+								"Your seeing causes neither.",
+								"God sees all of time as one present, so God's knowing your choice no more forces it than your sight forces the walker."
+							],
+							"answer": "Foreknowledge is really eternal present knowledge, and knowing is not causing."
 						},
 						{
 							"t": "visual",
@@ -2997,6 +3324,17 @@
 							"caption": "Click each premise. Gaunilo, Aquinas and Kant each doubt a different step."
 						},
 						{
+							"t": "example",
+							"title": "Anselm's argument with his painter (*Proslogion* 2)",
+							"items": [
+								"A painter planning a picture has it in mind, but it does not yet exist in reality.",
+								"Suppose God, too, existed only in the mind.",
+								"Then we could think of that same being existing in reality as well, which is greater.",
+								"But nothing greater than God can be thought: a contradiction."
+							],
+							"answer": "So that than which nothing greater can be conceived must exist in reality too."
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -3016,6 +3354,17 @@
 									"a modern version using possible worlds (1974)"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Gaunilo's island, run through the same steps",
+							"items": [
+								"Think of the Lost Island, more excellent than every other land.",
+								"It exists in the mind, and existing in reality too would be more excellent.",
+								"So, by Anselm's pattern, it must exist, which is absurd.",
+								"Anselm's reply: the argument fits only that than which nothing greater can be thought, not the greatest of one kind."
+							],
+							"answer": "A parody tests an argument's form; the debate turns on whether God's case really differs."
 						},
 						{
 							"t": "note",
@@ -3095,6 +3444,28 @@
 									"*Guide for the Perplexed* (c. 1190): Scripture's bodily language about God is figurative; we know God mainly by what God is not"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Essence and existence, with Aquinas's phoenix",
+							"items": [
+								"You can know what a phoenix is, a bird reborn from its ashes, without knowing whether any exists.",
+								"So what a thing is (essence) differs from that it is (existence).",
+								"Whatever does not exist by its essence must get its existence from a cause.",
+								"Avicenna: the chain ends in a being whose essence is to exist, the Necessary Existent."
+							],
+							"answer": "Avicenna's distinction grounds a proof of God that Aquinas later took up."
+						},
+						{
+							"t": "example",
+							"title": "Al-Ghazali's fire and cotton",
+							"items": [
+								"Fire touches cotton, and the cotton burns.",
+								"We observe only that the burning comes with the contact, not that the fire makes it happen.",
+								"Al-Ghazali: God creates the burning; fire is its usual occasion, by God's custom.",
+								"So God could keep cotton from burning, as with Abraham in the fire."
+							],
+							"answer": "Observation shows only that events go together; for al-Ghazali, God's will links them."
 						},
 						{
 							"t": "visual",
@@ -3229,6 +3600,17 @@
 							"caption": "Click premise 3. Aquinas means things acting at once, like a hand moving a stick moving a stone, not a chain back in time."
 						},
 						{
+							"t": "example",
+							"title": "The Third Way, applied to you",
+							"items": [
+								"You exist, but might not have: you came to be and will pass away.",
+								"Aquinas: if everything were like that, at some time nothing would have existed.",
+								"Then nothing would exist now, since nothing comes from nothing.",
+								"Things exist now, so some being exists necessarily, and ultimately one whose necessity comes from no other."
+							],
+							"answer": "From things that come and go, the Third Way reasons to a necessary being, which all call God."
+						},
+						{
 							"t": "note",
 							"text": "Aquinas held that reason cannot prove the world had a beginning in time. The Five Ways are meant to work even for an eternal world."
 						}
@@ -3276,6 +3658,17 @@
 						{
 							"t": "p",
 							"text": "How can our words fit God? Not *univocally* (in the same sense as for creatures), nor *equivocally* (in an unrelated sense), but by *analogy*: God is good in a higher way, as the cause of all creaturely goodness."
+						},
+						{
+							"t": "example",
+							"title": "Aquinas's own case: “healthy”",
+							"items": [
+								"“Healthy” is said of an animal, of a medicine and of a good colour in the face.",
+								"Not in one sense, nor in unrelated senses: the animal has health, the medicine causes it, the colour shows it.",
+								"Likewise “good” is said of a friend and of God.",
+								"God is good not as one more good thing, but as the source of all goodness, in a higher way."
+							],
+							"answer": "Analogy lets us speak truly of God without claiming to comprehend God."
 						},
 						{
 							"t": "p",
@@ -3418,8 +3811,30 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Why Scotus wants one meaning of “being”",
+							"items": [
+								"Argument: every pure perfection belongs to God; wisdom is a pure perfection; so God is wise.",
+								"If “wisdom” meant something wholly different in each premise, the term would shift its meaning.",
+								"Then the argument would equivocate and prove nothing.",
+								"So, Scotus argues, some concepts, above all *being*, must be univocal."
+							],
+							"answer": "For Scotus, valid reasoning about God needs concepts shared with creatures."
+						},
+						{
 							"t": "p",
 							"text": "William of Ockham (c. 1287–1347) was a leading nominalist. He used a rule of economy: plurality should not be posited without necessity. It is now called *Ockham's razor*."
+						},
+						{
+							"t": "example",
+							"title": "Ockham's razor cuts “whiteness”",
+							"items": [
+								"This wall and that sheet are both white.",
+								"A realist adds a third thing: a real common nature, whiteness, shared by both.",
+								"Ockham: each white thing has its own whiteness; the concept “white” is a sign that stands for many.",
+								"The common entity explains nothing extra, so the razor removes it."
+							],
+							"answer": "Nominalism: posit individual things and signs, not universals as things."
 						},
 						{
 							"t": "visual",
@@ -3530,8 +3945,30 @@
 							"text": "René Descartes (1596–1650) wanted knowledge as certain as geometry. In the *Meditations* (1641) he doubts all he can: the senses deceive, he might be dreaming, an evil demon might deceive him even about arithmetic."
 						},
 						{
+							"t": "example",
+							"title": "Descartes's doubt in three waves",
+							"items": [
+								"The senses sometimes deceive, so do not fully trust them.",
+								"I might be dreaming, so doubt even that I am sitting here by the fire.",
+								"An evil demon might deceive me even about 2 + 3 = 5, so doubt arithmetic too.",
+								"Now ask: what could no deceiver fake?"
+							],
+							"answer": "Method: doubt all that can be doubted, and build only on what survives."
+						},
+						{
 							"t": "p",
 							"text": "One thing survives: while he doubts, he thinks, and while he thinks, he exists. The *Discourse on Method* (1637) puts it as “I think, therefore I am.”"
+						},
+						{
+							"t": "example",
+							"title": "The cogito against the demon (*Meditations* II)",
+							"items": [
+								"Let the demon deceive me as much as it can.",
+								"To be deceived, I must be thinking.",
+								"So it can never make me nothing while I think I am something.",
+								"“I am, I exist” is true whenever I think it."
+							],
+							"answer": "The cogito is certain because doubting it confirms it."
 						},
 						{
 							"t": "visual",
@@ -3613,6 +4050,17 @@
 							"text": "Mind and body are two aspects (attributes) of that one substance, so there is no interaction problem. Everything follows by necessity; freedom is understanding that necessity, and the highest good is the intellectual love of God."
 						},
 						{
+							"t": "example",
+							"title": "Spinoza's thrown stone (Letter 58)",
+							"items": [
+								"A stone is thrown and keeps moving.",
+								"If it could think, it would believe it moves freely, because it wants to.",
+								"Spinoza: we are like this, aware of our desires but ignorant of their causes.",
+								"Freedom is not escaping causes but understanding them and acting from our own nature."
+							],
+							"answer": "For Spinoza, the more we understand necessity, the freer and calmer we become."
+						},
+						{
 							"t": "p",
 							"text": "G. W. Leibniz (1646–1716), co-inventor of calculus, held that the world is made of simple, mind-like *monads*. They do not act on one another; God set them in a *pre-established harmony*, like clocks set to agree."
 						},
@@ -3632,6 +4080,17 @@
 									"Voltaire's 1759 satire of this optimism"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Sufficient reason with Leibniz's balance",
+							"items": [
+								"Put equal weights on both arms of a balance.",
+								"There is no reason for one side to go down rather than the other.",
+								"So neither does: the balance stays level.",
+								"Leibniz: everything needs such a reason, even the world's existence, whose final reason is God."
+							],
+							"answer": "The principle of sufficient reason drives Leibniz's case for God and the best possible world."
 						},
 						{
 							"t": "visual",
@@ -3756,6 +4215,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Locke's lukewarm water",
+							"items": [
+								"Warm one hand and chill the other, then put both in the same lukewarm water.",
+								"To one hand it feels cold; to the other, warm.",
+								"The water cannot be both, so the felt warmth is not in the water itself.",
+								"But its size and shape feel the same to both hands."
+							],
+							"answer": "Secondary qualities depend on the perceiver; primary qualities are in the thing."
+						},
+						{
 							"t": "p",
 							"text": "George Berkeley (1685–1753), an Anglican bishop, went further: we never perceive matter, only ideas. For sensible things, *to be is to be perceived* (*esse est percipi*). Things go on existing unperceived by us because God always perceives them."
 						},
@@ -3819,6 +4289,17 @@
 						{
 							"t": "p",
 							"text": "We never see causation itself, only one event regularly followed by another. Our idea of necessary connection comes from *habit*: after many repetitions the mind expects the effect."
+						},
+						{
+							"t": "example",
+							"title": "Hume's billiard balls",
+							"items": [
+								"Ball A rolls into ball B, and B moves off.",
+								"We see contact, then motion, again and again: constant conjunction.",
+								"We never see a third thing, the “power” or necessary connection.",
+								"After enough repeats the mind expects B to move: the feeling of necessity is that habit."
+							],
+							"answer": "Causation, as we know it, is regular succession plus the mind's expectation."
 						},
 						{
 							"t": "visual",
@@ -3986,6 +4467,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Sorting four judgments",
+							"items": [
+								"“All bachelors are unmarried”: analytic a priori.",
+								"“This cup is hot”: synthetic a posteriori.",
+								"“7 + 5 = 12”: synthetic a priori, Kant says; 12 is not contained in the idea of 7 plus 5, yet no experiment is needed.",
+								"“Every event has a cause”: also synthetic a priori, for Kant."
+							],
+							"answer": "Kant's question is how the third kind is possible; his answer is the mind's own forms."
+						},
+						{
 							"t": "visual",
 							"v": "VennDiagram",
 							"props": {
@@ -4001,6 +4493,17 @@
 						{
 							"t": "p",
 							"text": "Kant's *Copernican revolution*: instead of the mind conforming to objects, objects of experience conform to the mind. Space, time and categories such as cause are the mind's forms for any possible experience."
+						},
+						{
+							"t": "example",
+							"title": "A teaching analogy (not Kant's own): glasses you can never take off",
+							"items": [
+								"Imagine glasses that tint everything blue, which you can never remove.",
+								"You could know in advance that everything you will ever see looks blue.",
+								"But you could not know whether things in themselves are blue.",
+								"For Kant, space, time and cause work like this: forms of all experience, not lessons from it."
+							],
+							"answer": "We know necessary truths about phenomena because the mind supplies their form; noumena stay beyond reach."
 						},
 						{
 							"t": "p",
@@ -4061,12 +4564,23 @@
 							"text": "*Consequentialism* judges actions by their results alone. Its main form, *utilitarianism*, from Jeremy Bentham (1748–1832) and John Stuart Mill (1806–1873), says to do whatever produces the greatest total happiness, counting everyone equally."
 						},
 						{
+							"t": "example",
+							"title": "A utilitarian sum: how to spend 100",
+							"items": [
+								"Option A: a concert ticket for yourself, worth 5 units of happiness to you.",
+								"Option B: give it to a food bank, worth 2 units to each of 10 families: 20 in all.",
+								"Everyone counts equally, you included: 5 against 20.",
+								"So utilitarianism says B is right, and in fact required."
+							],
+							"answer": "Counting everyone equally can make morality far more demanding than common sense."
+						},
+						{
 							"t": "p",
 							"text": "Mill added that pleasures differ in quality: “It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.”"
 						},
 						{
 							"t": "p",
-							"text": "The *trolley problem* (Philippa Foot, 1967) tests this. A runaway trolley will kill five; pulling a lever diverts it to kill one. Most people say pull — yet most refuse to push a man off a bridge to stop it, though the numbers are the same."
+							"text": "The *trolley problem* (Philippa Foot, 1967, extended by Judith Jarvis Thomson) tests this. A runaway trolley will kill five; pulling a lever diverts it to kill one. Most people say pull — yet most refuse to push a man off a bridge to stop it, though the numbers are the same."
 						},
 						{
 							"t": "visual",
@@ -4195,6 +4709,17 @@
 							"text": "A second form: treat humanity, in yourself and in others, always as an end and never merely as a means. Persons have *dignity*, not a price."
 						},
 						{
+							"t": "example",
+							"title": "Kant and the murderer at the door",
+							"items": [
+								"A murderer asks where your friend is hiding.",
+								"A utilitarian says: lie, since it saves a life at little cost.",
+								"Kant (1797): do not lie even here; truthfulness is an unconditional duty.",
+								"Many Kantians disagree with Kant on this case and look for maxims that would pass the test."
+							],
+							"answer": "Deontology holds some acts wrong whatever the results, and this case shows the cost."
+						},
+						{
 							"t": "p",
 							"text": "*Virtue ethics*, revived by Elizabeth Anscombe (1958) and Alasdair MacIntyre (*After Virtue*, 1981), returns to Aristotle: ask what a good person — honest, brave, just, wise — would do, and how to become one. *Natural law* grounds morality in human goods known by reason."
 						},
@@ -4284,6 +4809,18 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "“Torturing for fun is wrong” on five views",
+							"items": [
+								"Realist: it states an objective fact, true whatever anyone thinks.",
+								"Emotivist: it expresses disapproval: “Torturing for fun — boo!”",
+								"Error theorist: it aims at an objective fact, but there are none, so it is false.",
+								"Relativist: it is true relative to our culture.",
+								"Divine command theorist: it is true because God forbids it."
+							],
+							"answer": "Metaethics asks what kind of claim a moral claim is, not which acts are right."
+						},
+						{
 							"t": "p",
 							"text": "G. E. Moore's *open question argument* (1903) targets attempts to define “good” as some natural property, such as pleasure."
 						},
@@ -4299,6 +4836,17 @@
 								"form": "modus tollens"
 							},
 							"caption": "Doubt premise 1: critics say two words can name one property without seeming identical, like “water” and “H₂O”."
+						},
+						{
+							"t": "example",
+							"title": "Moore's test on “good means what most people desire”",
+							"items": [
+								"Proposed definition: “good” means “what most people desire”.",
+								"Ask: “Most people desire this, but is it good?”",
+								"The question still makes sense: a majority could desire something cruel.",
+								"So, by Moore's test, the definition fails."
+							],
+							"answer": "The open question argument can be run against any proposed natural definition of good."
 						},
 						{
 							"t": "note",
@@ -4380,8 +4928,29 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Mill's harm principle on three laws",
+							"items": [
+								"A ban on drunk driving: it prevents harm to others, so it is allowed.",
+								"A ban on drinking alone at home: it protects only the drinker, so it is not.",
+								"A ban on criticizing the government: Mill defends free discussion, so it is not."
+							],
+							"answer": "For Mill, harm to others can justify coercion; protecting people from themselves cannot."
+						},
+						{
 							"t": "p",
 							"text": "John Rawls's *A Theory of Justice* (1971) asks what principles you would choose behind a *veil of ignorance*, not knowing your place in society. He argued you would choose equal basic liberties, and allow inequalities only if they benefit the worst off: the *difference principle*."
+						},
+						{
+							"t": "example",
+							"title": "Behind the veil: choosing between two societies",
+							"items": [
+								"Society A: the worst-off earn 10k, everyone else 100k.",
+								"Society B: the worst-off earn 25k, everyone else 60k.",
+								"If 30% are worst off, A's average is 73k and B's is 49.5k, so the highest average picks A.",
+								"But you might be among the worst off: 25k beats 10k, so Rawls picks B."
+							],
+							"answer": "The difference principle judges a society by how its worst-off members fare."
 						},
 						{
 							"t": "visual",
@@ -4492,6 +5061,17 @@
 						{
 							"t": "p",
 							"text": "G. W. F. Hegel (1770–1831) saw reality as *Spirit* (*Geist*) coming to know itself through history. Ideas develop *dialectically*: a position runs into its own contradictions and is overcome yet preserved (*aufgehoben*) in a richer one."
+						},
+						{
+							"t": "example",
+							"title": "Hegel's first step: being, nothing, becoming",
+							"items": [
+								"Start with the emptiest thought: pure *being*, with no features at all.",
+								"Think it through: with no content, pure being is no different from *nothing*.",
+								"Yet being and nothing are not simply the same; thought passes from each to the other.",
+								"That passing is *becoming*, a richer idea that keeps both."
+							],
+							"answer": "Each concept's own limits push thought on to a fuller one: that is dialectic."
 						},
 						{
 							"t": "note",
@@ -4634,6 +5214,17 @@
 									"conflict between those who own the means of production and those who sell their labour"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Alienation on an assembly line",
+							"items": [
+								"A worker tightens the same bolt on car after car, all day.",
+								"From the product: the cars belong to the owner, not to those who make them.",
+								"From the activity: the work is done only for a wage, not as an expression of the worker's powers.",
+								"From others: workers compete with each other and face the owner as opponents."
+							],
+							"answer": "For Marx the problem is not only low pay but work that makes people strangers to their labour and to each other."
 						},
 						{
 							"t": "note",
@@ -4811,6 +5402,27 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "What do all games share? (Wittgenstein, *Investigations* §66)",
+							"items": [
+								"Board games, card games, ball games, the Olympic Games: look for the common feature.",
+								"Winning and losing? A child throwing a ball at a wall plays alone.",
+								"Skill, luck, amusement? Each is missing from some game.",
+								"Instead there is a network of overlapping likenesses: *family resemblances*."
+							],
+							"answer": "Look at how a word is used instead of hunting for one hidden definition."
+						},
+						{
+							"t": "example",
+							"title": "Three sentences meet the verification principle",
+							"items": [
+								"“Water boils at 100 °C at sea level”: verifiable, so meaningful.",
+								"“All bachelors are unmarried”: true by definition, so meaningful.",
+								"“The Absolute enters into, but is itself incapable of, evolution and progress” (Bradley, Ayer's example): neither, so meaningless for Ayer."
+							],
+							"answer": "The principle cuts away metaphysics; the visual below shows how critics turned it on itself."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -4877,6 +5489,17 @@
 							"text": "Edmund Husserl (1859–1938) founded *phenomenology*: “to the things themselves!” Set aside (*bracket*) whether the world exists, and describe experience as it is lived. Consciousness is always consciousness *of* something: *intentionality*."
 						},
 						{
+							"t": "example",
+							"title": "Phenomenology of a coffee cup",
+							"items": [
+								"Bracket the question whether the cup really exists.",
+								"Describe how it is given: only one side shows, yet I see it as a whole cup with a hidden back.",
+								"Turning it, I expect the back to appear, and it does: perception is full of expectations.",
+								"Seeing is *of* the cup; wanting is *for* the coffee: each act points at an object."
+							],
+							"answer": "Phenomenology describes how things show up in experience, before any theory about them."
+						},
+						{
 							"t": "p",
 							"text": "Martin Heidegger's *Being and Time* (1927) asks what it means to be. We are *Dasein*, beings for whom their own being is an issue, always already *in the world* among tools and other people, and facing our own death."
 						},
@@ -4900,6 +5523,17 @@
 									"a Christian existentialist, stressing presence, hope and fidelity"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Sartre's café waiter: bad faith in action",
+							"items": [
+								"A waiter moves a little too precisely, too eagerly, like a machine.",
+								"Sartre: he is playing at *being* a waiter, as if it were his fixed nature.",
+								"But he could quit tomorrow; the role is one he keeps choosing.",
+								"Treating the role as his essence is bad faith: hiding from his own freedom."
+							],
+							"answer": "For Sartre we are always more than our roles, and responsible for what we make of ourselves."
 						},
 						{
 							"t": "visual",
@@ -5030,6 +5664,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "A stubbed toe on four theories",
+							"items": [
+								"Dualist: the pain is an event in a non-physical mind, caused by the body.",
+								"Behaviourist: being in pain is wincing, saying “ouch” and being disposed to rub the toe.",
+								"Identity theorist: the pain is a brain process (the textbook stand-in is “C-fibres firing”).",
+								"Functionalist: the pain is whatever state is caused by damage and causes distress, avoidance and “ouch”."
+							],
+							"answer": "Same toe, four answers to “what is a mental state?”"
+						},
+						{
 							"t": "p",
 							"text": "Functionalism grew from an objection Hilary Putnam pressed in the 1960s: the same mental state could be realized in very different stuff."
 						},
@@ -5094,6 +5739,17 @@
 						{
 							"t": "p",
 							"text": "Explaining what the brain *does* — sorting, reacting, reporting — is hard but tractable. David Chalmers (1995) called the *hard problem* this: why is any of it accompanied by experience, by something it feels like?"
+						},
+						{
+							"t": "example",
+							"title": "Easy and hard problems in seeing a red apple",
+							"items": [
+								"Easy problem: explain how light from the apple leads the brain to detect it, say “red” and reach for it.",
+								"Neuroscience can, in principle, map every step of that process.",
+								"Hard problem: why does all this come with an experience, the felt redness, at all?",
+								"A full map of functions seems to leave that question open."
+							],
+							"answer": "The hard problem asks why physical processing is accompanied by experience, not how it works."
 						},
 						{
 							"t": "p",
@@ -5184,6 +5840,17 @@
 							"text": "Hume showed that no number of observations proves a general law. Karl Popper (1902–1994) accepted this and changed the question: a theory is scientific if it is *falsifiable*, making risky predictions that could fail."
 						},
 						{
+							"t": "example",
+							"title": "Popper's contrast: Einstein and Adler",
+							"items": [
+								"Einstein's theory predicted that starlight passing the sun bends by a definite amount.",
+								"The 1919 eclipse could have shown no such bending and refuted it; it passed.",
+								"Popper thought Adler's psychology could explain any act: a man saving a drowning child, or one drowning it.",
+								"A theory that fits every possible outcome forbids nothing, so it cannot be tested."
+							],
+							"answer": "For Popper, a scientific theory sticks its neck out."
+						},
+						{
 							"t": "visual",
 							"v": "ArgumentMap",
 							"props": {
@@ -5222,6 +5889,17 @@
 						{
 							"t": "p",
 							"text": "Thomas Kuhn's *Structure of Scientific Revolutions* (1962) looked at history. *Normal science* works within a *paradigm*; anomalies pile up; a crisis ends in a revolution, as from Ptolemy to Copernicus. Critics asked whether this made science irrational; Kuhn denied it."
+						},
+						{
+							"t": "example",
+							"title": "Kuhn's cycle in the Copernican revolution",
+							"items": [
+								"Normal science: astronomers refine Ptolemy's earth-centred model, circles upon circles.",
+								"Anomalies: predictions drift, the calendar needs reform, and the model grows unwieldy.",
+								"Revolution: Copernicus (1543) puts the sun at the centre; Kepler and Galileo build on it.",
+								"The new paradigm sets new problems and new standards for normal science."
+							],
+							"answer": "Science changes not only by testing single theories but by replacing whole frameworks."
 						},
 						{
 							"t": "see",
@@ -5302,6 +5980,17 @@
 									"objective moral obligation points to a moral lawgiver. Objection: morality may rest on human nature or reason alone"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Paley's watch (1802) and Darwin's reply",
+							"items": [
+								"Find a stone on a heath: it might have lain there forever.",
+								"Find a watch: its parts work together to tell time, so we infer a watchmaker.",
+								"Paley: the eye is arranged for seeing far more intricately, so it too has a designer.",
+								"Darwin: natural selection over many generations can build such arrangements without a designer."
+							],
+							"answer": "The design argument is an inference to the best explanation, so rival explanations are its main challenge."
 						},
 						{
 							"t": "p",
@@ -5405,6 +6094,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "The free will defense, and where it stops",
+							"items": [
+								"Suppose God made people who always do right because they cannot do otherwise.",
+								"Then no one would freely love, forgive or keep faith.",
+								"So a world with real freedom, and with it the risk of evil, may be better.",
+								"Objection: this covers evil people do, not earthquakes or disease (natural evil)."
+							],
+							"answer": "The defense answers much moral evil; natural evil needs more, such as soul-making."
+						},
+						{
 							"t": "p",
 							"text": "How should faith relate to reason? W. K. Clifford held that “it is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.” William James replied (1896) that some living choices must be made before the evidence settles them. Pascal's wager goes further."
 						},
@@ -5498,6 +6198,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "An argument has a valid form but one false premise. It is…",
+			"choices": [
+				"sound but invalid",
+				"both valid and sound",
+				"valid but unsound",
+				"neither valid nor sound"
+			],
+			"answer": 2,
+			"why": "Validity is about form; soundness also needs every premise to be true.",
+			"unit": "what-is-philosophy"
+		},
+		{
+			"q": "Heraclitus and Parmenides disagree most sharply about…",
+			"choices": [
+				"whether change is real",
+				"whether water is the first principle",
+				"whether the gods exist",
+				"whether numbers exist"
+			],
+			"answer": 0,
+			"why": "Heraclitus made constant flux basic; Parmenides argued that change is impossible.",
+			"unit": "presocratics"
+		},
+		{
+			"q": "Someone defines justice as “giving back what you owe”. You ask: should you return a borrowed weapon to a friend who has gone mad? You are…",
+			"choices": [
+				"appealing to authority",
+				"suspending judgment like a skeptic",
+				"making a utilitarian calculation",
+				"testing a definition with a counterexample, as Socrates does"
+			],
+			"answer": 3,
+			"why": "Socratic elenchus tests a definition against cases where it gives the wrong answer, as with Cephalus in *Republic* I.",
+			"unit": "socrates"
+		},
+		{
+			"q": "Which line states Plato's and Aristotle's views of forms correctly?",
+			"choices": [
+				"Plato: forms exist in things; Aristotle: forms exist apart from things",
+				"Plato: forms exist apart from things; Aristotle: forms exist in things",
+				"Both: forms exist only in our minds",
+				"Both: forms exist in a separate realm"
+			],
+			"answer": 1,
+			"why": "Plato's Forms are separate realities grasped by thought; Aristotle put form inside each substance, shaping its matter.",
+			"unit": "plato"
+		},
+		{
+			"q": "Stoics, Epicureans and Skeptics shared which goal?",
+			"choices": [
+				"political power",
+				"a calm, untroubled life",
+				"proof of the gods' existence",
+				"complete knowledge of nature"
+			],
+			"answer": 1,
+			"why": "Each school offered a road to peace of mind: virtue, simple pleasures, or suspending judgment.",
+			"unit": "hellenistic"
+		},
+		{
+			"q": "Why did Justin Martyr think Socrates grasped real truth?",
+			"choices": [
+				"He had secretly read the Gospels",
+				"He was taught by the Stoics",
+				"He received a private revelation from Plato",
+				"He shared in the Logos, present in every human mind"
+			],
+			"answer": 3,
+			"why": "Justin held that every mind shares in the Logos, so pagan thinkers knew truth in part.",
+			"unit": "justin-irenaeus"
+		},
+		{
+			"q": "Which pairing of Father and view of Greek philosophy is right?",
+			"choices": [
+				"Clement: a schoolmaster leading to Christ; Tertullian: a breeding ground of heresy",
+				"Clement: a breeding ground of heresy; Tertullian: a schoolmaster leading to Christ",
+				"Both: wholly false and to be avoided",
+				"Both: equal in authority to Scripture"
+			],
+			"answer": 0,
+			"why": "Clement saw philosophy as God's preparation of the Greeks; Tertullian blamed it for supplying heretics' ideas.",
+			"unit": "clement-tertullian"
+		},
+		{
+			"q": "Which of Origen's ideas was condemned centuries after his death?",
+			"choices": [
+				"the three senses of Scripture",
+				"that God is incorporeal",
+				"the pre-existence of souls",
+				"that rational beings are free"
+			],
+			"answer": 2,
+			"why": "Pre-existence and universal restoration were condemned in the 6th century; his exegesis stayed influential.",
+			"unit": "origen"
+		},
+		{
+			"q": "What was Athanasius's chief reply to Arius?",
+			"choices": [
+				"The Father and Son are one person in two modes",
+				"Father, Son and Spirit are three separate gods",
+				"The Son is a creature, but the greatest one",
+				"The Son is begotten from the Father's being, not made, and only God can unite us to God"
+			],
+			"answer": 3,
+			"why": "Athanasius separated begetting from making and argued that a creature could not save.",
+			"unit": "nicaea"
+		},
+		{
+			"q": "Gregory of Nyssa's idea of endless growth (*epektasis*) follows from his view that God is…",
+			"choices": [
+				"finite but perfect",
+				"infinite",
+				"a craftsman shaping matter",
+				"the soul of the world"
+			],
+			"answer": 1,
+			"why": "An infinite God can never be fully grasped, so knowing God means endless progress.",
+			"unit": "cappadocians"
+		},
+		{
+			"q": "What do Augustine's “if I am mistaken, I exist” and Descartes's “I think, therefore I am” have in common?",
+			"choices": [
+				"Each proves God from motion",
+				"Each trusts the senses above reason",
+				"Each uses the act of doubting or erring to show that the thinker exists",
+				"Each denies that the self is real"
+			],
+			"answer": 2,
+			"why": "Both answer the skeptic: even being deceived or doubting requires that I exist.",
+			"unit": "augustine"
+		},
+		{
+			"q": "How do Anselm's ontological argument and Aquinas's Five Ways differ?",
+			"choices": [
+				"Anselm starts from the concept of God; Aquinas starts from features of the world",
+				"Anselm starts from motion; Aquinas from the concept of God",
+				"Both start from the concept of God",
+				"Both rest on revelation alone"
+			],
+			"answer": 0,
+			"why": "Anselm reasons from the idea of God; Aquinas from change, causes, contingency, degrees and order.",
+			"unit": "anselm"
+		},
+		{
+			"q": "Al-Ghazali and, centuries later, Hume agree that…",
+			"choices": [
+				"observation shows that events go together, not a necessary connection between them",
+				"God is the only cause of everything",
+				"the world has existed forever",
+				"induction is fully justified by reason"
+			],
+			"answer": 0,
+			"why": "Both note we see only one event following another; al-Ghazali grounds the link in God, Hume in habit.",
+			"unit": "falsafa"
+		},
+		{
+			"q": "Sartre's “existence precedes essence” most directly rejects which earlier view?",
+			"choices": [
+				"Hume's: causes are habits of the mind",
+				"Berkeley's: to be is to be perceived",
+				"Aristotle's: humans have a given nature with a natural end",
+				"Ockham's: do not multiply entities"
+			],
+			"answer": 2,
+			"why": "Sartre denies any given human nature; Aristotle grounded ethics in our nature and its end.",
+			"unit": "continental"
+		},
+		{
+			"q": "Kant classed “7 + 5 = 12” as…",
+			"choices": [
+				"analytic a priori",
+				"synthetic a priori",
+				"synthetic a posteriori",
+				"meaningless"
+			],
+			"answer": 1,
+			"why": "It adds to the concept of 7 plus 5, yet is known without experience.",
+			"unit": "kant"
+		},
+		{
+			"q": "A surgeon could save five patients by killing one healthy visitor for organs. Which view most directly forbids this whatever the totals?",
+			"choices": [
+				"Act utilitarianism",
+				"Emotivism",
+				"Ethical egoism",
+				"Kant's: never treat a person merely as a means"
+			],
+			"answer": 3,
+			"why": "Deontology forbids using a person merely as a means even when the numbers favour it.",
+			"unit": "ethics"
+		},
+		{
+			"q": "Society A: the worst-off earn 12k, average 70k. Society B: the worst-off earn 20k, average 45k. Which does Rawls's difference principle favour?",
+			"choices": [
+				"A, because its average is higher",
+				"B, because its worst-off group does better",
+				"Either, since all inequality is unjust",
+				"Neither, since both contain inequality"
+			],
+			"answer": 1,
+			"why": "The difference principle judges a society by how its worst-off members fare.",
+			"unit": "political"
+		},
+		{
+			"q": "A robot has a state caused by damage that makes it avoid harm and say “ouch”. Which theory most readily says the robot is in pain?",
+			"choices": [
+				"The identity theory",
+				"Substance dualism",
+				"Emotivism",
+				"Functionalism"
+			],
+			"answer": 3,
+			"why": "Functionalism defines pain by its causal role, which can be realized in non-biological stuff.",
+			"unit": "mind"
+		},
+		{
+			"q": "A theory fits every possible observation. For Popper this shows that it…",
+			"choices": [
+				"is extremely well confirmed",
+				"is true by definition",
+				"is not scientific, since it forbids nothing",
+				"is a Kuhnian paradigm"
+			],
+			"answer": 2,
+			"why": "Popper's test is falsifiability: a scientific theory must rule some observations out.",
+			"unit": "science"
+		},
+		{
+			"q": "Which answer to the problem of evil builds on Irenaeus?",
+			"choices": [
+				"Hick's soul-making theodicy",
+				"Plantinga's free will defense",
+				"Rowe's evidential argument",
+				"Pascal's wager"
+			],
+			"answer": 0,
+			"why": "Hick drew on Irenaeus's picture of humans growing toward maturity.",
+			"unit": "religion"
 		}
 	]
 }

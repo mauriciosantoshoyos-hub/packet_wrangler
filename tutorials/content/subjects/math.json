@@ -36,6 +36,17 @@
 							"text": "The zero holds the tens place empty, so 3,402 is not 342."
 						},
 						{
+							"t": "example",
+							"title": "A cheque reads 2,065. What is each digit worth?",
+							"items": [
+								"2 is in the thousands place: 2 × 1000 = 2,000.",
+								"0 is in the hundreds place: no hundreds.",
+								"6 is in the tens place: 6 × 10 = 60.",
+								"5 is in the ones place: 5 × 1 = 5."
+							],
+							"answer": "2,065 = 2,000 + 60 + 5"
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -173,6 +184,16 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "24 cupcakes go into boxes of 5. How many boxes do you need?",
+							"items": [
+								"Divide: 24 ÷ 5 = 4 remainder 4.",
+								"4 full boxes hold 4 × 5 = 20 cupcakes.",
+								"The 4 left over still need a box of their own."
+							],
+							"answer": "5 boxes (the last one holds 4)"
+						},
+						{
 							"t": "note",
 							"text": "Addition and multiplication work in any order (3 + 5 = 5 + 3, 3 × 5 = 5 × 3). Subtraction and division do not: 5 − 3 ≠ 3 − 5."
 						}
@@ -245,6 +266,16 @@
 							"caption": "Start at 3 and add −5: hop 5 to the left, landing on −2. Change the numbers and the operation."
 						},
 						{
+							"t": "example",
+							"title": "It is −4 °C at dawn. It warms by 9 °C by noon, then falls 12 °C by night.",
+							"items": [
+								"Start at −4.",
+								"Warm up 9: −4 + 9 = 5 °C at noon.",
+								"Fall 12: 5 − 12 = −7 °C."
+							],
+							"answer": "−7 °C at night"
+						},
+						{
 							"t": "p",
 							"text": "Subtracting a negative is adding the positive: 2 − (−3) = 2 + 3 = 5. Taking away a debt leaves you better off."
 						},
@@ -256,6 +287,16 @@
 						{
 							"t": "p",
 							"text": "So −4 × 3 = −12, but −4 × −3 = 12."
+						},
+						{
+							"t": "example",
+							"title": "You owe 3 friends 5 dollars each. Then one of them cancels your debt.",
+							"items": [
+								"Each debt is −5, so three of them: 3 × (−5) = −15.",
+								"Cancelling a debt subtracts a negative: −15 − (−5) = −15 + 5.",
+								"= −10."
+							],
+							"answer": "Your balance is −10 dollars"
 						}
 					],
 					"quiz": [
@@ -334,6 +375,16 @@
 						{
 							"t": "note",
 							"text": "Never add the bottoms: 1/2 + 1/3 is not 2/5. Parts must be the same size before you count them."
+						},
+						{
+							"t": "example",
+							"title": "A recipe needs 2/3 cup of milk and 1/4 cup of cream. How much liquid in all?",
+							"items": [
+								"Thirds and quarters both fit into twelfths.",
+								"2/3 = 8/12 and 1/4 = 3/12.",
+								"Add the twelfths: 8/12 + 3/12 = 11/12."
+							],
+							"answer": "11/12 of a cup"
 						}
 					],
 					"quiz": [
@@ -452,6 +503,16 @@
 						{
 							"t": "p",
 							"text": "**Percent** means per hundred: 75% = 75/100 = 0.75. To take a percentage of an amount, multiply by the decimal: 20% of 60 = 0.2 × 60 = 12."
+						},
+						{
+							"t": "example",
+							"title": "A 45 dollar meal, a 20% tip, split 3 ways. What does each person pay?",
+							"items": [
+								"Tip: 20% of 45 = 0.2 × 45 = 9.",
+								"Total: 45 + 9 = 54 (or 45 × 1.2 = 54).",
+								"Split: 54 ÷ 3 = 18."
+							],
+							"answer": "18 dollars each"
 						},
 						{
 							"t": "visual",
@@ -600,6 +661,17 @@
 							]
 						},
 						{
+							"t": "example",
+							"title": "Simplify (2³ · 2⁴) ÷ 2⁵.",
+							"items": [
+								"Multiplying adds the exponents: 2³ · 2⁴ = 2⁷.",
+								"Dividing subtracts them: 2⁷ ÷ 2⁵ = 2².",
+								"2² = 4.",
+								"Check with plain numbers: 8 × 16 ÷ 32 = 128 ÷ 32 = 4 ✓"
+							],
+							"answer": "4"
+						},
+						{
 							"t": "p",
 							"text": "A root undoes a power: √49 = 7 because 7² = 49, and ∛8 = 2 because 2³ = 8. The power ½ is the square root: 9 to the power ½ is 3."
 						},
@@ -699,6 +771,16 @@
 						{
 							"t": "math",
 							"text": "3 + 4 × 2² = 3 + 4 × 4 = 3 + 16 = 19"
+						},
+						{
+							"t": "example",
+							"title": "Three tickets at 12 dollars plus one 5 dollar booking fee: 5 + 3 × 12.",
+							"items": [
+								"Multiplication comes first: 3 × 12 = 36.",
+								"Then add the fee: 5 + 36 = 41.",
+								"Going left to right instead, (5 + 3) × 12 = 96, would charge the fee on every ticket."
+							],
+							"answer": "41 dollars"
 						},
 						{
 							"t": "visual",
@@ -815,6 +897,17 @@
 							"note": "Example: 4(x + 2) = 4x + 8."
 						},
 						{
+							"t": "example",
+							"title": "Expand and simplify 3(x + 4) − 2(x − 1).",
+							"items": [
+								"First bracket: 3(x + 4) = 3x + 12.",
+								"Second bracket: −2(x − 1) = −2x + 2 (minus times minus is plus).",
+								"Combine like terms: 3x − 2x + 12 + 2 = x + 14.",
+								"Check at x = 1: 3·5 − 2·0 = 15, and 1 + 14 = 15 ✓"
+							],
+							"answer": "x + 14"
+						},
+						{
 							"t": "visual",
 							"v": "FormulaExplorer",
 							"props": {
@@ -871,6 +964,16 @@
 									"replace the letter with a value: 2x² − 3 at x = 4 is 2·16 − 3 = 29"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "A taxi charges 3 dollars plus 2 dollars per km. What does a 7 km ride cost?",
+							"items": [
+								"Let k be the distance in km. Cost C = 3 + 2k.",
+								"Substitute k = 7: C = 3 + 2·7.",
+								"= 3 + 14 = 17."
+							],
+							"answer": "17 dollars"
 						}
 					],
 					"quiz": [
@@ -940,6 +1043,17 @@
 							"text": "With x on both sides, gather the x terms first: 5x − 4 = 2x + 11 gives 3x = 15, so x = 5."
 						},
 						{
+							"t": "example",
+							"title": "A phone plan costs 20 a month plus 0.10 per text. The bill was 32. How many texts?",
+							"items": [
+								"Let t be the number of texts: 20 + 0.1t = 32.",
+								"Subtract 20 from both sides: 0.1t = 12.",
+								"Divide both sides by 0.1: t = 120.",
+								"Check: 20 + 0.1 × 120 = 20 + 12 = 32 ✓"
+							],
+							"answer": "120 texts"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -993,6 +1107,16 @@
 						{
 							"t": "note",
 							"text": "**Inequalities** solve the same way, with one catch: multiplying or dividing by a negative number flips the sign. −2x < 6 gives x > −3."
+						},
+						{
+							"t": "example",
+							"title": "Solve 7 − 2x ≥ 1.",
+							"items": [
+								"Subtract 7 from both sides: −2x ≥ −6.",
+								"Divide by −2 and flip the sign: x ≤ 3.",
+								"Check: x = 3 gives 7 − 6 = 1 ✓; x = 4 gives −1, which fails ✓"
+							],
+							"answer": "x ≤ 3"
 						}
 					],
 					"quiz": [
@@ -1055,6 +1179,16 @@
 						{
 							"t": "p",
 							"text": "Through (1, 2) and (4, 8): m = (8 − 2)/(4 − 1) = 6/3 = 2, so the line climbs 2 for every 1 across. A positive slope rises to the right, a negative one falls, zero is flat, and a vertical line has no defined slope."
+						},
+						{
+							"t": "example",
+							"title": "A road is at 120 m altitude at km 2 and 300 m at km 8. How steep is it?",
+							"items": [
+								"Rise: 300 − 120 = 180 m.",
+								"Run: 8 − 2 = 6 km.",
+								"Slope: 180 ÷ 6 = 30."
+							],
+							"answer": "It climbs 30 m for every km"
 						},
 						{
 							"t": "visual",
@@ -1174,6 +1308,17 @@
 						{
 							"t": "p",
 							"text": "To find the line through two points, get m first, then put one point in to find b. Through (1, 2) and (4, 8): m = 2, then 2 = 2·1 + b, so b = 0 and the line is y = 2x."
+						},
+						{
+							"t": "example",
+							"title": "A plumber charges 60 for 1 hour and 150 for 3 hours, at a steady rate. Find the rule.",
+							"items": [
+								"Slope: (150 − 60) ÷ (3 − 1) = 90 ÷ 2 = 45 per hour.",
+								"Put in (1, 60): 60 = 45·1 + b, so b = 15.",
+								"Rule: cost = 45·hours + 15.",
+								"Check (3, 150): 45·3 + 15 = 150 ✓"
+							],
+							"answer": "cost = 45x + 15: a 15 call-out fee plus 45 an hour"
 						},
 						{
 							"t": "note",
@@ -1297,8 +1442,30 @@
 							"text": "**Substitution:** set the two expressions for y equal. 2x − 1 = −x + 5, so 3x = 6 and x = 2; then y = 2·2 − 1 = 3."
 						},
 						{
+							"t": "example",
+							"title": "Plan A costs 30 + 0.05 per minute; plan B costs 10 + 0.15 per minute. When do they cost the same?",
+							"items": [
+								"Set the costs equal: 30 + 0.05m = 10 + 0.15m.",
+								"Gather terms: 20 = 0.10m, so m = 200.",
+								"Either plan at 200 minutes: 30 + 0.05·200 = 40.",
+								"At 300 minutes A costs 45 and B costs 55, so past 200 A is cheaper."
+							],
+							"answer": "Both cost 40 at 200 minutes; that is where the two lines cross"
+						},
+						{
 							"t": "p",
 							"text": "**Elimination:** add or subtract the equations to cancel a letter. From x + y = 10 and x − y = 4, adding gives 2x = 14, so x = 7 and y = 3."
+						},
+						{
+							"t": "example",
+							"title": "Adult tickets cost 8 and child tickets 5. Ten tickets cost 62. How many of each?",
+							"items": [
+								"a + c = 10 and 8a + 5c = 62.",
+								"From the first, c = 10 − a. Substitute: 8a + 5(10 − a) = 62.",
+								"8a + 50 − 5a = 62, so 3a = 12 and a = 4.",
+								"Then c = 6. Check: 8·4 + 5·6 = 32 + 30 = 62 ✓"
+							],
+							"answer": "4 adult and 6 child tickets"
 						}
 					],
 					"quiz": [
@@ -1378,6 +1545,16 @@
 									"a² − b² (the difference of squares)"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "Work out 21 × 19 in your head.",
+							"items": [
+								"Write it as (20 + 1)(20 − 1).",
+								"Difference of squares: (a + b)(a − b) = a² − b².",
+								"= 20² − 1² = 400 − 1."
+							],
+							"answer": "399"
 						},
 						{
 							"t": "visual",
@@ -1486,6 +1663,17 @@
 						{
 							"t": "p",
 							"text": "Factored form shows the **roots**, where the polynomial equals zero. A product is zero only when a factor is, so (x + 2)(x + 3) = 0 when x = −2 or x = −3."
+						},
+						{
+							"t": "example",
+							"title": "Solve x² + x − 12 = 0 by factoring.",
+							"items": [
+								"Find two numbers that multiply to −12 and add to 1: 4 and −3.",
+								"So x² + x − 12 = (x + 4)(x − 3) = 0.",
+								"A product is zero only if a factor is: x + 4 = 0 or x − 3 = 0.",
+								"Check x = 3: 9 + 3 − 12 = 0 ✓"
+							],
+							"answer": "x = −4 or x = 3"
 						},
 						{
 							"t": "visual",
@@ -1636,6 +1824,16 @@
 							"text": "**Vertex form** y = a(x − h)² + k puts the vertex at (h, k). For example x² − 2x − 3 = (x − 1)² − 4, so its vertex is (1, −4)."
 						},
 						{
+							"t": "example",
+							"title": "A ball's height is h = −5t² + 20t + 1 (metres, seconds). When is it highest, and how high?",
+							"items": [
+								"a = −5 < 0, so the parabola opens down and the vertex is the top.",
+								"Vertex time: t = −b/(2a) = −20/(2·(−5)) = 2 s.",
+								"Height then: −5·4 + 20·2 + 1 = −20 + 40 + 1 = 21."
+							],
+							"answer": "Highest at t = 2 s, 21 m up"
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -1708,6 +1906,17 @@
 						{
 							"t": "p",
 							"text": "For x² − 2x − 3 = 0: a = 1, b = −2, c = −3, so b² − 4ac = 4 + 12 = 16 and x = (2 ± 4)/2, giving x = 3 or x = −1."
+						},
+						{
+							"t": "example",
+							"title": "Solve 2x² + 3x − 2 = 0.",
+							"items": [
+								"a = 2, b = 3, c = −2.",
+								"D = b² − 4ac = 9 + 16 = 25, so √D = 5.",
+								"x = (−3 ± 5)/4: either 2/4 = 1/2 or −8/4 = −2.",
+								"Check x = 1/2: 2·(1/4) + 3/2 − 2 = 0.5 + 1.5 − 2 = 0 ✓"
+							],
+							"answer": "x = 1/2 or x = −2"
 						},
 						{
 							"t": "p",
@@ -1841,6 +2050,16 @@
 							"note": "Order matters."
 						},
 						{
+							"t": "example",
+							"title": "A 50 dollar item: a 5 dollar coupon g(x) = x − 5 and 20% tax f(x) = 1.2x. Does the order matter?",
+							"items": [
+								"Coupon first, then tax: f(g(50)) = f(45) = 1.2 × 45 = 54.",
+								"Tax first, then coupon: g(f(50)) = g(60) = 60 − 5 = 55.",
+								"The two compositions give different answers."
+							],
+							"answer": "Yes: coupon first costs 54, tax first costs 55"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -1948,6 +2167,17 @@
 									"mirrors in the y axis"
 								]
 							]
+						},
+						{
+							"t": "example",
+							"title": "How does y = 2(x − 3)² + 1 compare with y = x²?",
+							"items": [
+								"x − 3 inside the brackets: shift right 3.",
+								"Times 2 outside: stretch vertically by 2 (narrower).",
+								"+ 1 at the end: shift up 1.",
+								"The vertex moves from (0, 0) to (3, 1)."
+							],
+							"answer": "Right 3, twice as steep, up 1; vertex (3, 1)"
 						},
 						{
 							"t": "visual",
@@ -2106,6 +2336,16 @@
 							"text": "The number **e** ≈ 2.718 is the natural base: eˣ is the function whose slope always equals its own value. Continuous growth at rate r gives y = y₀·eʳᵗ."
 						},
 						{
+							"t": "example",
+							"title": "A car worth 20,000 loses 15% of its value each year. What is it worth after 3 years?",
+							"items": [
+								"Losing 15% leaves 85%, so the factor is b = 0.85.",
+								"Value = 20,000 × 0.85³.",
+								"0.85³ = 0.614125, so 20,000 × 0.614125 = 12,282.50."
+							],
+							"answer": "12,282.50 (not 20,000 − 3 × 3,000 = 11,000: each year's loss is smaller)"
+						},
+						{
 							"t": "note",
 							"text": "A deposit of 1,000 at 5% a year grows to 1000 × 1.05¹⁰ ≈ 1,628.89 after 10 years."
 						}
@@ -2221,6 +2461,16 @@
 						{
 							"t": "p",
 							"text": "Logs solve for exponents: 2ˣ = 20 gives x = ln 20 / ln 2 ≈ 4.32."
+						},
+						{
+							"t": "example",
+							"title": "Money grows 5% a year. How long until it doubles?",
+							"items": [
+								"After t years it is multiplied by 1.05ᵗ, so solve 1.05ᵗ = 2.",
+								"Take ln of both sides: t·ln 1.05 = ln 2.",
+								"t = ln 2 / ln 1.05 ≈ 0.6931 / 0.04879 ≈ 14.2."
+							],
+							"answer": "About 14.2 years"
 						}
 					],
 					"quiz": [
@@ -2367,6 +2617,16 @@
 							"text": "Legs 3 and 4 give c² = 9 + 16 = 25, so c = 5. The distance between two points is Pythagoras on the plane: from (x₁, y₁) to (x₂, y₂) it is √((x₂ − x₁)² + (y₂ − y₁)²)."
 						},
 						{
+							"t": "example",
+							"title": "A 10 m ladder leans on a wall with its foot 6 m out. How high up the wall does it reach?",
+							"items": [
+								"The ladder is the hypotenuse: 6² + h² = 10².",
+								"36 + h² = 100, so h² = 64.",
+								"h = √64 = 8."
+							],
+							"answer": "8 m up the wall"
+						},
+						{
 							"t": "visual",
 							"v": "ShapeExplorer",
 							"props": {
@@ -2457,6 +2717,16 @@
 							"caption": "Set the radius to 3, then 6: the circumference doubles, the area goes up four times, and circumference ÷ diameter stays π."
 						},
 						{
+							"t": "example",
+							"title": "Which is more pizza: one 16-inch pizza or two 10-inch pizzas?",
+							"items": [
+								"Sizes are diameters, so the radii are 8 and 5 inches.",
+								"One 16-inch: π·8² = 64π ≈ 201 square inches.",
+								"Two 10-inch: 2·π·5² = 50π ≈ 157 square inches."
+							],
+							"answer": "The single 16-inch pizza, by about 44 square inches"
+						},
+						{
 							"t": "note",
 							"text": "An arc of θ degrees is θ/360 of the circumference; a sector of θ degrees is θ/360 of the area."
 						}
@@ -2534,6 +2804,16 @@
 						{
 							"t": "p",
 							"text": "A 5 m ladder leans at 60° to the ground. Its top is 5·sin 60° ≈ 4.33 m up, and its foot is 5·cos 60° = 2.5 m out from the wall."
+						},
+						{
+							"t": "example",
+							"title": "From 20 m away, the top of a tree is 35° above the ground. How tall is the tree?",
+							"items": [
+								"You know the adjacent side (20 m) and want the opposite: use tan.",
+								"tan 35° = height ÷ 20.",
+								"height = 20 × tan 35° ≈ 20 × 0.700 = 14.0."
+							],
+							"answer": "About 14 m"
 						},
 						{
 							"t": "visual",
@@ -2656,6 +2936,17 @@
 								"60°: (1/2, √3/2)",
 								"90°: (0, 1)"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Where is the point at 135° on the unit circle?",
+							"items": [
+								"In radians: 135 × π/180 = 3π/4.",
+								"135° is 45° short of 180°, so it is in the second quarter.",
+								"There x (cos) is negative and y (sin) is positive.",
+								"Use the 45° values with those signs: (−√2/2, √2/2)."
+							],
+							"answer": "(−√2/2, √2/2) ≈ (−0.707, 0.707), at 3π/4 radians"
 						}
 					],
 					"quiz": [
@@ -2897,6 +3188,16 @@
 						{
 							"t": "note",
 							"text": "Adding an arithmetic sequence: number of terms × (first + last) ÷ 2. So 1 + 2 + ... + 100 = 100 × 101 ÷ 2 = 5050."
+						},
+						{
+							"t": "example",
+							"title": "You save 50 in week 1 and 10 more each week after: 50, 60, 70, … Week 12, and the total?",
+							"items": [
+								"Arithmetic with a₁ = 50, d = 10.",
+								"Week 12: a₁₂ = 50 + 11 × 10 = 160.",
+								"Total: 12 × (50 + 160) ÷ 2 = 12 × 105 = 1,260."
+							],
+							"answer": "160 in week 12; 1,260 saved in all"
 						}
 					],
 					"quiz": [
@@ -2947,6 +3248,16 @@
 							"t": "math",
 							"text": "a + ar + ar² + ... = a / (1 − r)",
 							"note": "Only when −1 < r < 1; otherwise there is no finite sum."
+						},
+						{
+							"t": "example",
+							"title": "A ball dropped from 2 m always bounces back to half its height. How far does it travel in total?",
+							"items": [
+								"Falls: 2 + 1 + 1/2 + … with a = 2, r = 1/2, sum 2/(1 − 1/2) = 4 m.",
+								"Rises: 1 + 1/2 + 1/4 + … with a = 1, r = 1/2, sum 1/(1 − 1/2) = 2 m.",
+								"Total: 4 + 2 = 6."
+							],
+							"answer": "6 m, even though it bounces forever"
 						},
 						{
 							"t": "visual",
@@ -3041,6 +3352,17 @@
 							"text": "f(x) = (x² − 1)/(x − 1) is undefined at x = 1. But for every other x it equals x + 1, so as x → 1, f(x) → 2."
 						},
 						{
+							"t": "example",
+							"title": "Find the limit of (x² + x − 6)/(x − 2) as x → 2.",
+							"items": [
+								"At x = 2 it reads 0/0, which tells you nothing yet.",
+								"Factor the top: x² + x − 6 = (x + 3)(x − 2).",
+								"Cancel (x − 2), allowed because x ≠ 2: the rest is x + 3.",
+								"As x → 2, x + 3 → 5."
+							],
+							"answer": "5"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -3092,6 +3414,16 @@
 						{
 							"t": "p",
 							"text": "f is **continuous** at a when the limit there equals f(a): no hole, jump or blow-up. Limits at infinity describe the long run: 1/x → 0 as x → ∞."
+						},
+						{
+							"t": "example",
+							"title": "Find the limit of (3x + 1)/(x + 2) as x → ∞.",
+							"items": [
+								"Divide top and bottom by x: (3 + 1/x)/(1 + 2/x).",
+								"As x → ∞, 1/x → 0 and 2/x → 0.",
+								"What is left is 3/1."
+							],
+							"answer": "3: for huge x the +1 and +2 hardly matter"
 						}
 					],
 					"quiz": [
@@ -3294,6 +3626,16 @@
 							"text": "d/dx (3x⁴ − 5x² + 7) = 12x³ − 10x"
 						},
 						{
+							"t": "example",
+							"title": "A stone is thrown up: its height is h(t) = 20t − 5t² metres. How fast is it rising at t = 1 s?",
+							"items": [
+								"Velocity is the derivative: h′(t) = 20 − 10t.",
+								"At t = 1: h′(1) = 20 − 10 = 10.",
+								"At t = 2, h′ = 0: the stone stops rising, the top of its flight."
+							],
+							"answer": "10 m/s upward"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -3399,6 +3741,17 @@
 							"text": "Likewise d/dx sin(x²) = cos(x²)·2x, and d/dx eᵏˣ = k·eᵏˣ."
 						},
 						{
+							"t": "example",
+							"title": "Find the slope of y = √(x² + 9) at x = 4.",
+							"items": [
+								"Write it as y = (x² + 9)^½: outer u^½, inner x² + 9.",
+								"Outer derivative ½u^(−½); inner derivative 2x.",
+								"y′ = ½(x² + 9)^(−½) · 2x = x/√(x² + 9).",
+								"At x = 4: 4/√25 = 4/5."
+							],
+							"answer": "Slope 0.8"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -3500,6 +3853,17 @@
 							"text": "A rectangle has perimeter 20 and width x, so its length is 10 − x and its area is A(x) = 10x − x². A′(x) = 10 − 2x = 0 gives x = 5: the 5 × 5 square, area 25, is the largest."
 						},
 						{
+							"t": "example",
+							"title": "40 m of fence makes three sides of a pen against a wall. What is the largest area?",
+							"items": [
+								"Two sides of width x and one length 40 − 2x, so A(x) = x(40 − 2x) = 40x − 2x².",
+								"A′(x) = 40 − 4x = 0 gives x = 10.",
+								"A″ = −4 < 0, so it is a maximum.",
+								"Length 40 − 20 = 20; area 10 × 20 = 200."
+							],
+							"answer": "10 m by 20 m, giving 200 m²"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -3539,6 +3903,17 @@
 						{
 							"t": "p",
 							"text": "**Related rates** link quantities that change together, through the chain rule. A circle has A = πr², so dA/dt = 2πr·dr/dt. If r grows at 2 cm/s, then at r = 5 cm the area grows at 2π·5·2 = 20π ≈ 62.8 cm²/s."
+						},
+						{
+							"t": "example",
+							"title": "A 5 m ladder slides down a wall; its foot moves out at 0.5 m/s. How fast does the top drop when the foot is 3 m out?",
+							"items": [
+								"Foot distance x and top height y: x² + y² = 25.",
+								"Differentiate in time: 2x·dx/dt + 2y·dy/dt = 0.",
+								"At x = 3, y = 4: 2·3·0.5 + 2·4·dy/dt = 0.",
+								"dy/dt = −3/8 = −0.375."
+							],
+							"answer": "The top slides down at 0.375 m/s"
 						}
 					],
 					"quiz": [
@@ -3722,6 +4097,17 @@
 							"text": "Check against the rectangles: ∫₀² x² dx = [x³/3] from 0 to 2 = 8/3 − 0 = 8/3."
 						},
 						{
+							"t": "example",
+							"title": "Find ∫₁⁴ (3x² − 2x) dx.",
+							"items": [
+								"Antiderivative: F(x) = x³ − x² (check: F′ = 3x² − 2x ✓).",
+								"F(4) = 64 − 16 = 48.",
+								"F(1) = 1 − 1 = 0.",
+								"F(4) − F(1) = 48."
+							],
+							"answer": "48"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -3836,6 +4222,16 @@
 							"text": "Area between y = x and y = x² from 0 to 1: ∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6."
 						},
 						{
+							"t": "example",
+							"title": "A car's speed is v(t) = 3t² m/s. How far does it go in the first 4 s, and at what average speed?",
+							"items": [
+								"Distance = ∫₀⁴ 3t² dt.",
+								"Antiderivative t³: 4³ − 0³ = 64.",
+								"Average speed: 64 ÷ 4 = 16."
+							],
+							"answer": "64 m, at an average of 16 m/s"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -3941,6 +4337,17 @@
 							"text": "Check by differentiating: d/dx sin(x²) = cos(x²)·2x ✓. For a definite integral, change the limits too: ∫₀¹ 2x·e^(x²) dx becomes ∫₀¹ eᵘ du = e − 1."
 						},
 						{
+							"t": "example",
+							"title": "Find ∫₀² x·(x² + 1)³ dx.",
+							"items": [
+								"Let u = x² + 1, so du = 2x dx and x dx = du/2.",
+								"Limits: x = 0 gives u = 1; x = 2 gives u = 5.",
+								"It becomes ½∫₁⁵ u³ du = ½·[u⁴/4] from 1 to 5.",
+								"= (625 − 1)/8 = 78."
+							],
+							"answer": "78"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -4037,6 +4444,17 @@
 								"= x·eˣ − ∫ eˣ dx",
 								"= x·eˣ − eˣ + C = (x − 1)eˣ + C"
 							]
+						},
+						{
+							"t": "example",
+							"title": "Find ∫₀^π x·sin x dx.",
+							"items": [
+								"u = x (du = dx) and dv = sin x dx (v = −cos x).",
+								"= [−x·cos x] from 0 to π + ∫₀^π cos x dx.",
+								"[−x·cos x] from 0 to π = −π·(−1) − 0 = π.",
+								"∫₀^π cos x dx = sin π − sin 0 = 0."
+							],
+							"answer": "π"
 						},
 						{
 							"t": "visual",
@@ -4140,6 +4558,16 @@
 							"text": "f(x) = f(0) + f′(0)·x + f″(0)·x²/2! + f‴(0)·x³/3! + ..."
 						},
 						{
+							"t": "example",
+							"title": "Build the series for eˣ around 0.",
+							"items": [
+								"Every derivative of eˣ is eˣ itself.",
+								"At x = 0 each one equals e⁰ = 1, so f(0) = f′(0) = f″(0) = … = 1.",
+								"Put them in: 1 + 1·x + 1·x²/2! + 1·x³/3! + …"
+							],
+							"answer": "eˣ = 1 + x + x²/2! + x³/3! + …"
+						},
+						{
 							"t": "terms",
 							"items": [
 								[
@@ -4198,6 +4626,16 @@
 						{
 							"t": "p",
 							"text": "For small x, sin x ≈ x and cos x ≈ 1 − x²/2, approximations physics uses constantly. And e^0.1 ≈ 1 + 0.1 + 0.005 = 1.105 (true value 1.10517)."
+						},
+						{
+							"t": "example",
+							"title": "Estimate sin 0.2 with the first two terms of its series.",
+							"items": [
+								"sin x ≈ x − x³/3! = x − x³/6.",
+								"x³ = 0.008, so x³/6 ≈ 0.001333.",
+								"0.2 − 0.001333 = 0.198667."
+							],
+							"answer": "≈ 0.198667 (the true value is 0.198669)"
 						}
 					],
 					"quiz": [
@@ -4277,6 +4715,17 @@
 						{
 							"t": "p",
 							"text": "The dot product measures how much two vectors point the same way. For non-zero vectors it is zero exactly when they are perpendicular."
+						},
+						{
+							"t": "example",
+							"title": "What angle is between a = (1, 2) and b = (3, 1)?",
+							"items": [
+								"Dot product: a·b = 1·3 + 2·1 = 5.",
+								"Lengths: |a| = √5 and |b| = √10.",
+								"cos θ = 5/(√5·√10) = 5/√50 ≈ 0.707.",
+								"θ = cos⁻¹(0.707) = 45°."
+							],
+							"answer": "45°"
 						},
 						{
 							"t": "visual",
@@ -4363,6 +4812,17 @@
 						{
 							"t": "p",
 							"text": "The **determinant** ad − bc is the factor that areas are scaled by. Negative means the plane is flipped; zero means it is squashed onto a line, so the matrix has no inverse."
+						},
+						{
+							"t": "example",
+							"title": "Apply the quarter turn [[0, −1], [1, 0]] to the point (3, 1).",
+							"items": [
+								"New x: 0·3 + (−1)·1 = −1.",
+								"New y: 1·3 + 0·1 = 3.",
+								"Length before √(9 + 1) = √10; after √(1 + 9) = √10: a turn keeps lengths.",
+								"Determinant 0·0 − (−1)·1 = 1: areas stay the same, no flip."
+							],
+							"answer": "(−1, 3)"
 						},
 						{
 							"t": "p",
@@ -4463,6 +4923,16 @@
 						{
 							"t": "p",
 							"text": "Picture a slice: fix y and f becomes an ordinary curve in x. Its slope is ∂f/∂x on that slice."
+						},
+						{
+							"t": "example",
+							"title": "A can has volume V = πr²h. At r = 2 cm and h = 5 cm, which change matters more?",
+							"items": [
+								"∂V/∂r = 2πrh = 2π·2·5 = 20π ≈ 62.8 cm³ per cm of radius.",
+								"∂V/∂h = πr² = 4π ≈ 12.6 cm³ per cm of height.",
+								"20π ÷ 4π = 5."
+							],
+							"answer": "Widening adds about 5 times as much volume as the same amount of lengthening"
 						},
 						{
 							"t": "visual",
@@ -4572,6 +5042,16 @@
 						{
 							"t": "p",
 							"text": "At a peak, pit or saddle the gradient is zero. To find a minimum numerically, take small steps against the gradient. This is **gradient descent**, the engine of machine learning."
+						},
+						{
+							"t": "example",
+							"title": "One gradient-descent step on f(x, y) = x² + 3y² from (2, 1), with rate 0.1.",
+							"items": [
+								"∇f = (2x, 6y) = (4, 6) at (2, 1).",
+								"Step against it: (2, 1) − 0.1·(4, 6) = (1.6, 0.4).",
+								"f before: 4 + 3 = 7. f after: 2.56 + 0.48 = 3.04."
+							],
+							"answer": "New point (1.6, 0.4); f falls from 7 to 3.04"
 						},
 						{
 							"t": "visual",
@@ -4692,6 +5172,17 @@
 						{
 							"t": "note",
 							"text": "Check by substituting: y = A·eᵏˣ gives y′ = k·A·eᵏˣ = k·y ✓"
+						},
+						{
+							"t": "example",
+							"title": "Solve dy/dx = 2xy with y(0) = 5.",
+							"items": [
+								"Separate: dy/y = 2x dx.",
+								"Integrate: ln|y| = x² + C.",
+								"Solve: y = A·e^(x²).",
+								"y(0) = A = 5."
+							],
+							"answer": "y = 5e^(x²)"
 						}
 					],
 					"quiz": [
@@ -4854,6 +5345,16 @@
 							"caption": "Positive k grows faster and faster; negative k decays towards zero. The doubling or halving time never changes."
 						},
 						{
+							"t": "example",
+							"title": "500 bacteria become 1,500 in 2 hours. When will there be 13,500?",
+							"items": [
+								"y = 500·eᵏᵗ, and 1500 = 500·e²ᵏ, so e²ᵏ = 3: the count triples every 2 hours.",
+								"13,500 ÷ 500 = 27 = 3³: three triplings.",
+								"3 × 2 hours = 6 hours."
+							],
+							"answer": "After 6 hours"
+						},
+						{
 							"t": "p",
 							"text": "Real growth runs out of room. The **logistic** equation adds a carrying capacity K: growth is fast while y is small and stops as y nears K."
 						},
@@ -4963,6 +5464,17 @@
 							"text": "Check: if x = cos(ωt), then x″ = −ω²·cos(ωt) = −ω²x ✓. Adding friction gives m·x″ + b·x′ + k·x = 0. Light damping makes swings that shrink inside an exponential envelope; heavy damping gives a slow return with no swing."
 						},
 						{
+							"t": "example",
+							"title": "A 0.5 kg mass on a spring with k = 50 N/m is pulled 0.1 m and let go. Describe its motion.",
+							"items": [
+								"ω = √(k/m) = √(50/0.5) = √100 = 10 rad/s.",
+								"Period T = 2π/ω = 2π/10 ≈ 0.63 s.",
+								"Start: x(0) = A = 0.1, and released at rest means x′(0) = B·ω = 0, so B = 0.",
+								"x(t) = 0.1·cos(10t)."
+							],
+							"answer": "x(t) = 0.1·cos(10t): about 1.6 swings a second"
+						},
+						{
 							"t": "visual",
 							"v": "FunctionPlot",
 							"props": {
@@ -5056,6 +5568,248 @@
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "A 60 dollar dinner gets a 15% tip and is split between 4 people. Each pays",
+			"choices": [
+				"15.00",
+				"17.25",
+				"15.75",
+				"18.00"
+			],
+			"answer": 1,
+			"why": "The tip is 0.15 × 60 = 9, the total 69, and 69 ÷ 4 = 17.25.",
+			"unit": "fractions"
+		},
+		{
+			"q": "−2² + (−3)² = ?",
+			"choices": [
+				"13",
+				"−13",
+				"−5",
+				"5"
+			],
+			"answer": 3,
+			"why": "The power comes before the minus, so −2² = −4, while (−3)² = 9; −4 + 9 = 5.",
+			"unit": "powers"
+		},
+		{
+			"q": "It is −8 °C at 6 a.m. and warms 3 °C every hour. When does it reach 4 °C?",
+			"choices": [
+				"10 a.m.",
+				"8 a.m.",
+				"9 a.m.",
+				"6 p.m."
+			],
+			"answer": 0,
+			"why": "Solve −8 + 3t = 4: 3t = 12, so t = 4 hours after 6 a.m.",
+			"unit": "linear-equations"
+		},
+		{
+			"q": "Which line passes through (−1, 4) and (3, −4)?",
+			"choices": [
+				"y = 2x + 6",
+				"y = −2x − 2",
+				"y = −2x + 2",
+				"y = −½x + 3.5"
+			],
+			"answer": 2,
+			"why": "The slope is (−4 − 4)/(3 + 1) = −2, and 4 = −2·(−1) + b gives b = 2.",
+			"unit": "lines"
+		},
+		{
+			"q": "Solve x + 2y = 7 and 3x − 2y = 5.",
+			"choices": [
+				"x = 1, y = 3",
+				"x = 2, y = 2.5",
+				"x = 3, y = 2",
+				"x = 3, y = −2"
+			],
+			"answer": 2,
+			"why": "Adding the equations cancels y: 4x = 12, so x = 3, and then 2y = 4.",
+			"unit": "systems"
+		},
+		{
+			"q": "A ball's height is h = −5t² + 30t metres. When does it land again?",
+			"choices": [
+				"t = 6 s",
+				"t = 3 s",
+				"t = 5 s",
+				"t = 30 s"
+			],
+			"answer": 0,
+			"why": "Factor: −5t(t − 6) = 0, so h = 0 at t = 0 and t = 6; t = 3 s is the top, not the landing.",
+			"unit": "quadratics"
+		},
+		{
+			"q": "f(x) = x² and g(x) = x − 3. What is g(f(4))?",
+			"choices": [
+				"1",
+				"16",
+				"7",
+				"13"
+			],
+			"answer": 3,
+			"why": "Apply f first: f(4) = 16, then g: 16 − 3 = 13. (f(g(4)) would be 1.)",
+			"unit": "functions"
+		},
+		{
+			"q": "A culture triples every day. Starting from 200, on which day does it reach 16,200?",
+			"choices": [
+				"Day 3",
+				"Day 4",
+				"Day 5",
+				"Day 81"
+			],
+			"answer": 1,
+			"why": "16,200 ÷ 200 = 81 = 3⁴, so it takes log₃ 81 = 4 days.",
+			"unit": "exp-log"
+		},
+		{
+			"q": "A rectangular screen is 48 cm wide and 36 cm tall. How long is its diagonal?",
+			"choices": [
+				"60 cm",
+				"84 cm",
+				"42 cm",
+				"72 cm"
+			],
+			"answer": 0,
+			"why": "Pythagoras: √(48² + 36²) = √(2304 + 1296) = √3600 = 60.",
+			"unit": "geometry"
+		},
+		{
+			"q": "A 50 m kite string makes 30° with the ground. How high is the kite?",
+			"choices": [
+				"43.3 m",
+				"28.9 m",
+				"25 m",
+				"50 m"
+			],
+			"answer": 2,
+			"why": "Height is opposite the angle with the string as hypotenuse: 50 × sin 30° = 25 (43.3 m is the cosine, the ground distance).",
+			"unit": "trigonometry"
+		},
+		{
+			"q": "Write 0.777… as a fraction.",
+			"choices": [
+				"7/10",
+				"7/9",
+				"77/100",
+				"9/7"
+			],
+			"answer": 1,
+			"why": "It is 7/10 + 7/100 + … , a geometric series: (7/10)/(1 − 1/10) = 7/9.",
+			"unit": "sequences"
+		},
+		{
+			"q": "What is the limit of (5x² − 1)/(x² + 3) as x → ∞?",
+			"choices": [
+				"0",
+				"∞",
+				"−1/3",
+				"5"
+			],
+			"answer": 3,
+			"why": "Divide top and bottom by x²: (5 − 1/x²)/(1 + 3/x²) → 5.",
+			"unit": "limits"
+		},
+		{
+			"q": "d/dx (x²·e³ˣ) = ?",
+			"choices": [
+				"6x·e³ˣ",
+				"2x·e³ˣ + x²·e³ˣ",
+				"3x²·e³ˣ",
+				"2x·e³ˣ + 3x²·e³ˣ"
+			],
+			"answer": 3,
+			"why": "Product rule, with the chain rule giving (e³ˣ)′ = 3e³ˣ.",
+			"unit": "derivatives"
+		},
+		{
+			"q": "Where does f(x) = x³ − 12x have a local minimum?",
+			"choices": [
+				"x = −2",
+				"x = 2",
+				"x = 0",
+				"x = 4"
+			],
+			"answer": 1,
+			"why": "f′ = 3x² − 12 = 0 at x = ±2; f″ = 6x is positive at x = 2, so that is the minimum.",
+			"unit": "derivative-uses"
+		},
+		{
+			"q": "Water flows into a tank at 4t litres per minute. How much flows in from t = 1 to t = 3 minutes?",
+			"choices": [
+				"8 litres",
+				"12 litres",
+				"16 litres",
+				"18 litres"
+			],
+			"answer": 2,
+			"why": "∫₁³ 4t dt = [2t²] from 1 to 3 = 18 − 2 = 16.",
+			"unit": "integrals"
+		},
+		{
+			"q": "∫ x·e^(x²) dx = ?",
+			"choices": [
+				"e^(x²)/2 + C",
+				"e^(x²) + C",
+				"2x·e^(x²) + C",
+				"x²·e^(x²)/2 + C"
+			],
+			"answer": 0,
+			"why": "With u = x², du = 2x dx, so it is ½∫ eᵘ du = ½eᵘ + C.",
+			"unit": "integration-techniques"
+		},
+		{
+			"q": "For small swings sin θ ≈ θ, so a pendulum obeys θ″ = −(g/L)·θ. With g = 9.8 m/s² and L = 2.45 m, the period is about",
+			"choices": [
+				"6.28 s",
+				"3.14 s",
+				"2 s",
+				"1.57 s"
+			],
+			"answer": 1,
+			"why": "ω = √(9.8/2.45) = √4 = 2, and the period is 2π/ω = π ≈ 3.14 s.",
+			"unit": "oscillations"
+		},
+		{
+			"q": "The matrix [[2, 1], [0, 3]] sends (1, 1) to (3, 3). What does that make (1, 1)?",
+			"choices": [
+				"An eigenvector with eigenvalue 3",
+				"An eigenvector with eigenvalue 2",
+				"A vector the matrix rotates by 45°",
+				"Proof the determinant is 0"
+			],
+			"answer": 0,
+			"why": "(3, 3) = 3·(1, 1): same direction, stretched by 3.",
+			"unit": "linear-algebra"
+		},
+		{
+			"q": "f(x, y) = x²y. What is the gradient ∇f at (1, 3)?",
+			"choices": [
+				"(2, 1)",
+				"(6, 3)",
+				"(3, 2)",
+				"(6, 1)"
+			],
+			"answer": 3,
+			"why": "∇f = (2xy, x²), which is (2·1·3, 1²) = (6, 1).",
+			"unit": "multivariable"
+		},
+		{
+			"q": "A drug in the blood obeys dy/dt = −0.2y (t in hours). What is its half-life?",
+			"choices": [
+				"About 0.14 hours",
+				"About 5 hours",
+				"About 3.5 hours",
+				"About 10 hours"
+			],
+			"answer": 2,
+			"why": "The half-life is ln 2 / 0.2 ≈ 0.693 / 0.2 ≈ 3.47 hours.",
+			"unit": "differential-equations"
 		}
 	]
 }
