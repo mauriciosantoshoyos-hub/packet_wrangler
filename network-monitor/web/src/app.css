@@ -1,0 +1,113 @@
+/* Night watch: deep navy, teal and sky accents. Light keeps the same accents
+   on paper tones. Every colour comes from these variables. */
+:root, [data-theme='dark'] {
+  --bg: #070d1a;
+  --bg-glow: radial-gradient(1200px 600px at 15% -10%, #12224a 0%, transparent 60%),
+             radial-gradient(900px 500px at 110% 110%, #0c2b33 0%, transparent 55%);
+  --panel: rgba(16, 26, 48, 0.82);
+  --panel-2: #14213d;
+  --border: #22335a;
+  --text: #e6edf9;
+  --muted: #8ea0c4;
+  --accent: #5eead4;
+  --accent-2: #7dd3fc;
+  --accent-soft: rgba(94, 234, 212, 0.14);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.15);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.15);
+  --ok: #4ade80;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+[data-theme='light'] {
+  --bg: #f3f6fb;
+  --bg-glow: radial-gradient(1200px 600px at 15% -10%, #dfeafe 0%, transparent 60%),
+             radial-gradient(900px 500px at 110% 110%, #d9f5ef 0%, transparent 55%);
+  --panel: rgba(255, 255, 255, 0.9);
+  --panel-2: #eef3fb;
+  --border: #d3ddec;
+  --text: #13203a;
+  --muted: #5a6b8c;
+  --accent: #0f9e8a;
+  --accent-2: #0b7fc0;
+  --accent-soft: rgba(15, 158, 138, 0.12);
+  --warn: #b7791f;
+  --warn-soft: rgba(183, 121, 31, 0.13);
+  --danger: #d23c3c;
+  --danger-soft: rgba(210, 60, 60, 0.12);
+  --ok: #18994b;
+  --shadow: 0 8px 24px rgba(30, 50, 90, 0.12);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg-glow), var(--bg);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: 'Inter', 'Cantarell', 'DejaVu Sans', system-ui, sans-serif;
+  font-size: var(--font-size, 15px);
+  line-height: 1.45;
+  overflow: hidden;
+}
+#app { height: 100vh; }
+.mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace; font-size: 0.92em; }
+.muted { color: var(--muted); }
+.small { font-size: 0.86em; }
+h1, h2, h3 { margin: 0; font-weight: 600; }
+
+button, select, input {
+  font: inherit;
+  color: inherit;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.35em 0.75em;
+}
+button { cursor: pointer; transition: border-color 0.15s, background 0.15s; }
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: 0.5; cursor: default; }
+button.primary { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+button.danger { color: var(--danger); }
+button.danger:hover:not(:disabled) { border-color: var(--danger); }
+input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 1px; }
+input[type='checkbox'] { accent-color: var(--accent); width: 1.1em; height: 1.1em; }
+
+.tooltip {
+  position: fixed;
+  z-index: 1000;
+  max-width: 320px;
+  padding: 0.45em 0.7em;
+  background: var(--panel-2);
+  border: 1px solid var(--accent-2);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.05em 0.55em;
+  border-radius: 999px;
+  font-size: 0.78em;
+  font-weight: 600;
+  border: 1px solid currentColor;
+}
+.badge.ok { color: var(--ok); }
+.badge.warn { color: var(--warn); background: var(--warn-soft); }
+.badge.danger { color: var(--danger); background: var(--danger-soft); }
+.badge.info { color: var(--accent-2); }
+
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; color: var(--muted); font-weight: 500; font-size: 0.85em; padding: 0.3em 0.5em; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--panel-2); }
+td { padding: 0.35em 0.5em; border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); }
+tr:last-child td { border-bottom: none; }
+
+.empty { color: var(--muted); padding: 1em 0.25em; }
+.error-line { color: var(--danger); }
+.row { display: flex; gap: 0.6em; align-items: center; flex-wrap: wrap; }
+.grow { flex: 1; }
+.stack { display: flex; flex-direction: column; gap: 0.6em; }
