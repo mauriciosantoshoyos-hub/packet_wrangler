@@ -48,7 +48,7 @@ func validID(id string) bool { return idPattern.MatchString(id) }
 var blockFields = map[string][]string{
 	"p": {"text"}, "math": {"text", "note"}, "list": {"items"}, "steps": {"items"},
 	"terms": {"items"}, "note": {"text"}, "visual": {"v", "props", "caption"},
-	"see": {"subject", "unit", "text"},
+	"see": {"subject", "unit", "text"}, "example": {"title", "items", "answer"},
 }
 
 // at returns a Problem.
@@ -184,17 +184,70 @@ func validateQuiz(quiz []Question) []Problem {
 		out = append(out, at("", "a quiz needs 2 to 5 questions"))
 	}
 	for i, q := range quiz {
+		out = append(out, under(fmt.Sprintf("[%d]", i), validateQuestion(q))...)
+	}
+	return out
+}
+
+// validateQuestion checks one quiz or exam question: q and why are given,
+// there are 2 to 5 unique choices and answer is the index of one of them.
+func validateQuestion(q Question) []Problem {
+	var out []Problem
+	if strings.TrimSpace(q.Q) == "" || strings.TrimSpace(q.Why) == "" {
+		out = append(out, at("", "missing q or why"))
+	}
+	switch {
+	case len(q.Choices) < 2 || len(q.Choices) > 5:
+		out = append(out, at("choices", "needs 2 to 5 choices"))
+	case q.Answer == nil || *q.Answer < 0 || *q.Answer >= len(q.Choices):
+		out = append(out, at("answer", "must be the index of a choice, from 0"))
+	case len(slices.Compact(slices.Sorted(slices.Values(q.Choices)))) != len(q.Choices):
+		out = append(out, at("choices", "has duplicate choices"))
+	}
+	return out
+}
+
+// Exam sizes: a subject has no exam, or one of examMin to examMax questions.
+const (
+	examMin = 10
+	examMax = 40
+)
+
+// validateExam checks a subject's final exam: empty, or examMin to examMax
+// questions, each a valid question whose unit, when given, is one of
+// unitIDs (the subject's units).
+func validateExam(exam []ExamQuestion, unitIDs []string) []Problem {
+	var out []Problem
+	if len(exam) > 0 && (len(exam) < examMin || len(exam) > examMax) {
+		out = append(out, at("", "an exam needs %d to %d questions", examMin, examMax))
+	}
+	for i, q := range exam {
 		p := fmt.Sprintf("[%d]", i)
-		if strings.TrimSpace(q.Q) == "" || strings.TrimSpace(q.Why) == "" {
-			out = append(out, at(p, "missing q or why"))
+		out = append(out, under(p, validateQuestion(q.Question))...)
+		if q.Unit != nil && !slices.Contains(unitIDs, *q.Unit) {
+			out = append(out, at(p+".unit", "unknown unit %s", *q.Unit))
 		}
-		switch {
-		case len(q.Choices) < 2 || len(q.Choices) > 5:
-			out = append(out, at(p+".choices", "needs 2 to 5 choices"))
-		case q.Answer == nil || *q.Answer < 0 || *q.Answer >= len(q.Choices):
-			out = append(out, at(p+".answer", "must be the index of a choice, from 0"))
-		case len(slices.Compact(slices.Sorted(slices.Values(q.Choices)))) != len(q.Choices):
-			out = append(out, at(p+".choices", "has duplicate choices"))
+	}
+	return out
+}
+
+// examFieldProblems reports fields of the exam questions in a subject file
+// raw that the exam format lacks. The typed decode drops such fields, but
+// check-content.js refuses them, so the seed does too.
+func examFieldProblems(raw []byte) []Problem {
+	var file struct {
+		Exam []map[string]json.RawMessage `json:"exam"`
+	}
+	if json.Unmarshal(raw, &file) != nil {
+		return nil // a malformed exam is reported by the typed decode
+	}
+	known := []string{"q", "choices", "answer", "why", "unit"}
+	var out []Problem
+	for i, q := range file.Exam {
+		for _, k := range slices.Sorted(mapKeys(q)) {
+			if !slices.Contains(known, k) {
+				out = append(out, at(fmt.Sprintf("exam[%d].%s", i, k), "unknown field for an exam question"))
+			}
 		}
 	}
 	return out
@@ -229,7 +282,7 @@ func validateSubjectDoc(d SubjectDoc, cat Catalog) []Problem {
 			out = append(out, under(lp, validateLesson(l, cat))...)
 		}
 	}
-	return out
+	return append(out, under("exam", validateExam(d.Exam, unitIDs))...)
 }
 
 // Block is a parsed block, with the fields that carry text. Only the fields
@@ -239,6 +292,8 @@ type Block struct {
 	Text    string
 	Note    string
 	Caption string
+	Title   string
+	Answer  string
 	Items   []string
 	Terms   [][2]string
 }
@@ -251,12 +306,14 @@ func parseBlock(raw json.RawMessage) (Block, bool) {
 		Text    string            `json:"text"`
 		Note    string            `json:"note"`
 		Caption string            `json:"caption"`
+		Title   string            `json:"title"`
+		Answer  string            `json:"answer"`
 		Items   []json.RawMessage `json:"items"`
 	}
 	if err := json.Unmarshal(raw, &b); err != nil || b.T == "" {
 		return Block{}, false
 	}
-	out := Block{T: b.T, Text: b.Text, Note: b.Note, Caption: b.Caption}
+	out := Block{T: b.T, Text: b.Text, Note: b.Note, Caption: b.Caption, Title: b.Title, Answer: b.Answer}
 	for _, it := range b.Items {
 		var s string
 		var pair [2]string
@@ -293,6 +350,8 @@ func validateBlock(raw json.RawMessage, cat Catalog) []Problem {
 	switch t {
 	case "list", "steps":
 		out = append(out, checkItems(fields["items"], false)...)
+	case "example":
+		out = append(out, checkExample(fields)...)
 	case "terms":
 		out = append(out, checkItems(fields["items"], true)...)
 	case "visual":
@@ -349,6 +408,19 @@ func checkItems(raw json.RawMessage, pairs bool) []Problem {
 		return []Problem{at("items", "needs a non-empty list of text items")}
 	}
 	return nil
+}
+
+// checkExample checks a worked example: a title (the problem) and a
+// non-empty list of text steps; answer is optional.
+func checkExample(fields map[string]json.RawMessage) []Problem {
+	raw, given := fields["title"]
+	var title string
+	isText := json.Unmarshal(raw, &title) == nil // non-text title is reported by checkStringFields
+	var out []Problem
+	if !given || isText && title == "" {
+		out = append(out, at("title", "an example needs a title"))
+	}
+	return append(out, checkItems(fields["items"], false)...)
 }
 
 // checkVisual checks a visual block's name, props and expressions.

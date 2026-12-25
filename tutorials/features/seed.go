@@ -27,8 +27,9 @@ import (
 //     edited rows still hang under it.
 
 // seedFormat changes when the way the seed is stored or indexed changes, so
-// a new build re-applies the seed even if the files are the same.
-const seedFormat = "tutorials-seed-1"
+// a new build re-applies the seed even if the files are the same. Format 2
+// added the subject's exam (migration 0003).
+const seedFormat = "tutorials-seed-2"
 
 // Seed is the embedded content, loaded once at startup.
 type Seed struct {
@@ -113,7 +114,7 @@ func parseSeedFile(raw []byte, cat Catalog) (SeedSubject, []Problem, error) {
 	if err := json.Unmarshal(raw, &doc); err != nil {
 		return SeedSubject{Doc: SubjectDoc{ID: head.ID}}, []Problem{at("", "%s", err.Error())}, nil
 	}
-	if problems := validateSubjectDoc(doc, cat); len(problems) > 0 {
+	if problems := append(validateSubjectDoc(doc, cat), examFieldProblems(raw)...); len(problems) > 0 {
 		return SeedSubject{Doc: doc}, problems, nil
 	}
 	subject, units, lessons, err := docRows(doc)
@@ -231,7 +232,8 @@ func indexBy[R any, K comparable](rows []R, key func(R) K) map[K]R {
 }
 
 // lessonBody returns the searchable text of a lesson: every paragraph,
-// formula, list item, term, note, caption and link text, then the quiz
+// formula, list item, term, note, caption, link text and worked example
+// (title, steps, answer), then the quiz
 // questions and their why lines. Inline markers (* and `) are dropped.
 func lessonBody(blocksJSON, quizJSON string) string {
 	var blocks []json.RawMessage
@@ -244,11 +246,12 @@ func lessonBody(blocksJSON, quizJSON string) string {
 		if !ok {
 			continue
 		}
-		parts = append(parts, b.Text, b.Note, b.Caption)
+		parts = append(parts, b.Title, b.Text, b.Note, b.Caption)
 		parts = append(parts, b.Items...)
 		for _, t := range b.Terms {
 			parts = append(parts, t[0]+": "+t[1])
 		}
+		parts = append(parts, b.Answer)
 	}
 	for _, q := range quiz {
 		parts = append(parts, q.Q, q.Why)
@@ -309,9 +312,9 @@ func storedSeedHash(ctx context.Context, q querier) (string, error) {
 // readContentState reads every content row and tombstone.
 func readContentState(ctx context.Context, q querier) (ContentState, error) {
 	var st ContentState
-	err := scanEach(ctx, q, "SELECT id, position, title, icon, hue, summary, tracks, edited FROM subjects", func(r *sql.Rows) error {
+	err := scanEach(ctx, q, "SELECT id, position, title, icon, hue, summary, tracks, exam, edited FROM subjects", func(r *sql.Rows) error {
 		var s SubjectRow
-		err := r.Scan(&s.ID, &s.Position, &s.Title, &s.Icon, &s.Hue, &s.Summary, &s.Tracks, &s.Edited)
+		err := r.Scan(&s.ID, &s.Position, &s.Title, &s.Icon, &s.Hue, &s.Summary, &s.Tracks, &s.Exam, &s.Edited)
 		st.Subjects = append(st.Subjects, s)
 		return err
 	})
@@ -395,12 +398,18 @@ func applySeedPlan(ctx context.Context, tx *sql.Tx, plan SeedPlan) error {
 }
 
 // putSubjectRow inserts s or replaces the row with its id, units kept.
+// s.Exam "" means no exam.
 func putSubjectRow(ctx context.Context, tx *sql.Tx, s SubjectRow) error {
-	_, err := tx.ExecContext(ctx, `INSERT INTO subjects(id, position, title, icon, hue, summary, tracks, edited)
-		VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+	exam := s.Exam
+	if exam == "" {
+		exam = "[]"
+	}
+	_, err := tx.ExecContext(ctx, `INSERT INTO subjects(id, position, title, icon, hue, summary, tracks, exam, edited)
+		VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
 		ON CONFLICT(id) DO UPDATE SET position = excluded.position, title = excluded.title, icon = excluded.icon,
-			hue = excluded.hue, summary = excluded.summary, tracks = excluded.tracks, edited = excluded.edited`,
-		s.ID, s.Position, s.Title, s.Icon, s.Hue, s.Summary, s.Tracks, s.Edited)
+			hue = excluded.hue, summary = excluded.summary, tracks = excluded.tracks, exam = excluded.exam,
+			edited = excluded.edited`,
+		s.ID, s.Position, s.Title, s.Icon, s.Hue, s.Summary, s.Tracks, exam, s.Edited)
 	return err
 }
 

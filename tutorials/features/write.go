@@ -7,6 +7,7 @@ import (
 	"errors"
 	"net/http"
 	"slices"
+	"strconv"
 	"strings"
 	"time"
 
@@ -28,6 +29,7 @@ func writeRoutes(e env) []core.Route {
 		{Method: "PUT", Path: "/api/lessons/{subject}/{unit}/{lesson}", Access: core.Public, Handler: e.writer(putLesson)},
 		{Method: "PUT", Path: "/api/lessons/{subject}/{unit}/{lesson}/quiz", Access: core.Public, Handler: e.writer(putQuiz)},
 		{Method: "DELETE", Path: "/api/lessons/{subject}/{unit}/{lesson}", Access: core.Public, Handler: e.writer(deleteLesson)},
+		{Method: "PUT", Path: "/api/exam/{subject}", Access: core.Public, Handler: e.writer(putExam)},
 	}
 }
 
@@ -130,14 +132,16 @@ func nullInt(ctx context.Context, tx *sql.Tx, query string, args ...any) (sql.Nu
 	return v, err
 }
 
-// subjectInput is the body of PUT /api/subjects/{subject}.
+// subjectInput is the body of PUT /api/subjects/{subject}. Exam nil (left
+// out or null) keeps the subject's current exam.
 type subjectInput struct {
-	Title    string  `json:"title"`
-	Icon     string  `json:"icon"`
-	Hue      int     `json:"hue"`
-	Summary  string  `json:"summary"`
-	Position *int    `json:"position"`
-	Tracks   []Track `json:"tracks"`
+	Title    string          `json:"title"`
+	Icon     string          `json:"icon"`
+	Hue      int             `json:"hue"`
+	Summary  string          `json:"summary"`
+	Position *int            `json:"position"`
+	Tracks   []Track         `json:"tracks"`
+	Exam     *[]ExamQuestion `json:"exam"`
 }
 
 // subjectUnits returns the subject's units as (id, track) pairs.
@@ -152,14 +156,20 @@ func subjectUnits(ctx context.Context, q querier, subject string) ([]UnitRow, er
 	return out, err
 }
 
-// subjectWriteProblems checks a subject write against the units the subject
-// already has: branches must start from one of them, and every unit's track
-// must still exist.
-func subjectWriteProblems(id string, in subjectInput, units []UnitRow) []Problem {
+// unitIDsOf returns the ids of units, in order.
+func unitIDsOf(units []UnitRow) []string {
 	ids := make([]string, len(units))
 	for i, u := range units {
 		ids[i] = u.ID
 	}
+	return ids
+}
+
+// subjectWriteProblems checks a subject write against the units the subject
+// already has: branches must start from one of them, and every unit's track
+// must still exist.
+func subjectWriteProblems(id string, in subjectInput, units []UnitRow) []Problem {
+	ids := unitIDsOf(units)
 	out := validateSubjectFields(SubjectFields{id, in.Title, in.Icon, in.Hue, in.Summary, in.Tracks}, ids)
 	if in.Position != nil && *in.Position < 0 {
 		out = append(out, at("position", "must be 0 or more"))
@@ -170,7 +180,30 @@ func subjectWriteProblems(id string, in subjectInput, units []UnitRow) []Problem
 			out = append(out, at("tracks", "unit %s uses track %s; keep it or move the unit first", u.ID, u.Track))
 		}
 	}
+	if in.Exam != nil {
+		out = append(out, under("exam", validateExam(*in.Exam, ids))...)
+	}
 	return out
+}
+
+// currentExam returns the stored exam JSON of subject id, "[]" when the
+// subject doesn't exist yet.
+func currentExam(ctx context.Context, q querier, id string) (string, error) {
+	var stored string
+	err := q.QueryRowContext(ctx, "SELECT exam FROM subjects WHERE id = ?", id).Scan(&stored)
+	if errors.Is(err, sql.ErrNoRows) {
+		return "[]", nil
+	}
+	return stored, err
+}
+
+// examToStore returns the exam a subject write stores: given when the body
+// has one, else keep (the current stored exam).
+func examToStore(given *[]ExamQuestion, keep string) (string, error) {
+	if given == nil {
+		return keep, nil
+	}
+	return canonicalExam(*given)
 }
 
 func putSubject(e env, tx *sql.Tx, w http.ResponseWriter, r *http.Request) (any, error) {
@@ -198,8 +231,16 @@ func putSubject(e env, tx *sql.Tx, w http.ResponseWriter, r *http.Request) (any,
 	if err != nil {
 		return nil, err
 	}
+	kept, err := currentExam(ctx, tx, id)
+	if err != nil {
+		return nil, err
+	}
+	exam, err := examToStore(in.Exam, kept)
+	if err != nil {
+		return nil, err
+	}
 	row := SubjectRow{ID: id, Position: orderPos(in.Position, cur, top), Title: in.Title, Icon: in.Icon, Hue: in.Hue,
-		Summary: in.Summary, Tracks: tracks, Edited: true}
+		Summary: in.Summary, Tracks: tracks, Exam: exam, Edited: true}
 	if err := putSubjectRow(ctx, tx, row); err != nil {
 		return nil, err
 	}
@@ -296,6 +337,18 @@ func putUnit(e env, tx *sql.Tx, w http.ResponseWriter, r *http.Request) (any, er
 	return nil, errors.New("unit vanished after write") // impossible inside the transaction
 }
 
+// examQuestionsOn returns the numbers (from 0, as text) of the exam
+// questions that test unit.
+func examQuestionsOn(exam []ExamQuestion, unit string) []string {
+	var out []string
+	for i, q := range exam {
+		if q.Unit != nil && *q.Unit == unit {
+			out = append(out, strconv.Itoa(i))
+		}
+	}
+	return out
+}
+
 // branchesFrom returns the tracks that branch off after unit.
 func branchesFrom(tracks []Track, unit string) []string {
 	var out []string
@@ -315,6 +368,13 @@ func deleteUnit(e env, tx *sql.Tx, w http.ResponseWriter, r *http.Request) (any,
 	}
 	if b := branchesFrom(tracks, key.Unit); len(b) > 0 {
 		return nil, writeProblems(w, []Problem{at("tracks", "track %s branches from this unit; change the subject's tracks first", strings.Join(b, ", "))})
+	}
+	exam, err := readExam(ctx, tx, key.Subject)
+	if err != nil {
+		return nil, err
+	}
+	if qs := examQuestionsOn(exam, key.Unit); len(qs) > 0 {
+		return nil, writeProblems(w, []Problem{at("exam", "exam question %s tests this unit; change the exam first", strings.Join(qs, ", "))})
 	}
 	res, err := tx.ExecContext(ctx, "DELETE FROM units WHERE subject_id = ? AND id = ?", key.Subject, key.Unit)
 	if err != nil {
@@ -434,4 +494,34 @@ func deleteLesson(e env, tx *sql.Tx, w http.ResponseWriter, r *http.Request) (an
 		return nil, err
 	}
 	return map[string]any{"deleted": "lesson", "subject": key.Subject, "unit": key.Unit, "lesson": key.Lesson}, nil
+}
+
+// putExam replaces a subject's final exam with the body (a list of
+// questions; [] removes the exam) and answers with the exam's read shape.
+// The subject row is marked edited, so the seed leaves it alone.
+func putExam(e env, tx *sql.Tx, w http.ResponseWriter, r *http.Request) (any, error) {
+	var exam []ExamQuestion
+	if err := core.Decode(w, r, &exam); err != nil {
+		return nil, err
+	}
+	ctx, id := r.Context(), r.PathValue("subject")
+	if _, err := readExam(ctx, tx, id); err != nil {
+		return nil, err
+	}
+	units, err := subjectUnits(ctx, tx, id)
+	if err != nil {
+		return nil, err
+	}
+	ids := unitIDsOf(units)
+	if problems := under("exam", validateExam(exam, ids)); len(problems) > 0 {
+		return nil, writeProblems(w, problems)
+	}
+	stored, err := canonicalExam(exam)
+	if err != nil {
+		return nil, err
+	}
+	if _, err := tx.ExecContext(ctx, "UPDATE subjects SET exam = ?, edited = 1 WHERE id = ?", stored, id); err != nil {
+		return nil, err
+	}
+	return loadExamView(ctx, tx, id)
 }

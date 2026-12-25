@@ -5,7 +5,12 @@
 	"hue": 20,
 	"position": 2,
 	"summary": "Motion and waves.",
-	"tracks": [ { "id": "main", "title": "Core path" } ],
+	"tracks": [
+		{
+			"id": "main",
+			"title": "Core path"
+		}
+	],
 	"units": [
 		{
 			"id": "motion",
@@ -16,10 +21,31 @@
 				{
 					"id": "speed",
 					"title": "Speed",
-					"blocks": [ { "t": "p", "text": "Speed is distance over time. Waves also have a speed." } ],
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Speed is distance over time. Waves also have a speed."
+						}
+					],
 					"quiz": [
-						{ "q": "Speed is distance over what?", "choices": ["time", "mass"], "answer": 0, "why": "v = d/t." },
-						{ "q": "Unit of speed?", "choices": ["m/s", "kg"], "answer": 0, "why": "Metres per second." }
+						{
+							"q": "Speed is distance over what?",
+							"choices": [
+								"time",
+								"mass"
+							],
+							"answer": 0,
+							"why": "v = d/t."
+						},
+						{
+							"q": "Unit of speed?",
+							"choices": [
+								"m/s",
+								"kg"
+							],
+							"answer": 0,
+							"why": "Metres per second."
+						}
 					]
 				}
 			]

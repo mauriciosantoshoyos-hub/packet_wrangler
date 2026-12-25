@@ -14,7 +14,8 @@ const catalog = JSON.parse(readFileSync(join(contentDir, 'visuals.json'), 'utf8'
 const ID = /^[a-z0-9](?:[a-z0-9-]{0,38}[a-z0-9])$/;
 const BLOCKS = {
 	p: ['text'], math: ['text', 'note'], list: ['items'], steps: ['items'], terms: ['items'],
-	note: ['text'], visual: ['v', 'props', 'caption'], see: ['subject', 'unit', 'text']
+	note: ['text'], visual: ['v', 'props', 'caption'], see: ['subject', 'unit', 'text'],
+	example: ['title', 'items', 'answer']
 };
 
 /**
@@ -59,6 +60,17 @@ export function checkSubject(s, file) {
 		}
 	}
 	for (const t of s.tracks ?? []) if (t.from && !unitIds.has(t.from)) at(`track ${t.id}`, `from names unknown unit ${t.from}`);
+	const exam = s.exam ?? [];
+	if (exam.length && (exam.length < 10 || exam.length > 40)) at('exam', 'needs 10 to 40 questions');
+	exam.forEach((/** @type {any} */ x, /** @type {number} */ i) => {
+		const w = `exam q${i}`;
+		if (!x.q || !x.why) at(w, 'missing q or why');
+		if (x.unit !== undefined && !unitIds.has(x.unit)) at(w, `unknown unit ${x.unit}`);
+		for (const k of Object.keys(x)) if (!['q', 'choices', 'answer', 'why', 'unit'].includes(k)) at(w, `unknown field ${k}`);
+		if (!Array.isArray(x.choices) || x.choices.length < 2 || x.choices.length > 5) at(w, '2 to 5 choices');
+		else if (!Number.isInteger(x.answer) || x.answer < 0 || x.answer >= x.choices.length) at(w, 'answer out of range');
+		else if (new Set(x.choices).size !== x.choices.length) at(w, 'duplicate choices');
+	});
 	return out;
 }
 
@@ -71,7 +83,8 @@ function checkBlock(b, at) {
 	const allowed = BLOCKS[/** @type {keyof typeof BLOCKS} */ (b.t)];
 	if (!allowed) return at(`unknown block type ${b.t}`);
 	for (const k of Object.keys(b)) if (k !== 't' && !allowed.includes(k)) at(`unknown field ${k}`);
-	if (['list', 'steps', 'terms'].includes(b.t) && !b.items?.length) at('empty items');
+	if (['list', 'steps', 'terms', 'example'].includes(b.t) && !b.items?.length) at('empty items');
+	if (b.t === 'example' && !b.title) at('an example needs a title');
 	if (b.t === 'terms' && !b.items.every((/** @type {any} */ p) => Array.isArray(p) && p.length === 2)) at('terms are [term, meaning] pairs');
 	if (b.t === 'visual') {
 		const meta = catalog[b.v];

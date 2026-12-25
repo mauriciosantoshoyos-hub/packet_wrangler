@@ -21,6 +21,7 @@ func readRoutes(e env) []core.Route {
 		{Method: "GET", Path: "/api/subjects/{subject}", Access: core.Public, Handler: e.withSeed(subjectLoad)},
 		{Method: "GET", Path: "/api/lessons/{subject}/{unit}/{lesson}", Access: core.Public, Handler: e.withSeed(lessonLoad)},
 		{Method: "GET", Path: "/api/search", Access: core.Public, Handler: e.withSeed(searchHandler)},
+		{Method: "GET", Path: "/api/exam/{subject}", Access: core.Public, Handler: e.withSeed(examLoad)},
 		{Method: "GET", Path: "/api/export/{subject}", Access: core.Public, Handler: e.withSeed(exportSubject)},
 		{Method: "GET", Path: "/api/visuals", Access: core.Public, Handler: e.raw("application/json", e.Visuals)},
 		{Method: "GET", Path: "/api/format", Access: core.Public, Handler: e.raw("text/markdown; charset=utf-8", e.Format)},
@@ -56,17 +57,19 @@ func (e env) raw(contentType string, body []byte) core.Handler {
 }
 
 // SubjectView is a subject with its units and their lessons' titles: the
-// overview of /api/subjects and /api/subjects/{subject}.
+// overview of /api/subjects and /api/subjects/{subject}. ExamCount is the
+// number of questions in its final exam, 0 when it has none.
 type SubjectView struct {
-	ID       string     `json:"id"`
-	Title    string     `json:"title"`
-	Icon     string     `json:"icon"`
-	Hue      int        `json:"hue"`
-	Summary  string     `json:"summary"`
-	Position int        `json:"position"`
-	Edited   bool       `json:"edited"`
-	Tracks   []Track    `json:"tracks"`
-	Units    []UnitView `json:"units"`
+	ID        string     `json:"id"`
+	Title     string     `json:"title"`
+	Icon      string     `json:"icon"`
+	Hue       int        `json:"hue"`
+	Summary   string     `json:"summary"`
+	Position  int        `json:"position"`
+	Edited    bool       `json:"edited"`
+	ExamCount int        `json:"exam_count"`
+	Tracks    []Track    `json:"tracks"`
+	Units     []UnitView `json:"units"`
 }
 
 // UnitView is one unit in a SubjectView.
@@ -130,8 +133,9 @@ func assembleSubjects(subjects []SubjectRow, units []UnitRow, lessons []lessonBr
 	for _, s := range subjects {
 		var tracks []Track
 		json.Unmarshal([]byte(s.Tracks), &tracks) // written by canonicalTracks; bad JSON shows as no tracks
+		exam, _ := parseExam(s.Exam)              // written by canonicalExam; bad JSON shows as no exam
 		out = append(out, SubjectView{ID: s.ID, Title: s.Title, Icon: s.Icon, Hue: s.Hue, Summary: s.Summary,
-			Position: s.Position, Edited: s.Edited, Tracks: nonNil(tracks), Units: nonNil(bySubject[s.ID])})
+			Position: s.Position, Edited: s.Edited, ExamCount: len(exam), Tracks: nonNil(tracks), Units: nonNil(bySubject[s.ID])})
 	}
 	return out
 }
@@ -142,10 +146,10 @@ func readSubjects(ctx context.Context, q querier, only string) ([]SubjectView, e
 	var subjects []SubjectRow
 	var units []UnitRow
 	var lessons []lessonBriefRow
-	err := scanEach(ctx, q, `SELECT id, position, title, icon, hue, summary, tracks, edited FROM subjects
+	err := scanEach(ctx, q, `SELECT id, position, title, icon, hue, summary, tracks, exam, edited FROM subjects
 		WHERE ? = '' OR id = ? ORDER BY position, id`, func(r *sql.Rows) error {
 		var s SubjectRow
-		err := r.Scan(&s.ID, &s.Position, &s.Title, &s.Icon, &s.Hue, &s.Summary, &s.Tracks, &s.Edited)
+		err := r.Scan(&s.ID, &s.Position, &s.Title, &s.Icon, &s.Hue, &s.Summary, &s.Tracks, &s.Exam, &s.Edited)
 		subjects = append(subjects, s)
 		return err
 	}, only, only)
@@ -279,9 +283,87 @@ func searchHandler(e env, a *core.App, w http.ResponseWriter, r *http.Request) e
 	return core.JSON(w, map[string]any{"results": hits})
 }
 
+// ExamView is a subject's final exam, as GET /api/exam/{subject} answers.
+type ExamView struct {
+	Subject   string     `json:"subject"`
+	Title     string     `json:"title"`
+	Questions []ExamItem `json:"questions"`
+}
+
+// ExamItem is one exam question with the unit it tests. Unit and UnitTitle
+// are "" when the question names no unit (or its unit has since gone).
+type ExamItem struct {
+	Q         string   `json:"q"`
+	Choices   []string `json:"choices"`
+	Answer    int      `json:"answer"`
+	Why       string   `json:"why"`
+	Unit      string   `json:"unit"`
+	UnitTitle string   `json:"unit_title"`
+}
+
+// examView returns the exam of subject v, naming each question's unit with
+// its title from v's units.
+func examView(v SubjectView, exam []ExamQuestion) ExamView {
+	titles := map[string]string{}
+	for _, u := range v.Units {
+		titles[u.ID] = u.Title
+	}
+	items := make([]ExamItem, 0, len(exam))
+	for _, q := range exam {
+		it := ExamItem{Q: q.Q, Choices: nonNil(q.Choices), Why: q.Why}
+		if q.Answer != nil {
+			it.Answer = *q.Answer
+		}
+		if q.Unit != nil {
+			it.Unit, it.UnitTitle = *q.Unit, titles[*q.Unit]
+		}
+		items = append(items, it)
+	}
+	return ExamView{Subject: v.ID, Title: v.Title, Questions: items}
+}
+
+// readExam returns the stored exam of subject id, or a 404 error.
+func readExam(ctx context.Context, q querier, id string) ([]ExamQuestion, error) {
+	var stored string
+	err := q.QueryRowContext(ctx, "SELECT exam FROM subjects WHERE id = ?", id).Scan(&stored)
+	if errors.Is(err, sql.ErrNoRows) {
+		return nil, core.Fail(http.StatusNotFound, "Subject not found")
+	}
+	if err != nil {
+		return nil, err
+	}
+	return parseExam(stored)
+}
+
+// loadExamView returns the exam of subject id with its unit titles, or a
+// 404 error.
+func loadExamView(ctx context.Context, q querier, id string) (ExamView, error) {
+	v, err := readSubject(ctx, q, id)
+	if err != nil {
+		return ExamView{}, err
+	}
+	exam, err := readExam(ctx, q, id)
+	if err != nil {
+		return ExamView{}, err
+	}
+	return examView(v, exam), nil
+}
+
+func examLoad(e env, a *core.App, w http.ResponseWriter, r *http.Request) error {
+	v, err := loadExamView(r.Context(), a.DB, r.PathValue("subject"))
+	if err != nil {
+		return err
+	}
+	return core.JSON(w, v)
+}
+
 // exportDoc rebuilds a subject file from the database, in the seed format.
 func exportDoc(ctx context.Context, q querier, id string) (SubjectDoc, error) {
 	v, err := readSubject(ctx, q, id)
+	if err != nil {
+		return SubjectDoc{}, err
+	}
+	exam, err := readExam(ctx, q, id)
 	if err != nil {
 		return SubjectDoc{}, err
 	}
@@ -301,14 +383,15 @@ func exportDoc(ctx context.Context, q querier, id string) (SubjectDoc, error) {
 		content[LessonKey{id, unit, l.ID}] = l
 		return nil
 	}, id)
-	return docFromView(v, content), err
+	return docFromView(v, content, exam), err
 }
 
 // docFromView returns the subject file for v, taking each lesson's content
-// from lessons.
-func docFromView(v SubjectView, lessons map[LessonKey]LessonDoc) SubjectDoc {
+// from lessons; exam is the subject's final exam (empty: none, left out of
+// the file).
+func docFromView(v SubjectView, lessons map[LessonKey]LessonDoc, exam []ExamQuestion) SubjectDoc {
 	d := SubjectDoc{ID: v.ID, Title: v.Title, Icon: v.Icon, Hue: v.Hue, Position: v.Position, Summary: v.Summary,
-		Tracks: v.Tracks, Units: []UnitDoc{}}
+		Tracks: v.Tracks, Units: []UnitDoc{}, Exam: exam}
 	for _, u := range v.Units {
 		ud := UnitDoc{ID: u.ID, Title: u.Title, Track: u.Track, Stage: u.Stage, Summary: u.Summary, Lessons: []LessonDoc{}}
 		for _, l := range u.Lessons {

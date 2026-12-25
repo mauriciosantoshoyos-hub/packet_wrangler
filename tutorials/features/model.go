@@ -26,6 +26,14 @@ type Question struct {
 	Why     string   `json:"why"`
 }
 
+// ExamQuestion is one question of a subject's final exam: a quiz question
+// plus the unit it tests. Unit is nil when the question names none; a
+// present but unknown unit (even "") is a problem, as in check-content.js.
+type ExamQuestion struct {
+	Question
+	Unit *string `json:"unit,omitempty"`
+}
+
 // SubjectDoc is one subject file: content/subjects/<id>.json.
 type SubjectDoc struct {
 	ID       string    `json:"id"`
@@ -36,6 +44,9 @@ type SubjectDoc struct {
 	Summary  string    `json:"summary"`
 	Tracks   []Track   `json:"tracks"`
 	Units    []UnitDoc `json:"units"`
+	// Exam is left out of the file when empty, so subjects without one
+	// export exactly as they were written.
+	Exam []ExamQuestion `json:"exam,omitempty"`
 }
 
 // UnitDoc is one unit inside a subject file, its lessons in learning order.
@@ -58,7 +69,8 @@ type LessonDoc struct {
 }
 
 // SubjectRow, UnitRow and LessonRow are the stored rows. Tracks, Blocks and
-// Quiz hold canonical JSON (see canonical*), so equal content compares equal.
+// Quiz hold canonical JSON (see canonical*), so equal content compares equal;
+// so does the subject's Exam.
 type SubjectRow struct {
 	ID       string
 	Position int
@@ -67,6 +79,7 @@ type SubjectRow struct {
 	Hue      int
 	Summary  string
 	Tracks   string
+	Exam     string
 	Edited   bool
 }
 
@@ -140,6 +153,21 @@ func canonicalQuiz(quiz []Question) (string, error) {
 	return marshalPlain(nonNil(quiz))
 }
 
+// canonicalExam returns exam as stored JSON.
+func canonicalExam(exam []ExamQuestion) (string, error) {
+	return marshalPlain(nonNil(exam))
+}
+
+// parseExam reads a stored exam. Stored JSON was written by canonicalExam;
+// an error means the database was changed by hand.
+func parseExam(stored string) ([]ExamQuestion, error) {
+	var exam []ExamQuestion
+	if err := json.Unmarshal([]byte(stored), &exam); err != nil {
+		return nil, fmt.Errorf("stored exam: %w", err)
+	}
+	return nonNil(exam), nil
+}
+
 // canonicalBlocks returns blocks as stored JSON: each block compacted, key
 // order kept as written.
 func canonicalBlocks(blocks []json.RawMessage) (string, error) {
@@ -172,7 +200,11 @@ func docRows(d SubjectDoc) (SubjectRow, []UnitRow, []LessonRow, error) {
 	if err != nil {
 		return SubjectRow{}, nil, nil, err
 	}
-	s := SubjectRow{ID: d.ID, Position: d.Position, Title: d.Title, Icon: d.Icon, Hue: d.Hue, Summary: d.Summary, Tracks: tracks}
+	exam, err := canonicalExam(d.Exam)
+	if err != nil {
+		return SubjectRow{}, nil, nil, err
+	}
+	s := SubjectRow{ID: d.ID, Position: d.Position, Title: d.Title, Icon: d.Icon, Hue: d.Hue, Summary: d.Summary, Tracks: tracks, Exam: exam}
 	var units []UnitRow
 	var lessons []LessonRow
 	for ui, u := range d.Units {

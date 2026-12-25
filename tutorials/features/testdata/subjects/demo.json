@@ -6,8 +6,15 @@
 	"position": 1,
 	"summary": "A tiny subject for tests.",
 	"tracks": [
-		{ "id": "main", "title": "Core path" },
-		{ "id": "side", "title": "Side branch", "from": "counting" }
+		{
+			"id": "main",
+			"title": "Core path"
+		},
+		{
+			"id": "side",
+			"title": "Side branch",
+			"from": "counting"
+		}
 	],
 	"units": [
 		{
@@ -21,22 +28,104 @@
 					"id": "place-value",
 					"title": "Place value",
 					"blocks": [
-						{ "t": "p", "text": "Each digit's **place** gives its value." },
-						{ "t": "terms", "items": [["digit", "one of 0 to 9"], ["place", "ones, tens, hundreds"]] },
-						{ "t": "visual", "v": "FunctionPlot", "props": { "fns": [{ "expr": "a*sin(x)" }], "params": [{ "name": "a", "min": 0, "max": 5, "step": 0.1, "value": 1 }] }, "caption": "Drag *a*." }
+						{
+							"t": "p",
+							"text": "Each digit's **place** gives its value."
+						},
+						{
+							"t": "terms",
+							"items": [
+								[
+									"digit",
+									"one of 0 to 9"
+								],
+								[
+									"place",
+									"ones, tens, hundreds"
+								]
+							]
+						},
+						{
+							"t": "example",
+							"title": "Bakery estimate: 3,862 to the nearest hundred",
+							"items": [
+								"The hundreds digit is 8.",
+								"The next digit, 6, is 5 and up: go up."
+							],
+							"answer": "3,900 loaves"
+						},
+						{
+							"t": "visual",
+							"v": "FunctionPlot",
+							"props": {
+								"fns": [
+									{
+										"expr": "a*sin(x)"
+									}
+								],
+								"params": [
+									{
+										"name": "a",
+										"min": 0,
+										"max": 5,
+										"step": 0.1,
+										"value": 1
+									}
+								]
+							},
+							"caption": "Drag *a*."
+						}
 					],
 					"quiz": [
-						{ "q": "What is the value of 3 in 30?", "choices": ["3", "30", "300"], "answer": 1, "why": "It sits in the tens place." },
-						{ "q": "How many digits are there?", "choices": ["9", "10"], "answer": 1, "why": "0 through 9 is ten digits." }
+						{
+							"q": "What is the value of 3 in 30?",
+							"choices": [
+								"3",
+								"30",
+								"300"
+							],
+							"answer": 1,
+							"why": "It sits in the tens place."
+						},
+						{
+							"q": "How many digits are there?",
+							"choices": [
+								"9",
+								"10"
+							],
+							"answer": 1,
+							"why": "0 through 9 is ten digits."
+						}
 					]
 				},
 				{
 					"id": "rounding",
 					"title": "Rounding",
-					"blocks": [ { "t": "p", "text": "Rounding keeps the nearest place value." } ],
+					"blocks": [
+						{
+							"t": "p",
+							"text": "Rounding keeps the nearest place value."
+						}
+					],
 					"quiz": [
-						{ "q": "Round 47 to the nearest ten.", "choices": ["40", "50"], "answer": 1, "why": "47 is nearer 50." },
-						{ "q": "Round 42 to the nearest ten.", "choices": ["40", "50"], "answer": 0, "why": "42 is nearer 40." }
+						{
+							"q": "Round 47 to the nearest ten.",
+							"choices": [
+								"40",
+								"50"
+							],
+							"answer": 1,
+							"why": "47 is nearer 50."
+						},
+						{
+							"q": "Round 42 to the nearest ten.",
+							"choices": [
+								"40",
+								"50"
+							],
+							"answer": 0,
+							"why": "42 is nearer 40."
+						}
 					]
 				}
 			]
@@ -51,15 +140,144 @@
 					"id": "sine",
 					"title": "The sine wave",
 					"blocks": [
-						{ "t": "p", "text": "A sine wave repeats every 2π." },
-						{ "t": "list", "items": ["amplitude sets the height", "period sets the length"] }
+						{
+							"t": "p",
+							"text": "A sine wave repeats every 2π."
+						},
+						{
+							"t": "list",
+							"items": [
+								"amplitude sets the height",
+								"period sets the length"
+							]
+						}
 					],
 					"quiz": [
-						{ "q": "What does amplitude set?", "choices": ["height", "length"], "answer": 0, "why": "Amplitude is the height of the wave." },
-						{ "q": "What does period set?", "choices": ["height", "length"], "answer": 1, "why": "Period is the length of one cycle." }
+						{
+							"q": "What does amplitude set?",
+							"choices": [
+								"height",
+								"length"
+							],
+							"answer": 0,
+							"why": "Amplitude is the height of the wave."
+						},
+						{
+							"q": "What does period set?",
+							"choices": [
+								"height",
+								"length"
+							],
+							"answer": 1,
+							"why": "Period is the length of one cycle."
+						}
 					]
 				}
 			]
+		}
+	],
+	"exam": [
+		{
+			"q": "What is the value of 7 in 70?",
+			"choices": [
+				"7",
+				"70",
+				"700"
+			],
+			"answer": 1,
+			"why": "It sits in the tens place.",
+			"unit": "counting"
+		},
+		{
+			"q": "What is the value of 5 in 500?",
+			"choices": [
+				"5",
+				"50",
+				"500"
+			],
+			"answer": 2,
+			"why": "It sits in the hundreds place.",
+			"unit": "counting"
+		},
+		{
+			"q": "Round 63 to the nearest ten.",
+			"choices": [
+				"60",
+				"70"
+			],
+			"answer": 0,
+			"why": "63 is nearer 60.",
+			"unit": "counting"
+		},
+		{
+			"q": "Round 85 to the nearest ten.",
+			"choices": [
+				"80",
+				"90"
+			],
+			"answer": 1,
+			"why": "A 5 rounds up.",
+			"unit": "counting"
+		},
+		{
+			"q": "Round 1,249 to the nearest hundred.",
+			"choices": [
+				"1,200",
+				"1,300"
+			],
+			"answer": 0,
+			"why": "The tens digit, 4, is under 5.",
+			"unit": "counting"
+		},
+		{
+			"q": "How many digits are there?",
+			"choices": [
+				"9",
+				"10",
+				"11"
+			],
+			"answer": 1,
+			"why": "0 through 9 is ten digits.",
+			"unit": "counting"
+		},
+		{
+			"q": "What does amplitude set?",
+			"choices": [
+				"height",
+				"length"
+			],
+			"answer": 0,
+			"why": "Amplitude is the height of the wave.",
+			"unit": "waves"
+		},
+		{
+			"q": "What does period set?",
+			"choices": [
+				"height",
+				"length"
+			],
+			"answer": 1,
+			"why": "Period is the length of one cycle.",
+			"unit": "waves"
+		},
+		{
+			"q": "How often does sin(x) repeat?",
+			"choices": [
+				"every π",
+				"every 2π"
+			],
+			"answer": 1,
+			"why": "Its period is 2π.",
+			"unit": "waves"
+		},
+		{
+			"q": "Which is larger, 0.5 or 0.25?",
+			"choices": [
+				"0.5",
+				"0.25"
+			],
+			"answer": 0,
+			"why": "Five tenths is more than two and a half tenths."
 		}
 	]
 }

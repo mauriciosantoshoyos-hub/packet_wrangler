@@ -28,7 +28,7 @@ Every subject with its units and lesson titles: the whole overview in one call.
 ```json
 {"subjects": [{
   "id": "math", "title": "Mathematics", "icon": "∑", "hue": 210,
-  "summary": "…", "position": 2, "edited": false,
+  "summary": "…", "position": 2, "edited": false, "exam_count": 20,
   "tracks": [{"id": "main", "title": "Core path"},
              {"id": "ai", "title": "AI", "from": "algorithms"}],
   "units": [{"id": "arithmetic", "title": "Arithmetic", "track": "main",
@@ -38,7 +38,8 @@ Every subject with its units and lesson titles: the whole overview in one call.
 ```
 
 Subjects, units and lessons come in order. `stage` is `""` when unset;
-`from` is left out on the main track.
+`from` is left out on the main track. `exam_count` is the number of final
+exam questions (0: no exam).
 
 ### `GET /api/subjects/{subject}`
 
@@ -57,10 +58,23 @@ One subject, same shape as an item above. 404 if missing.
 
 `prev`/`next` run across units within the subject; `null` at the ends. 404 if missing.
 
+### `GET /api/exam/{subject}`
+
+The course's final exam (10–40 questions, or none).
+
+```json
+{"subject": "math", "title": "Mathematics",
+ "questions": [{"q": "…", "choices": ["A", "B", "C"], "answer": 2, "why": "…",
+                "unit": "arithmetic", "unit_title": "Arithmetic"}]}
+```
+
+`unit`/`unit_title` name the unit a question tests, `""` when none.
+`questions` is `[]` when the course has no exam. 404 if the subject is missing.
+
 ### `GET /api/search?q=…&limit=10&subject=…`
 
 Full-text search on lesson titles and text (paragraphs, lists, terms, captions,
-quiz questions and explanations). Words match as prefixes (`photo` finds
+worked examples, quiz questions and explanations). Words match as prefixes (`photo` finds
 *photosynthesis*). Lessons with every word come first; if none, any word.
 `limit` is 1–50 (default 10); `subject` is optional.
 
@@ -80,8 +94,9 @@ The visual catalog (JSON) and the format guide (`text/markdown`).
 ### `GET /api/export/{subject}`
 
 The subject as a seed file (`content/subjects/<id>.json`), tab-indented, sent
-as a download named `<id>.json`. An unchanged subject exports byte-for-byte
-the same as its file, so `git diff` shows only real edits.
+as a download named `<id>.json`, with its `exam` after `units` (left out
+when there is none). An unchanged subject exports byte-for-byte the same as
+its file, so `git diff` shows only real edits.
 
 ```sh
 curl -s $APP/api/subjects | jq '.subjects[].id'
@@ -107,19 +122,22 @@ kebab-case, 2–40 characters.
 
 | Method and path | Body | Answer |
 |---|---|---|
-| `PUT /api/subjects/{subject}` | `{title, icon, hue, summary, tracks, position?}` | the subject (read shape) |
+| `PUT /api/subjects/{subject}` | `{title, icon, hue, summary, tracks, position?, exam?}` | the subject (read shape); no `exam` keeps the current one |
 | `DELETE /api/subjects/{subject}` | – | `{"deleted": "subject", …}` (units and lessons go too) |
 | `PUT /api/units/{subject}/{unit}` | `{title, track, summary, stage?, position?}` | the unit (read shape, with lesson titles) |
 | `DELETE /api/units/{subject}/{unit}` | – | `{"deleted": "unit", …}` |
 | `PUT /api/lessons/{subject}/{unit}/{lesson}` | `{title, blocks, quiz, position?}` | the lesson (read shape) |
 | `PUT /api/lessons/{subject}/{unit}/{lesson}/quiz` | `[questions]` | the lesson |
 | `DELETE /api/lessons/{subject}/{unit}/{lesson}` | – | `{"deleted": "lesson", …}` |
+| `PUT /api/exam/{subject}` | `[questions]` (quiz format + `unit?`; `[]` removes it) | the exam (read shape) |
 
 404 when the parent (or, for a delete, the item) is missing. Track rules on
 the API: a branch's `from` must name a unit the subject already has (create
 the subject with its main track, add units, then add branches); a subject
 write can't drop a track a unit still uses; a unit a branch starts from can't
-be deleted until the branch moves.
+be deleted until the branch moves. Exam rules: 10–40 questions (or none),
+each `unit` an existing unit of the subject; a unit an exam question tests
+can't be deleted until the exam changes.
 
 ```sh
 curl -s -X PUT $APP/api/lessons/biology/cells/osmosis \
