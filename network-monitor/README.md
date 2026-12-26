@@ -44,3 +44,7 @@ CGO_ENABLED=0 GOTOOLCHAIN=local go build -o bin/nmd ./cmd/nmd
 CGO_ENABLED=0 GOTOOLCHAIN=local go build -o bin/nm ./cmd/nm
 go test -race ./...
 ```
+
+## License
+
+GPL-3.0-or-later. See [LICENSE](../LICENSE).
